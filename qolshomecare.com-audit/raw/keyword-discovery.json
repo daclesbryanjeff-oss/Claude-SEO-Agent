@@ -1,0 +1,1241 @@
+{
+  "data_source": "unmeasured_discovery",
+  "note": "Free discovery (on-site n-grams + optional autocomplete). Search volume and difficulty are unmeasured; connect GSC, DataForSEO, or Ahrefs for measured metrics.",
+  "autocomplete_status": "disabled",
+  "keywords": [
+    {
+      "keyword": "west valley",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 25,
+      "doc_frequency": 20,
+      "relevance_score": 300.0,
+      "cluster": "west",
+      "urls": [
+        "https://qolshomecare.com/",
+        "https://qolshomecare.com/about/meet-the-team/",
+        "https://qolshomecare.com/about/our-story/",
+        "https://qolshomecare.com/about/why-choose-us/",
+        "https://qolshomecare.com/faq/",
+        "https://qolshomecare.com/get-care-now/",
+        "https://qolshomecare.com/how-it-works/",
+        "https://qolshomecare.com/join-our-team/",
+        "https://qolshomecare.com/referral-partners/",
+        "https://qolshomecare.com/resources/",
+        "https://qolshomecare.com/resources/cost-of-home-care-west-valley/",
+        "https://qolshomecare.com/resources/invisible-responsibilities-family-caregiving/",
+        "https://qolshomecare.com/services/24-hour-care/",
+        "https://qolshomecare.com/services/companionship/",
+        "https://qolshomecare.com/services/personal-care/",
+        "https://qolshomecare.com/services/same-day-care/",
+        "https://qolshomecare.com/specialty/alzheimers-dementia/",
+        "https://qolshomecare.com/specialty/cardiac-recovery/",
+        "https://qolshomecare.com/specialty/parkinsons-stroke/",
+        "https://qolshomecare.com/specialty/post-hospital/"
+      ]
+    },
+    {
+      "keyword": "quality of life",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 18,
+      "doc_frequency": 18,
+      "relevance_score": 170.78,
+      "cluster": "quality",
+      "urls": [
+        "https://qolshomecare.com/about/meet-the-team/",
+        "https://qolshomecare.com/about/our-story/",
+        "https://qolshomecare.com/about/why-choose-us/",
+        "https://qolshomecare.com/how-it-works/",
+        "https://qolshomecare.com/join-our-team/",
+        "https://qolshomecare.com/referral-partners/",
+        "https://qolshomecare.com/resources/after-hospital-discharge/",
+        "https://qolshomecare.com/resources/cost-of-home-care-west-valley/",
+        "https://qolshomecare.com/resources/questions-to-ask-home-care-agency/",
+        "https://qolshomecare.com/resources/when-to-start-home-care/",
+        "https://qolshomecare.com/services/24-hour-care/",
+        "https://qolshomecare.com/services/companionship/",
+        "https://qolshomecare.com/services/personal-care/",
+        "https://qolshomecare.com/services/same-day-care/",
+        "https://qolshomecare.com/specialty/alzheimers-dementia/",
+        "https://qolshomecare.com/specialty/cardiac-recovery/",
+        "https://qolshomecare.com/specialty/parkinsons-stroke/",
+        "https://qolshomecare.com/specialty/post-hospital/"
+      ]
+    },
+    {
+      "keyword": "life specialists",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 18,
+      "doc_frequency": 18,
+      "relevance_score": 148.5,
+      "cluster": "specialists",
+      "urls": [
+        "https://qolshomecare.com/about/meet-the-team/",
+        "https://qolshomecare.com/about/our-story/",
+        "https://qolshomecare.com/about/why-choose-us/",
+        "https://qolshomecare.com/how-it-works/",
+        "https://qolshomecare.com/join-our-team/",
+        "https://qolshomecare.com/referral-partners/",
+        "https://qolshomecare.com/resources/after-hospital-discharge/",
+        "https://qolshomecare.com/resources/cost-of-home-care-west-valley/",
+        "https://qolshomecare.com/resources/questions-to-ask-home-care-agency/",
+        "https://qolshomecare.com/resources/when-to-start-home-care/",
+        "https://qolshomecare.com/services/24-hour-care/",
+        "https://qolshomecare.com/services/companionship/",
+        "https://qolshomecare.com/services/personal-care/",
+        "https://qolshomecare.com/services/same-day-care/",
+        "https://qolshomecare.com/specialty/alzheimers-dementia/",
+        "https://qolshomecare.com/specialty/cardiac-recovery/",
+        "https://qolshomecare.com/specialty/parkinsons-stroke/",
+        "https://qolshomecare.com/specialty/post-hospital/"
+      ]
+    },
+    {
+      "keyword": "non medical",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 11,
+      "doc_frequency": 11,
+      "relevance_score": 61.88,
+      "cluster": "non",
+      "urls": [
+        "https://qolshomecare.com/",
+        "https://qolshomecare.com/about/why-choose-us/",
+        "https://qolshomecare.com/faq/",
+        "https://qolshomecare.com/get-care-now/",
+        "https://qolshomecare.com/how-it-works/",
+        "https://qolshomecare.com/locations/goodyear/",
+        "https://qolshomecare.com/referral-partners/",
+        "https://qolshomecare.com/services/24-hour-care/",
+        "https://qolshomecare.com/specialty/cardiac-recovery/",
+        "https://qolshomecare.com/specialty/parkinsons-stroke/",
+        "https://qolshomecare.com/specialty/post-hospital/"
+      ]
+    },
+    {
+      "keyword": "specialists at 623",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 8,
+      "doc_frequency": 8,
+      "relevance_score": 41.4,
+      "cluster": "specialists",
+      "urls": [
+        "https://qolshomecare.com/services/24-hour-care/",
+        "https://qolshomecare.com/services/companionship/",
+        "https://qolshomecare.com/services/personal-care/",
+        "https://qolshomecare.com/services/same-day-care/",
+        "https://qolshomecare.com/specialty/alzheimers-dementia/",
+        "https://qolshomecare.com/specialty/cardiac-recovery/",
+        "https://qolshomecare.com/specialty/parkinsons-stroke/",
+        "https://qolshomecare.com/specialty/post-hospital/"
+      ]
+    },
+    {
+      "keyword": "call quality",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 8,
+      "doc_frequency": 8,
+      "relevance_score": 36.0,
+      "cluster": "quality",
+      "urls": [
+        "https://qolshomecare.com/services/24-hour-care/",
+        "https://qolshomecare.com/services/companionship/",
+        "https://qolshomecare.com/services/personal-care/",
+        "https://qolshomecare.com/services/same-day-care/",
+        "https://qolshomecare.com/specialty/alzheimers-dementia/",
+        "https://qolshomecare.com/specialty/cardiac-recovery/",
+        "https://qolshomecare.com/specialty/parkinsons-stroke/",
+        "https://qolshomecare.com/specialty/post-hospital/"
+      ]
+    },
+    {
+      "keyword": "medical home care",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 7,
+      "doc_frequency": 7,
+      "relevance_score": 33.21,
+      "cluster": "care",
+      "urls": [
+        "https://qolshomecare.com/about/why-choose-us/",
+        "https://qolshomecare.com/faq/",
+        "https://qolshomecare.com/get-care-now/",
+        "https://qolshomecare.com/how-it-works/",
+        "https://qolshomecare.com/locations/goodyear/",
+        "https://qolshomecare.com/referral-partners/",
+        "https://qolshomecare.com/services/24-hour-care/"
+      ]
+    },
+    {
+      "keyword": "hospital discharge",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 6,
+      "doc_frequency": 3,
+      "relevance_score": 25.38,
+      "cluster": "hospital",
+      "urls": [
+        "https://qolshomecare.com/resources/",
+        "https://qolshomecare.com/resources/after-hospital-discharge/",
+        "https://qolshomecare.com/specialty/post-hospital/"
+      ]
+    },
+    {
+      "keyword": "care in sun",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 6,
+      "doc_frequency": 2,
+      "relevance_score": 24.15,
+      "cluster": "care",
+      "urls": [
+        "https://qolshomecare.com/",
+        "https://qolshomecare.com/locations/sun-city/"
+      ]
+    },
+    {
+      "keyword": "sun city",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 7,
+      "doc_frequency": 2,
+      "relevance_score": 24.0,
+      "cluster": "sun",
+      "urls": [
+        "https://qolshomecare.com/",
+        "https://qolshomecare.com/locations/sun-city/"
+      ]
+    },
+    {
+      "keyword": "call 623 806",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 5,
+      "doc_frequency": 5,
+      "relevance_score": 19.41,
+      "cluster": "call",
+      "urls": [
+        "https://qolshomecare.com/get-care-now/",
+        "https://qolshomecare.com/locations/goodyear/",
+        "https://qolshomecare.com/locations/peoria/",
+        "https://qolshomecare.com/locations/sun-city/",
+        "https://qolshomecare.com/locations/surprise/"
+      ]
+    },
+    {
+      "keyword": "call 623",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 5,
+      "doc_frequency": 5,
+      "relevance_score": 16.88,
+      "cluster": "call",
+      "urls": [
+        "https://qolshomecare.com/get-care-now/",
+        "https://qolshomecare.com/locations/goodyear/",
+        "https://qolshomecare.com/locations/peoria/",
+        "https://qolshomecare.com/locations/sun-city/",
+        "https://qolshomecare.com/locations/surprise/"
+      ]
+    },
+    {
+      "keyword": "questions to ask",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 4,
+      "doc_frequency": 2,
+      "relevance_score": 15.53,
+      "cluster": "questions",
+      "urls": [
+        "https://qolshomecare.com/resources/",
+        "https://qolshomecare.com/resources/questions-to-ask-home-care-agency/"
+      ]
+    },
+    {
+      "keyword": "guide from quality",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 4,
+      "doc_frequency": 4,
+      "relevance_score": 13.8,
+      "cluster": "quality",
+      "urls": [
+        "https://qolshomecare.com/resources/after-hospital-discharge/",
+        "https://qolshomecare.com/resources/cost-of-home-care-west-valley/",
+        "https://qolshomecare.com/resources/questions-to-ask-home-care-agency/",
+        "https://qolshomecare.com/resources/when-to-start-home-care/"
+      ]
+    },
+    {
+      "keyword": "read this guide",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 4,
+      "doc_frequency": 4,
+      "relevance_score": 13.8,
+      "cluster": "read",
+      "urls": [
+        "https://qolshomecare.com/resources/after-hospital-discharge/",
+        "https://qolshomecare.com/resources/cost-of-home-care-west-valley/",
+        "https://qolshomecare.com/resources/questions-to-ask-home-care-agency/",
+        "https://qolshomecare.com/resources/when-to-start-home-care/"
+      ]
+    },
+    {
+      "keyword": "west valley families",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 4,
+      "doc_frequency": 4,
+      "relevance_score": 13.8,
+      "cluster": "west",
+      "urls": [
+        "https://qolshomecare.com/about/our-story/",
+        "https://qolshomecare.com/about/why-choose-us/",
+        "https://qolshomecare.com/join-our-team/",
+        "https://qolshomecare.com/services/24-hour-care/"
+      ]
+    },
+    {
+      "keyword": "24 hour",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 4,
+      "doc_frequency": 2,
+      "relevance_score": 13.5,
+      "cluster": "hour",
+      "urls": [
+        "https://qolshomecare.com/faq/",
+        "https://qolshomecare.com/services/24-hour-care/"
+      ]
+    },
+    {
+      "keyword": "valley families",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 4,
+      "doc_frequency": 4,
+      "relevance_score": 12.0,
+      "cluster": "valley",
+      "urls": [
+        "https://qolshomecare.com/about/our-story/",
+        "https://qolshomecare.com/about/why-choose-us/",
+        "https://qolshomecare.com/join-our-team/",
+        "https://qolshomecare.com/services/24-hour-care/"
+      ]
+    },
+    {
+      "keyword": "24 hour care",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 3,
+      "doc_frequency": 1,
+      "relevance_score": 10.78,
+      "cluster": "care",
+      "urls": [
+        "https://qolshomecare.com/services/24-hour-care/"
+      ]
+    },
+    {
+      "keyword": "meet the team",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 3,
+      "doc_frequency": 1,
+      "relevance_score": 10.78,
+      "cluster": "team",
+      "urls": [
+        "https://qolshomecare.com/about/meet-the-team/"
+      ]
+    },
+    {
+      "keyword": "care in goodyear",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 3,
+      "doc_frequency": 1,
+      "relevance_score": 10.06,
+      "cluster": "care",
+      "urls": [
+        "https://qolshomecare.com/locations/goodyear/"
+      ]
+    },
+    {
+      "keyword": "care in peoria",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 3,
+      "doc_frequency": 1,
+      "relevance_score": 10.06,
+      "cluster": "care",
+      "urls": [
+        "https://qolshomecare.com/locations/peoria/"
+      ]
+    },
+    {
+      "keyword": "care in surprise",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 3,
+      "doc_frequency": 1,
+      "relevance_score": 10.06,
+      "cluster": "care",
+      "urls": [
+        "https://qolshomecare.com/locations/surprise/"
+      ]
+    },
+    {
+      "keyword": "cardiac recovery",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 3,
+      "doc_frequency": 1,
+      "relevance_score": 9.38,
+      "cluster": "recovery",
+      "urls": [
+        "https://qolshomecare.com/specialty/cardiac-recovery/"
+      ]
+    },
+    {
+      "keyword": "family caregiver",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 3,
+      "doc_frequency": 1,
+      "relevance_score": 9.38,
+      "cluster": "family",
+      "urls": [
+        "https://qolshomecare.com/resources/family-caregiver-plan/"
+      ]
+    },
+    {
+      "keyword": "family caregiving",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 3,
+      "doc_frequency": 1,
+      "relevance_score": 9.38,
+      "cluster": "family",
+      "urls": [
+        "https://qolshomecare.com/resources/invisible-responsibilities-family-caregiving/"
+      ]
+    },
+    {
+      "keyword": "hour care",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 3,
+      "doc_frequency": 1,
+      "relevance_score": 9.38,
+      "cluster": "care",
+      "urls": [
+        "https://qolshomecare.com/services/24-hour-care/"
+      ]
+    },
+    {
+      "keyword": "invisible responsibilities",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 3,
+      "doc_frequency": 1,
+      "relevance_score": 9.38,
+      "cluster": "responsibilities",
+      "urls": [
+        "https://qolshomecare.com/resources/invisible-responsibilities-family-caregiving/"
+      ]
+    },
+    {
+      "keyword": "personal care",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 3,
+      "doc_frequency": 1,
+      "relevance_score": 9.38,
+      "cluster": "care",
+      "urls": [
+        "https://qolshomecare.com/services/personal-care/"
+      ]
+    },
+    {
+      "keyword": "post hospital",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 3,
+      "doc_frequency": 1,
+      "relevance_score": 9.38,
+      "cluster": "hospital",
+      "urls": [
+        "https://qolshomecare.com/specialty/post-hospital/"
+      ]
+    },
+    {
+      "keyword": "personalized non medical",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 3,
+      "doc_frequency": 3,
+      "relevance_score": 9.06,
+      "cluster": "non",
+      "urls": [
+        "https://qolshomecare.com/about/why-choose-us/",
+        "https://qolshomecare.com/get-care-now/",
+        "https://qolshomecare.com/how-it-works/"
+      ]
+    },
+    {
+      "keyword": "alzheimer dementia care",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 2,
+      "doc_frequency": 1,
+      "relevance_score": 7.91,
+      "cluster": "care",
+      "urls": [
+        "https://qolshomecare.com/specialty/alzheimers-dementia/"
+      ]
+    },
+    {
+      "keyword": "ask before hiring",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 2,
+      "doc_frequency": 1,
+      "relevance_score": 7.91,
+      "cluster": "ask",
+      "urls": [
+        "https://qolshomecare.com/resources/questions-to-ask-home-care-agency/"
+      ]
+    },
+    {
+      "keyword": "cardiac recovery support",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 2,
+      "doc_frequency": 1,
+      "relevance_score": 7.91,
+      "cluster": "support",
+      "urls": [
+        "https://qolshomecare.com/specialty/cardiac-recovery/"
+      ]
+    },
+    {
+      "keyword": "caregiver support plan",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 2,
+      "doc_frequency": 1,
+      "relevance_score": 7.91,
+      "cluster": "support",
+      "urls": [
+        "https://qolshomecare.com/resources/family-caregiver-plan/"
+      ]
+    },
+    {
+      "keyword": "cost of care",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 2,
+      "doc_frequency": 1,
+      "relevance_score": 7.91,
+      "cluster": "care",
+      "urls": [
+        "https://qolshomecare.com/resources/cost-of-home-care-west-valley/"
+      ]
+    },
+    {
+      "keyword": "day urgent care",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 2,
+      "doc_frequency": 1,
+      "relevance_score": 7.91,
+      "cluster": "care",
+      "urls": [
+        "https://qolshomecare.com/services/same-day-care/"
+      ]
+    },
+    {
+      "keyword": "family caregiver support",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 2,
+      "doc_frequency": 1,
+      "relevance_score": 7.91,
+      "cluster": "support",
+      "urls": [
+        "https://qolshomecare.com/resources/family-caregiver-plan/"
+      ]
+    },
+    {
+      "keyword": "hiring home care",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 2,
+      "doc_frequency": 1,
+      "relevance_score": 7.91,
+      "cluster": "care",
+      "urls": [
+        "https://qolshomecare.com/resources/questions-to-ask-home-care-agency/"
+      ]
+    },
+    {
+      "keyword": "hospital discharge care",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 2,
+      "doc_frequency": 1,
+      "relevance_score": 7.91,
+      "cluster": "care",
+      "urls": [
+        "https://qolshomecare.com/specialty/post-hospital/"
+      ]
+    },
+    {
+      "keyword": "parent about care",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 2,
+      "doc_frequency": 1,
+      "relevance_score": 7.91,
+      "cluster": "care",
+      "urls": [
+        "https://qolshomecare.com/resources/talking-with-parents-about-care/"
+      ]
+    },
+    {
+      "keyword": "parkinson stroke support",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 2,
+      "doc_frequency": 1,
+      "relevance_score": 7.91,
+      "cluster": "support",
+      "urls": [
+        "https://qolshomecare.com/specialty/parkinsons-stroke/"
+      ]
+    },
+    {
+      "keyword": "post hospital discharge",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 2,
+      "doc_frequency": 1,
+      "relevance_score": 7.91,
+      "cluster": "hospital",
+      "urls": [
+        "https://qolshomecare.com/specialty/post-hospital/"
+      ]
+    },
+    {
+      "keyword": "referral partner requests",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 2,
+      "doc_frequency": 1,
+      "relevance_score": 7.91,
+      "cluster": "requests",
+      "urls": [
+        "https://qolshomecare.com/referral-partners/"
+      ]
+    },
+    {
+      "keyword": "responsibilities of family",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 2,
+      "doc_frequency": 1,
+      "relevance_score": 7.91,
+      "cluster": "family",
+      "urls": [
+        "https://qolshomecare.com/resources/invisible-responsibilities-family-caregiving/"
+      ]
+    },
+    {
+      "keyword": "talking with parent",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 2,
+      "doc_frequency": 1,
+      "relevance_score": 7.91,
+      "cluster": "parent",
+      "urls": [
+        "https://qolshomecare.com/resources/talking-with-parents-about-care/"
+      ]
+    },
+    {
+      "keyword": "understanding the invisible",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 2,
+      "doc_frequency": 1,
+      "relevance_score": 7.91,
+      "cluster": "understanding",
+      "urls": [
+        "https://qolshomecare.com/resources/invisible-responsibilities-family-caregiving/"
+      ]
+    },
+    {
+      "keyword": "personalized non",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 3,
+      "doc_frequency": 3,
+      "relevance_score": 7.88,
+      "cluster": "non",
+      "urls": [
+        "https://qolshomecare.com/about/why-choose-us/",
+        "https://qolshomecare.com/get-care-now/",
+        "https://qolshomecare.com/how-it-works/"
+      ]
+    },
+    {
+      "keyword": "alzheimer dementia",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 2,
+      "doc_frequency": 1,
+      "relevance_score": 6.88,
+      "cluster": "dementia",
+      "urls": [
+        "https://qolshomecare.com/specialty/alzheimers-dementia/"
+      ]
+    },
+    {
+      "keyword": "care company",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 2,
+      "doc_frequency": 1,
+      "relevance_score": 6.88,
+      "cluster": "care",
+      "urls": [
+        "https://qolshomecare.com/resources/questions-to-ask-home-care-agency/"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "question": "How does west valley work?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://qolshomecare.com/",
+        "https://qolshomecare.com/about/meet-the-team/",
+        "https://qolshomecare.com/about/our-story/",
+        "https://qolshomecare.com/about/why-choose-us/",
+        "https://qolshomecare.com/faq/",
+        "https://qolshomecare.com/get-care-now/",
+        "https://qolshomecare.com/how-it-works/",
+        "https://qolshomecare.com/join-our-team/",
+        "https://qolshomecare.com/referral-partners/",
+        "https://qolshomecare.com/resources/",
+        "https://qolshomecare.com/resources/cost-of-home-care-west-valley/",
+        "https://qolshomecare.com/resources/invisible-responsibilities-family-caregiving/",
+        "https://qolshomecare.com/services/24-hour-care/",
+        "https://qolshomecare.com/services/companionship/",
+        "https://qolshomecare.com/services/personal-care/",
+        "https://qolshomecare.com/services/same-day-care/",
+        "https://qolshomecare.com/specialty/alzheimers-dementia/",
+        "https://qolshomecare.com/specialty/cardiac-recovery/",
+        "https://qolshomecare.com/specialty/parkinsons-stroke/",
+        "https://qolshomecare.com/specialty/post-hospital/"
+      ]
+    },
+    {
+      "question": "What is west valley?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://qolshomecare.com/",
+        "https://qolshomecare.com/about/meet-the-team/",
+        "https://qolshomecare.com/about/our-story/",
+        "https://qolshomecare.com/about/why-choose-us/",
+        "https://qolshomecare.com/faq/",
+        "https://qolshomecare.com/get-care-now/",
+        "https://qolshomecare.com/how-it-works/",
+        "https://qolshomecare.com/join-our-team/",
+        "https://qolshomecare.com/referral-partners/",
+        "https://qolshomecare.com/resources/",
+        "https://qolshomecare.com/resources/cost-of-home-care-west-valley/",
+        "https://qolshomecare.com/resources/invisible-responsibilities-family-caregiving/",
+        "https://qolshomecare.com/services/24-hour-care/",
+        "https://qolshomecare.com/services/companionship/",
+        "https://qolshomecare.com/services/personal-care/",
+        "https://qolshomecare.com/services/same-day-care/",
+        "https://qolshomecare.com/specialty/alzheimers-dementia/",
+        "https://qolshomecare.com/specialty/cardiac-recovery/",
+        "https://qolshomecare.com/specialty/parkinsons-stroke/",
+        "https://qolshomecare.com/specialty/post-hospital/"
+      ]
+    },
+    {
+      "question": "How does life specialists work?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://qolshomecare.com/about/meet-the-team/",
+        "https://qolshomecare.com/about/our-story/",
+        "https://qolshomecare.com/about/why-choose-us/",
+        "https://qolshomecare.com/how-it-works/",
+        "https://qolshomecare.com/join-our-team/",
+        "https://qolshomecare.com/referral-partners/",
+        "https://qolshomecare.com/resources/after-hospital-discharge/",
+        "https://qolshomecare.com/resources/cost-of-home-care-west-valley/",
+        "https://qolshomecare.com/resources/questions-to-ask-home-care-agency/",
+        "https://qolshomecare.com/resources/when-to-start-home-care/",
+        "https://qolshomecare.com/services/24-hour-care/",
+        "https://qolshomecare.com/services/companionship/",
+        "https://qolshomecare.com/services/personal-care/",
+        "https://qolshomecare.com/services/same-day-care/",
+        "https://qolshomecare.com/specialty/alzheimers-dementia/",
+        "https://qolshomecare.com/specialty/cardiac-recovery/",
+        "https://qolshomecare.com/specialty/parkinsons-stroke/",
+        "https://qolshomecare.com/specialty/post-hospital/"
+      ]
+    },
+    {
+      "question": "How does quality of life work?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://qolshomecare.com/about/meet-the-team/",
+        "https://qolshomecare.com/about/our-story/",
+        "https://qolshomecare.com/about/why-choose-us/",
+        "https://qolshomecare.com/how-it-works/",
+        "https://qolshomecare.com/join-our-team/",
+        "https://qolshomecare.com/referral-partners/",
+        "https://qolshomecare.com/resources/after-hospital-discharge/",
+        "https://qolshomecare.com/resources/cost-of-home-care-west-valley/",
+        "https://qolshomecare.com/resources/questions-to-ask-home-care-agency/",
+        "https://qolshomecare.com/resources/when-to-start-home-care/",
+        "https://qolshomecare.com/services/24-hour-care/",
+        "https://qolshomecare.com/services/companionship/",
+        "https://qolshomecare.com/services/personal-care/",
+        "https://qolshomecare.com/services/same-day-care/",
+        "https://qolshomecare.com/specialty/alzheimers-dementia/",
+        "https://qolshomecare.com/specialty/cardiac-recovery/",
+        "https://qolshomecare.com/specialty/parkinsons-stroke/",
+        "https://qolshomecare.com/specialty/post-hospital/"
+      ]
+    },
+    {
+      "question": "What is life specialists?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://qolshomecare.com/about/meet-the-team/",
+        "https://qolshomecare.com/about/our-story/",
+        "https://qolshomecare.com/about/why-choose-us/",
+        "https://qolshomecare.com/how-it-works/",
+        "https://qolshomecare.com/join-our-team/",
+        "https://qolshomecare.com/referral-partners/",
+        "https://qolshomecare.com/resources/after-hospital-discharge/",
+        "https://qolshomecare.com/resources/cost-of-home-care-west-valley/",
+        "https://qolshomecare.com/resources/questions-to-ask-home-care-agency/",
+        "https://qolshomecare.com/resources/when-to-start-home-care/",
+        "https://qolshomecare.com/services/24-hour-care/",
+        "https://qolshomecare.com/services/companionship/",
+        "https://qolshomecare.com/services/personal-care/",
+        "https://qolshomecare.com/services/same-day-care/",
+        "https://qolshomecare.com/specialty/alzheimers-dementia/",
+        "https://qolshomecare.com/specialty/cardiac-recovery/",
+        "https://qolshomecare.com/specialty/parkinsons-stroke/",
+        "https://qolshomecare.com/specialty/post-hospital/"
+      ]
+    },
+    {
+      "question": "What is quality of life?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://qolshomecare.com/about/meet-the-team/",
+        "https://qolshomecare.com/about/our-story/",
+        "https://qolshomecare.com/about/why-choose-us/",
+        "https://qolshomecare.com/how-it-works/",
+        "https://qolshomecare.com/join-our-team/",
+        "https://qolshomecare.com/referral-partners/",
+        "https://qolshomecare.com/resources/after-hospital-discharge/",
+        "https://qolshomecare.com/resources/cost-of-home-care-west-valley/",
+        "https://qolshomecare.com/resources/questions-to-ask-home-care-agency/",
+        "https://qolshomecare.com/resources/when-to-start-home-care/",
+        "https://qolshomecare.com/services/24-hour-care/",
+        "https://qolshomecare.com/services/companionship/",
+        "https://qolshomecare.com/services/personal-care/",
+        "https://qolshomecare.com/services/same-day-care/",
+        "https://qolshomecare.com/specialty/alzheimers-dementia/",
+        "https://qolshomecare.com/specialty/cardiac-recovery/",
+        "https://qolshomecare.com/specialty/parkinsons-stroke/",
+        "https://qolshomecare.com/specialty/post-hospital/"
+      ]
+    },
+    {
+      "question": "How does non medical work?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://qolshomecare.com/",
+        "https://qolshomecare.com/about/why-choose-us/",
+        "https://qolshomecare.com/faq/",
+        "https://qolshomecare.com/get-care-now/",
+        "https://qolshomecare.com/how-it-works/",
+        "https://qolshomecare.com/locations/goodyear/",
+        "https://qolshomecare.com/referral-partners/",
+        "https://qolshomecare.com/services/24-hour-care/",
+        "https://qolshomecare.com/specialty/cardiac-recovery/",
+        "https://qolshomecare.com/specialty/parkinsons-stroke/",
+        "https://qolshomecare.com/specialty/post-hospital/"
+      ]
+    },
+    {
+      "question": "What is non medical?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://qolshomecare.com/",
+        "https://qolshomecare.com/about/why-choose-us/",
+        "https://qolshomecare.com/faq/",
+        "https://qolshomecare.com/get-care-now/",
+        "https://qolshomecare.com/how-it-works/",
+        "https://qolshomecare.com/locations/goodyear/",
+        "https://qolshomecare.com/referral-partners/",
+        "https://qolshomecare.com/services/24-hour-care/",
+        "https://qolshomecare.com/specialty/cardiac-recovery/",
+        "https://qolshomecare.com/specialty/parkinsons-stroke/",
+        "https://qolshomecare.com/specialty/post-hospital/"
+      ]
+    },
+    {
+      "question": "How does call quality work?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://qolshomecare.com/services/24-hour-care/",
+        "https://qolshomecare.com/services/companionship/",
+        "https://qolshomecare.com/services/personal-care/",
+        "https://qolshomecare.com/services/same-day-care/",
+        "https://qolshomecare.com/specialty/alzheimers-dementia/",
+        "https://qolshomecare.com/specialty/cardiac-recovery/",
+        "https://qolshomecare.com/specialty/parkinsons-stroke/",
+        "https://qolshomecare.com/specialty/post-hospital/"
+      ]
+    },
+    {
+      "question": "How does specialists at 623 work?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://qolshomecare.com/services/24-hour-care/",
+        "https://qolshomecare.com/services/companionship/",
+        "https://qolshomecare.com/services/personal-care/",
+        "https://qolshomecare.com/services/same-day-care/",
+        "https://qolshomecare.com/specialty/alzheimers-dementia/",
+        "https://qolshomecare.com/specialty/cardiac-recovery/",
+        "https://qolshomecare.com/specialty/parkinsons-stroke/",
+        "https://qolshomecare.com/specialty/post-hospital/"
+      ]
+    },
+    {
+      "question": "What is call quality?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://qolshomecare.com/services/24-hour-care/",
+        "https://qolshomecare.com/services/companionship/",
+        "https://qolshomecare.com/services/personal-care/",
+        "https://qolshomecare.com/services/same-day-care/",
+        "https://qolshomecare.com/specialty/alzheimers-dementia/",
+        "https://qolshomecare.com/specialty/cardiac-recovery/",
+        "https://qolshomecare.com/specialty/parkinsons-stroke/",
+        "https://qolshomecare.com/specialty/post-hospital/"
+      ]
+    },
+    {
+      "question": "What is specialists at 623?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://qolshomecare.com/services/24-hour-care/",
+        "https://qolshomecare.com/services/companionship/",
+        "https://qolshomecare.com/services/personal-care/",
+        "https://qolshomecare.com/services/same-day-care/",
+        "https://qolshomecare.com/specialty/alzheimers-dementia/",
+        "https://qolshomecare.com/specialty/cardiac-recovery/",
+        "https://qolshomecare.com/specialty/parkinsons-stroke/",
+        "https://qolshomecare.com/specialty/post-hospital/"
+      ]
+    },
+    {
+      "question": "How Home Care Works | QOLS Home Care?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://qolshomecare.com/how-it-works/"
+      ]
+    },
+    {
+      "question": "How It Works?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://qolshomecare.com/how-it-works/"
+      ]
+    },
+    {
+      "question": "How to Know When It\u2019s Time for Home Care | QOLS Home Care?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://qolshomecare.com/resources/when-to-start-home-care/"
+      ]
+    },
+    {
+      "question": "How to Know When It\u2019s Time for Home Care?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://qolshomecare.com/resources/when-to-start-home-care/"
+      ]
+    },
+    {
+      "question": "What to Do After a Hospital Discharge | QOLS Home Care?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://qolshomecare.com/resources/after-hospital-discharge/"
+      ]
+    },
+    {
+      "question": "What to Do After a Hospital Discharge?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://qolshomecare.com/resources/after-hospital-discharge/"
+      ]
+    },
+    {
+      "question": "Why Choose Us | QOLS Home Care?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://qolshomecare.com/about/why-choose-us/"
+      ]
+    },
+    {
+      "question": "Why Choose Us?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://qolshomecare.com/about/why-choose-us/"
+      ]
+    }
+  ],
+  "cannibalization_candidates": [
+    {
+      "phrase": "west valley",
+      "page_count": 8,
+      "urls": [
+        "https://qolshomecare.com/services/24-hour-care/",
+        "https://qolshomecare.com/services/companionship/",
+        "https://qolshomecare.com/services/personal-care/",
+        "https://qolshomecare.com/services/same-day-care/",
+        "https://qolshomecare.com/specialty/alzheimers-dementia/",
+        "https://qolshomecare.com/specialty/cardiac-recovery/",
+        "https://qolshomecare.com/specialty/parkinsons-stroke/",
+        "https://qolshomecare.com/specialty/post-hospital/"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "care in sun",
+      "page_count": 2,
+      "urls": [
+        "https://qolshomecare.com/",
+        "https://qolshomecare.com/locations/sun-city/"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "hospital discharge",
+      "page_count": 2,
+      "urls": [
+        "https://qolshomecare.com/resources/after-hospital-discharge/",
+        "https://qolshomecare.com/specialty/post-hospital/"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "sun city",
+      "page_count": 2,
+      "urls": [
+        "https://qolshomecare.com/",
+        "https://qolshomecare.com/locations/sun-city/"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    }
+  ]
+}
