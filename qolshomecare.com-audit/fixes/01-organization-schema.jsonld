@@ -1,0 +1,70 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://qolshomecare.com/#website",
+      "url": "https://qolshomecare.com/",
+      "name": "Quality Of Life Specialists Home Care",
+      "publisher": { "@id": "https://qolshomecare.com/#organization" },
+      "inLanguage": "en-US"
+    },
+    {
+      "@type": ["LocalBusiness", "ProfessionalService"],
+      "@id": "https://qolshomecare.com/#organization",
+      "name": "Quality Of Life Specialists, LLC",
+      "alternateName": "QOLS Home Care",
+      "url": "https://qolshomecare.com/",
+      "logo": "https://qolshomecare.com/qols-logo-clean.png",
+      "image": "https://qolshomecare.com/care-at-home.webp",
+      "description": "Locally owned, non-medical in-home senior care serving Sun City, Arizona and the West Valley.",
+      "telephone": "+1-623-806-0751",
+      "email": "qolsaz@gmail.com",
+      "foundingDate": "2012-07",
+      "founder": [
+        { "@id": "https://qolshomecare.com/about/meet-the-team/#colleen-sbarboro-lewis" },
+        { "@id": "https://qolshomecare.com/about/meet-the-team/#kim-lewis" }
+      ],
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer service",
+        "telephone": "+1-623-806-0751",
+        "areaServed": "US",
+        "availableLanguage": "English",
+        "hoursAvailable": {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday"],
+          "opens": "08:00",
+          "closes": "18:00"
+        }
+      },
+      "areaServed": [
+        { "@type": "City", "name": "Sun City", "containedInPlace": { "@type": "AdministrativeArea", "name": "Arizona" } },
+        { "@type": "City", "name": "Sun City West", "containedInPlace": { "@type": "AdministrativeArea", "name": "Arizona" } },
+        { "@type": "City", "name": "Peoria", "containedInPlace": { "@type": "AdministrativeArea", "name": "Arizona" } },
+        { "@type": "City", "name": "Surprise", "containedInPlace": { "@type": "AdministrativeArea", "name": "Arizona" } },
+        { "@type": "City", "name": "Goodyear", "containedInPlace": { "@type": "AdministrativeArea", "name": "Arizona" } },
+        { "@type": "City", "name": "Avondale", "containedInPlace": { "@type": "AdministrativeArea", "name": "Arizona" } },
+        { "@type": "City", "name": "Litchfield Park", "containedInPlace": { "@type": "AdministrativeArea", "name": "Arizona" } },
+        { "@type": "City", "name": "Buckeye", "containedInPlace": { "@type": "AdministrativeArea", "name": "Arizona" } },
+        { "@type": "City", "name": "Glendale", "containedInPlace": { "@type": "AdministrativeArea", "name": "Arizona" } }
+      ]
+    },
+    {
+      "@type": "Person",
+      "@id": "https://qolshomecare.com/about/meet-the-team/#colleen-sbarboro-lewis",
+      "name": "Colleen Sbarboro-Lewis",
+      "jobTitle": "Co-Owner & Chief Financial Officer",
+      "worksFor": { "@id": "https://qolshomecare.com/#organization" },
+      "url": "https://qolshomecare.com/about/meet-the-team/"
+    },
+    {
+      "@type": "Person",
+      "@id": "https://qolshomecare.com/about/meet-the-team/#kim-lewis",
+      "name": "Kim Lewis",
+      "jobTitle": "Co-Owner & Chief Operating Officer",
+      "worksFor": { "@id": "https://qolshomecare.com/#organization" },
+      "url": "https://qolshomecare.com/about/meet-the-team/"
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+ "category": "SXO",
+ "score": 58,
+ "what_works": [
+  "Page types match SERP (location, service, cost estimator, resources)",
+  "Transparent $37-$46/hr pricing and 24/7 weekly cost ($6,216-$7,728) on /resources/cost-of-home-care-west-valley/",
+  "Click-to-call in header and sticky bar; 2-minute inquiry form",
+  "Post-hospital, same-day and referral-partner pages serve discharge planners",
+  "Local owner story since 2012"
+ ],
+ "findings": [
+  {
+   "title": "No visible trust proof (reviews, license, insurance, screening)",
+   "severity": "High",
+   "description": "Directories (Caring.com, Care.com) lead with ratings and review counts; QOLS corpus shows only a footer Google-review link.",
+   "recommendation": "Add verified review count/rating (TO CONFIRM), AZ license/insurance/caregiver screening statement (TO CONFIRM), and testimonials near CTAs.",
+   "effort": "Medium",
+   "surface": "Codebase/CMS",
+   "verify_check": "Homepage and location pages show trust block above/near form"
+  },
+  {
+   "title": "Missing service x city and additional city pages",
+   "severity": "High",
+   "description": "SERP for '24 hour home care Peoria AZ' returns per-neighborhood and service-city pages; QOLS has only 4 city pages while schema areaServed lists 9 cities.",
+   "recommendation": "Create 24-hour/dementia/post-hospital x city pages and pages for Sun City West, Avondale, Buckeye, Glendale, Litchfield Park with unique local content.",
+   "effort": "High",
+   "surface": "Codebase/CMS",
+   "verify_check": "Sitemap lists new URLs; each page has unique >=700 words"
+  },
+  {
+   "title": "Generic schema on all pages",
+   "severity": "Medium",
+   "description": "Every page has identical Organization+WebPage graph; no LocalBusiness-class, FAQPage, Service, BreadcrumbList, rating.",
+   "recommendation": "Use /seo schema to add page-specific types.",
+   "effort": "Medium",
+   "surface": "Codebase/CMS",
+   "verify_check": "Rich Results Test passes per page type"
+  },
+  {
+   "title": "Homepage and Sun City page compete for same intent",
+   "severity": "Medium",
+   "description": "Homepage title/H1 target Sun City while serving 5 cities.",
+   "recommendation": "Retitle homepage for West Valley brand; keep Sun City terms on /locations/sun-city/.",
+   "effort": "Low",
+   "surface": "Codebase/CMS",
+   "verify_check": "Title/H1 differ from location page"
+  },
+  {
+   "title": "Cost page lacks Arizona benchmark and sources",
+   "severity": "Medium",
+   "description": "SERP cost results (Care.com, APFM, CareYaya) offer city/state ranges with sources; QOLS only slider and own rate.",
+   "recommendation": "Add static ranges table, sourced Arizona/Phoenix benchmarks, and explain what is included in rate; add FAQ.",
+   "effort": "Medium",
+   "surface": "Codebase/CMS",
+   "verify_check": "Page includes sourced table and FAQ"
+  },
+  {
+   "title": "Thin, templated location pages",
+   "severity": "Medium",
+   "description": "Location pages 487-638 words; FAQ and structure repeat.",
+   "recommendation": "Add neighborhoods/ZIPs, local resources, discharge hospitals served (TO CONFIRM), inline form.",
+   "effort": "Medium",
+   "surface": "Codebase/CMS",
+   "verify_check": "Word count and unique-content check"
+  },
+  {
+   "title": "Empty alt text and illustration-only media",
+   "severity": "Low",
+   "description": "Homepage 2 of 12 images with empty alt; most pages 2 empty-alt images; no real photography/video.",
+   "recommendation": "Add alt or mark decorative; add real caregiver/owner photos and short intro video.",
+   "effort": "Low",
+   "surface": "Codebase/CMS",
+   "verify_check": "No unintended empty alt in crawl"
+  }
+ ],
+ "notes": [
+  "Score is SXO Gap Score, separate from SEO Health Score",
+  "Live SERP features (PAA, AIO, local pack) not observable; question-mining fallback used",
+  "Persona scores are heuristic",
+  "Recommend /seo local, /seo schema, /seo content"
+ ]
+}

@@ -1,0 +1,72 @@
+{
+ "category": "Performance (CWV)",
+ "score": null,
+ "what_works": [
+  "No first-party JS (INP risk appears low, unmeasured)",
+  "HTML 11.7-28.7 KB gzip, HTTP/2, Cloudflare CDN, homepage TTFB sample 0.16s via curl",
+  "Below-fold images lazy with width/height attributes; WebP illustrations",
+  "Preconnect + font-display=swap for Google Fonts",
+  "No console errors on 29 crawled pages"
+ ],
+ "findings": [
+  {
+   "title": "No long-term caching: Cache-Control max-age=0 on HTML and all static assets",
+   "severity": "High",
+   "description": "styles.css, favicon.png, both headshot PNGs and 7 WebP images all return `public, max-age=0, must-revalidate` (curl -sI).",
+   "recommendation": "Set long max-age + immutable on assets (fingerprint CSS filename); keep HTML revalidating.",
+   "effort": "Low",
+   "surface": "Hosting/DNS",
+   "verify_check": "curl -sI https://qolshomecare.com/styles.css | grep -i cache-control"
+  },
+  {
+   "title": "Team headshots are 1536x1536 PNGs (~290 KB each)",
+   "severity": "High",
+   "description": "kim-lewis-headshot.png 293,586 B and colleen-sbarboro-lewis-headshot.png 274,229 B, lazy-loaded on home; likewise on meet-the-team.",
+   "recommendation": "Convert to WebP/AVIF, resize to rendered size with srcset.",
+   "effort": "Low",
+   "surface": "Codebase/CMS",
+   "verify_check": "Each headshot under ~60 KB; Lighthouse 'properly size images' passes"
+  },
+  {
+   "title": "1024px illustrations may be oversized",
+   "severity": "Medium",
+   "description": "7 WebP files 36-82 KB at 1024x1024; rendered size not measured.",
+   "recommendation": "Add srcset/sizes with smaller variants if displayed smaller.",
+   "effort": "Low",
+   "surface": "Codebase/CMS",
+   "verify_check": "Compare rendered vs natural size in DevTools"
+  },
+  {
+   "title": "Render-blocking third-party Google Fonts CSS, 7 weights",
+   "severity": "Medium",
+   "description": "fonts.googleapis.com stylesheet (DM Sans 400-700, Playfair Display 500-700), display=swap, preconnect present.",
+   "recommendation": "Self-host WOFF2 subsets, preload critical weights, cut weights.",
+   "effort": "Medium",
+   "surface": "Codebase/CMS",
+   "verify_check": "No requests to fonts.googleapis.com / fonts.gstatic.com"
+  },
+  {
+   "title": "Core Web Vitals field and lab data unavailable",
+   "severity": "Info",
+   "description": "PSI API returned 404 via proxy (mobile and desktop); no CrUX data. No pass/fail determination possible.",
+   "recommendation": "Run PageSpeed Insights / CrUX Vis for the URL and key pages from a networked machine.",
+   "effort": "Low",
+   "surface": "Off-Site Accounts",
+   "verify_check": "PSI report shows LCP/INP/CLS field data or 'not enough data'"
+  },
+  {
+   "title": "Minor: 38 KB render-blocking CSS, favicon used as logo PNG",
+   "severity": "Low",
+   "description": "styles.css 38,485 B (8,893 B gzip); favicon.png 8,650 B at 96x82 displayed 54x54.",
+   "recommendation": "Optionally inline critical CSS; convert logo to SVG/WebP.",
+   "effort": "Low",
+   "surface": "Codebase/CMS",
+   "verify_check": "Lighthouse render-blocking insight"
+  }
+ ],
+ "notes": [
+  "PSI 404 via proxy; no psi-*.json saved",
+  "Score null: no Lighthouse run",
+  "TTFB 0.16s is a single curl sample, not field data"
+ ]
+}

@@ -1,0 +1,55 @@
+# DRAFT /llms.txt for https://qolshomecare.com/  (place at site root; optional, no ranking/citation effect promised)
+# Built only from facts observed on the site on 2026-12-01. Items marked TO CONFIRM need owner sign-off.
+# Optional robots.txt addition (Content-Signal is an IETF draft proposal, not a standard; choose values deliberately, TO CONFIRM with owner):
+#   User-agent: *
+#   Content-Signal: search=yes, ai-input=yes, ai-train=TO CONFIRM
+#   Allow: /
+#   Sitemap: https://qolshomecare.com/sitemap.xml
+# ---------- begin llms.txt ----------
+
+# QOLS Home Care (Quality Of Life Specialists, LLC)
+
+> Locally owned, non-medical in-home senior care serving Sun City, AZ and the West Valley (Avondale, Sun City, Surprise, Goodyear, Peoria), founded in July 2012 by Kim Lewis and Colleen Sbarboro-Lewis. Care comes to the client's home, skilled nursing room, or assisted living community; there is no customer-facing office. Phone (623) 806-0751. Owner contact Monday-Thursday, 8 a.m.-6 p.m. Arizona time; emergency contact outside those hours. Care rates are stated on the site as $37-$46 per hour, confirmed before services begin (TO CONFIRM before publishing).
+
+## Start here
+- [Get Care Now](https://qolshomecare.com/get-care-now/): Care inquiry form (about 2 minutes) or call (623) 806-0751
+- [How It Works](https://qolshomecare.com/how-it-works/): First steps for starting non-medical home care
+- [FAQ](https://qolshomecare.com/faq/): Non-medical care, dementia support, 24-hour coverage, payment, getting started
+
+## Services
+- [Companionship Care](https://qolshomecare.com/services/companionship/)
+- [Personal Care](https://qolshomecare.com/services/personal-care/)
+- [24-Hour Care](https://qolshomecare.com/services/24-hour-care/)
+- [Same-Day / Urgent Care](https://qolshomecare.com/services/same-day-care/): Same-day starts only when staffing and a safe care plan allow
+
+## Specialty care
+- [Alzheimer's & Dementia](https://qolshomecare.com/specialty/alzheimers-dementia/)
+- [Parkinson's & Stroke](https://qolshomecare.com/specialty/parkinsons-stroke/)
+- [Cardiac Recovery](https://qolshomecare.com/specialty/cardiac-recovery/)
+- [Post-Hospital / Discharge Care](https://qolshomecare.com/specialty/post-hospital/)
+
+## Locations
+- [Sun City](https://qolshomecare.com/locations/sun-city/)
+- [Surprise](https://qolshomecare.com/locations/surprise/)
+- [Goodyear](https://qolshomecare.com/locations/goodyear/)
+- [Peoria](https://qolshomecare.com/locations/peoria/)
+
+## About
+- [Our Story](https://qolshomecare.com/about/our-story/)
+- [Meet the Team](https://qolshomecare.com/about/meet-the-team/)
+- [Why Choose Us](https://qolshomecare.com/about/why-choose-us/)
+
+## Resources
+- [Cost of Care Estimator](https://qolshomecare.com/resources/cost-of-home-care-west-valley/)
+- [What to Do After a Hospital Discharge](https://qolshomecare.com/resources/after-hospital-discharge/)
+- [How to Know When It's Time for Home Care](https://qolshomecare.com/resources/when-to-start-home-care/)
+- [Questions to Ask Before Hiring a Home Care Company](https://qolshomecare.com/resources/questions-to-ask-home-care-agency/)
+- [A Family Caregiver Support Plan](https://qolshomecare.com/resources/family-caregiver-plan/)
+- [Talking With a Parent About Care](https://qolshomecare.com/resources/talking-with-parents-about-care/)
+- [Understanding the Invisible Responsibilities of Family Caregiving](https://qolshomecare.com/resources/invisible-responsibilities-family-caregiving/)
+
+## Optional
+- [Join Our Team](https://qolshomecare.com/join-our-team/): Caregiver applications
+- [Referral Partners](https://qolshomecare.com/referral-partners/): Referral request form
+- [Sitemap](https://qolshomecare.com/sitemap.xml)
+# ---------- end llms.txt ----------

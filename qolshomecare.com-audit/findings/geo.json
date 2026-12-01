@@ -1,0 +1,323 @@
+{
+ "category": "AI Search Readiness",
+ "score": 63,
+ "citability_score": 16,
+ "score_breakdown": {
+  "citability_25": 16,
+  "structural_readability_20": 15,
+  "multi_modal_15": 5,
+  "authority_brand_20": 9,
+  "technical_accessibility_20": 18,
+  "total": 63,
+  "note": "Heuristic checklist, not a predicted citation rate"
+ },
+ "crawlers": {
+  "OAI-SearchBot": {
+   "capability": "ChatGPT Search",
+   "robots": "allowed (User-agent * Allow /)",
+   "edge_http": 200
+  },
+  "GPTBot": {
+   "capability": "OpenAI training only",
+   "robots": "allowed",
+   "edge_http": 200
+  },
+  "Claude-SearchBot": {
+   "capability": "Claude search",
+   "robots": "allowed",
+   "edge_http": 200
+  },
+  "ClaudeBot": {
+   "capability": "Anthropic training only",
+   "robots": "allowed",
+   "edge_http": 200
+  },
+  "PerplexityBot": {
+   "capability": "Perplexity search",
+   "robots": "allowed",
+   "edge_http": 200
+  },
+  "Google-Extended": {
+   "capability": "Gemini training/grounding (not Search/AIO)",
+   "robots": "allowed (no rule)",
+   "edge_http": "not tested"
+  },
+  "Applebot-Extended": {
+   "capability": "Apple Intelligence training",
+   "robots": "allowed (no rule)",
+   "edge_http": "not tested"
+  },
+  "CCBot/cohere-ai": {
+   "capability": "training",
+   "robots": "allowed (no rule)",
+   "edge_http": "not tested"
+  }
+ },
+ "llms_txt": {
+  "status": "missing",
+  "http": 404
+ },
+ "what_works": [
+  "Allow-all robots.txt plus sitemap; AI UAs get HTTP 200 at Cloudflare edge",
+  "Server-rendered static HTML; content in raw HTML",
+  "Question-based H2s on location pages (e.g. 'Which companies provide non-medical in-home senior care in Sun City, Arizona?')",
+  "Concrete, consistent cost range $37-$46/hr and clear payment/billing answers",
+  "Named founders with bios; foundingDate 2012-07 consistent across site and schema",
+  "Organization JSON-LD with areaServed, OfferCatalog"
+ ],
+ "findings": [
+  {
+   "title": "Brand has no off-site entity footprint linked from the site; no sameAs",
+   "severity": "High",
+   "description": "Organization JSON-LD has no sameAs; no social/directory links in external_links except a g.page review short-link. Brand queries ('QOLS Home Care reviews', 'Quality Of Life Specialists Sun City') did not return qolshomecare.com.",
+   "recommendation": "Claim/verify GBP, Caring.com, BBB, Facebook, LinkedIn with identical name/phone/service area and site URL; then add real URLs to sameAs.",
+   "effort": "Medium",
+   "surface": "Off-Site Accounts",
+   "verify_check": "Search brand name + 'Sun City AZ'; site domain appears; sameAs URLs return 200 and link back."
+  },
+  {
+   "title": "Location/NAP ambiguity (Sun City vs Avondale, name variants)",
+   "severity": "High",
+   "description": "See fact_contradictions. Site publishes no address; registry data shows Avondale.",
+   "recommendation": "Decide canonical name ('Quality Of Life Specialists, LLC' dba 'QOLS Home Care') and service-area presentation; state once on About and in schema (areaServed already present); align GBP as service-area business.",
+   "effort": "Low",
+   "surface": "Codebase/CMS",
+   "verify_check": "Same name/phone/area text on site, GBP, Caring.com, BBB."
+  },
+  {
+   "title": "Not surfaced for any tested category/use-case query",
+   "severity": "Medium",
+   "description": "0 of 6 WebSearch proxy queries returned qolshomecare.com; results dominated by Home Instead, Caring.com, Care.com, Amada, ComForCare.",
+   "recommendation": "Build local entity and third-party citations first; keep question-led location pages; add citable cost passage with dated source.",
+   "effort": "High",
+   "surface": "Off-Site Accounts",
+   "verify_check": "Recheck same queries on 2026-12-31 and monthly."
+  },
+  {
+   "title": "Strong, citable cost and FAQ content is under-structured",
+   "severity": "Medium",
+   "description": "Cost range ($37-$46/hr) appears in FAQ and cost page as short self-contained answers (22-23 words) but no FAQPage schema or dated 'last reviewed' line; 29 pages all carry the same Organization graph with no page-specific types. Several resource pages are ~310-370 words.",
+   "recommendation": "Add last-reviewed dates and author (Kim/Colleen) bylines on resources; add FAQPage markup only where visible Q&A exists (rich-result eligibility is limited, but it clarifies structure); expand direct answers to 40-60 words under each question H2.",
+   "effort": "Medium",
+   "surface": "Codebase/CMS",
+   "verify_check": "Each resource has visible date + author; schema validates."
+  },
+  {
+   "title": "Credentials and trust proof not machine-readable",
+   "severity": "Medium",
+   "description": "Team bios claim 25-30 years healthcare, Mayo Clinic/Abrazo West, 150+ CNAs trained; no licensing, insurance/bonding or background-check statement found; no Person schema jobTitle/sameAs beyond names; no images with alt (2 per page without alt).",
+   "recommendation": "Add Person schema with jobTitle and a LinkedIn sameAs once confirmed; state licensing/insurance facts only after confirmation (TO CONFIRM).",
+   "effort": "Low",
+   "surface": "Codebase/CMS",
+   "verify_check": "Person nodes carry jobTitle/sameAs; claims match LinkedIn."
+  },
+  {
+   "title": "llms.txt missing",
+   "severity": "Low",
+   "description": "/llms.txt returns 404 (verified 2026-12-01). No Google Search ranking weight; optional convenience file.",
+   "recommendation": "Optional: add short factual llms.txt listing key pages; no instructions to AI systems.",
+   "effort": "Low",
+   "surface": "Codebase/CMS",
+   "verify_check": "curl returns 200 text/plain."
+  },
+  {
+   "title": "Cloudflare edge allows AI user agents",
+   "severity": "Info",
+   "description": "curl with UA GPTBot, ClaudeBot, PerplexityBot, OAI-SearchBot, Claude-SearchBot all returned HTTP 200 on / (server: cloudflare). UA-only test; does not prove no IP/ASN-based bot management for real crawlers. robots.txt is allow-all with Sitemap.",
+   "recommendation": "Keep AI crawl control off for search bots; periodically recheck Cloudflare Bot Fight/AI Audit settings.",
+   "effort": "Low",
+   "surface": "Hosting/DNS",
+   "verify_check": "Repeat curl UA test after any Cloudflare change."
+  }
+ ],
+ "assistant_visibility": {
+  "tested_date": "2026-12-01",
+  "recheck_date": "2026-12-31",
+  "method": "Search & Entity Grounding Check (WebSearch Proxy)",
+  "disclaimer": "Point-in-time check using WebSearch only (not real assistant outputs). LLM and search answers vary by model, session, and location; results will differ on recheck.",
+  "queries": [
+   {
+    "query": "home care Sun City AZ",
+    "query_type": "category/commercial",
+    "appeared": "No",
+    "domain_cited": "No",
+    "sources_cited": [
+     "homeinstead.com",
+     "caring.com",
+     "care.com",
+     "aplaceformom.com",
+     "bbb.org",
+     "comforcare.com",
+     "comfortkeepers.com",
+     "caringseniorservice.com"
+    ],
+    "factual_errors": "none observed (n/a)"
+   },
+   {
+    "query": "in-home senior care Surprise AZ",
+    "query_type": "category/commercial",
+    "appeared": "No",
+    "domain_cited": "No",
+    "sources_cited": [
+     "homeinstead.com",
+     "care.com",
+     "caring.com",
+     "comforcare.com",
+     "amadaseniorcare.com"
+    ],
+    "factual_errors": "none observed (n/a)"
+   },
+   {
+    "query": "Quality Of Life Specialists home care Sun City Arizona",
+    "query_type": "brand",
+    "appeared": "No (brand not found on own domain)",
+    "domain_cited": "No",
+    "sources_cited": [
+     "caring.com (Quality Of Life Specialists of Maricopa County, AZ, Avondale listing, 0 reviews, phone (800) 558-0653)",
+     "homeinstead.com",
+     "comforcare.com"
+    ],
+    "factual_errors": "Answer said no Sun City listing found; third-party listing places business in Avondale"
+   },
+   {
+    "query": "QOLS Home Care reviews",
+    "query_type": "brand",
+    "appeared": "No",
+    "domain_cited": "No",
+    "sources_cited": [
+     "homecare.co.uk",
+     "trustpilot.com",
+     "caring.com (other businesses)",
+     "indeed.com"
+    ],
+    "factual_errors": "Returned unrelated agencies; brand 'QOLS Home Care' not resolved"
+   },
+   {
+    "query": "\"Quality of Life Specialists\" Sun City AZ 623-806-0751",
+    "query_type": "brand/NAP",
+    "appeared": "No (domain)",
+    "domain_cited": "No",
+    "sources_cited": [
+     "caring.com listing",
+     "newbizbot.ai NPI registry page (1814 S 114th Dr, Avondale AZ 85323; Kim Lewis owner/COO per result summary)"
+    ],
+    "factual_errors": "Phone matched an NPI registry record at an Avondale address, not Sun City; site shows no street address"
+   },
+   {
+    "query": "non-medical home care West Valley Arizona cost",
+    "query_type": "use-case",
+    "appeared": "No",
+    "domain_cited": "No",
+    "sources_cited": [
+     "amadaseniorcare.com",
+     "homewatchcaregivers.com",
+     "caring.com",
+     "care.com",
+     "careyaya.org",
+     "homeinstead.com"
+    ],
+    "factual_errors": "none observed (n/a); site's $37-$46/hr range is not surfaced"
+   }
+  ]
+ },
+ "offsite_entity": {
+  "canonical_name": "Quality Of Life Specialists, LLC (brand: QOLS Home Care)",
+  "alternate_names": [
+   "QOLS",
+   "QOLS Home Care",
+   "Quality Of Life Specialists of Maricopa County, AZ"
+  ],
+  "profiles": [
+   {
+    "platform": "Website JSON-LD",
+    "url": "https://qolshomecare.com/",
+    "links_to_site": true,
+    "name_match": "Quality Of Life Specialists, LLC (brand QOLS Home Care)",
+    "facts_status": "phone +1-623-806-0751, foundingDate 2012-07, founders Colleen Sbarboro-Lewis and Kim Lewis; no address, no sameAs",
+    "notes": "Avondale listed first in homepage location chips; H1/title say Sun City"
+   },
+   {
+    "platform": "Caring.com",
+    "url": "https://www.caring.com/senior-care/arizona/avondale/quality-of-life-specialists-of-maricopa-county-az",
+    "links_to_site": "unverified (page not fetchable; host blocked)",
+    "name_match": "Variant: Quality Of Life Specialists of Maricopa County, AZ",
+    "facts_status": "Avondale location; phone (800) 558-0653 per search snippet (differs from site); 0 reviews",
+    "notes": "Via WebSearch summary only; claim/verify listing"
+   },
+   {
+    "platform": "NPI registry mirror (newbizbot.ai)",
+    "url": "https://newbizbot.ai/npi/provider/1356198550",
+    "links_to_site": "unverified",
+    "name_match": "Quality of Life Specialists, LLC",
+    "facts_status": "Phone 623-806-0751 matches; address 1814 S 114th Dr, Avondale AZ 85323; Kim Lewis owner/COO (per WebSearch summary)",
+    "notes": "Site says no customer-facing office; registered address is residential-looking, TO CONFIRM whether publishable"
+   },
+   {
+    "platform": "BBB",
+    "url": "https://bbb.org/us/az/avondale/category/home-care",
+    "links_to_site": "unverified",
+    "name_match": "Quality Of Life Specialists (listed in Avondale category page per WebSearch)",
+    "facts_status": "not verified",
+    "notes": "Direct profile not fetched"
+   },
+   {
+    "platform": "Google Business Profile",
+    "url": "https://g.page/r/CcY5fCz8-cIFEBM/review",
+    "links_to_site": "unverified",
+    "name_match": "unverified",
+    "facts_status": "Review short-link is linked from site; GBP content not inspected",
+    "notes": "Check name, category, service area, phone, website, hours"
+   },
+   {
+    "platform": "Yelp",
+    "url": null,
+    "links_to_site": null,
+    "name_match": null,
+    "facts_status": "not found in searches",
+    "notes": "Not verified"
+   },
+   {
+    "platform": "Care.com",
+    "url": null,
+    "links_to_site": null,
+    "name_match": null,
+    "facts_status": "not found for brand in searches",
+    "notes": "Not verified"
+   },
+   {
+    "platform": "Facebook / LinkedIn",
+    "url": null,
+    "links_to_site": null,
+    "name_match": null,
+    "facts_status": "not found; not linked from site",
+    "notes": "Site JSON-LD has no sameAs; no social links in external_links"
+   },
+   {
+    "platform": "AZ licensing (ADHS)",
+    "url": null,
+    "links_to_site": null,
+    "name_match": null,
+    "facts_status": "not verified",
+    "notes": "TO CONFIRM whether ADHS license/AHCCCS registration applies to this non-medical service; do not state any license on site until confirmed"
+   }
+  ],
+  "fact_contradictions": [
+   "Site (title/H1) positions business in Sun City; third-party registry/listing data place it in Avondale; site states no customer-facing office and publishes no address.",
+   "Name variants: 'Quality Of Life Specialists, LLC', 'QOLS Home Care', 'QOLS', 'Quality Of Life Specialists of Maricopa County, AZ' (Caring.com).",
+   "Caring.com snippet phone (800) 558-0653 differs from site phone 623-806-0751 (may be tracking number; TO CONFIRM).",
+   "Cost: site cites $37-$46/hr; no off-site profile surfaced showing pricing (not a contradiction, a gap)."
+  ]
+ },
+ "platform_readiness": {
+  "Google AIO": "Crawlable and indexable; local entity signals thin",
+  "ChatGPT Search": "OAI-SearchBot permitted; not surfaced in proxy queries",
+  "Perplexity": "PerplexityBot permitted; not surfaced",
+  "Bing Copilot": "No Bing Webmaster data; not assessed",
+  "note": "No paid-tool measurements; no numeric platform scores"
+ },
+ "notes": [
+  "Caring.com, newbizbot.ai and other third-party hosts were not directly fetchable (network policy); off-site facts come from WebSearch summaries and are unverified.",
+  "Brand-mention correlations (YouTube/Reddit/Wikipedia) not measured; no YouTube/Reddit presence found in searches.",
+  "Browser sandbox not used; no render_page run."
+ ]
+}

@@ -1,0 +1,42 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://qolshomecare.com/services/companionship/#webpage",
+      "url": "https://qolshomecare.com/services/companionship/",
+      "name": "Companionship Care in the West Valley, AZ",
+      "isPartOf": { "@id": "https://qolshomecare.com/#website" },
+      "about": { "@id": "https://qolshomecare.com/services/companionship/#service" },
+      "breadcrumb": { "@id": "https://qolshomecare.com/services/companionship/#breadcrumb" }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://qolshomecare.com/services/companionship/#breadcrumb",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://qolshomecare.com/" },
+        { "@type": "ListItem", "position": 2, "name": "Companionship Care" }
+      ]
+    },
+    {
+      "@type": "Service",
+      "@id": "https://qolshomecare.com/services/companionship/#service",
+      "name": "Companionship Care in the West Valley, AZ",
+      "serviceType": "Non-medical companionship care",
+      "description": "Meaningful company and everyday connection for older adults at home in the West Valley. Call Quality Of Life Specialists at 623-806-0751.",
+      "url": "https://qolshomecare.com/services/companionship/",
+      "provider": { "@id": "https://qolshomecare.com/#organization" },
+      "areaServed": [
+        { "@type": "City", "name": "Sun City", "containedInPlace": { "@type": "AdministrativeArea", "name": "Arizona" } },
+        { "@type": "City", "name": "Sun City West", "containedInPlace": { "@type": "AdministrativeArea", "name": "Arizona" } },
+        { "@type": "City", "name": "Peoria", "containedInPlace": { "@type": "AdministrativeArea", "name": "Arizona" } },
+        { "@type": "City", "name": "Surprise", "containedInPlace": { "@type": "AdministrativeArea", "name": "Arizona" } },
+        { "@type": "City", "name": "Goodyear", "containedInPlace": { "@type": "AdministrativeArea", "name": "Arizona" } },
+        { "@type": "City", "name": "Avondale", "containedInPlace": { "@type": "AdministrativeArea", "name": "Arizona" } },
+        { "@type": "City", "name": "Litchfield Park", "containedInPlace": { "@type": "AdministrativeArea", "name": "Arizona" } },
+        { "@type": "City", "name": "Buckeye", "containedInPlace": { "@type": "AdministrativeArea", "name": "Arizona" } },
+        { "@type": "City", "name": "Glendale", "containedInPlace": { "@type": "AdministrativeArea", "name": "Arizona" } }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2304 @@
+{
+ "meta": {
+  "domain": "qolshomecare.com",
+  "url": "https://qolshomecare.com/",
+  "audit_date": "2026-12-01",
+  "pages_crawled": 29,
+  "html_pages": 29,
+  "sitemap_urls": 29,
+  "data_sources": [
+   "Playwright render (system, via proxy)",
+   "curl header checks",
+   "page_checks.py --file",
+   "content_quality.py",
+   "metadata_template.py",
+   "keyword_discover.py",
+   "Playwright lab CWV approximation",
+   "WebSearch"
+  ],
+  "unavailable": [
+   "GSC",
+   "GA4",
+   "CrUX",
+   "PageSpeed Insights (keyless quota 429)",
+   "DataForSEO",
+   "Moz/Bing backlinks",
+   "Common Crawl",
+   "Lighthouse",
+   "transport_check.py (no local DNS)",
+   "HTTP->HTTPS redirect test"
+  ]
+ },
+ "summary": {
+  "health_score": 71,
+  "business_type": "Local service-area business: non-medical in-home senior care (Sun City / West Valley, AZ)",
+  "verdict": "A technically clean, fast, well-structured small site whose growth is capped by trust and local-entity gaps, not by crawlability. The single biggest lever is a consistent local entity (one location story, matching NAP on GBP and directories) backed by visible reviews and LocalBusiness schema. Top blockers: inconsistent off-site NAP, no on-page trust proof, and thin/templated location coverage.",
+  "top_findings": [
+   "Entity/location inconsistency: site says Sun City but third-party registry/Caring.com list an Avondale address, a different name variant and a different phone ((800) 558-0653) (geo, local)",
+   "No visible trust proof for a YMYL senior-care business: no reviews/ratings, licence, insurance, or memberships shown; resource guides have no author or dates (content, sxo)",
+   "Local coverage gap: 5 of 9 areaServed cities have no page, and the 4 existing location pages are templated (Surprise/Goodyear ~56-68% sentence overlap) (local, cluster)",
+   "Schema is a generic Organization graph on all 29 pages: no LocalBusiness, BreadcrumbList, Article or Person (schema)",
+   "Mobile lab LCP ~3.3s on the homepage from an un-preloaded CSS background hero; all static assets served with max-age=0 (performance)",
+   "Invisible in search/AI grounding: qolshomecare.com appeared in 0 of 6 WebSearch grounding queries, including brand queries (geo)"
+  ],
+  "quick_wins": [
+   "Decide the public location story (Sun City vs Avondale registry address) and align GBP, NPI/Caring.com listings and site copy",
+   "Fix Caring.com listing name/phone ((800) 558-0653 vs (623) 806-0751)",
+   "301 www.qolshomecare.com -> apex and /index.html -> / at Cloudflare",
+   "Preload/fetchpriority the hero image and stop lazy-loading first content image (14 pages)",
+   "Apply title/description rewrites from fixes/04-titles-and-descriptions.csv"
+  ]
+ },
+ "categories": [
+  {
+   "name": "Technical SEO",
+   "score": 76,
+   "weight": 22,
+   "what_works": [
+    "All 29 sitemap URLs return 200, crawl complete, 0 errors (raw/crawl-summary.json meta).",
+    "robots.txt allows all and declares https://qolshomecare.com/sitemap.xml, which resolves 200 application/xml with 29 URLs on the apex host.",
+    "Every page has a self-referencing apex canonical, no meta robots/noindex, lang=en, viewport width=device-width, initial-scale=1, charset utf-8.",
+    "Server-rendered: raw vs rendered HTML are near identical (e.g. home 28,626 vs rendered 28,711 bytes; same 105 anchors, 1 H1 in raw). No JS rendering gap.",
+    "Trailing-slash normalization: /faq 308 -> /faq/; sitemap and canonicals use trailing-slash form consistently.",
+    "Unknown URLs return a true 404 status (not soft-404). HTTP/2, gzip on HTML, TTFB ~0.22s on home via Cloudflare.",
+    "45 page_checks per page: 0 Critical/High across 29 pages; no mixed content, no missing image dimensions, no missing alt attributes, no heading level skips on home.",
+    "No redirect chains observed; max click depth 2 from home (23 pages at depth 1, 5 at depth 2)."
+   ],
+   "findings": [
+    {
+     "title": "No security response headers (HSTS, CSP, X-Content-Type-Options, Referrer-Policy, Permissions-Policy)",
+     "severity": "Medium",
+     "description": "curl -sSI on /, /faq/, /sitemap.xml, www home and raw/home.headers show only date, content-type, cache-control, set-cookie, content-encoding, server: cloudflare, cf-ray. None of Strict-Transport-Security, Content-Security-Policy, X-Content-Type-Options, Referrer-Policy, Permissions-Policy, X-Frame-Options are sent. Plain-http redirect could not be tested (proxy HTTPS-only).",
+     "recommendation": "Add headers at the host/Cloudflare (Transform Rules or platform headers config): Strict-Transport-Security: max-age=31536000; includeSubDomains (start without preload); X-Content-Type-Options: nosniff; Referrer-Policy: strict-origin-when-cross-origin; Permissions-Policy: camera=(), microphone=(), geolocation=(); a CSP in report-only first (frame-ancestors 'self' for clickjacking). Enable Cloudflare 'Always Use HTTPS'.",
+     "effort": "Low",
+     "surface": "Hosting/DNS",
+     "verify_check": "curl -sSI https://qolshomecare.com/ shows all five headers; securityheaders.com grade B or better."
+    },
+    {
+     "title": "www host serves duplicate 200 content instead of 301 to apex",
+     "severity": "Medium",
+     "description": "https://www.qolshomecare.com/ and https://www.qolshomecare.com/faq/ return HTTP/2 200 (no redirect). www home canonical is https://qolshomecare.com/ (mitigates, but two crawlable hosts remain). /index.html also returns 200 with apex canonical.",
+     "recommendation": "Add a host-level 301 www -> apex (Cloudflare Redirect Rule: hostname eq www.qolshomecare.com -> concat https://qolshomecare.com, uri.path, preserve query, 301). Optionally 301 /index.html -> /.",
+     "effort": "Low",
+     "surface": "Hosting/DNS",
+     "verify_check": "curl -sSI https://www.qolshomecare.com/faq/ returns 301 with location https://qolshomecare.com/faq/."
+    },
+    {
+     "title": "First in-content image lazy-loaded on 14 pages (LCP risk)",
+     "severity": "Medium",
+     "description": "page_checks first-image-lazy-loaded flagged on 14 of 29 pages (see raw page_checks output per page); crawl imgs show loading=lazy on the first content image (e.g. /services/companionship/ companionship.webp 1024x1024 lazy). Hero/LCP images lazy-loaded delay paint. No fetchpriority/preload on home. Field CWV not measured (no CrUX access).",
+     "recommendation": "Remove loading=lazy (use loading=eager, fetchpriority=high) on the above-the-fold image of each template; keep lazy for below-the-fold images. Consider srcset since 1024x1024 webp is served at all widths.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "Re-run page_checks --file on saved HTML: no first-image-lazy-loaded finding; PSI LCP element not lazy."
+    },
+    {
+     "title": "Static assets and HTML served with max-age=0, must-revalidate (no long-term caching)",
+     "severity": "Medium",
+     "description": "cache-control: public, max-age=0, must-revalidate on HTML, sitemap.xml, robots.txt, /care-at-home.webp (142,218 bytes) and /favicon.png. ETags are present so revalidation returns 304, but every repeat view costs a round trip per asset.",
+     "recommendation": "Set Cache-Control: public, max-age=31536000, immutable on fingerprinted assets (or at least max-age=86400 / stale-while-revalidate for images and /styles.css); keep HTML revalidating. Cloudflare Browser Cache TTL rule can do this.",
+     "effort": "Low",
+     "surface": "Hosting/DNS",
+     "verify_check": "curl -sI https://qolshomecare.com/care-at-home.webp shows max-age>=86400."
+    },
+    {
+     "title": "404 page is bare plain text with no navigation",
+     "severity": "Low",
+     "description": "https://qolshomecare.com/nonexistent-xyz returns correct HTTP 404 but content-type text/plain and body 'Page not found' (no HTML, links, or branding). Dead-end for users and no recovery path.",
+     "recommendation": "Serve a branded HTML 404 (keep 404 status) with nav, link to /get-care-now/, /services/ and /faq/, and noindex is unnecessary because status is 404.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "curl -sI on a bad URL returns 404 with content-type text/html and body contains site navigation."
+    },
+    {
+     "title": "Sitemap has no lastmod; no sitemap-index split by type",
+     "severity": "Low",
+     "description": "sitemap.xml (2,156 bytes, 29 <url> entries) contains only <loc>; no <lastmod>. Fine at this size, but lastmod helps recrawl prioritization.",
+     "recommendation": "Emit accurate lastmod (real content-change dates only) in the build step.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "sitemap.xml entries contain lastmod matching page changes."
+    },
+    {
+     "title": "IndexNow not implemented; /llms.txt returns 404",
+     "severity": "Info",
+     "description": "No IndexNow key reference found in any saved HTML; /llms.txt returns 404. IndexNow only benefits Bing/Yandex/Naver (not Google); llms.txt is optional with no confirmed ranking effect.",
+     "recommendation": "Optional: add IndexNow key file + submit on publish via scripts/indexnow_submit.py; optional llms.txt.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "GET /<key>.txt returns key; Bing Webmaster shows IndexNow submissions."
+    },
+    {
+     "title": "Cloudflare __cf_bm cookie set on every response including robots.txt and sitemap.xml",
+     "severity": "Info",
+     "description": "set-cookie: __cf_bm ... Partitioned; Secure on all responses. Harmless to crawlers but adds header weight and can interfere with cacheability on some CDNs.",
+     "recommendation": "Disable Bot Fight Mode cookie for static paths or accept as-is.",
+     "effort": "Low",
+     "surface": "Hosting/DNS",
+     "verify_check": "Responses to /robots.txt contain no set-cookie."
+    },
+    {
+     "title": "HTML delivered with gzip only (no Brotli observed)",
+     "severity": "Low",
+     "description": "Requested Accept-Encoding: gzip, br; HTML responses returned content-encoding: gzip. May be proxy-influenced, so unconfirmed. Home HTML is only ~28 KB, so impact is small.",
+     "recommendation": "Enable Brotli in Cloudflare Speed settings if not already.",
+     "effort": "Low",
+     "surface": "Hosting/DNS",
+     "verify_check": "curl -sI -H 'Accept-Encoding: br' returns content-encoding: br."
+    },
+    {
+     "title": "No lastmod on any of 29 URLs",
+     "severity": "Medium",
+     "description": "sitemap.xml contains only <loc> entries; lastmod_count=0/29. Google uses lastmod when it is accurate, to schedule recrawls of updated content (resources, FAQ, cost page).",
+     "recommendation": "Emit real lastmod (W3C date) per URL from content-change dates in the build/CMS, not build time. Do not stamp all URLs with the same date.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "curl -s https://qolshomecare.com/sitemap.xml | grep -c '<lastmod>' returns 29 and dates differ across URLs"
+    },
+    {
+     "title": "Location pages: 4 built vs 9 areaServed cities in schema",
+     "severity": "Medium",
+     "description": "Sitemap has 4 location pages (sun-city, surprise, goodyear, peoria). Organization JSON-LD areaServed lists 9 cities; Sun City West, Avondale, Litchfield Park, Buckeye, Glendale have no page (/locations/ index and /locations/sun-city-west/ return 404). Quality gate: 4 pages is far below the 30 warning / 50 hard-stop thresholds. Quick overlap check: the 4 pages have 487-638 words each, unique H1/title per city, and share about 10 identical text blocks of 19-29 blocks each (partly shared boilerplate/CTA); manual review of unique share is recommended before scaling.",
+     "recommendation": "Add pages only for cities with genuine local content (local landmarks, communities, drive times, real client scenarios), aiming for 60%+ unique content; avoid city-swap templates. Alternatively trim areaServed to match pages or keep it, since schema areaServed need not map 1:1 to pages. Add an /locations/ hub page if more are added, and list new pages in the sitemap.",
+     "effort": "Medium",
+     "surface": "Codebase/CMS",
+     "verify_check": "New location URLs return 200, are self-canonical, appear in sitemap.xml, and have under 40% text overlap with sibling pages"
+    },
+    {
+     "title": "No image sitemap",
+     "severity": "Low",
+     "description": "Pages have 1-12 images each (home 12; most 2-3), several without alt (see crawl). Image extension not used. For a 29-page site, discovery of images through normal crawling is adequate.",
+     "recommendation": "Optional. Prioritize alt text over an image sitemap. Add image:image entries only for key images (team, hero) if desired.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "Search Console sitemap report shows no errors after adding xmlns:image entries"
+    },
+    {
+     "title": "www host serves 200 with self-canonical to apex (no redirect)",
+     "severity": "Low",
+     "description": "curl https://www.qolshomecare.com/ returns 200 and its canonical is https://qolshomecare.com/. Sitemap uses apex only, consistent with canonicals. Duplicate host relies on canonical rather than a 301.",
+     "recommendation": "301 www to apex at Cloudflare/hosting level.",
+     "effort": "Low",
+     "surface": "Hosting/DNS",
+     "verify_check": "curl -I https://www.qolshomecare.com/ returns 301 to https://qolshomecare.com/"
+    },
+    {
+     "title": "Sitemap served with must-revalidate, no Last-Modified header",
+     "severity": "Info",
+     "description": "Headers: cache-control public, max-age=0, must-revalidate; ETag present; no Last-Modified. Acceptable.",
+     "recommendation": "None required.",
+     "effort": "Low",
+     "surface": "Hosting/DNS",
+     "verify_check": "n/a"
+    },
+    {
+     "title": "Sitemap index not needed",
+     "severity": "Info",
+     "description": "29 URLs and 2 KB, far below 50,000 URL / 50 MB limits. /sitemap_index.xml returns 404 (fine).",
+     "recommendation": "Keep single file. Revisit only if growth is large.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "n/a"
+    }
+   ]
+  },
+  {
+   "name": "Content Quality",
+   "score": 64,
+   "weight": 23,
+   "what_works": [
+    "Consistent NAP-style facts: phone (623) 806-0751 on all pages; founding July 2012 identical in text and JSON-LD (foundingDate 2012-07); owner hours Mon-Thu 8-6 identical wherever stated",
+    "Specific, credible owner bios (Kim Lewis 30 yrs/CNA/Mayo Clinic/Abrazo West/trained 150+ CNAs; Colleen Sbarboro-Lewis 25 yrs, CNA to Health Information Manager)",
+    "Transparent pricing ($37-$46/hr) with arithmetic that checks out (12h x $37 = $444; 168h x $46 = $7,728; $444 x 52/12 = $1,924)",
+    "Clear scope boundaries: repeated 'non-medical', no clinical monitoring, directs clinical questions to licensed providers",
+    "Caregiver screening stated (background, sex-offender registry, APS check, HIPAA training, insured/bonded)",
+    "content_quality.py: filler 0, AI-pattern ~0 on 28/29 pages, overall quality 82-95; no keyword stuffing",
+    "metadata_template.py: site_risk low, templated_ratio 0, no shared CTA phrases; unique titles/descriptions on all 29 pages",
+    "Helpful, honest rate disclaimers and 'estimator is not a final quote'"
+   ],
+   "findings": [
+    {
+     "title": "No licensing/registration, review, or third-party trust evidence on a YMYL senior-care site",
+     "severity": "High",
+     "description": "No license or registration number, no testimonials/ratings/review links, no association memberships appear in any of 29 extracted pages (greps for review/testimonial/rating terms return nothing outside advice text). Trust rests on owner bios and screening statements only. JSON-LD has no aggregateRating/sameAs.",
+     "recommendation": "Add a visible trust block (footer + About) with business registration/license status as applicable in Arizona (TO CONFIRM with owner), insurance/bonding statement, Google Business Profile and genuine client review links/testimonials with consent, and any memberships. Add sameAs to Organization schema.",
+     "effort": "Medium",
+     "surface": "Codebase/CMS",
+     "verify_check": "Trust block present on home, about pages; no fabricated numbers."
+    },
+    {
+     "title": "Resource guides lack named author, medical/clinical reviewer, and publish/update dates",
+     "severity": "High",
+     "description": "8 guides under /resources/ (267-411 words except cost estimator 707) have no byline, reviewer, or date; only /resources/ states 'Contact information reviewed October 20, 2026'. JSON-LD on guides is Organization+WebPage with no author/datePublished/dateModified. Health-adjacent advice (discharge, dementia, cardiac) is unattributed.",
+     "recommendation": "Add byline (Kim Lewis / Colleen Sbarboro-Lewis, whose bios cite CNA experience), 'Last reviewed' date, and where clinical statements appear, a licensed reviewer (TO CONFIRM; do not invent). Add author/dateModified to schema.",
+     "effort": "Medium",
+     "surface": "Codebase/CMS",
+     "verify_check": "Each guide shows byline + date; schema has author, dateModified."
+    },
+    {
+     "title": "Thin service/specialty/guide pages below topical coverage floors",
+     "severity": "High",
+     "description": "Service pages: companionship 430, personal care 434, same-day 451 words (floor 800); specialty: cardiac 413, Parkinson's/stroke 426, post-hospital 450 (alzheimers 710); how-it-works 314, join-our-team 267; guides 312-411 (floor 1,500 for blog posts); locations 487-638 (floor 500-600; goodyear 487, surprise 493 below). Word count is not a ranking factor; the issue is shallow topical coverage (no concrete day-in-the-life, task lists, sample schedules, caregiver-matching process detail, example scenarios).",
+     "recommendation": "Prioritize expanding the 4 services and 3 thin specialty pages with first-hand specifics (typical visit tasks, how matching/oversight works, what is out of scope, local examples), then guides. Do not pad.",
+     "effort": "High",
+     "surface": "Codebase/CMS",
+     "verify_check": "Re-crawl word_count; confirm sections added with unique content."
+    },
+    {
+     "title": "Location pages share a boilerplate FAQ/CTA skeleton; Goodyear and Surprise are near-twins",
+     "severity": "Medium",
+     "description": "Sentence-level Jaccard overlap: Goodyear vs Surprise 0.56, others 0.23-0.34. 5+ pages repeat identical rate/VA/reimbursement sentences (e.g. 'Care rates range from $37-$46 per hour...' on 5 pages). Differentiation is limited to city name, ZIP codes (Goodyear: 85338, 85395) and a map. Only 4 of 9 schema areaServed cities (Sun City, Peoria, Surprise, Goodyear) have pages; Sun City West, Avondale, Litchfield Park, Buckeye, Glendale have none, and the homepage lists Avondale in the hero.",
+     "recommendation": "Rewrite Goodyear/Surprise with genuinely local content (local hospitals/facilities served, neighborhoods, community resources, actual caregiver/client experience). Either build pages for Avondale and Sun City West or reduce areaServed claims. Move repeated billing text to one shared page and link.",
+     "effort": "Medium",
+     "surface": "Codebase/CMS",
+     "verify_check": "Overlap <0.3 between location pages; areaServed matches pages."
+    },
+    {
+     "title": "Unsupported 'specialized memory care' claim vs non-medical positioning",
+     "severity": "Medium",
+     "description": "Homepage card: 'Specialized memory care that prioritizes safety, routine, and dignity.' No page documents dementia-specific caregiver training or certification (grep for training/certification near dementia returns nothing); site elsewhere says 'non-medical' and 'does not provide clinical monitoring'. Risk of overclaiming in YMYL context.",
+     "recommendation": "Either document the dementia training caregivers actually receive (TO CONFIRM) or change wording to 'non-medical dementia support'. Align with title tag wording.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "Wording consistent across home and specialty page."
+    },
+    {
+     "title": "Limited first-hand experience content (no case studies, scenarios, caregiver profiles)",
+     "severity": "Medium",
+     "description": "Experience signals exist only in owner bios (Kim: 30 yrs, CNA, Mayo Clinic/Abrazo West, trained 150+ CNAs; Colleen: 25 yrs, CNA to Health Information Manager). No client stories, caregiver bios, or named care-coordinator. Caregiver credentials (CNA status, dementia training, tenure) are not stated.",
+     "recommendation": "Add anonymized, consented client stories, a caregiver quality section (screening steps already listed: background, sex-offender registry, APS check; HIPAA training), and caregiver profiles if staff agree.",
+     "effort": "Medium",
+     "surface": "Codebase/CMS",
+     "verify_check": "Case-study section on services/home pages."
+    },
+    {
+     "title": "Repeated sitewide boilerplate; low per-page uniqueness in thin templates",
+     "severity": "Low",
+     "description": "32 sentences appear on 4+ pages; footer/CTA lines ('Let's talk about what would make life easier.' on 26 pages) are acceptable chrome but body-level billing/VA paragraphs repeat on 5 pages. content_quality.py: filler 0, AI-pattern 0-15 (meet-the-team 15), overall 82-95, no AI-typical filler. Not an AI-quality concern; the writing is plain and specific.",
+     "recommendation": "Consolidate repeated billing paragraphs into a single billing section and link; keep CTA chrome.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "Repeated-sentence count falls."
+    },
+    {
+     "title": "Metadata: short/generic titles and descriptions, and over-length titles",
+     "severity": "Medium",
+     "description": "metadata_template.py: site_risk low, templated_ratio 0.0, no shared CTA flagged. But: 9 titles are 26-36 chars generic ('Our Story', 'Meet the Team', 'Get Care Now', 'Home Care FAQs'); 8 service/specialty titles end with a phone-number CTA description pattern; 7 titles are 62-82 chars (post-hospital 70, invisible-responsibilities 82); descriptions of family-caregiver-plan (53) and talking-with-parents (88) are too short.",
+     "recommendation": "Apply rows in fixes/04-titles-and-descriptions.csv (18 pages).",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "Titles 40-60 chars; descriptions 110-155."
+    },
+    {
+     "title": "Contact info consistent, but email is a free Gmail address and no street address/office disclosed",
+     "severity": "Low",
+     "description": "Phone (623) 806-0751 is identical on all pages (103 occurrences; other numbers are third-party resources). Owner hours Mon-Thu 8am-6pm AZ consistent across pages. Schema email qolsaz@gmail.com; site states 'QOLS has no customer-facing office'. Forms are processed via FormSubmit (third party). For a YMYL business, absence of business address/email domain lowers trust.",
+     "recommendation": "Disclose mailing/registered business address if appropriate, use a domain email, and add privacy policy/terms links if not present (verify in technical audit).",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "Footer shows address/email, policy links."
+    }
+   ]
+  },
+  {
+   "name": "On-Page SEO",
+   "score": 82,
+   "weight": 20,
+   "what_works": [
+    "All 29 pages have unique titles and unique meta descriptions (0 duplicates) and exactly one H1 each; H1s match title intent.",
+    "Titles consistent pattern '<Topic> | QOLS Home Care'; service/specialty pages use 'in the West Valley, AZ' geo modifier; location pages target 'Home Care in <City>, AZ'.",
+    "Meta descriptions 101-161 chars for 27/29 pages; page_checks found only 1 over-length description (home, 161).",
+    "Open Graph + Twitter card tags present (home: og:image care-at-home.webp, summary_large_image).",
+    "Clean heading hierarchy: no level skips flagged; location/service pages carry 7-11 H2s.",
+    "Strong internal linking: 72-108 anchors per page, every page reachable within 2 clicks from home, 0 anchors without text.",
+    "Descriptive, readable lowercase hyphenated URLs with trailing slash; no query params."
+   ],
+   "findings": [
+    {
+     "title": "Title lengths: 6 titles exceed 60 chars, 2 are under 30",
+     "severity": "Medium",
+     "description": "page_checks title-too-long on 6 pages, e.g. /resources/invisible-responsibilities-family-caregiving/ (82 chars), /resources/questions-to-ask-home-care-agency/ (67), /specialty/post-hospital/ (70), /specialty/parkinsons-stroke/ (68), /specialty/alzheimers-dementia/ (67). title-too-short: /about/our-story/ ('Our Story | QOLS Home Care', 26) and /get-care-now/ (29). Length is a display heuristic, not a ranking rule.",
+     "recommendation": "Trim long titles (drop 'in the West Valley, AZ' or shorten topic to <=60). Make short ones descriptive, e.g. 'Our Story: Local Senior Home Care in Sun City, AZ | QOLS' (TO CONFIRM wording) and 'Get Care Now: Free Home Care Consultation | QOLS Home Care'.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "page_checks --file no longer reports title-too-long / title-too-short."
+    },
+    {
+     "title": "Generic page titles/H1s on About, How It Works, Get Care Now, Resources hub",
+     "severity": "Low",
+     "description": "Titles 'Our Story', 'Meet the Team', 'Why Choose Us', 'How Home Care Works', 'Get Care Now' carry no service/location keywords; H1s equal the title ('How It Works', 'Why Choose Us').",
+     "recommendation": "Add service/location qualifiers in title and H1 where natural (e.g. 'Why Choose QOLS for Home Care in Sun City, AZ').",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "Titles include primary topic and city on these pages."
+    },
+    {
+     "title": "Homepage meta description is 161 chars; one description is thin",
+     "severity": "Low",
+     "description": "Home description 161 chars (page_checks meta-description-too-long). /resources/family-caregiver-plan/ description is 53 chars; /resources/talking-with-parents-about-care/ is 88 chars.",
+     "recommendation": "Trim home by 1+ char; expand the two short descriptions to 120-155 chars with a benefit and CTA.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "Lengths within 110-160."
+    },
+    {
+     "title": "Generic anchor text on homepage",
+     "severity": "Low",
+     "description": "page_checks generic-anchor-text: 7 generic anchors on / (e.g. 'learn more'-style links).",
+     "recommendation": "Replace with descriptive anchors naming the target service/location (e.g. 'Alzheimer's and dementia care').",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "generic_anchor count 0 on home."
+    },
+    {
+     "title": "Two resource articles are weakly linked internally",
+     "severity": "Medium",
+     "description": "From internal_link_edges: /resources/talking-with-parents-about-care/ has 1 inbound link and /resources/family-caregiver-plan/ has 2 (all others have more); they sit at depth 2 via /resources/ only.",
+     "recommendation": "Link them from relevant service/FAQ/location pages and from sibling articles with descriptive anchors.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "Each article has >=5 inbound internal links."
+    },
+    {
+     "title": "Thin supporting pages",
+     "severity": "Low",
+     "description": "Rendered word counts: /join-our-team/ 267, /resources/family-caregiver-plan/ 312, /how-it-works/ 314, /resources/talking-with-parents-about-care/ 319; /join-our-team/ and /referral-partners/ have only 1-2 H2s. Length is not itself a ranking factor; check usefulness.",
+     "recommendation": "Expand guides with specific, experience-based content for the four weakest informational pages; leave utility pages as is.",
+     "effort": "Medium",
+     "surface": "Codebase/CMS",
+     "verify_check": "Informational articles >=600 words with answered sub-questions."
+    },
+    {
+     "title": "Header logo/favicon images use empty alt (decorative)",
+     "severity": "Info",
+     "description": "2 imgs per page have alt='' (favicon.png 54x54 in header/footer); no images are missing the alt attribute (page_checks missing_alt 0). Acceptable if the logo link has accessible text.",
+     "recommendation": "If favicon.png is the brand logo inside a link, give it alt='QOLS Home Care'.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "Logo has meaningful alt or adjacent link text."
+    }
+   ]
+  },
+  {
+   "name": "Schema / Structured Data",
+   "score": 62,
+   "weight": 10,
+   "what_works": [
+    "All 29 pages have exactly 1 valid, parsable JSON-LD block with https://schema.org context",
+    "Stable @id graph: #organization, #webpage, {url}#service; Service.provider resolves to #organization",
+    "Service schema on all 8 service/specialty pages; WebPage with about->Organization elsewhere",
+    "Absolute URLs, no deprecated types (no HowTo/FAQPage/SpecialAnnouncement), no fake reviews or ratings",
+    "Org data matches visible site (phone 623-806-0751, founded July 2012, founders, cities)"
+   ],
+   "findings": [
+    {
+     "title": "No BreadcrumbList on any of 29 pages",
+     "severity": "Medium",
+     "description": "crawl-summary.json: every page has 1 JSON-LD block; none contains BreadcrumbList. No /services/ hub exists in sitemap-urls.txt.",
+     "recommendation": "Add BreadcrumbList per page (template fixes/02, 03). Last crumb may omit item; skip a 'Services' crumb unless a hub URL exists.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "Rich Results Test shows BreadcrumbList detected on a service and a resource page."
+    },
+    {
+     "title": "Organization is not a LocalBusiness subtype and has no address/geo/sameAs",
+     "severity": "Medium",
+     "description": "All 29 pages embed Organization (@id #organization) with no @type LocalBusiness, address, geo, sameAs, image, openingHours. Business is a non-medical service-area business.",
+     "recommendation": "Use ['LocalBusiness','ProfessionalService'] (avoid MedicalBusiness/Hospital-type markup: QOLS is non-medical). Keep the same @id. Add address only if publicly shown (TO CONFIRM; SAB may hide it), plus sameAs for GBP/Facebook/LinkedIn (TO CONFIRM). See fixes/01.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "Validator shows LocalBusiness with same @id on all pages; @id graph resolves."
+    },
+    {
+     "title": "Founders marked up as bare Person with no @id; no Person nodes on Meet the Team",
+     "severity": "Medium",
+     "description": "Organization.founder has 2 Persons (name only, no @id/jobTitle). /about/meet-the-team/ visibly lists titles (Co-Owner & CFO; Co-Owner & COO) but its JSON-LD is only WebPage+Organization.",
+     "recommendation": "Define Person nodes with @id, jobTitle, worksFor on the team page and reference them from founder (fixes/01). Add sameAs (LinkedIn) only if confirmed.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "Team page JSON-LD contains two Person nodes referenced by Organization.founder."
+    },
+    {
+     "title": "Resource guides (7) use generic WebPage, no Article",
+     "severity": "Medium",
+     "description": "/resources/* guides: type WebPage only; no author, datePublished, dateModified. No visible dates found (0 <time> elements on when-to-start).",
+     "recommendation": "Mark guides as Article (fixes/03) with author/publisher. Add datePublished/dateModified only once true dates are confirmed and shown on page (TO CONFIRM).",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "Article node present on each guide; dates match visible dates."
+    },
+    {
+     "title": "Service nodes lack serviceType, image, offers context; areaServed uses 'City' with 'Sun City, Arizona' as name",
+     "severity": "Low",
+     "description": "9 Service pages (4 services, 4 specialty): areaServed items like {City,'Sun City, Arizona'}; no serviceType. Cities should be name 'Sun City' with containedInPlace State.",
+     "recommendation": "Use clean city names + containedInPlace and add serviceType (fixes/02). Do not add price: cost page states $37-$46/hr but pricing varies; TO CONFIRM before Offer.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "Service node validates with serviceType and clean areaServed."
+    },
+    {
+     "title": "Inline WebSite object lacks @id and per-page graph duplicates Organization",
+     "severity": "Low",
+     "description": "Every page isPartOf {WebSite} inline without @id; the full Organization (incl. 8-item OfferCatalog) is repeated on all 29 pages (~3.3-3.6 KB JSON-LD each).",
+     "recommendation": "Define WebSite once with @id #website and reference by @id; keep full Organization on home/about only, reference {'@id'} elsewhere (optional).",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "isPartOf resolves to #website; page JSON-LD size reduced."
+    },
+    {
+     "title": "Location pages (Sun City, Surprise, Goodyear, Peoria) have WebPage only",
+     "severity": "Low",
+     "description": "4 /locations/* pages: WebPage with about=Organization; no place-specific markup.",
+     "recommendation": "Add areaServed City-specific Service or WebPage.about Place; no fake address. Keep simple.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "Location JSON-LD references the city with containedInPlace."
+    },
+    {
+     "title": "FAQ page has no FAQPage markup (correct)",
+     "severity": "Info",
+     "description": "/faq/ is WebPage only. FAQPage rich results are retired for all sites (May 7, 2026); no SERP benefit.",
+     "recommendation": "Do not add FAQPage for Google. If visitor Q&A is real use QAPage; otherwise leave as is.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "No FAQPage added."
+    },
+    {
+     "title": "Unverified facts withheld from fix files",
+     "severity": "Info",
+     "description": "Not shown on site or not confirmed: street address, geo, sameAs profiles, aggregateRating/review (site only links g.page/r/CcY5fCz8-cIFEBM/review, a review-request link, not rating data), license numbers, article dates, price.",
+     "recommendation": "Supply from owner, then add. Never mark up ratings without visible, genuine review data.",
+     "effort": "Low",
+     "surface": "Off-Site Accounts",
+     "verify_check": "Owner confirms each TO CONFIRM item."
+    }
+   ]
+  },
+  {
+   "name": "Performance (CWV)",
+   "score": 72,
+   "weight": 10,
+   "what_works": [
+    "CLS ~0.001-0.006 across 4 key pages (lab)",
+    "TTFB ~130-220ms via Cloudflare (lab, through sandbox proxy)",
+    "No first-party JS; lab long-task time 0-261ms on throttled mobile",
+    "HTML 12-29KB, gzip + HTTP/2",
+    "No first-party JS (INP risk appears low, unmeasured)",
+    "HTML 11.7-28.7 KB gzip, HTTP/2, Cloudflare CDN, homepage TTFB sample 0.16s via curl",
+    "Below-fold images lazy with width/height attributes; WebP illustrations",
+    "Preconnect + font-display=swap for Google Fonts"
+   ],
+   "findings": [
+    {
+     "title": "Mobile lab LCP ~3.3s on homepage, driven by un-preloaded CSS background hero",
+     "severity": "High",
+     "description": "Playwright lab approximation (Moto G4, 4x CPU, 150ms RTT, 1.6Mbps; median of 3; not PSI/Lighthouse): homepage mobile LCP 3264ms (LCP element = section background care-at-home.webp, 142KB), FCP 756ms, CLS 0.001. Desktop LCP 580ms. Other key pages mobile LCP 1.7-2.0s. No CrUX field data available (PSI keyless quota exhausted, 429).",
+     "recommendation": "Render the hero as an <img> (or add <link rel=preload as=image fetchpriority=high> for care-at-home.webp), serve a ~800px mobile variant via image-set/srcset, and do not lazy-load the first content image.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "Re-run PageSpeed Insights mobile for / : LCP < 2.5s and LCP element is the hero image with fetchpriority=high."
+    },
+    {
+     "title": "No long-term caching: Cache-Control max-age=0 on HTML and all static assets",
+     "severity": "High",
+     "description": "styles.css, favicon.png, both headshot PNGs and 7 WebP images all return `public, max-age=0, must-revalidate` (curl -sI).",
+     "recommendation": "Set long max-age + immutable on assets (fingerprint CSS filename); keep HTML revalidating.",
+     "effort": "Low",
+     "surface": "Hosting/DNS",
+     "verify_check": "curl -sI https://qolshomecare.com/styles.css | grep -i cache-control"
+    },
+    {
+     "title": "Team headshots are 1536x1536 PNGs (~290 KB each)",
+     "severity": "High",
+     "description": "kim-lewis-headshot.png 293,586 B and colleen-sbarboro-lewis-headshot.png 274,229 B, lazy-loaded on home; likewise on meet-the-team.",
+     "recommendation": "Convert to WebP/AVIF, resize to rendered size with srcset.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "Each headshot under ~60 KB; Lighthouse 'properly size images' passes"
+    },
+    {
+     "title": "1024px illustrations may be oversized",
+     "severity": "Medium",
+     "description": "7 WebP files 36-82 KB at 1024x1024; rendered size not measured.",
+     "recommendation": "Add srcset/sizes with smaller variants if displayed smaller.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "Compare rendered vs natural size in DevTools"
+    },
+    {
+     "title": "Render-blocking third-party Google Fonts CSS, 7 weights",
+     "severity": "Medium",
+     "description": "fonts.googleapis.com stylesheet (DM Sans 400-700, Playfair Display 500-700), display=swap, preconnect present.",
+     "recommendation": "Self-host WOFF2 subsets, preload critical weights, cut weights.",
+     "effort": "Medium",
+     "surface": "Codebase/CMS",
+     "verify_check": "No requests to fonts.googleapis.com / fonts.gstatic.com"
+    },
+    {
+     "title": "Core Web Vitals field and lab data unavailable",
+     "severity": "Info",
+     "description": "PSI API returned 404 via proxy (mobile and desktop); no CrUX data. No pass/fail determination possible.",
+     "recommendation": "Run PageSpeed Insights / CrUX Vis for the URL and key pages from a networked machine.",
+     "effort": "Low",
+     "surface": "Off-Site Accounts",
+     "verify_check": "PSI report shows LCP/INP/CLS field data or 'not enough data'"
+    },
+    {
+     "title": "Minor: 38 KB render-blocking CSS, favicon used as logo PNG",
+     "severity": "Low",
+     "description": "styles.css 38,485 B (8,893 B gzip); favicon.png 8,650 B at 96x82 displayed 54x54.",
+     "recommendation": "Optionally inline critical CSS; convert logo to SVG/WebP.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "Lighthouse render-blocking insight"
+    }
+   ]
+  },
+  {
+   "name": "AI Search Readiness",
+   "score": 60,
+   "weight": 10,
+   "what_works": [
+    "Allow-all robots.txt plus sitemap; AI UAs get HTTP 200 at Cloudflare edge",
+    "Server-rendered static HTML; content in raw HTML",
+    "Question-based H2s on location pages (e.g. 'Which companies provide non-medical in-home senior care in Sun City, Arizona?')",
+    "Concrete, consistent cost range $37-$46/hr and clear payment/billing answers",
+    "Named founders with bios; foundingDate 2012-07 consistent across site and schema",
+    "Organization JSON-LD with areaServed, OfferCatalog",
+    "Server-rendered HTML with H1 and body content in raw response",
+    "Landmarks: header, nav, main, aside, footer; skip link"
+   ],
+   "findings": [
+    {
+     "title": "Brand has no off-site entity footprint linked from the site; no sameAs",
+     "severity": "High",
+     "description": "Organization JSON-LD has no sameAs; no social/directory links in external_links except a g.page review short-link. Brand queries ('QOLS Home Care reviews', 'Quality Of Life Specialists Sun City') did not return qolshomecare.com.",
+     "recommendation": "Claim/verify GBP, Caring.com, BBB, Facebook, LinkedIn with identical name/phone/service area and site URL; then add real URLs to sameAs.",
+     "effort": "Medium",
+     "surface": "Off-Site Accounts",
+     "verify_check": "Search brand name + 'Sun City AZ'; site domain appears; sameAs URLs return 200 and link back."
+    },
+    {
+     "title": "Location/NAP ambiguity (Sun City vs Avondale, name variants)",
+     "severity": "High",
+     "description": "See fact_contradictions. Site publishes no address; registry data shows Avondale.",
+     "recommendation": "Decide canonical name ('Quality Of Life Specialists, LLC' dba 'QOLS Home Care') and service-area presentation; state once on About and in schema (areaServed already present); align GBP as service-area business.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "Same name/phone/area text on site, GBP, Caring.com, BBB."
+    },
+    {
+     "title": "Not surfaced for any tested category/use-case query",
+     "severity": "Medium",
+     "description": "0 of 6 WebSearch proxy queries returned qolshomecare.com; results dominated by Home Instead, Caring.com, Care.com, Amada, ComForCare.",
+     "recommendation": "Build local entity and third-party citations first; keep question-led location pages; add citable cost passage with dated source.",
+     "effort": "High",
+     "surface": "Off-Site Accounts",
+     "verify_check": "Recheck same queries on 2026-12-31 and monthly."
+    },
+    {
+     "title": "Strong, citable cost and FAQ content is under-structured",
+     "severity": "Medium",
+     "description": "Cost range ($37-$46/hr) appears in FAQ and cost page as short self-contained answers (22-23 words) but no FAQPage schema or dated 'last reviewed' line; 29 pages all carry the same Organization graph with no page-specific types. Several resource pages are ~310-370 words.",
+     "recommendation": "Add last-reviewed dates and author (Kim/Colleen) bylines on resources; add FAQPage markup only where visible Q&A exists (rich-result eligibility is limited, but it clarifies structure); expand direct answers to 40-60 words under each question H2.",
+     "effort": "Medium",
+     "surface": "Codebase/CMS",
+     "verify_check": "Each resource has visible date + author; schema validates."
+    },
+    {
+     "title": "Credentials and trust proof not machine-readable",
+     "severity": "Medium",
+     "description": "Team bios claim 25-30 years healthcare, Mayo Clinic/Abrazo West, 150+ CNAs trained; no licensing, insurance/bonding or background-check statement found; no Person schema jobTitle/sameAs beyond names; no images with alt (2 per page without alt).",
+     "recommendation": "Add Person schema with jobTitle and a LinkedIn sameAs once confirmed; state licensing/insurance facts only after confirmation (TO CONFIRM).",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "Person nodes carry jobTitle/sameAs; claims match LinkedIn."
+    },
+    {
+     "title": "llms.txt missing",
+     "severity": "Low",
+     "description": "/llms.txt returns 404 (verified 2026-12-01). No Google Search ranking weight; optional convenience file.",
+     "recommendation": "Optional: add short factual llms.txt listing key pages; no instructions to AI systems.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "curl returns 200 text/plain."
+    },
+    {
+     "title": "Cloudflare edge allows AI user agents",
+     "severity": "Info",
+     "description": "curl with UA GPTBot, ClaudeBot, PerplexityBot, OAI-SearchBot, Claude-SearchBot all returned HTTP 200 on / (server: cloudflare). UA-only test; does not prove no IP/ASN-based bot management for real crawlers. robots.txt is allow-all with Sitemap.",
+     "recommendation": "Keep AI crawl control off for search bots; periodically recheck Cloudflare Bot Fight/AI Audit settings.",
+     "effort": "Low",
+     "surface": "Hosting/DNS",
+     "verify_check": "Repeat curl UA test after any Cloudflare change."
+    },
+    {
+     "title": "Lead form exposes owner Gmail and posts to third-party FormSubmit without honeypot",
+     "severity": "Medium",
+     "description": "Form action is https://formsubmit.co/qolsaz@gmail.com (POST) on / and /get-care-now/; no captcha/honeypot found. Address scrapable by bots/agents; spam and privacy exposure.",
+     "recommendation": "Use a server-side or serverless form endpoint, or a FormSubmit tokenized alias plus _honey field; keep /request-received/ redirect.",
+     "effort": "Low",
+     "surface": "Codebase",
+     "verify_check": "View-source shows no raw email address; test submission lands at /request-received/."
+    },
+    {
+     "title": "Header dropdown links hidden in collapsed details groups",
+     "severity": "Low",
+     "description": "Aria snapshot shows 'group: About\u2304' etc. without child links until expanded; subpages still reachable via cards, footer, sitemap.",
+     "recommendation": "Optional: expose sub-links in a visible list or footer-style mega list.",
+     "effort": "Low",
+     "surface": "Codebase",
+     "verify_check": "Aria snapshot lists sub-links without interaction."
+    },
+    {
+     "title": "ZIP input lacks autocomplete token; duplicate form on home and /get-care-now/",
+     "severity": "Low",
+     "description": "care_zip has empty autocomplete while name/email/tel have tokens.",
+     "recommendation": "Add autocomplete=\"postal-code\".",
+     "effort": "Low",
+     "surface": "Codebase",
+     "verify_check": "DOM shows autocomplete=postal-code."
+    },
+    {
+     "title": "No llms.txt, Content-Signal, Markdown, ai-catalog.json, or WebMCP",
+     "severity": "Info",
+     "description": "/llms.txt and .well-known probes return 404; Accept: text/markdown returns text/html; navigator.modelContext undefined. These are optional/draft items; absence is an opportunity, no ranking or citation effect promised.",
+     "recommendation": "Publish llms.txt from fixes/03-robots-or-llms.txt after owner review; decide on Content-Signal (draft proposal) deliberately.",
+     "effort": "Low",
+     "surface": "Codebase",
+     "verify_check": "curl https://qolshomecare.com/llms.txt returns 200 text/plain."
+    }
+   ]
+  },
+  {
+   "name": "Images",
+   "score": 78,
+   "weight": 5,
+   "what_works": [
+    "No <img> is missing an alt attribute: 81 imgs across 29 pages; 25 content images have descriptive alt text and the 56 'missing' ones are alt=\"\" on /favicon.png (header + footer logo), which is correct decorative markup because the adjacent link text already reads 'Quality of Life Specialists Home Care'.",
+    "All content images are WebP (21) except two owner headshots; every <img> has explicit width/height (no layout shift; measured CLS ~0).",
+    "Below-the-fold content images use loading=\"lazy\" (25 of 25), and the above-fold logo image does not.",
+    "Image filenames are descriptive (companionship.webp, dementia-care.webp, post-hospital.webp)."
+   ],
+   "findings": [
+    {
+     "title": "Owner headshots are 1536x1536 PNGs (~275-294KB each) displayed at ~171px",
+     "severity": "Medium",
+     "description": "kim-lewis-headshot.png = 293,586 bytes and colleen-sbarboro-lewis-headshot.png = 274,229 bytes (HEAD via curl), natural 1536x1536, rendered 171x171 on mobile. Combined ~560KB for two small images; loaded lazily on home and other pages (4 occurrences in crawl).",
+     "recommendation": "Convert to WebP/AVIF, resize to about 360px (2x for 171px) with srcset; expected result is 15-30KB each.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "HEAD request shows each headshot <40KB; natural width ~360px."
+    },
+    {
+     "title": "Hero/LCP image is a CSS background (care-at-home.webp, 142KB) with no preload",
+     "severity": "Medium",
+     "description": "styles.css sets .hero background:url('/care-at-home.webp') under a gradient; home.raw.html has no <link rel=preload as=image> and no <img>/fetchpriority. The browser discovers the LCP image only after the CSS is parsed, delaying LCP; mobile gets the same 142KB desktop-sized file (no responsive variants).",
+     "recommendation": "Preload the hero image (<link rel=\"preload\" as=\"image\" href=\"/care-at-home.webp\" fetchpriority=\"high\">) or switch to an <img> with fetchpriority=high and srcset (e.g. 800/1366/1920 widths). Add a mobile-sized crop.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "PSI/Lighthouse: LCP resource discovered at document level, 'fetchpriority=high' present; LCP drops."
+    },
+    {
+     "title": "Service illustrations are 1024x1024 displayed at ~356x220-330 without srcset",
+     "severity": "Low",
+     "description": "companionship/personal-care/dementia-care/post-hospital/support-at-home/urgent-care .webp are 1024x1024 with width/height 1024; rendered 356x220 to 356x330 on mobile (crop via object-fit). companionship.webp is 80,068 bytes. No srcset/sizes in markup.",
+     "recommendation": "Add srcset (e.g. 480/768/1024) and sizes; consider generating 4:3 crops to avoid downloading unused pixels.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "Network panel on 390px viewport loads <=512px variants."
+    },
+    {
+     "title": "Images served with Cache-Control public, max-age=0, must-revalidate",
+     "severity": "Low",
+     "description": "HEAD for kim-lewis-headshot.png, favicon.png, companionship.webp and care-at-home.webp: cache-control: public, max-age=0, must-revalidate. Every repeat view revalidates every static image (extra round trips, 304s).",
+     "recommendation": "Set long-lived caching for static assets (e.g. max-age=31536000, immutable on fingerprinted files or at least 1 week) via host/Cloudflare cache rules.",
+     "effort": "Low",
+     "surface": "Hosting/DNS",
+     "verify_check": "curl -I on an image shows max-age >= 604800."
+    },
+    {
+     "title": "Logo uses favicon.png (96x82 natural, rendered 37x37) with alt=\"\"",
+     "severity": "Info",
+     "description": "The header/footer logo <img> is /favicon.png, natural 96x82 but width/height attributes 54x54 (aspect ratio mismatch 1.17 vs 1.0, object may be stretched/letterboxed); alt is empty but the link has text, so accessibility is fine. A separate qols-logo-clean.png is referenced (schema/og).",
+     "recommendation": "Set width/height to the natural aspect ratio (96x82) or use a dedicated SVG logo; keep alt=\"\" while the link has visible text.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "Logo img attributes match natural aspect ratio."
+    },
+    {
+     "title": "Content images use illustrations, not real photos of the team/clients",
+     "severity": "Info",
+     "description": "Service images are alt'd 'Illustration of ...'; the only photos are the two owner headshots and the hero background. Alt text on location pages is templated ('Illustration of everyday support in surprise') with lower-case place name.",
+     "recommendation": "Fix templated alt capitalization ('Surprise') and use varied, descriptive alt text per location page; consider real local photography for E-E-A-T.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "Location page imgs alt contain correctly capitalized city names."
+    }
+   ]
+  }
+ ],
+ "keyword_opportunities": {
+  "data_source": "mixed: WebSearch and unmeasured_discovery (per row)",
+  "note": "No measured tool available: search_volume, difficulty_score, current_position are null. Opportunity ranks are qualitative, based on WebSearch SERP observation and on-site discovery. Autocomplete was not used (no user consent).",
+  "items": [
+   {
+    "keyword": "home care Sun City AZ",
+    "cluster": "Location",
+    "intent": "Commercial",
+    "est_difficulty": "unmeasured",
+    "opportunity": "High",
+    "search_volume": null,
+    "difficulty_score": null,
+    "current_position": null,
+    "current_ranking": null,
+    "serp_features": "unmeasured",
+    "recommended_action": "Optimize; add FAQ/proof; keep distinct from homepage (homepage title also targets Sun City)",
+    "target_url": "https://qolshomecare.com/locations/sun-city/",
+    "url_status": "existing",
+    "priority": "High",
+    "data_source": "unmeasured_discovery"
+   },
+   {
+    "keyword": "home care Surprise AZ",
+    "cluster": "Location",
+    "intent": "Commercial",
+    "est_difficulty": "unmeasured",
+    "opportunity": "High",
+    "search_volume": null,
+    "difficulty_score": null,
+    "current_position": null,
+    "current_ranking": null,
+    "serp_features": "unmeasured",
+    "recommended_action": "Optimize; add local detail",
+    "target_url": "https://qolshomecare.com/locations/surprise/",
+    "url_status": "existing",
+    "priority": "High",
+    "data_source": "unmeasured_discovery"
+   },
+   {
+    "keyword": "home care Goodyear AZ",
+    "cluster": "Location",
+    "intent": "Commercial",
+    "est_difficulty": "unmeasured",
+    "opportunity": "High",
+    "search_volume": null,
+    "difficulty_score": null,
+    "current_position": null,
+    "current_ranking": null,
+    "serp_features": "unmeasured",
+    "recommended_action": "Optimize; add local detail",
+    "target_url": "https://qolshomecare.com/locations/goodyear/",
+    "url_status": "existing",
+    "priority": "High",
+    "data_source": "unmeasured_discovery"
+   },
+   {
+    "keyword": "home care Peoria AZ",
+    "cluster": "Location",
+    "intent": "Commercial",
+    "est_difficulty": "unmeasured",
+    "opportunity": "High",
+    "search_volume": null,
+    "difficulty_score": null,
+    "current_position": null,
+    "current_ranking": null,
+    "serp_features": "unmeasured",
+    "recommended_action": "Optimize; add local detail",
+    "target_url": "https://qolshomecare.com/locations/peoria/",
+    "url_status": "existing",
+    "priority": "High",
+    "data_source": "unmeasured_discovery"
+   },
+   {
+    "keyword": "home care Sun City West AZ",
+    "cluster": "Location",
+    "intent": "Commercial",
+    "est_difficulty": "unmeasured",
+    "opportunity": "High",
+    "search_volume": null,
+    "difficulty_score": null,
+    "current_position": null,
+    "current_ranking": null,
+    "serp_features": "unmeasured",
+    "recommended_action": "Create location page (in schema areaServed; competitors Senior Helpers and ComForCare target it)",
+    "target_url": "https://qolshomecare.com/locations/sun-city-west/",
+    "url_status": "missing",
+    "priority": "High",
+    "data_source": "WebSearch"
+   },
+   {
+    "keyword": "home care Avondale AZ",
+    "cluster": "Location",
+    "intent": "Commercial",
+    "est_difficulty": "unmeasured",
+    "opportunity": "High",
+    "search_volume": null,
+    "difficulty_score": null,
+    "current_position": null,
+    "current_ranking": null,
+    "serp_features": "unmeasured",
+    "recommended_action": "Create location page (Visiting Angels, Home Instead, Homewatch target it)",
+    "target_url": "https://qolshomecare.com/locations/avondale/",
+    "url_status": "missing",
+    "priority": "High",
+    "data_source": "WebSearch"
+   },
+   {
+    "keyword": "home care Litchfield Park AZ",
+    "cluster": "Location",
+    "intent": "Commercial",
+    "est_difficulty": "unmeasured",
+    "opportunity": "Medium",
+    "search_volume": null,
+    "difficulty_score": null,
+    "current_position": null,
+    "current_ranking": null,
+    "serp_features": "unmeasured",
+    "recommended_action": "Create location page or combine with Goodyear/Avondale if content would be thin",
+    "target_url": "https://qolshomecare.com/locations/litchfield-park/",
+    "url_status": "missing",
+    "priority": "Medium",
+    "data_source": "WebSearch"
+   },
+   {
+    "keyword": "home care Buckeye AZ",
+    "cluster": "Location",
+    "intent": "Commercial",
+    "est_difficulty": "unmeasured",
+    "opportunity": "Medium",
+    "search_volume": null,
+    "difficulty_score": null,
+    "current_position": null,
+    "current_ranking": null,
+    "serp_features": "unmeasured",
+    "recommended_action": "Create location page",
+    "target_url": "https://qolshomecare.com/locations/buckeye/",
+    "url_status": "missing",
+    "priority": "Medium",
+    "data_source": "WebSearch"
+   },
+   {
+    "keyword": "home care Glendale AZ",
+    "cluster": "Location",
+    "intent": "Commercial",
+    "est_difficulty": "unmeasured",
+    "opportunity": "Medium",
+    "search_volume": null,
+    "difficulty_score": null,
+    "current_position": null,
+    "current_ranking": null,
+    "serp_features": "unmeasured",
+    "recommended_action": "Create location page (Home Instead and Visiting Angels have Glendale offices; competitive)",
+    "target_url": "https://qolshomecare.com/locations/glendale/",
+    "url_status": "missing",
+    "priority": "Medium",
+    "data_source": "WebSearch"
+   },
+   {
+    "keyword": "non-medical home care West Valley AZ",
+    "cluster": "Core",
+    "intent": "Commercial",
+    "est_difficulty": "unmeasured",
+    "opportunity": "High",
+    "search_volume": null,
+    "difficulty_score": null,
+    "current_position": null,
+    "current_ranking": null,
+    "serp_features": "unmeasured",
+    "recommended_action": "Strengthen homepage and why-choose-us; explain non-medical",
+    "target_url": "https://qolshomecare.com/",
+    "url_status": "existing",
+    "priority": "High",
+    "data_source": "unmeasured_discovery"
+   },
+   {
+    "keyword": "companion care West Valley AZ",
+    "cluster": "Services",
+    "intent": "Commercial",
+    "est_difficulty": "unmeasured",
+    "opportunity": "Medium",
+    "search_volume": null,
+    "difficulty_score": null,
+    "current_position": null,
+    "current_ranking": null,
+    "serp_features": "unmeasured",
+    "recommended_action": "Optimize title/H1 and add FAQ",
+    "target_url": "https://qolshomecare.com/services/companionship/",
+    "url_status": "existing",
+    "priority": "Medium",
+    "data_source": "unmeasured_discovery"
+   },
+   {
+    "keyword": "personal care assistance seniors West Valley",
+    "cluster": "Services",
+    "intent": "Commercial",
+    "est_difficulty": "unmeasured",
+    "opportunity": "Medium",
+    "search_volume": null,
+    "difficulty_score": null,
+    "current_position": null,
+    "current_ranking": null,
+    "serp_features": "unmeasured",
+    "recommended_action": "Optimize; add FAQ",
+    "target_url": "https://qolshomecare.com/services/personal-care/",
+    "url_status": "existing",
+    "priority": "Medium",
+    "data_source": "unmeasured_discovery"
+   },
+   {
+    "keyword": "24 hour home care West Valley AZ",
+    "cluster": "Services",
+    "intent": "Commercial",
+    "est_difficulty": "unmeasured",
+    "opportunity": "Medium",
+    "search_volume": null,
+    "difficulty_score": null,
+    "current_position": null,
+    "current_ranking": null,
+    "serp_features": "unmeasured",
+    "recommended_action": "Optimize; competitors push 24-hour care in Sun City West and Peoria",
+    "target_url": "https://qolshomecare.com/services/24-hour-care/",
+    "url_status": "existing",
+    "priority": "Medium",
+    "data_source": "unmeasured_discovery"
+   },
+   {
+    "keyword": "same day home care Phoenix West Valley",
+    "cluster": "Services",
+    "intent": "Commercial",
+    "est_difficulty": "unmeasured",
+    "opportunity": "Medium",
+    "search_volume": null,
+    "difficulty_score": null,
+    "current_position": null,
+    "current_ranking": null,
+    "serp_features": "unmeasured",
+    "recommended_action": "Differentiator; add process and response expectations (TO CONFIRM)",
+    "target_url": "https://qolshomecare.com/services/same-day-care/",
+    "url_status": "existing",
+    "priority": "Medium",
+    "data_source": "unmeasured_discovery"
+   },
+   {
+    "keyword": "Alzheimer's dementia home care West Valley",
+    "cluster": "Specialty",
+    "intent": "Commercial",
+    "est_difficulty": "unmeasured",
+    "opportunity": "High",
+    "search_volume": null,
+    "difficulty_score": null,
+    "current_position": null,
+    "current_ranking": null,
+    "serp_features": "unmeasured",
+    "recommended_action": "Optimize; add caregiver training detail (TO CONFIRM)",
+    "target_url": "https://qolshomecare.com/specialty/alzheimers-dementia/",
+    "url_status": "existing",
+    "priority": "High",
+    "data_source": "unmeasured_discovery"
+   },
+   {
+    "keyword": "post-hospital discharge home care",
+    "cluster": "Specialty",
+    "intent": "Commercial",
+    "est_difficulty": "unmeasured",
+    "opportunity": "Medium",
+    "search_volume": null,
+    "difficulty_score": null,
+    "current_position": null,
+    "current_ranking": null,
+    "serp_features": "unmeasured",
+    "recommended_action": "Interlink with the discharge guide (cannibalization candidate)",
+    "target_url": "https://qolshomecare.com/specialty/post-hospital/",
+    "url_status": "existing",
+    "priority": "Medium",
+    "data_source": "unmeasured_discovery"
+   },
+   {
+    "keyword": "Parkinson's stroke home care",
+    "cluster": "Specialty",
+    "intent": "Commercial",
+    "est_difficulty": "unmeasured",
+    "opportunity": "Low",
+    "search_volume": null,
+    "difficulty_score": null,
+    "current_position": null,
+    "current_ranking": null,
+    "serp_features": "unmeasured",
+    "recommended_action": "Optimize; low priority",
+    "target_url": "https://qolshomecare.com/specialty/parkinsons-stroke/",
+    "url_status": "existing",
+    "priority": "Low",
+    "data_source": "unmeasured_discovery"
+   },
+   {
+    "keyword": "home care cost West Valley Arizona per hour",
+    "cluster": "Cost",
+    "intent": "Commercial",
+    "est_difficulty": "unmeasured",
+    "opportunity": "High",
+    "search_volume": null,
+    "difficulty_score": null,
+    "current_position": null,
+    "current_ranking": null,
+    "serp_features": "unmeasured",
+    "recommended_action": "Retitle (currently 'Cost of Care Estimator'); add sourced rate ranges and payment options",
+    "target_url": "https://qolshomecare.com/resources/cost-of-home-care-west-valley/",
+    "url_status": "existing",
+    "priority": "High",
+    "data_source": "WebSearch"
+   },
+   {
+    "keyword": "does Medicare pay for in-home care Arizona ALTCS",
+    "cluster": "Cost",
+    "intent": "Informational",
+    "est_difficulty": "unmeasured",
+    "opportunity": "High",
+    "search_volume": null,
+    "difficulty_score": null,
+    "current_position": null,
+    "current_ranking": null,
+    "serp_features": "unmeasured",
+    "recommended_action": "New guide: Medicare vs ALTCS vs long-term care insurance vs private pay; cite AHCCCS",
+    "target_url": "https://qolshomecare.com/resources/medicare-altcs-paying-for-home-care/",
+    "url_status": "missing",
+    "priority": "High",
+    "data_source": "WebSearch"
+   },
+   {
+    "keyword": "questions to ask a home care agency Arizona",
+    "cluster": "Decision",
+    "intent": "Informational",
+    "est_difficulty": "unmeasured",
+    "opportunity": "Medium",
+    "search_volume": null,
+    "difficulty_score": null,
+    "current_position": null,
+    "current_ranking": null,
+    "serp_features": "unmeasured",
+    "recommended_action": "Add Arizona licensing question; do not assert licensing status (sources conflict)",
+    "target_url": "https://qolshomecare.com/resources/questions-to-ask-home-care-agency/",
+    "url_status": "existing",
+    "priority": "Medium",
+    "data_source": "unmeasured_discovery"
+   },
+   {
+    "keyword": "signs elderly parent needs home care",
+    "cluster": "Decision",
+    "intent": "Informational",
+    "est_difficulty": "unmeasured",
+    "opportunity": "Medium",
+    "search_volume": null,
+    "difficulty_score": null,
+    "current_position": null,
+    "current_ranking": null,
+    "serp_features": "unmeasured",
+    "recommended_action": "Expand with checklist; add FAQ",
+    "target_url": "https://qolshomecare.com/resources/when-to-start-home-care/",
+    "url_status": "existing",
+    "priority": "Medium",
+    "data_source": "WebSearch"
+   },
+   {
+    "keyword": "how to talk to parents about home care",
+    "cluster": "Decision",
+    "intent": "Informational",
+    "est_difficulty": "unmeasured",
+    "opportunity": "Low",
+    "search_volume": null,
+    "difficulty_score": null,
+    "current_position": null,
+    "current_ranking": null,
+    "serp_features": "unmeasured",
+    "recommended_action": "Interlink to hub",
+    "target_url": "https://qolshomecare.com/resources/talking-with-parents-about-care/",
+    "url_status": "existing",
+    "priority": "Low",
+    "data_source": "unmeasured_discovery"
+   },
+   {
+    "keyword": "home care vs home health care Arizona",
+    "cluster": "Decision",
+    "intent": "Informational",
+    "est_difficulty": "unmeasured",
+    "opportunity": "Medium",
+    "search_volume": null,
+    "difficulty_score": null,
+    "current_position": null,
+    "current_ranking": null,
+    "serp_features": "unmeasured",
+    "recommended_action": "New guide; verify against ADHS",
+    "target_url": "https://qolshomecare.com/resources/home-care-vs-home-health-arizona/",
+    "url_status": "missing",
+    "priority": "Medium",
+    "data_source": "WebSearch"
+   }
+  ]
+ },
+ "paa_and_questions": {
+  "data_source": "question-mining fallback (live PAA not exposed); source_type per item",
+  "items": [
+   {
+    "question": "When is it time for in-home care for an elderly parent?",
+    "source_type": "inferred_question",
+    "intent": "Informational",
+    "funnel_stage": "Awareness",
+    "answered_on_site": true,
+    "target_url": "https://qolshomecare.com/resources/when-to-start-home-care/",
+    "serp_format": "paragraph/list (unverified)"
+   },
+   {
+    "question": "What are signs an aging parent needs help at home?",
+    "source_type": "autocomplete_or_forum",
+    "intent": "Informational",
+    "funnel_stage": "Awareness",
+    "answered_on_site": true,
+    "target_url": "https://qolshomecare.com/resources/when-to-start-home-care/",
+    "serp_format": "paragraph/list (unverified)"
+   },
+   {
+    "question": "Does Medicare pay for non-medical home care?",
+    "source_type": "inferred_question",
+    "intent": "Informational",
+    "funnel_stage": "Consideration",
+    "answered_on_site": false,
+    "target_url": "https://qolshomecare.com/resources/medicare-altcs-paying-for-home-care/",
+    "serp_format": "paragraph/list (unverified)"
+   },
+   {
+    "question": "Does Arizona ALTCS pay for in-home care?",
+    "source_type": "inferred_question",
+    "intent": "Informational",
+    "funnel_stage": "Consideration",
+    "answered_on_site": false,
+    "target_url": "https://qolshomecare.com/resources/medicare-altcs-paying-for-home-care/",
+    "serp_format": "paragraph/list (unverified)"
+   },
+   {
+    "question": "How much does home care cost per hour in Arizona?",
+    "source_type": "inferred_question",
+    "intent": "Commercial",
+    "funnel_stage": "Consideration",
+    "answered_on_site": true,
+    "target_url": "https://qolshomecare.com/resources/cost-of-home-care-west-valley/",
+    "serp_format": "paragraph/list (unverified)"
+   },
+   {
+    "question": "What is the difference between home care and home health care in Arizona?",
+    "source_type": "inferred_question",
+    "intent": "Informational",
+    "funnel_stage": "Consideration",
+    "answered_on_site": false,
+    "target_url": "https://qolshomecare.com/resources/home-care-vs-home-health-arizona/",
+    "serp_format": "paragraph/list (unverified)"
+   },
+   {
+    "question": "What questions should I ask a home care agency?",
+    "source_type": "inferred_question",
+    "intent": "Informational",
+    "funnel_stage": "Decision",
+    "answered_on_site": true,
+    "target_url": "https://qolshomecare.com/resources/questions-to-ask-home-care-agency/",
+    "serp_format": "paragraph/list (unverified)"
+   },
+   {
+    "question": "Are caregivers W-2 employees or contractors?",
+    "source_type": "inferred_question",
+    "intent": "Informational",
+    "funnel_stage": "Decision",
+    "answered_on_site": false,
+    "target_url": "https://qolshomecare.com/faq/",
+    "serp_format": "paragraph/list (unverified)"
+   },
+   {
+    "question": "Is the agency licensed in Arizona?",
+    "source_type": "inferred_question",
+    "intent": "Informational",
+    "funnel_stage": "Decision",
+    "answered_on_site": false,
+    "target_url": "https://qolshomecare.com/faq/",
+    "serp_format": "paragraph/list (unverified)"
+   },
+   {
+    "question": "What happens after a hospital discharge, and can home care start the same day?",
+    "source_type": "inferred_question",
+    "intent": "Informational",
+    "funnel_stage": "Decision",
+    "answered_on_site": true,
+    "target_url": "https://qolshomecare.com/resources/after-hospital-discharge/",
+    "serp_format": "paragraph/list (unverified)"
+   },
+   {
+    "question": "Does QOLS Home Care serve Sun City West, Avondale, Buckeye, or Glendale?",
+    "source_type": "inferred_question",
+    "intent": "Commercial",
+    "funnel_stage": "Decision",
+    "answered_on_site": false,
+    "target_url": "https://qolshomecare.com/locations/",
+    "serp_format": "paragraph/list (unverified)"
+   },
+   {
+    "question": "How do I talk with a parent who refuses help?",
+    "source_type": "inferred_question",
+    "intent": "Informational",
+    "funnel_stage": "Awareness",
+    "answered_on_site": true,
+    "target_url": "https://qolshomecare.com/resources/talking-with-parents-about-care/",
+    "serp_format": "paragraph/list (unverified)"
+   }
+  ]
+ },
+ "competitor_comparison": {
+  "selection_method": "Agencies repeatedly appearing in WebSearch results for Sun City, Surprise, Goodyear, Peoria and Avondale home care queries (franchise offices); competitor details limited to SERP snippets and result URLs",
+  "competitors": [
+   "homeinstead.com",
+   "amadaseniorcare.com",
+   "visitingangels.com"
+  ],
+  "dimensions": [
+   {
+    "dimension": "Service Pages",
+    "your_site": "Strong: 4 service + 4 specialty pages, 413-755 words each",
+    "competitors": "Home Instead (Sun City #817 and Goodyear/Buckeye #831 franchise offices): Yes; has a home-care-services page (/831/home-care-services); 24-hour care listed on Peoria page; Amada Senior Care (West Valley): Not individually verified; describes non-medical in-home care; Visiting Angels (Glendale and Avondale offices): Has a 'what is home care' page",
+    "winner": "See notes"
+   },
+   {
+    "dimension": "Location Pages",
+    "your_site": "4 pages (Sun City, Surprise, Goodyear, Peoria; 487-638 words); none for 5 other areaServed cities",
+    "competitors": "Home Instead (Sun City #817 and Goodyear/Buckeye #831 franchise offices): Extensive: separate service-area pages for Peoria, Avondale, Litchfield Park, Waddell, plus Peoria neighborhoods (Deer Valley Estates, Camino a Lago, Treasure Canyon); Amada Senior Care (West Valley): City pages: Sun City, Peoria, Surprise under /senior-care-phoenix-west-valley/; Visiting Angels (Glendale and Avondale offices): Peoria page under the Glendale office; Avondale office has an areas-we-serve page listing Avondale, Goodyear, Surprise, Litchfield Park, El Mirage, Tolleson, Glendale",
+    "winner": "See notes"
+   },
+   {
+    "dimension": "Resources Blog",
+    "your_site": "Hub with 7 guides (312-707 words); no Article/BlogPosting schema",
+    "competitors": "Home Instead (Sun City #817 and Goodyear/Buckeye #831 franchise offices): Not verified (fetch blocked); Amada Senior Care (West Valley): Not verified; Visiting Angels (Glendale and Avondale offices): Has an articles section (/articles/ URL seen on another office)",
+    "winner": "See notes"
+   },
+   {
+    "dimension": "Reviews Visibility",
+    "your_site": "No review or Review/AggregateRating schema observed in JSON-LD; word 'testimonial' appears once on home (not verified as real reviews)",
+    "competitors": "Home Instead (Sun City #817 and Goodyear/Buckeye #831 franchise offices): Directory snippet reports 4.8 stars, 70 Google reviews (Goodyear); Amada Senior Care (West Valley): Not verified; Visiting Angels (Glendale and Avondale offices): Not verified",
+    "winner": "See notes"
+   },
+   {
+    "dimension": "Schema",
+    "your_site": "Organization + Service/WebPage only; not LocalBusiness/HomeHealthCare type; no FAQPage on /faq/; no Article on guides",
+    "competitors": "Home Instead (Sun City #817 and Goodyear/Buckeye #831 franchise offices): Not verified (fetch blocked); Amada Senior Care (West Valley): Not verified; Visiting Angels (Glendale and Avondale offices): Not verified",
+    "winner": "See notes"
+   }
+  ]
+ },
+ "content_gaps": [
+  {
+   "topic": "Location pages: Sun City West, Avondale, Litchfield Park, Buckeye, Glendale",
+   "gap_type": "Local/geo coverage",
+   "funnel_stage": "Decision",
+   "why_it_matters": "Listed in areaServed schema but no page; competitors have dedicated city pages",
+   "recommended_format": "Location page with unique local content (no doorway copy)",
+   "priority": "High",
+   "effort": "Medium"
+  },
+  {
+   "topic": "Medicare vs ALTCS vs private pay guide",
+   "gap_type": "Informational",
+   "funnel_stage": "Consideration",
+   "why_it_matters": "Payment is a top family question; cost page does not cover it (not verified in full)",
+   "recommended_format": "Guide citing AHCCCS/Medicare.gov",
+   "priority": "High",
+   "effort": "Medium"
+  },
+  {
+   "topic": "Cost page: rate ranges and sources",
+   "gap_type": "Commercial",
+   "funnel_stage": "Consideration",
+   "why_it_matters": "Current title is 'Cost of Care Estimator'; external sources show $23-36/hr spread by method; local authority needed",
+   "recommended_format": "Retitle, add sourced ranges, mark TO CONFIRM for QOLS rates",
+   "priority": "High",
+   "effort": "Low"
+  },
+  {
+   "topic": "Home care vs home health in Arizona",
+   "gap_type": "Informational",
+   "funnel_stage": "Consideration",
+   "why_it_matters": "Clarifies non-medical positioning; supports 'non medical' term (11 pages)",
+   "recommended_format": "Guide + FAQ",
+   "priority": "Medium",
+   "effort": "Low"
+  },
+  {
+   "topic": "Reviews and proof",
+   "gap_type": "Trust (E-E-A-T)",
+   "funnel_stage": "Decision",
+   "why_it_matters": "No review visibility or schema observed; competitors surface ratings",
+   "recommended_format": "Real Google reviews + AggregateRating only if genuine",
+   "priority": "High",
+   "effort": "Medium"
+  },
+  {
+   "topic": "Schema upgrades",
+   "gap_type": "Technical/content",
+   "funnel_stage": "All",
+   "why_it_matters": "Organization only; FAQ and guides lack FAQPage/Article",
+   "recommended_format": "LocalBusiness/HomeHealthCare type, FAQPage, Article",
+   "priority": "Medium",
+   "effort": "Low"
+  },
+  {
+   "topic": "Dementia/memory-care depth",
+   "gap_type": "Informational",
+   "funnel_stage": "Consideration",
+   "why_it_matters": "Competitors list memory care; specialty pages are 413-710 words",
+   "recommended_format": "Expanded pages and caregiver guide",
+   "priority": "Medium",
+   "effort": "Medium"
+  },
+  {
+   "topic": "Caregiver/community resources by city",
+   "gap_type": "Informational",
+   "funnel_stage": "Awareness",
+   "why_it_matters": "Senior centers and helplines are local queries; resources hub has a Maricopa section",
+   "recommended_format": "Local resource pages per city",
+   "priority": "Low",
+   "effort": "Medium"
+  },
+  {
+   "topic": "Hospital discharge: page overlap",
+   "gap_type": "Cannibalization",
+   "funnel_stage": "Decision",
+   "why_it_matters": "'hospital discharge' appears in H1/title of both /specialty/post-hospital/ and /resources/after-hospital-discharge/",
+   "recommended_format": "Differentiate intents and interlink",
+   "priority": "Medium",
+   "effort": "Low"
+  },
+  {
+   "topic": "Sun City: homepage vs location page overlap",
+   "gap_type": "Cannibalization",
+   "funnel_stage": "Decision",
+   "why_it_matters": "'sun city' / 'care in sun' in H1/title of both / and /locations/sun-city/",
+   "recommended_format": "Refocus homepage on West Valley brand, location page on Sun City",
+   "priority": "Medium",
+   "effort": "Low"
+  }
+ ],
+ "ai_readiness": {
+  "summary": "AI crawlers allowed and receive 200; server-rendered HTML with clean landmarks and labelled form. Weak on entity consistency, citability depth, dates/authors and discovery files.",
+  "score": 60,
+  "citability_score": 16,
+  "agentic_fraction": "6/11 local approximation (not Lighthouse): 6/6 usability checks pass, 0/5 optional discovery checks present; Lighthouse Agentic Browsing not run",
+  "llms_txt": "Missing",
+  "crawlers": {
+   "OAI-SearchBot": {
+    "capability": "ChatGPT Search",
+    "robots": "allowed (User-agent * Allow /)",
+    "edge_http": 200
+   },
+   "GPTBot": {
+    "capability": "OpenAI training only",
+    "robots": "allowed",
+    "edge_http": 200
+   },
+   "Claude-SearchBot": {
+    "capability": "Claude search",
+    "robots": "allowed",
+    "edge_http": 200
+   },
+   "ClaudeBot": {
+    "capability": "Anthropic training only",
+    "robots": "allowed",
+    "edge_http": 200
+   },
+   "PerplexityBot": {
+    "capability": "Perplexity search",
+    "robots": "allowed",
+    "edge_http": 200
+   },
+   "Google-Extended": {
+    "capability": "Gemini training/grounding (not Search/AIO)",
+    "robots": "allowed (no rule)",
+    "edge_http": "not tested"
+   },
+   "Applebot-Extended": {
+    "capability": "Apple Intelligence training",
+    "robots": "allowed (no rule)",
+    "edge_http": "not tested"
+   },
+   "CCBot/cohere-ai": {
+    "capability": "training",
+    "robots": "allowed (no rule)",
+    "edge_http": "not tested"
+   }
+  }
+ },
+ "assistant_visibility": {
+  "tested_date": "2026-12-01",
+  "recheck_date": "2026-12-31",
+  "method": "Search & Entity Grounding Check (WebSearch Proxy)",
+  "disclaimer": "Point-in-time check using WebSearch only (not real assistant outputs). LLM and search answers vary by model, session, and location; results will differ on recheck.",
+  "queries": [
+   {
+    "query": "home care Sun City AZ",
+    "query_type": "category/commercial",
+    "appeared": "No",
+    "domain_cited": "No",
+    "sources_cited": [
+     "homeinstead.com",
+     "caring.com",
+     "care.com",
+     "aplaceformom.com",
+     "bbb.org",
+     "comforcare.com",
+     "comfortkeepers.com",
+     "caringseniorservice.com"
+    ],
+    "factual_errors": "none observed (n/a)"
+   },
+   {
+    "query": "in-home senior care Surprise AZ",
+    "query_type": "category/commercial",
+    "appeared": "No",
+    "domain_cited": "No",
+    "sources_cited": [
+     "homeinstead.com",
+     "care.com",
+     "caring.com",
+     "comforcare.com",
+     "amadaseniorcare.com"
+    ],
+    "factual_errors": "none observed (n/a)"
+   },
+   {
+    "query": "Quality Of Life Specialists home care Sun City Arizona",
+    "query_type": "brand",
+    "appeared": "No (brand not found on own domain)",
+    "domain_cited": "No",
+    "sources_cited": [
+     "caring.com (Quality Of Life Specialists of Maricopa County, AZ, Avondale listing, 0 reviews, phone (800) 558-0653)",
+     "homeinstead.com",
+     "comforcare.com"
+    ],
+    "factual_errors": "Answer said no Sun City listing found; third-party listing places business in Avondale"
+   },
+   {
+    "query": "QOLS Home Care reviews",
+    "query_type": "brand",
+    "appeared": "No",
+    "domain_cited": "No",
+    "sources_cited": [
+     "homecare.co.uk",
+     "trustpilot.com",
+     "caring.com (other businesses)",
+     "indeed.com"
+    ],
+    "factual_errors": "Returned unrelated agencies; brand 'QOLS Home Care' not resolved"
+   },
+   {
+    "query": "\"Quality of Life Specialists\" Sun City AZ 623-806-0751",
+    "query_type": "brand/NAP",
+    "appeared": "No (domain)",
+    "domain_cited": "No",
+    "sources_cited": [
+     "caring.com listing",
+     "newbizbot.ai NPI registry page (1814 S 114th Dr, Avondale AZ 85323; Kim Lewis owner/COO per result summary)"
+    ],
+    "factual_errors": "Phone matched an NPI registry record at an Avondale address, not Sun City; site shows no street address"
+   },
+   {
+    "query": "non-medical home care West Valley Arizona cost",
+    "query_type": "use-case",
+    "appeared": "No",
+    "domain_cited": "No",
+    "sources_cited": [
+     "amadaseniorcare.com",
+     "homewatchcaregivers.com",
+     "caring.com",
+     "care.com",
+     "careyaya.org",
+     "homeinstead.com"
+    ],
+    "factual_errors": "none observed (n/a); site's $37-$46/hr range is not surfaced"
+   }
+  ]
+ },
+ "offsite_entity": {
+  "canonical_name": "Quality Of Life Specialists, LLC (brand: QOLS Home Care)",
+  "alternate_names": [
+   "QOLS",
+   "QOLS Home Care",
+   "Quality Of Life Specialists of Maricopa County, AZ"
+  ],
+  "profiles": [
+   {
+    "platform": "Website JSON-LD",
+    "url": "https://qolshomecare.com/",
+    "links_to_site": true,
+    "name_match": "Quality Of Life Specialists, LLC (brand QOLS Home Care)",
+    "facts_status": "phone +1-623-806-0751, foundingDate 2012-07, founders Colleen Sbarboro-Lewis and Kim Lewis; no address, no sameAs",
+    "notes": "Avondale listed first in homepage location chips; H1/title say Sun City"
+   },
+   {
+    "platform": "Caring.com",
+    "url": "https://www.caring.com/senior-care/arizona/avondale/quality-of-life-specialists-of-maricopa-county-az",
+    "links_to_site": "unverified (page not fetchable; host blocked)",
+    "name_match": "Variant: Quality Of Life Specialists of Maricopa County, AZ",
+    "facts_status": "Avondale location; phone (800) 558-0653 per search snippet (differs from site); 0 reviews",
+    "notes": "Via WebSearch summary only; claim/verify listing"
+   },
+   {
+    "platform": "NPI registry mirror (newbizbot.ai)",
+    "url": "https://newbizbot.ai/npi/provider/1356198550",
+    "links_to_site": "unverified",
+    "name_match": "Quality of Life Specialists, LLC",
+    "facts_status": "Phone 623-806-0751 matches; address 1814 S 114th Dr, Avondale AZ 85323; Kim Lewis owner/COO (per WebSearch summary)",
+    "notes": "Site says no customer-facing office; registered address is residential-looking, TO CONFIRM whether publishable"
+   },
+   {
+    "platform": "BBB",
+    "url": "https://bbb.org/us/az/avondale/category/home-care",
+    "links_to_site": "unverified",
+    "name_match": "Quality Of Life Specialists (listed in Avondale category page per WebSearch)",
+    "facts_status": "not verified",
+    "notes": "Direct profile not fetched"
+   },
+   {
+    "platform": "Google Business Profile",
+    "url": "https://g.page/r/CcY5fCz8-cIFEBM/review",
+    "links_to_site": "unverified",
+    "name_match": "unverified",
+    "facts_status": "Review short-link is linked from site; GBP content not inspected",
+    "notes": "Check name, category, service area, phone, website, hours"
+   },
+   {
+    "platform": "Yelp",
+    "url": null,
+    "links_to_site": null,
+    "name_match": null,
+    "facts_status": "not found in searches",
+    "notes": "Not verified"
+   },
+   {
+    "platform": "Care.com",
+    "url": null,
+    "links_to_site": null,
+    "name_match": null,
+    "facts_status": "not found for brand in searches",
+    "notes": "Not verified"
+   },
+   {
+    "platform": "Facebook / LinkedIn",
+    "url": null,
+    "links_to_site": null,
+    "name_match": null,
+    "facts_status": "not found; not linked from site",
+    "notes": "Site JSON-LD has no sameAs; no social links in external_links"
+   },
+   {
+    "platform": "AZ licensing (ADHS)",
+    "url": null,
+    "links_to_site": null,
+    "name_match": null,
+    "facts_status": "not verified",
+    "notes": "TO CONFIRM whether ADHS license/AHCCCS registration applies to this non-medical service; do not state any license on site until confirmed"
+   }
+  ],
+  "fact_contradictions": [
+   "Site (title/H1) positions business in Sun City; third-party registry/listing data place it in Avondale; site states no customer-facing office and publishes no address.",
+   "Name variants: 'Quality Of Life Specialists, LLC', 'QOLS Home Care', 'QOLS', 'Quality Of Life Specialists of Maricopa County, AZ' (Caring.com).",
+   "Caring.com snippet phone (800) 558-0653 differs from site phone 623-806-0751 (may be tracking number; TO CONFIRM).",
+   "Cost: site cites $37-$46/hr; no off-site profile surfaced showing pricing (not a contradiction, a gap)."
+  ]
+ },
+ "fix_kit": {
+  "fixes_dir": "fixes/",
+  "unconfirmed_facts": [
+   "Person.sameAs/image for founders",
+   "TO CONFIRM: Arizona licensing status and licence number, insurance/bonding",
+   "TO CONFIRM: Author/reviewer names and publish dates for resource guides",
+   "TO CONFIRM: Google review count and rating (do not mark up until shown on-page)",
+   "TO CONFIRM: Public location/address to present (Sun City vs Avondale registry address 1814 S 114th Dr)",
+   "TO CONFIRM: Social/directory profile URLs for sameAs",
+   "TO CONFIRM: Whether $37-$46/hr rate range is current",
+   "address (street, locality, postalCode)",
+   "aggregateRating/review",
+   "datePublished/dateModified for 7 guides",
+   "geo",
+   "hasMap/GBP URL",
+   "openingHours for business (site only states owner contact Mon-Thu 8am-6pm; used as ContactPoint.hoursAvailable)",
+   "price/priceRange (site mentions $37-$46/hr; confirm before Offer)",
+   "sameAs (Google Business Profile, Facebook, LinkedIn)"
+  ],
+  "files": [
+   {
+    "filename": "01-organization-schema.jsonld",
+    "type": "jsonld",
+    "title": "WebSite + LocalBusiness/ProfessionalService + Person JSON-LD",
+    "target": "Every page <head> (sitewide)",
+    "impact": "High",
+    "effort": "Low",
+    "ready_to_paste": false
+   },
+   {
+    "filename": "02-page-schema.jsonld",
+    "type": "jsonld",
+    "title": "WebPage + BreadcrumbList + Service template",
+    "target": "Service/specialty page <head>",
+    "impact": "Medium",
+    "effort": "Low",
+    "ready_to_paste": false
+   },
+   {
+    "filename": "03-article-schema.jsonld",
+    "type": "jsonld",
+    "title": "Article + BreadcrumbList template",
+    "target": "Resource guide <head>",
+    "impact": "Medium",
+    "effort": "Low",
+    "ready_to_paste": false
+   },
+   {
+    "filename": "03-robots-or-llms.txt",
+    "type": "txt",
+    "title": "/llms.txt draft",
+    "target": "Site root /llms.txt",
+    "impact": "Low",
+    "effort": "Low",
+    "ready_to_paste": false
+   },
+   {
+    "filename": "04-titles-and-descriptions.csv",
+    "type": "csv",
+    "title": "Title & meta description rewrites",
+    "target": "Per-page <title>/<meta description>",
+    "impact": "Medium",
+    "effort": "Low",
+    "ready_to_paste": false,
+    "has_placeholders": true
+   },
+   {
+    "filename": "05-copy-and-offsite.md",
+    "type": "md",
+    "title": "Copy snippets and off-site profile edits",
+    "target": "Site copy + GBP/directories",
+    "impact": "High",
+    "effort": "Medium",
+    "ready_to_paste": false
+   },
+   {
+    "filename": "README.md",
+    "type": "md",
+    "title": "Deployment checklist and TO CONFIRM list",
+    "target": "-",
+    "impact": "-",
+    "effort": "Low",
+    "ready_to_paste": false,
+    "has_placeholders": true
+   }
+  ]
+ },
+ "supplementary": {
+  "local": {
+   "score": 38,
+   "what_works": [
+    "Phone number is consistent: (623) 806-0751 visible 106 times, tel:+16238060751 link, and +1-623-806-0751 in JSON-LD on all pages sampled; no conflicting numbers for the business.",
+    "Clear SAB framing: no street address displayed; city pages state map 'does not mark a QOLS office'; areaServed lists 9 cities in schema.",
+    "Four dedicated city pages with unique title/H1 ('Home Care in {City}, AZ'), city FAQs, ZIPs on Surprise, cross-links between cities and to service pages.",
+    "Dedicated service and specialty pages (8) with schema Offer catalog linking to them, a strong local organic factor.",
+    "GBP review link (g.page/r/CcY5fCz8-cIFEBM/review) is present on the homepage, showing a GBP exists.",
+    "Strong E-E-A-T supporting outbound links to AZ DES, Alzheimer's Association, AAA, and 'Since 2012' + founder names in schema."
+   ],
+   "findings": [
+    {
+     "title": "No LocalBusiness-type schema; only generic Organization",
+     "severity": "High",
+     "description": "Every page emits one JSON-LD graph with @type Organization (@id #organization) plus WebPage. No LocalBusiness/HomeAndConstructionBusiness subtype, no geo, no openingHoursSpecification, no sameAs, no aggregateRating, no address/PostalAddress, no priceRange, no image. Schema.org has no dedicated senior-care type; LocalBusiness (optionally with additionalType) is the closest fit. Hours exist only in body text (Owner contact Mon-Thu 8-6).",
+     "recommendation": "Change the sitewide node to LocalBusiness (optionally also Organization), keep @id, add areaServed (already present, but use AdministrativeArea/City with containedInPlace State AZ), openingHoursSpecification for Mon-Thu 08:00-18:00 (confirm with owner), sameAs (GBP, Yelp, BBB, Facebook etc. once confirmed), image, and a PostalAddress with only addressLocality/addressRegion/postalCode if the street address stays hidden. Only add aggregateRating if reviews are genuinely displayed on page.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "Rich Results/Schema validator shows LocalBusiness with telephone, areaServed, openingHoursSpecification, sameAs."
+    },
+    {
+     "title": "Review signal on site is a bare link; no visible rating, count, or testimonials",
+     "severity": "High",
+     "description": "Homepage footer has 'Share your experience on Google' linking g.page/r/CcY5fCz8-cIFEBM/review (the only g.page link in external_links). No on-page star rating, review count, testimonial text, or review widget found in raw HTML; no Review/aggregateRating schema. Actual GBP rating/count NOT verified (WebSearch unavailable; third-party hosts blocked).",
+     "recommendation": "Add a testimonials section (real, consented reviews with first name + city) on home and city pages; link to the GBP profile (not only the write-review URL); consider an embedded GBP reviews feed. Do not mark up reviews of self-served content as aggregateRating unless policy-compliant.",
+     "effort": "Medium",
+     "surface": "Codebase/CMS",
+     "verify_check": "Page shows named reviews with source link; GBP profile URL present in sameAs."
+    },
+    {
+     "title": "GBP listing could not be verified; category, reviews, hours, service-area settings unknown",
+     "severity": "High",
+     "description": "WebSearch tool was not available and Bing/Google/Yelp/BBB hosts are not resolvable from this sandbox. Only evidence of a GBP is the review short-link. Proximity/category data unobserved. No GBP website-link/UTM or maps-embed of the GBP place on site (location-page iframe is a generic query for the city, which the page itself says 'does not mark a QOLS office').",
+     "recommendation": "Manually confirm in GBP: primary category (e.g., 'Home health care service' vs 'Senior citizen services'/'Non-medical home care' options available at time of check - TO CONFIRM), address hidden as SAB with service areas for Sun City, Sun City West, Surprise, Peoria, Goodyear, Avondale, Litchfield Park, Buckeye, Glendale, matching hours (Mon-Thu 8-6 vs listing), services list, posts, photos, Q&A. Add UTM to website link.",
+     "effort": "Low",
+     "surface": "Off-Site Accounts",
+     "verify_check": "Screenshot of GBP dashboard categories/service areas; hours match site."
+    },
+    {
+     "title": "Location pages are templated with high sentence overlap; doorway risk",
+     "severity": "Medium",
+     "description": "4 city pages (sun-city 638w, surprise 493w, goodyear 487w, peoria 606w). Sentence-level overlap (sentences >30 chars) between pairs: Surprise/Goodyear 21 of 32 and 31 identical (~65-68%); Sun City vs others ~20 of ~32-47; Peoria vs others 17 of 32-42. Shared blocks: bullet list of services, 'How do we choose the right schedule?', 'What if I live elsewhere...' FAQ, hospital discharge FAQ, cost estimator copy ($37-$46/hr). Unique parts: ZIPs for Surprise (85374, 85379), city names, intros. Doorway swap test: Surprise page text would read nearly identically with 'Goodyear' substituted. Pages do link to each other and to services (good).",
+     "recommendation": "Add genuinely local content per page: neighborhoods/communities served (e.g., Sun City Grand, Sun City West Anthem - verify), nearby hospitals/clinics (TO CONFIRM), local resources (senior centers, AAA contacts), local caregiver/client stories, drive-time or availability notes, distinct FAQs. Target under ~30% shared sentences. Remove cloned FAQ answers or vary them.",
+     "effort": "Medium",
+     "surface": "Codebase/CMS",
+     "verify_check": "Re-run sentence-overlap check; each city page has >=40% unique body text and city-specific entities."
+    },
+    {
+     "title": "areaServed lists 9 cities but only 4 have city pages",
+     "severity": "Medium",
+     "description": "Schema/home service area lists Sun City West, Avondale, Litchfield Park, Buckeye, Glendale with no dedicated page; sitemap has only sun-city, surprise, goodyear, peoria. Sun City West is core to the senior-care market. ",
+     "recommendation": "Add Sun City West first (same quality bar as above, not clones), then Glendale, Avondale, Buckeye, Litchfield Park only if unique content and real service capacity exist; otherwise trim areaServed to match. Also consider Youngtown/El Mirage/Anthem etc. - TO CONFIRM service coverage.",
+     "effort": "Medium",
+     "surface": "Codebase/CMS",
+     "verify_check": "New URLs in sitemap; internal links from locations hub/home/footer."
+    },
+    {
+     "title": "No locations hub / city pages not in main navigation context",
+     "severity": "Low",
+     "description": "No /locations/ index in the 29 sitemap URLs (only four child pages). Hub would support crawl depth and list all service areas.",
+     "recommendation": "Create /locations/ hub linking all city pages with unique summary per city.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "/locations/ returns 200 and is in sitemap."
+    },
+    {
+     "title": "Citations (Yelp, BBB, Caring.com, A Place for Mom, Care.com, Home Care Association of AZ) not verified",
+     "severity": "Medium",
+     "description": "Network policy blocks these hosts and WebSearch unavailable; no sameAs links or directory badges on site, so no on-page evidence of any citations. No outbound links to any of them in external_links.",
+     "recommendation": "Manually search each directory and record NAP; claim/create profiles using exactly: Quality Of Life Specialists, LLC (dba QOLS Home Care - confirm legal/dba usage), phone +1-623-806-0751, same website URL, service areas. Prioritize BBB, Yelp, Caring.com, Care.com, Home Care Association of America/AZ chapter if member. Add profile URLs to sameAs.",
+     "effort": "Medium",
+     "surface": "Off-Site Accounts",
+     "verify_check": "Spreadsheet of directory URLs with NAP match; site: or direct-fetch check."
+    },
+    {
+     "title": "Business name inconsistency risk: legal name vs brand",
+     "severity": "Medium",
+     "description": "Schema name: 'Quality Of Life Specialists, LLC'; WebSite name 'Quality Of Life Specialists Home Care'; title suffix and header 'QOLS Home Care'. GBP name unverified. Three name forms across sources.",
+     "recommendation": "Choose one primary public name that matches GBP and signage/real-world use (e.g., 'QOLS Home Care'), set Organization name accordingly with legalName and alternateName for the others.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "Name identical in schema, title, footer, GBP, directories."
+    },
+    {
+     "title": "Arizona licensing/credential trust signals absent; licensing requirement unverified",
+     "severity": "Medium",
+     "description": "Searched all 29 pages: 'licensed' appears only in contexts referring to other licensed providers; no state license number, no ADHS reference. Page claims: 'background-checked, trained & bonded', 'insured and bonded', since 2012. Whether Arizona requires an ADHS license for non-medical companion/homemaker/personal care agencies could NOT be verified (ADHS host unreachable, WebSearch unavailable). Do not assert either way. Arizona's home health/home care licensing categories are governed by ADHS; owner should confirm which applies to them.",
+     "recommendation": "Owner/legal to confirm with ADHS whether a license (e.g., 'home care agency'/'home health agency' categories) applies to their services; if a license exists, display license number and verification link in footer/About; add BBB/association badges and insurance proof as evidence. Mark all as TO CONFIRM until documented.",
+     "effort": "Low",
+     "surface": "Off-Site Accounts",
+     "verify_check": "License number (if applicable) appears in footer and matches ADHS public facility search."
+    },
+    {
+     "title": "No street address / SAB handling is appropriate but not stated; contact surface thin",
+     "severity": "Low",
+     "description": "Phone appears 106 times in the same format (623) 806-0751, tel:+16238060751 on home, schema +1-623-806-0751: consistent. No street address or PostalAddress anywhere; schema email qolsaz@gmail.com not shown in visible text (mailto links none). Contact is form + phone. Hours only in homepage sidebar.",
+     "recommendation": "Keep address hidden if SAB, but add visible hours and a clear 'we come to you; serving...' statement on a Contact/footer; consider a dedicated contact page with form (get-care-now exists). Use a domain email if possible.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "Footer shows name, phone, service-area statement, hours."
+    },
+    {
+     "title": "Map embeds are generic city maps, not a GBP place; no GBP-linked directions",
+     "severity": "Info",
+     "description": "Only /locations/surprise/ (and likely other city pages) include an iframe to google.com/maps?q=Surprise%2C%20AZ; the page explicitly says it does not mark an office. Appropriate for an SAB hiding address, but provides no GBP/entity signal.",
+     "recommendation": "Optionally embed/link the GBP profile (share URL) instead, or drop iframes to reduce third-party load.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "Embed or link resolves to the QOLS GBP."
+    }
+   ],
+   "note": "seo-maps not run (no DataForSEO); free tier not executed. GBP rating/review count unverified."
+  },
+  "sxo": {
+   "score": 58,
+   "what_works": [
+    "Page types match SERP (location, service, cost estimator, resources)",
+    "Transparent $37-$46/hr pricing and 24/7 weekly cost ($6,216-$7,728) on /resources/cost-of-home-care-west-valley/",
+    "Click-to-call in header and sticky bar; 2-minute inquiry form",
+    "Post-hospital, same-day and referral-partner pages serve discharge planners",
+    "Local owner story since 2012"
+   ],
+   "findings": [
+    {
+     "title": "No visible trust proof (reviews, license, insurance, screening)",
+     "severity": "High",
+     "description": "Directories (Caring.com, Care.com) lead with ratings and review counts; QOLS corpus shows only a footer Google-review link.",
+     "recommendation": "Add verified review count/rating (TO CONFIRM), AZ license/insurance/caregiver screening statement (TO CONFIRM), and testimonials near CTAs.",
+     "effort": "Medium",
+     "surface": "Codebase/CMS",
+     "verify_check": "Homepage and location pages show trust block above/near form"
+    },
+    {
+     "title": "Missing service x city and additional city pages",
+     "severity": "High",
+     "description": "SERP for '24 hour home care Peoria AZ' returns per-neighborhood and service-city pages; QOLS has only 4 city pages while schema areaServed lists 9 cities.",
+     "recommendation": "Create 24-hour/dementia/post-hospital x city pages and pages for Sun City West, Avondale, Buckeye, Glendale, Litchfield Park with unique local content.",
+     "effort": "High",
+     "surface": "Codebase/CMS",
+     "verify_check": "Sitemap lists new URLs; each page has unique >=700 words"
+    },
+    {
+     "title": "Generic schema on all pages",
+     "severity": "Medium",
+     "description": "Every page has identical Organization+WebPage graph; no LocalBusiness-class, FAQPage, Service, BreadcrumbList, rating.",
+     "recommendation": "Use /seo schema to add page-specific types.",
+     "effort": "Medium",
+     "surface": "Codebase/CMS",
+     "verify_check": "Rich Results Test passes per page type"
+    },
+    {
+     "title": "Homepage and Sun City page compete for same intent",
+     "severity": "Medium",
+     "description": "Homepage title/H1 target Sun City while serving 5 cities.",
+     "recommendation": "Retitle homepage for West Valley brand; keep Sun City terms on /locations/sun-city/.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "Title/H1 differ from location page"
+    },
+    {
+     "title": "Cost page lacks Arizona benchmark and sources",
+     "severity": "Medium",
+     "description": "SERP cost results (Care.com, APFM, CareYaya) offer city/state ranges with sources; QOLS only slider and own rate.",
+     "recommendation": "Add static ranges table, sourced Arizona/Phoenix benchmarks, and explain what is included in rate; add FAQ.",
+     "effort": "Medium",
+     "surface": "Codebase/CMS",
+     "verify_check": "Page includes sourced table and FAQ"
+    },
+    {
+     "title": "Thin, templated location pages",
+     "severity": "Medium",
+     "description": "Location pages 487-638 words; FAQ and structure repeat.",
+     "recommendation": "Add neighborhoods/ZIPs, local resources, discharge hospitals served (TO CONFIRM), inline form.",
+     "effort": "Medium",
+     "surface": "Codebase/CMS",
+     "verify_check": "Word count and unique-content check"
+    },
+    {
+     "title": "Empty alt text and illustration-only media",
+     "severity": "Low",
+     "description": "Homepage 2 of 12 images with empty alt; most pages 2 empty-alt images; no real photography/video.",
+     "recommendation": "Add alt or mark decorative; add real caregiver/owner photos and short intro video.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "No unintended empty alt in crawl"
+    }
+   ]
+  },
+  "visual_mobile": {
+   "score": 82,
+   "what_works": [
+    "Desktop 1366x900 and mobile 390x844 render the H1 ('Trusted in-home senior care in Sun City, AZ'), primary CTA 'Request a Free Consultation', 'Call QOLS' and the phone number above the fold.",
+    "No horizontal overflow on homepage, service (/services/personal-care) or location (/locations/surprise) at 390px (scrollWidth 390 = viewport; no overflowing elements).",
+    "Sticky 'Call Now \u00b7 (623) 806-0751' bar (53px tall, 358px wide) on mobile keeps click-to-call reachable after scrolling; mobile has a 'Menu' button.",
+    "Measured CLS 0.0007 (desktop) and 0 (mobile, 3 pages) in a headless load; all content images carry width/height attributes.",
+    "Primary CTAs are large (56-58px tall); body text mostly 14-18px; h1 40-42px on mobile.",
+    "Skip-to-content link present; viewport meta is width=device-width, initial-scale=1."
+   ],
+   "findings": [
+    {
+     "title": "Header/footer links and top phone link fall below WCAG 2.2 AA 24px target height on mobile",
+     "severity": "Medium",
+     "description": "Measured on /, /services/personal-care/, /locations/surprise/ at 390px: 24-29 link targets have height 18-22px (width >=24px): top bar phone link 100x19.8px, footer links such as Our Story 61x18.6, Meet the Team 95x18.6, Companionship Care 134x18.6, inline 'Explore Sun City home care' 204x21, inline tel links 105x18 and 129x22. 45-67 interactive elements per page are under the 48px guideline. (SC 2.5.8 exempts inline-in-sentence links, but footer lists, nav and the header phone link are not exempt unless spacing offsets apply.) Desktop nav links Home/How It Works/Resources/FAQ/Join Our Team are 19.8-23.2px tall and the desktop header phone link is 105x20.8.",
+     "recommendation": "Add padding (e.g. min-height:44px; display:inline-flex; align-items:center) to footer link lists, header phone link and desktop nav anchors; give the top-bar phone link at least 24px (ideally 44px) height.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "Playwright: all a/button elements in header/footer report boundingClientRect height >=24 (target >=44) at 390px and 1366px."
+    },
+    {
+     "title": "Five 20x20px form controls (checkboxes) on homepage below 24px",
+     "severity": "Medium",
+     "description": "5 INPUT elements measure 20x20px on / (mobile and desktop), likely the care-inquiry checkbox group. If the label is not clickable and adjacent targets do not leave a 24px circle spacing, SC 2.5.8 fails.",
+     "recommendation": "Increase checkbox size to >=24px (or 28px) and ensure the whole label row is the click target.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "Inspect checkboxes: computed width/height >=24px and label wraps input."
+    },
+    {
+     "title": "Mobile sticky call bar overlaps hero copy in the first viewport",
+     "severity": "Low",
+     "description": "On 390x844 the fixed .sticky-call bar (top 775px, 53px tall) covers the hero sub-line 'Non-medical care where you live. Complete a care inquiry...' (screenshots/homepage-mobile.png). It also reduces visible content on every page by ~70px at the bottom.",
+     "recommendation": "Add bottom padding to the hero/page equal to the bar height plus margin, or hide the bar while the hero CTAs are visible (IntersectionObserver). Ensure body has padding-bottom so the footer is not obscured.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "Screenshot at 390x844: hero text and CTAs not overlapped; footer last row reachable when scrolled to bottom."
+    },
+    {
+     "title": "Small text sizes on mobile (12-13px)",
+     "severity": "Low",
+     "description": "Mobile homepage: 13 text nodes at 12px and 22 at 13px (service page 5 at 12px, 22 at 13px); most are footer/nav/badge text. Body text is 14-18px (54 nodes at 16px on home). Below the 16px guideline for older readers, which matches the senior-care audience (adult children and seniors).",
+     "recommendation": "Raise footer/meta text to >=14px and body copy to 16-18px; avoid sub-14px text for links.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "Computed font-size >=14px for all text nodes at 390px."
+    },
+    {
+     "title": "Webfonts from Google Fonts add third-party render dependency; potential text swap shift",
+     "severity": "Info",
+     "description": "home.raw.html loads DM Sans and Playfair Display from fonts.googleapis.com with display=swap and preconnect. Measured CLS was ~0 so no observable shift, but the H1 uses Playfair at 40-61px and the swap could move it on slow connections.",
+     "recommendation": "Optionally self-host the two font families with size-adjust fallbacks, or preload the H1 font file. Low priority.",
+     "effort": "Medium",
+     "surface": "Codebase/CMS",
+     "verify_check": "WebPageTest/Lighthouse CLS stays <0.1 on a throttled mobile profile."
+    },
+    {
+     "title": "Interstitial header/menu pattern: mobile nav is collapsed behind a 'Menu' button",
+     "severity": "Info",
+     "description": "Hamburger 'Menu' button at 390px (screenshots/homepage-mobile.png); nav links in the collapsed panel measured 33px tall in the DOM (below 44-48px guideline but above 24px).",
+     "recommendation": "Consider 44px-high menu rows.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "Open menu at 390px; each row >=44px tall."
+    }
+   ]
+  },
+  "sitemap": {
+   "score": 82
+  },
+  "agentic": {
+   "agentic_fraction": "6/11 local approximation (not Lighthouse): 6/6 usability checks pass, 0/5 optional discovery checks present; Lighthouse Agentic Browsing not run",
+   "findings": [
+    {
+     "title": "Lead form exposes owner Gmail and posts to third-party FormSubmit without honeypot",
+     "severity": "Medium",
+     "description": "Form action is https://formsubmit.co/qolsaz@gmail.com (POST) on / and /get-care-now/; no captcha/honeypot found. Address scrapable by bots/agents; spam and privacy exposure.",
+     "recommendation": "Use a server-side or serverless form endpoint, or a FormSubmit tokenized alias plus _honey field; keep /request-received/ redirect.",
+     "effort": "Low",
+     "surface": "Codebase",
+     "verify_check": "View-source shows no raw email address; test submission lands at /request-received/."
+    },
+    {
+     "title": "Header dropdown links hidden in collapsed details groups",
+     "severity": "Low",
+     "description": "Aria snapshot shows 'group: About\u2304' etc. without child links until expanded; subpages still reachable via cards, footer, sitemap.",
+     "recommendation": "Optional: expose sub-links in a visible list or footer-style mega list.",
+     "effort": "Low",
+     "surface": "Codebase",
+     "verify_check": "Aria snapshot lists sub-links without interaction."
+    },
+    {
+     "title": "ZIP input lacks autocomplete token; duplicate form on home and /get-care-now/",
+     "severity": "Low",
+     "description": "care_zip has empty autocomplete while name/email/tel have tokens.",
+     "recommendation": "Add autocomplete=\"postal-code\".",
+     "effort": "Low",
+     "surface": "Codebase",
+     "verify_check": "DOM shows autocomplete=postal-code."
+    },
+    {
+     "title": "No llms.txt, Content-Signal, Markdown, ai-catalog.json, or WebMCP",
+     "severity": "Info",
+     "description": "/llms.txt and .well-known probes return 404; Accept: text/markdown returns text/html; navigator.modelContext undefined. These are optional/draft items; absence is an opportunity, no ranking or citation effect promised.",
+     "recommendation": "Publish llms.txt from fixes/03-robots-or-llms.txt after owner review; decide on Content-Signal (draft proposal) deliberately.",
+     "effort": "Low",
+     "surface": "Codebase",
+     "verify_check": "curl https://qolshomecare.com/llms.txt returns 200 text/plain."
+    }
+   ]
+  },
+  "lab_cwv": {
+   "method": "Playwright lab approximation (not Lighthouse/PSI). mobile: Moto G4 emulation, 4x CPU throttle, 150ms RTT, 1.6Mbps down; desktop unthrottled; cache disabled; 3 runs each, report median. Requests pass through a sandbox HTTPS proxy which adds latency.",
+   "medians_ms": {
+    "https://qolshomecare.com/": {
+     "mobile": {
+      "lcp": 3264,
+      "fcp": 756,
+      "ttfb": 223.0,
+      "cls": 0.001,
+      "longTasks": 261
+     },
+     "desktop": {
+      "lcp": 580,
+      "fcp": 420,
+      "ttfb": 143.0,
+      "cls": 0.001,
+      "longTasks": 0
+     }
+    },
+    "https://qolshomecare.com/about/meet-the-team/": {
+     "mobile": {
+      "lcp": 1992,
+      "fcp": 668,
+      "ttfb": 218.0,
+      "cls": 0.001,
+      "longTasks": 143
+     },
+     "desktop": {
+      "lcp": 552,
+      "fcp": 396,
+      "ttfb": 145.0,
+      "cls": 0.001,
+      "longTasks": 4
+     }
+    },
+    "https://qolshomecare.com/get-care-now/": {
+     "mobile": {
+      "lcp": 1916,
+      "fcp": 668,
+      "ttfb": 205,
+      "cls": 0.001,
+      "longTasks": 167
+     },
+     "desktop": {
+      "lcp": 524,
+      "fcp": 352,
+      "ttfb": 132.0,
+      "cls": 0.001,
+      "longTasks": 0
+     }
+    },
+    "https://qolshomecare.com/locations/sun-city/": {
+     "mobile": {
+      "lcp": 1660,
+      "fcp": 680,
+      "ttfb": 209.0,
+      "cls": 0.002,
+      "longTasks": 160
+     },
+     "desktop": {
+      "lcp": 464,
+      "fcp": 328,
+      "ttfb": 140.0,
+      "cls": 0.006,
+      "longTasks": 0
+     }
+    }
+   }
+  },
+  "backlinks": {
+   "status": "Not run: no Moz/Bing credentials and Common Crawl hosts blocked by sandbox network policy."
+  }
+ },
+ "limitations": [
+  "Audit ran in a cloud sandbox without local DNS: bundled claude-seo fetch/render/crawl/transport scripts could not run; corpus was built with system Playwright and curl through the session HTTPS proxy.",
+  "HTTP->HTTPS redirect, TLS version and certificate checks not performed (proxy is HTTPS-only).",
+  "No Core Web Vitals field data (no CrUX/GSC; PSI keyless quota returned 429). Performance score is based on a Playwright lab approximation, not Lighthouse.",
+  "No GSC/GA4/Matomo data: rankings, clicks and traffic are unknown; keyword volumes/difficulty are null by design.",
+  "Pages were rendered with system Playwright, whose default launch runs Chromium without its sandbox on this container (the bundled sandbox-aware renderer could not run because of the DNS limitation).",
+  "Backlink profile not assessed (no credentials; Common Crawl blocked).",
+  "Several third-party sites (caring.com, competitor sites, azdhs.gov) could not be fetched; off-site facts come from WebSearch snippets and are marked unverified.",
+  "Local SEO score (38) and SXO score (58) are supplementary and not part of the weighted health score."
+ ],
+ "recheck": {
+  "target_date": "2026-12-31",
+  "checks": [
+   "Re-run the 6 grounding queries from assistant_visibility",
+   "PageSpeed Insights mobile + desktop for /, /locations/sun-city/, /get-care-now/",
+   "Schema validator / Rich Results Test on home, one service page, one guide",
+   "curl -sI https://www.qolshomecare.com/ returns 301",
+   "Caring.com and GBP show identical name/phone",
+   "GSC: sitemap processed and indexed page count"
+  ]
+ },
+ "action_plan": {
+  "phases": [
+   {
+    "name": "Phase 1: Critical Fixes",
+    "timeframe": "Week 1",
+    "items": [
+     {
+      "title": "Decide the public location story (Sun City vs Avondale registry address) and align GBP, NPI/Caring.com listings and site copy",
+      "priority": "High",
+      "surface": "Off-Site Accounts",
+      "effort": "Low",
+      "unblocks_or_depends_on": "Unblocks LocalBusiness schema, sameAs, all citation work",
+      "verify_check": "Name+phone+city identical on site, GBP, Caring.com",
+      "leading_indicator": "Brand query shows one consistent knowledge panel"
+     },
+     {
+      "title": "Fix Caring.com listing name/phone ((800) 558-0653 vs (623) 806-0751)",
+      "priority": "High",
+      "surface": "Off-Site Accounts",
+      "effort": "Low",
+      "unblocks_or_depends_on": "Depends on location decision",
+      "verify_check": "Caring.com shows (623) 806-0751",
+      "leading_indicator": "Listing NAP matches site"
+     },
+     {
+      "title": "301 www.qolshomecare.com -> apex and /index.html -> / at Cloudflare",
+      "priority": "Medium",
+      "surface": "Hosting/DNS",
+      "effort": "Low",
+      "unblocks_or_depends_on": "-",
+      "verify_check": "curl -sI https://www.qolshomecare.com/ returns 301 Location https://qolshomecare.com/",
+      "leading_indicator": "GSC shows only apex URLs indexed"
+     },
+     {
+      "title": "Preload/fetchpriority the hero image and stop lazy-loading first content image (14 pages)",
+      "priority": "High",
+      "surface": "Codebase/CMS",
+      "effort": "Low",
+      "unblocks_or_depends_on": "-",
+      "verify_check": "PSI mobile LCP < 2.5s on /",
+      "leading_indicator": "CrUX LCP good once eligible"
+     },
+     {
+      "title": "Long cache headers for static assets (immutable, fingerprinted CSS)",
+      "priority": "Medium",
+      "surface": "Hosting/DNS",
+      "effort": "Low",
+      "unblocks_or_depends_on": "-",
+      "verify_check": "curl -sI /styles.css shows max-age>=31536000",
+      "leading_indicator": "Repeat-visit transfer drops"
+     },
+     {
+      "title": "Add security headers (HSTS, X-Content-Type-Options, Referrer-Policy, CSP report-only)",
+      "priority": "Medium",
+      "surface": "Hosting/DNS",
+      "effort": "Low",
+      "unblocks_or_depends_on": "-",
+      "verify_check": "securityheaders.com grade A/B",
+      "leading_indicator": "-"
+     }
+    ]
+   },
+   {
+    "name": "Phase 2: High-Impact Improvements",
+    "timeframe": "Weeks 2-3",
+    "items": [
+     {
+      "title": "Deploy LocalBusiness/ProfessionalService + Person + BreadcrumbList + Article JSON-LD from fixes/ (after filling TO CONFIRM)",
+      "priority": "High",
+      "surface": "Codebase/CMS",
+      "effort": "Low",
+      "unblocks_or_depends_on": "Depends on location decision and confirmed facts",
+      "verify_check": "Rich Results Test / Schema validator: 0 errors",
+      "leading_indicator": "Breadcrumbs appear in SERP"
+     },
+     {
+      "title": "Show real Google reviews/testimonials and trust proof (licensing/insurance/bonding only if confirmed)",
+      "priority": "High",
+      "surface": "Codebase/CMS",
+      "effort": "Medium",
+      "unblocks_or_depends_on": "Depends on owner confirming facts",
+      "verify_check": "Review block visible on home, location and get-care-now pages",
+      "leading_indicator": "Form conversion rate"
+     },
+     {
+      "title": "Add author, reviewer and published/updated dates to the 7 resource guides",
+      "priority": "High",
+      "surface": "Codebase/CMS",
+      "effort": "Low",
+      "unblocks_or_depends_on": "-",
+      "verify_check": "Each guide shows byline + date; Article schema dateModified",
+      "leading_indicator": "Guides start appearing for question queries"
+     },
+     {
+      "title": "Apply title/description rewrites from fixes/04-titles-and-descriptions.csv",
+      "priority": "Medium",
+      "surface": "Codebase/CMS",
+      "effort": "Low",
+      "unblocks_or_depends_on": "-",
+      "verify_check": "All titles 30-60 chars, descriptions 120-160",
+      "leading_indicator": "CTR in GSC"
+     },
+     {
+      "title": "Compress the two 1536px owner headshot PNGs (~568KB) to ~400px WebP/AVIF; add srcset to 1024px illustrations",
+      "priority": "Medium",
+      "surface": "Codebase/CMS",
+      "effort": "Low",
+      "unblocks_or_depends_on": "-",
+      "verify_check": "Headshots < 40KB each",
+      "leading_indicator": "Lower page weight on About pages"
+     },
+     {
+      "title": "Increase touch targets to >=24px on mobile footer/top-bar links and form checkboxes; raise 12-13px text",
+      "priority": "Medium",
+      "surface": "Codebase/CMS",
+      "effort": "Low",
+      "unblocks_or_depends_on": "-",
+      "verify_check": "No tap target < 24x24 in Lighthouse a11y",
+      "leading_indicator": "-"
+     }
+    ]
+   },
+   {
+    "name": "Phase 3: Content & Authority",
+    "timeframe": "Month 2",
+    "items": [
+     {
+      "title": "Rewrite the 4 location pages with genuinely local content (reduce Surprise/Goodyear ~56-68% overlap)",
+      "priority": "High",
+      "surface": "Codebase/CMS",
+      "effort": "Medium",
+      "unblocks_or_depends_on": "-",
+      "verify_check": "Pairwise sentence overlap < 30%",
+      "leading_indicator": "Location pages rank for '<city> home care'"
+     },
+     {
+      "title": "Add location pages for Sun City West and Avondale first, then Glendale, Buckeye, Litchfield Park (only with unique content)",
+      "priority": "High",
+      "surface": "Codebase/CMS",
+      "effort": "High",
+      "unblocks_or_depends_on": "Depends on location rewrite template",
+      "verify_check": "New pages indexed, unique content >= 60%",
+      "leading_indicator": "Impressions for new city queries in GSC"
+     },
+     {
+      "title": "Expand thin service/specialty pages (413-451 words) with process, who-it-is-for, FAQs and caregiver-training detail",
+      "priority": "Medium",
+      "surface": "Codebase/CMS",
+      "effort": "Medium",
+      "unblocks_or_depends_on": "-",
+      "verify_check": "Each page >= 700 useful words",
+      "leading_indicator": "Long-tail impressions"
+     },
+     {
+      "title": "New guides: Medicare vs ALTCS vs private pay; home care vs home health in Arizona; sourced AZ cost guide",
+      "priority": "Medium",
+      "surface": "Codebase/CMS",
+      "effort": "Medium",
+      "unblocks_or_depends_on": "Verify AZ licensing facts against ADHS first",
+      "verify_check": "Guides published with sources and dates",
+      "leading_indicator": "Question-query impressions"
+     },
+     {
+      "title": "Claim/complete Yelp, BBB, Care.com, Facebook, LinkedIn profiles; add sameAs",
+      "priority": "Medium",
+      "surface": "Off-Site Accounts",
+      "effort": "Medium",
+      "unblocks_or_depends_on": "Depends on location decision",
+      "verify_check": "Profiles live with identical NAP and link to site",
+      "leading_indicator": "Brand searches show owned profiles"
+     }
+    ]
+   },
+   {
+    "name": "Phase 4: Monitoring & Iteration",
+    "timeframe": "Ongoing",
+    "items": [
+     {
+      "title": "Verify site in Google Search Console + Bing Webmaster; submit sitemap with real lastmod",
+      "priority": "High",
+      "surface": "Off-Site Accounts",
+      "effort": "Low",
+      "unblocks_or_depends_on": "-",
+      "verify_check": "Sitemap processed, 29 URLs discovered",
+      "leading_indicator": "Indexed page count"
+     },
+     {
+      "title": "Add /llms.txt (fixes/03-robots-or-llms.txt) and IndexNow",
+      "priority": "Low",
+      "surface": "Codebase/CMS",
+      "effort": "Low",
+      "unblocks_or_depends_on": "-",
+      "verify_check": "/llms.txt returns 200",
+      "leading_indicator": "-"
+     },
+     {
+      "title": "Re-run the 6 grounding queries and PSI on 2026-12-31",
+      "priority": "Medium",
+      "surface": "Codebase/CMS",
+      "effort": "Low",
+      "unblocks_or_depends_on": "-",
+      "verify_check": "See recheck protocol",
+      "leading_indicator": "QOLS appears in >= 1 of 6 queries"
+     }
+    ]
+   }
+  ]
+ },
+ "artifacts": {
+  "findings_dir": "findings/",
+  "screenshots_dir": "screenshots/",
+  "fixes_dir": "fixes/"
+ }
+}

@@ -1,0 +1,55 @@
+{
+ "category": "Agentic Readiness",
+ "score": null,
+ "agentic_fraction": "6/11 local approximation (not Lighthouse): 6/6 usability checks pass, 0/5 optional discovery checks present; Lighthouse Agentic Browsing not run",
+ "what_works": [
+  "Server-rendered HTML with H1 and body content in raw response",
+  "Landmarks: header, nav, main, aside, footer; skip link",
+  "Care form: all 11 controls labelled, required fields marked, named submit button",
+  "robots.txt allows all; GPTBot/ClaudeBot UAs receive 200"
+ ],
+ "findings": [
+  {
+   "title": "Lead form exposes owner Gmail and posts to third-party FormSubmit without honeypot",
+   "severity": "Medium",
+   "description": "Form action is https://formsubmit.co/qolsaz@gmail.com (POST) on / and /get-care-now/; no captcha/honeypot found. Address scrapable by bots/agents; spam and privacy exposure.",
+   "recommendation": "Use a server-side or serverless form endpoint, or a FormSubmit tokenized alias plus _honey field; keep /request-received/ redirect.",
+   "effort": "Low",
+   "surface": "Codebase",
+   "verify_check": "View-source shows no raw email address; test submission lands at /request-received/."
+  },
+  {
+   "title": "Header dropdown links hidden in collapsed details groups",
+   "severity": "Low",
+   "description": "Aria snapshot shows 'group: About\u2304' etc. without child links until expanded; subpages still reachable via cards, footer, sitemap.",
+   "recommendation": "Optional: expose sub-links in a visible list or footer-style mega list.",
+   "effort": "Low",
+   "surface": "Codebase",
+   "verify_check": "Aria snapshot lists sub-links without interaction."
+  },
+  {
+   "title": "ZIP input lacks autocomplete token; duplicate form on home and /get-care-now/",
+   "severity": "Low",
+   "description": "care_zip has empty autocomplete while name/email/tel have tokens.",
+   "recommendation": "Add autocomplete=\"postal-code\".",
+   "effort": "Low",
+   "surface": "Codebase",
+   "verify_check": "DOM shows autocomplete=postal-code."
+  },
+  {
+   "title": "No llms.txt, Content-Signal, Markdown, ai-catalog.json, or WebMCP",
+   "severity": "Info",
+   "description": "/llms.txt and .well-known probes return 404; Accept: text/markdown returns text/html; navigator.modelContext undefined. These are optional/draft items; absence is an opportunity, no ranking or citation effect promised.",
+   "recommendation": "Publish llms.txt from fixes/03-robots-or-llms.txt after owner review; decide on Content-Signal (draft proposal) deliberately.",
+   "effort": "Low",
+   "surface": "Codebase",
+   "verify_check": "curl https://qolshomecare.com/llms.txt returns 200 text/plain."
+  }
+ ],
+ "notes": [
+  "Local checks only: curl via proxy + Playwright aria snapshot of / and /get-care-now/; bundled agentic scripts and PSI not run (no DNS).",
+  "Agent-UX 0-100 heuristic unavailable.",
+  "Access policy: training = unspecified/allowed by *; search = allowed; user-triggered = allowed (UA spoof test of GPTBot, ClaudeBot only).",
+  "Draft standards (WebMCP, Content-Signal, ai-catalog.json) not re-verified against vendor-matrix.md dates."
+ ]
+}
