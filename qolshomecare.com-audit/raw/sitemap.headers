@@ -1,0 +1,12 @@
+HTTP/1.1 200 Connection Established
+
+HTTP/2 200 
+date: Tue, 01 Dec 2026 15:36:51 GMT
+content-type: application/xml; charset=utf-8
+content-length: 2156
+cache-control: public, max-age=0, must-revalidate
+etag: "c38d38e44f2f8a8bd4536a1b290e0f80c756decadd3539798aa3a33a60fbefc8"
+set-cookie: __cf_bm=kj7g_uU_T7hua2hz2GajBZP3NTpYbS76uOm9ok6riJI-1796139411.5186603-1.0.1.1-aniU9Db3yM9tXFFN8Jg9tAxkKTSMN7jjTRtGCfZBNeO9XpwOcy9b1zd8oN.2nv2bJh0C.Z3bEv7xFVJr9FbeAlpV2QGzb0Hz6y1YZDZZ0rQJ0TPfc1I7C3MPKFflUUmJ; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=qolshomecare.com; Expires=Tue, 01 Dec 2026 16:06:51 GMT
+server: cloudflare
+cf-ray: a6332b79fb8f8a7d-IAD
+
