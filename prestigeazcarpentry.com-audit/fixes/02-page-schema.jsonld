@@ -1,0 +1,44 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Service",
+        "@id": "https://prestigeazcarpentry.com/CustomHomeFraming#service",
+        "name": "Custom Home Framing",
+        "serviceType": "Custom home framing",
+        "url": "https://prestigeazcarpentry.com/CustomHomeFraming",
+        "provider": {"@id": "https://prestigeazcarpentry.com/#organization"},
+        "areaServed": {"@type": "Place", "name": "Tucson and Southern Arizona"}
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://prestigeazcarpentry.com/"},
+          {"@type": "ListItem", "position": 2, "name": "Custom Home Framing", "item": "https://prestigeazcarpentry.com/CustomHomeFraming"}
+        ]
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Service",
+        "@id": "https://prestigeazcarpentry.com/TucsonAZ#service",
+        "name": "Framing Contractor in Tucson, AZ",
+        "serviceType": "Structural framing",
+        "url": "https://prestigeazcarpentry.com/TucsonAZ",
+        "provider": {"@id": "https://prestigeazcarpentry.com/#organization"},
+        "areaServed": {"@type": "City", "name": "Tucson", "containedInPlace": {"@type": "State", "name": "Arizona"}}
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://prestigeazcarpentry.com/"},
+          {"@type": "ListItem", "position": 2, "name": "Tucson, AZ", "item": "https://prestigeazcarpentry.com/TucsonAZ"}
+        ]
+      }
+    ]
+  }
+]

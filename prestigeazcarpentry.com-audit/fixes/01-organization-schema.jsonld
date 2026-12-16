@@ -1,0 +1,64 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "GeneralContractor",
+      "@id": "https://prestigeazcarpentry.com/#organization",
+      "name": "Prestige Carpentry",
+      "url": "https://prestigeazcarpentry.com/",
+      "description": "Structural framing for custom homes, commercial buildings, renovations, and home additions in Tucson and Southern Arizona.",
+      "image": [
+        "https://assets.cdn.filesafe.space/en3oNO4kfKzVSByVwBPS/media/69bc15150a31c717fe2cab2e.png",
+        "https://assets.cdn.filesafe.space/en3oNO4kfKzVSByVwBPS/media/69d87173982fd67a3502aac7.jpeg"
+      ],
+      "logo": "https://storage.googleapis.com/msgsndr/YzdUoBRFcujSI4N6tUdf/media/68c02a057cf8d6b9057abd86.png",
+      "telephone": "+1-520-675-5151",
+      "email": "albert@prestigeazcarpentry.com",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "2920 W Avenida de Las Flores",
+        "addressLocality": "Tucson",
+        "addressRegion": "AZ",
+        "postalCode": "85746",
+        "addressCountry": "US"
+      },
+      "hasMap": "https://maps.app.goo.gl/SUv18etJPYNdkVje8",
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+          "opens": "06:00",
+          "closes": "18:00"
+        }
+      ],
+      "areaServed": [
+        {"@type": "City", "name": "Tucson", "containedInPlace": {"@type": "State", "name": "Arizona"}},
+        {"@type": "City", "name": "Vail", "containedInPlace": {"@type": "State", "name": "Arizona"}},
+        {"@type": "City", "name": "Marana", "containedInPlace": {"@type": "State", "name": "Arizona"}},
+        {"@type": "City", "name": "Green Valley", "containedInPlace": {"@type": "State", "name": "Arizona"}},
+        {"@type": "City", "name": "Tubac", "containedInPlace": {"@type": "State", "name": "Arizona"}},
+        {"@type": "City", "name": "Rio Rico", "containedInPlace": {"@type": "State", "name": "Arizona"}},
+        {"@type": "City", "name": "Nogales", "containedInPlace": {"@type": "State", "name": "Arizona"}},
+        {"@type": "City", "name": "Benson", "containedInPlace": {"@type": "State", "name": "Arizona"}},
+        {"@type": "City", "name": "Sahuarita", "containedInPlace": {"@type": "State", "name": "Arizona"}},
+        {"@type": "Place", "name": "Greater Phoenix Valley"}
+      ],
+      "founder": {"@id": "https://prestigeazcarpentry.com/about#albert-silvain"},
+      "sameAs": ["https://www.facebook.com/profile.php?id=61586205973539"]
+    },
+    {
+      "@type": "Person",
+      "@id": "https://prestigeazcarpentry.com/about#albert-silvain",
+      "name": "Albert Silvain",
+      "url": "https://prestigeazcarpentry.com/about",
+      "worksFor": {"@id": "https://prestigeazcarpentry.com/#organization"}
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://prestigeazcarpentry.com/#website",
+      "url": "https://prestigeazcarpentry.com/",
+      "name": "Prestige Carpentry",
+      "publisher": {"@id": "https://prestigeazcarpentry.com/#organization"}
+    }
+  ]
+}
