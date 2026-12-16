@@ -33,3 +33,6 @@ Homepage hero badge now ROC 362618: one licence number site-wide. Review markup 
 
 ## Re-check 5 (2026-12-16)
 Review markup removed from /ourservices, /sahuarita, /thankyou (0 of 27 URLs). Do It All Contracting removed from the testimonial on all pages. Video unchanged (4.4 MB). Score 69 -> 70 (Content 67->70, AI 62->65, Schema 66->68; weighted 70.01).
+
+## Re-check 6 (2026-12-16)
+No changes on any of the 27 URLs (titles, canonicals, headings, JSON-LD, images, video). No review markup; ROC 362618 only. Hero video still 4,377,310 bytes, poster empty. site: search still returns only app.gohighlevel.com preview pages. Score holds at 70.
