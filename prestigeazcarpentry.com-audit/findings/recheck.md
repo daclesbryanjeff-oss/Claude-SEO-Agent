@@ -27,3 +27,6 @@ Fresh crawl of 27 URLs. No visible content, canonical, title, heading or media c
 - /thankyou: AggregateRating (5, 3 reviews) + Review nodes re-added.
 Still open: homepage 'ROC 262618' badge, 'Do It All Contracting' visible testimonial, 4.4 MB hero video (unchanged, 4,377,310 bytes), gallery originals.
 Score unchanged at 68 (schema 68 -> 66 offset by rounding; overall 67.9).
+
+## Re-check 4 (2026-12-16)
+Homepage hero badge now ROC 362618: one licence number site-wide. Review markup still on /ourservices, /sahuarita, /thankyou. Do It All testimonial and 4.4 MB video unchanged. Score 68 -> 69 (Content 64->67, AI 60->62, Schema 68->66).

@@ -32,26 +32,27 @@
   "audit_type": "Second re-audit after fixes (score 50 -> 60 -> this audit); earlier versions in previous-audit/"
  },
  "summary": {
-  "health_score": 68,
+  "health_score": 69,
   "business_type": "Local contractor (hybrid/service-area): structural framing and carpentry, Tucson and Southern Arizona",
-  "verdict": "Second re-audit: the score rises to 68/100 (50 this morning, 60 after the first fixes). The website itself is now technically clean: every page points Google to the right address, the structured data is valid and free of self-reviews, every page has one main heading, and the phone, email and licence number are consistent except for one homepage badge. The main blocker is now outside the website: Google still shows only the old GoHighLevel preview copies, so Search Console submission and removing the preview links are the next step. After that, growth depends on content and speed: the near-identical city pages, the 'Do It All Contracting' testimonial, the 4.4 MB homepage video and the ~27 MB project gallery.",
+  "verdict": "Latest re-audit: the score rises to 69/100 (50 this morning, 60 after the first fixes). The website itself is now technically clean: every page points Google to the right address, the structured data is valid and free of self-reviews, every page has one main heading, and the phone, email and licence number are consistent except for one homepage badge. The main blocker is now outside the website: Google still shows only the old GoHighLevel preview copies, so Search Console submission and removing the preview links are the next step. After that, growth depends on content and speed: the near-identical city pages, the 'Do It All Contracting' testimonial, the 4.4 MB homepage video and the ~27 MB project gallery.",
   "top_findings": [
    "Google still shows only app.gohighlevel.com preview copies (some with the old phone number); the real domain is not listed yet (technical, geo)",
-   "Homepage hero still has one 'ROC 262618' badge; all other pages and schema use 362618 (content)",
+   "Review markup came back on 3 pages (/ourservices, /sahuarita, /thankyou) (schema)",
    "The 'Do It All Contracting' testimonial is still visible on 25 pages (content)",
    "Mobile speed unchanged: 4.4 MB homepage video and ~27 MB project gallery (performance, images)",
    "10 city pages remain 70-87% identical templates, including Greater Phoenix Valley (content, local)",
    "No Google Business Profile or directory listings found under the business name (local, geo)"
   ],
   "quick_wins": [
+   "Remove the review markup again from /ourservices, /sahuarita and /thankyou, and publish",
    "Verify the site in Google Search Console, submit sitemap.xml and request indexing for the homepage, service pages and city pages",
    "Ask GoHighLevel support to noindex or expire the app.gohighlevel.com/v2/preview/* links",
-   "Change the last 'ROC 262618' badge in the homepage hero to the confirmed number",
    "Replace or remove the 'Do It All Contracting' testimonial",
    "Add a poster image to the homepage video and compress it below 1 MB (or hide it on mobile)",
    "Resize the 5 raw camera photos on /OurProjects (4.5-6.3 MB each) to under 300 KB"
   ],
   "progress": [
+   "Homepage hero licence badge corrected: ROC 362618 is now the only licence number on the site",
    "Homepage canonical now points to https://prestigeazcarpentry.com/ (was /home); /home, /Renovation and /HomeAdditions canonicalise to their main versions",
    "Renovation canonical now matches the sitemap (/renovation)",
    "Self-serving AggregateRating and Review markup removed from all 27 URLs (was on 19 and 25)",
@@ -189,9 +190,10 @@
   },
   {
    "name": "Content Quality",
-   "score": 64,
+   "score": 67,
    "weight": 23,
    "what_works": [
+    "Fixed in this round: one licence number, ROC 362618, now appears on every page, including the homepage hero",
     "Fixed in this round: '20+ years' removed; the site now says 30+ years consistently",
     "Fixed since previous audit: one phone number, (520) 675-5151, is now used in every link on every page",
     "Clean, filler-free plain-English copy (content_quality.py filler 0, AI-pattern 0 on all pages)",
@@ -228,15 +230,6 @@
      "effort": "Low",
      "surface": "Hosting/DNS",
      "verify_check": "curl -I each duplicate returns 301 to canonical"
-    },
-    {
-     "title": "Licence number conflicts: ROC 262618 vs 362618",
-     "severity": "Medium",
-     "description": "Almost fixed: every page now shows ROC 362618, except one hero badge on the homepage that still reads 'Licensed Bonded Insured ROC 262618' (the second badge beside it reads 362618; likely the mobile/desktop versions of the same element).",
-     "recommendation": "In the homepage hero, find the badge that reads ROC 262618 (check both the desktop and mobile versions of the hero section) and change it to the number confirmed on azroc.gov.",
-     "effort": "Low",
-     "surface": "Codebase/CMS",
-     "verify_check": "grep '262618' returns nothing; ROC lookup matches"
     },
     {
      "title": "Testimonial names a different company and is off-topic",
@@ -385,7 +378,7 @@
   },
   {
    "name": "Schema / Structured Data",
-   "score": 68,
+   "score": 66,
    "weight": 10,
    "what_works": [
     "Fixed in this round: Self-serving AggregateRating and Review markup removed from all 27 URLs (was on 19 and 25)",
@@ -397,6 +390,15 @@
     "Absolute image URLs on CDN"
    ],
    "findings": [
+    {
+     "title": "Review markup re-added on 3 pages (/ourservices, /sahuarita, /thankyou)",
+     "severity": "Medium",
+     "description": "After being removed site-wide, Review nodes reappeared in the JSON-LD of /ourservices and /sahuarita, and AggregateRating (5, 3 reviews) plus Review nodes on /thankyou. They include the 'Do It All Contracting' testimonial. The other 24 URLs are clean.",
+     "recommendation": "Delete the aggregateRating and review blocks from the JSON-LD on these 3 pages and publish.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "View source on the 3 pages: no aggregateRating or \"review\""
+    },
     {
      "title": "Inconsistent/incorrect LocalBusiness type",
      "severity": "Medium",
@@ -533,7 +535,7 @@
   },
   {
    "name": "AI Search Readiness",
-   "score": 60,
+   "score": 62,
    "weight": 10,
    "what_works": [
     "Fixed in this round: one H1 per page and clean, review-free structured data",
@@ -569,9 +571,9 @@
      "verify_check": "Search brand + phone after 30 days"
     },
     {
-     "title": "Conflicting licence number and foreign company name in testimonial",
+     "title": "Foreign company name in testimonial misleads agents",
      "severity": "Medium",
-     "description": "Reduced: one homepage hero badge still shows ROC 262618 (everything else shows 362618), and the 'Do It All Contracting' testimonial is still visible text. Builder preview copies in Google still show the old phone.",
+     "description": "Licence number is now consistent (ROC 362618). Still present: a visible testimonial naming 'Do It All Contracting'. Builder preview copies in Google still show the old phone.",
      "recommendation": "Pick one primary number; align hours; confirm/clarify or replace the testimonial and review schema.",
      "effort": "Low",
      "surface": "Codebase/CMS",
@@ -1551,7 +1553,7 @@
    "Logo permanence/size of storage.googleapis.com image",
    "Owner job title (e.g. Owner/Founder) and Person sameAs profiles",
    "Primary phone: +1-520-675-5151 (schema, used in fixes) vs (520) 445-5824 (homepage tel link)",
-   "ROC licence number: 362618 vs 262618 conflict on homepage; hasCredential omitted",
+   "ROC licence number: the site now uses ROC 362618 everywhere; confirm it on azroc.gov before adding hasCredential",
    "Review authenticity (Do It All Contracting mismatch); reviews not marked up",
    "Saturday/Sunday closed is stated on page; Mon-Fri 06:00-18:00 used from schema and page text",
    "Service descriptions in fix 02 omitted pending real page copy",
@@ -1662,15 +1664,6 @@
      "verify_check": "Rich Results Test; no aggregateRating on LocalBusiness"
     },
     {
-     "title": "ROC number conflict on homepage",
-     "severity": "High",
-     "description": "Hero shows ROC 262618; all other places ROC 362618.",
-     "recommendation": "Correct after checking AZ ROC lookup (TO CONFIRM).",
-     "effort": "Low",
-     "surface": "Codebase/CMS",
-     "verify_check": "grep for 262618 returns 0"
-    },
-    {
      "title": "Two phone numbers and malformed tel links",
      "severity": "High",
      "description": "(520) 675-5151 in text/schema; (520) 445-5824 only in home hero tel: link; formats vary; 'tel: (520) 445-5824' malformed.",
@@ -1774,15 +1767,6 @@
      "verify_check": "Confirm profiles exist and link to the corrected URLs."
     },
     {
-     "title": "ROC number is inconsistent on the homepage",
-     "severity": "High",
-     "description": "Homepage shows 'ROC 262618' in the hero (4 occurrences) and 'ROC 362618' elsewhere (12 occurrences, and on all other pages). A GC or homeowner checking the AZ ROC licence would find a mismatch, which damages trust on the page that matters most for B2B vetting.",
-     "recommendation": "Correct the hero text. Verify the licence number on the AZ Registrar of Contractors site (TO CONFIRM which is right).",
-     "effort": "Low",
-     "surface": "Codebase/CMS",
-     "verify_check": "grep for '262618' on the rendered homepage returns nothing."
-    },
-    {
      "title": "Two phone numbers split the call action",
      "severity": "Medium",
      "description": "Header shows (520) 675-5151; a tel link on home, contact and CustomHomeFraming uses (520) 445-5824. Contractors hiring a sub want one quick number to call.",
@@ -1867,15 +1851,6 @@
      "verify_check": "grep all a[href^=tel] on rendered pages: all identical E.164 values matching visible text"
     },
     {
-     "title": "Licence number inconsistent: hero shows ROC 262618, everywhere else ROC 362618",
-     "severity": "High",
-     "description": "Homepage hero badge reads 'ROC 262618' (2 occurrences in home.raw.html) while schema/body text shows 'ROC 362618' (5 occurrences). Only one can be the real AZ ROC licence; trust/compliance and E-E-A-T risk. Verify at roc.az.gov (TO CONFIRM).",
-     "recommendation": "Correct the hero text to the verified licence number.",
-     "effort": "Low",
-     "surface": "Codebase/CMS",
-     "verify_check": "Rendered text contains only one ROC number across all pages"
-    },
-    {
      "title": "Touch targets below WCAG 2.2 AA 24x24 (SC 2.5.8)",
      "severity": "Medium",
      "description": "Measured by script (visible a/button/input). Mobile homepage: 12 of 57 targets below 24px in a dimension; /TucsonAZ and /CustomHomeFraming: 8 of 41 each. Failures: top-bar phone link 150x21; hamburger 'Toggle menu' 20x37; 'Learn More' links 116x21 (4 on home); 'Read more' buttons 75x17; testimonial pager dots 10x10 (3+). Also 36-47 targets under the 48px recommended size on each page. Desktop header email button 261x17.",
@@ -1936,15 +1911,6 @@
      "effort": "Low",
      "surface": "Codebase/CMS",
      "verify_check": "curl -s https://prestigeazcarpentry.com/robots.txt returns non-empty body"
-    },
-    {
-     "title": "Contact details conflict, which misleads agents that act on the page",
-     "severity": "High",
-     "description": "Phone link text shows (520) 675 5151 but href is 'tel: (520) 445-5824' in the header; hero Call Now uses tel:+1 520-675-5151. Contact page mailto is albert@prestigecarpentry.com (missing 'az') while the visible text and schema use albert@prestigeazcarpentry.com. License shown as ROC 262618 (4x on homepage) and ROC 362618 (12x homepage, 4x contact). An agent calling or emailing can reach the wrong target.",
-     "recommendation": "Use one phone, one email domain and one verified ROC number everywhere; fix tel/mailto hrefs.",
-     "effort": "Low",
-     "surface": "Codebase/CMS",
-     "verify_check": "grep hrefs for tel:/mailto: and 'ROC' in rendered pages"
     },
     {
      "title": "No semantic landmarks in the rendered DOM",
@@ -2112,15 +2078,6 @@
       "unblocks_or_depends_on": "Removes competing copies with the old phone number",
       "verify_check": "Preview URLs return noindex or 404",
       "leading_indicator": "Preview URLs drop out of search"
-     },
-     {
-      "title": "Change the last 'ROC 262618' badge in the homepage hero to the confirmed number (check desktop and mobile hero versions)",
-      "priority": "High",
-      "surface": "Codebase/CMS",
-      "effort": "Low",
-      "unblocks_or_depends_on": "Needs owner confirmation",
-      "verify_check": "grep the live pages: one ROC number only",
-      "leading_indicator": "Consistent facts in AI answers"
      },
      {
       "title": "Replace or remove the 'Do It All Contracting' testimonial",

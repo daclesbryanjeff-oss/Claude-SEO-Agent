@@ -19,7 +19,7 @@ Every "Call Now" button and phone link now dials (520) 675-5151, the number show
 The llms.txt file now lists the business's services, service areas, phone and email. This file helps AI assistants like ChatGPT understand the business.
 
 ### Business details are clean and trustworthy
-The hidden business information that Google reads is now correct, uses one licence number, and follows Google's rules.
+The hidden business information that Google reads is now correct, valid on every page, and uses one licence number.
 
 ### Pages are clearly structured
 Every page now has exactly one main heading, which tells Google clearly what the page is about.
