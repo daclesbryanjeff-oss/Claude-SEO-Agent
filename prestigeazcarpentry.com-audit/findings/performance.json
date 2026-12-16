@@ -1,0 +1,75 @@
+{
+ "category": "Performance (CWV)",
+ "score": 55,
+ "what_works": [
+  "TTFB 170-560 ms in lab, 0.23s via curl; HTML brotli compressed (758 KB raw -> 85.8 KB)",
+  "Cloudflare CDN; images/video cache-control 1 year with HIT",
+  "CLS under 0.1 in lab on all tested pages",
+  "Desktop LCP 0.5-1.3s (Good)",
+  "Fonts use display=swap",
+  "Resized webp variants available via images.leadconnectorhq.com"
+ ],
+ "findings": [
+  {
+   "title": "Home hero background video is 4.4 MB with no poster and is the LCP element",
+   "severity": "High",
+   "description": "mp4 4,377,310 bytes, poster empty. Lab mobile LCP median 46,444 ms (1.6Mbps throttled, via proxy); desktop 1,304 ms.",
+   "recommendation": "Add poster image, compress video under 1 MB or replace with static image on mobile, avoid autoplay of large file.",
+   "effort": "Low",
+   "surface": "Codebase/CMS",
+   "verify_check": "Re-run PSI mobile on / and confirm LCP element and LCP under 2.5s"
+  },
+  {
+   "title": "Heavy inline JS/CSS and 758 KB home HTML",
+   "severity": "High",
+   "description": "~269 KB inline JS (NUXT config 258 KB), ~291 KB inline CSS, 98 @font-face; lab mobile long-task excess median 784 ms. Real cost likely higher (GTM/widgets blocked).",
+   "recommendation": "Remove unused custom code/sections, minimise page builder blocks, defer third-party widgets.",
+   "effort": "Medium",
+   "surface": "Codebase/CMS",
+   "verify_check": "PSI TBT and INP in CrUX after change"
+  },
+  {
+   "title": "Excess Google Fonts requests",
+   "severity": "Medium",
+   "description": "8+ separate fonts.googleapis.com stylesheet requests with weights 100-900 and italics for Archivo, Inter, Roboto, Poppins.",
+   "recommendation": "Limit to used families/weights in one request or self-host.",
+   "effort": "Low",
+   "surface": "Codebase/CMS",
+   "verify_check": "Network panel shows one font CSS request"
+  },
+  {
+   "title": "Inner-page mobile LCP 2.8-3.5s",
+   "severity": "Medium",
+   "description": "/TucsonAZ 2,760 ms; /contact 3,512 ms (hero jpg). Originals served from assets.cdn.filesafe.space (e.g. 663,551 bytes jpg) vs 93,020-byte webp variant.",
+   "recommendation": "Use resized webp variants for hero images, preload the LCP image.",
+   "effort": "Low",
+   "surface": "Codebase/CMS",
+   "verify_check": "Lab LCP under 2.5s mobile"
+  },
+  {
+   "title": "Images lack width/height attributes",
+   "severity": "Low",
+   "description": "All imgs on all 24 crawled pages have no width/height; only 3-4 lazy on home (16 of 20 not lazy).",
+   "recommendation": "Set dimensions/aspect ratios; lazy-load below-fold images.",
+   "effort": "Medium",
+   "surface": "Codebase/CMS",
+   "verify_check": "CLS stays under 0.1 in CrUX"
+  },
+  {
+   "title": "/OurProjects mobile load timed out in lab",
+   "severity": "Low",
+   "description": "3/3 mobile runs exceeded 90s goto timeout (23 images). Desktop fine (784 ms LCP). May be proxy/throttle artifact. TO CONFIRM.",
+   "recommendation": "Retest with PSI when quota available; lazy-load gallery images.",
+   "effort": "Low",
+   "surface": "Codebase/CMS",
+   "verify_check": "PSI mobile run on /OurProjects"
+  }
+ ],
+ "notes": [
+  "Score is a lab-approximation, not PSI/Lighthouse and no CrUX field data; PSI returned HTTP 429 quota exhausted.",
+  "Blocked hosts: backend/widgets.leadconnectorhq.com, www.googletagmanager.com, static.cloudflareinsights.com, challenges.cloudflare.com; real JS cost likely higher.",
+  "Lab transfer_kb undercounts (cross-origin 0 transferSize).",
+  "INP not measurable in lab.",
+  "Raw data: raw/lab-cwv.json"
+ ]
+}
