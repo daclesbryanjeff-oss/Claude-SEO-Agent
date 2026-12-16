@@ -1,0 +1,721 @@
+{
+ "category": "Keywords & Content Gaps",
+ "score": null,
+ "what_works": [
+  "Dedicated pages exist for 4 services and 10 service areas, giving a base for cluster architecture",
+  "Titles are keyword-aligned with location and service (e.g. Framing Contractor Marana AZ | ...)",
+  "Low competition from contractor-owned sites: Tucson framing SERPs are dominated by directories (BBB, Thumbtack, Angi/HomeAdvisor)"
+ ],
+ "findings": [
+  {
+   "title": "Canonical bug likely suppresses all keyword rankings",
+   "severity": "Critical",
+   "description": "Canonicals point to /contact or /about; no target page for any keyword is signalled as canonical. WebSearch showed the site's pages only as app.gohighlevel.com/v2/preview URLs for Tucson framing queries, not on prestigeazcarpentry.com.",
+   "recommendation": "Set self-referencing canonicals before any content investment.",
+   "effort": "Low",
+   "surface": "Codebase/CMS",
+   "verify_check": "Each page canonical equals its own URL"
+  },
+  {
+   "title": "No resources/blog hub; no cost, permit or process content",
+   "severity": "High",
+   "description": "No informational content for cost, permit, process queries, which are served by aggregators and government sites.",
+   "recommendation": "Build /resources hub with 6-8 spokes (see content_gaps).",
+   "effort": "Medium",
+   "surface": "Codebase/CMS",
+   "verify_check": "Hub URL returns 200 and links to all spokes"
+  },
+  {
+   "title": "City pages share templated content",
+   "severity": "Medium",
+   "description": "keyword-discovery shows identical phrases across the 9 city pages (e.g. 'residential commercial' on 11 URLs, 'framing contractor' on 13).",
+   "recommendation": "Add unique local content per city.",
+   "effort": "High",
+   "surface": "Codebase/CMS",
+   "verify_check": "Pairwise similarity of city pages reduced"
+  },
+  {
+   "title": "Third-party proof absent from SERP",
+   "severity": "Medium",
+   "description": "Competing listings show BBB ratings, Thumbtack stars, HomeAdvisor ratings; none observed for this business.",
+   "recommendation": "Claim and populate GBP/BBB/Thumbtack and request reviews.",
+   "effort": "Medium",
+   "surface": "Off-Site Accounts",
+   "verify_check": "Profiles appear in branded WebSearch"
+  }
+ ],
+ "notes": [
+  "WebSearch queries used: 10 of max 12",
+  "Search volume, difficulty_score, current_position all null by design",
+  "Competitor_comparison uses SERP-observed organic competitors; Tucson framing firms (e.g. Majestic Framing, J&L Framing) have no own site surfaced in WebSearch, so directories are the real SERP competitors"
+ ],
+ "keyword_opportunities": {
+  "data_source": "WebSearch + unmeasured_discovery (on-site n-grams; autocomplete disabled)",
+  "note": "Search volume, difficulty and positions are unmeasured (no GSC/DataForSEO/Ahrefs data). Autocomplete not used (no user consent to send keywords to third parties). Current rankings are likely suppressed by the canonical bug (almost all pages canonicalise to /contact). est_difficulty and opportunity are qualitative, inferred from ~10 WebSearch SERP views.",
+  "items": [
+   {
+    "keyword": "framing contractor tucson az",
+    "cluster": "Core service",
+    "intent": "Commercial",
+    "est_difficulty": "Medium (directories + few contractor sites)",
+    "opportunity": "High",
+    "search_volume": null,
+    "difficulty_score": null,
+    "current_position": null,
+    "current_ranking": "Not in top 10 (WebSearch); canonical points to /contact",
+    "serp_features": "Directory-dominated SERP (BBB, Thumbtack, Angi/HomeAdvisor); local pack likely",
+    "recommended_action": "Fix canonical on /TucsonAZ, make it the self-canonical Tucson hub; add project proof and reviews",
+    "target_url": "https://prestigeazcarpentry.com/TucsonAZ",
+    "data_source": "WebSearch"
+   },
+   {
+    "keyword": "framing contractor tucson",
+    "cluster": "Core service",
+    "intent": "Commercial",
+    "est_difficulty": "Medium",
+    "opportunity": "High",
+    "search_volume": null,
+    "difficulty_score": null,
+    "current_position": null,
+    "current_ranking": "Not in top 10 (WebSearch); canonical points to /contact",
+    "serp_features": "Directory-dominated SERP (BBB, Thumbtack, Angi/HomeAdvisor); local pack likely",
+    "recommended_action": "Consolidate / and /home; keep one homepage targeting this term",
+    "target_url": "https://prestigeazcarpentry.com/",
+    "data_source": "WebSearch"
+   },
+   {
+    "keyword": "structural framing tucson",
+    "cluster": "Core service",
+    "intent": "Commercial",
+    "est_difficulty": "Low-Medium",
+    "opportunity": "High",
+    "search_volume": null,
+    "difficulty_score": null,
+    "current_position": null,
+    "current_ranking": null,
+    "serp_features": "Not checked",
+    "recommended_action": "Add dedicated structural framing explainer/service page (engineered lumber, load paths)",
+    "target_url": "https://prestigeazcarpentry.com/structural-framing (new)",
+    "data_source": "unmeasured_discovery"
+   },
+   {
+    "keyword": "custom home framing tucson",
+    "cluster": "Residential",
+    "intent": "Commercial",
+    "est_difficulty": "Medium",
+    "opportunity": "High",
+    "search_volume": null,
+    "difficulty_score": null,
+    "current_position": null,
+    "current_ranking": "Not in top 10 (WebSearch); canonical points to /contact",
+    "serp_features": "Directories (Thumbtack custom home building), BBB custom framing category",
+    "recommended_action": "Self-canonical fix; add 2-3 project case studies with sq ft and scope (TO CONFIRM from owner)",
+    "target_url": "https://prestigeazcarpentry.com/CustomHomeFraming",
+    "data_source": "WebSearch"
+   },
+   {
+    "keyword": "commercial framing contractor tucson",
+    "cluster": "Commercial",
+    "intent": "Commercial",
+    "est_difficulty": "Medium",
+    "opportunity": "High",
+    "search_volume": null,
+    "difficulty_score": null,
+    "current_position": null,
+    "current_ranking": "Not in top 10 (WebSearch); canonical points to /contact",
+    "serp_features": "Blue Book, BBB listings, directories",
+    "recommended_action": "Fix canonical; add commercial project types, GC/developer proof, bid process",
+    "target_url": "https://prestigeazcarpentry.com/commercialframing",
+    "data_source": "WebSearch"
+   },
+   {
+    "keyword": "light gauge steel framing tucson",
+    "cluster": "Commercial",
+    "intent": "Commercial",
+    "est_difficulty": "Medium",
+    "opportunity": "Medium",
+    "search_volume": null,
+    "difficulty_score": null,
+    "current_position": null,
+    "current_ranking": "Not in top 10 (WebSearch)",
+    "serp_features": "Blue Book listing observed for another firm",
+    "recommended_action": "Confirm service offered (TO CONFIRM) then add section/page; competitors cite light-gauge",
+    "target_url": "https://prestigeazcarpentry.com/commercialframing",
+    "data_source": "WebSearch"
+   },
+   {
+    "keyword": "home addition framing tucson",
+    "cluster": "Residential",
+    "intent": "Commercial",
+    "est_difficulty": "Medium",
+    "opportunity": "High",
+    "search_volume": null,
+    "difficulty_score": null,
+    "current_position": null,
+    "current_ranking": "Not in top 10 (WebSearch); canonical points to /contact",
+    "serp_features": "HomeAdvisor/Angi addition pages, Houzz",
+    "recommended_action": "Fix canonical; merge /HomeAdditions and /homeadditions with 301 + self-canonical; add addition process and permit steps",
+    "target_url": "https://prestigeazcarpentry.com/homeadditions",
+    "data_source": "WebSearch"
+   },
+   {
+    "keyword": "room addition contractor tucson",
+    "cluster": "Residential",
+    "intent": "Commercial",
+    "est_difficulty": "High (aggregators, GCs)",
+    "opportunity": "Medium",
+    "search_volume": null,
+    "difficulty_score": null,
+    "current_position": null,
+    "current_ranking": "Not in top 10 (WebSearch)",
+    "serp_features": "Angi, HomeAdvisor, Houzz",
+    "recommended_action": "Target via addition page H2s and a second-story/room addition guide",
+    "target_url": "https://prestigeazcarpentry.com/homeadditions",
+    "data_source": "WebSearch"
+   },
+   {
+    "keyword": "renovation framing tucson",
+    "cluster": "Renovation",
+    "intent": "Commercial",
+    "est_difficulty": "Low-Medium",
+    "opportunity": "Medium",
+    "search_volume": null,
+    "difficulty_score": null,
+    "current_position": null,
+    "current_ranking": null,
+    "serp_features": "Not checked",
+    "recommended_action": "Merge /Renovation and /renovation; self-canonical",
+    "target_url": "https://prestigeazcarpentry.com/renovation",
+    "data_source": "unmeasured_discovery"
+   },
+   {
+    "keyword": "second story addition tucson",
+    "cluster": "Residential",
+    "intent": "Commercial",
+    "est_difficulty": "Medium-High",
+    "opportunity": "Medium",
+    "search_volume": null,
+    "difficulty_score": null,
+    "current_position": null,
+    "current_ranking": "Not in top 10 (WebSearch)",
+    "serp_features": "Angi second-story page observed",
+    "recommended_action": "New page/guide on second-story framing in Tucson",
+    "target_url": "https://prestigeazcarpentry.com/second-story-addition (new)",
+    "data_source": "WebSearch"
+   },
+   {
+    "keyword": "framing contractor marana az",
+    "cluster": "Location",
+    "intent": "Commercial",
+    "est_difficulty": "Low",
+    "opportunity": "High",
+    "search_volume": null,
+    "difficulty_score": null,
+    "current_position": null,
+    "current_ranking": null,
+    "serp_features": "Not checked",
+    "recommended_action": "Self-canonical on /MaranaAZ (currently points to /about); unique local content",
+    "target_url": "https://prestigeazcarpentry.com/MaranaAZ",
+    "data_source": "unmeasured_discovery"
+   },
+   {
+    "keyword": "framing contractor vail az",
+    "cluster": "Location",
+    "intent": "Commercial",
+    "est_difficulty": "Low",
+    "opportunity": "Medium",
+    "search_volume": null,
+    "difficulty_score": null,
+    "current_position": null,
+    "current_ranking": null,
+    "serp_features": "Not checked",
+    "recommended_action": "Self-canonical; unique content, local project",
+    "target_url": "https://prestigeazcarpentry.com/VailAZ",
+    "data_source": "unmeasured_discovery"
+   },
+   {
+    "keyword": "framing contractor sahuarita az",
+    "cluster": "Location",
+    "intent": "Commercial",
+    "est_difficulty": "Low",
+    "opportunity": "Medium",
+    "search_volume": null,
+    "difficulty_score": null,
+    "current_position": null,
+    "current_ranking": null,
+    "serp_features": "Not checked",
+    "recommended_action": "Self-canonical; add H1 (page has 0 H1)",
+    "target_url": "https://prestigeazcarpentry.com/sahuarita",
+    "data_source": "unmeasured_discovery"
+   },
+   {
+    "keyword": "framing contractor green valley az",
+    "cluster": "Location",
+    "intent": "Commercial",
+    "est_difficulty": "Low",
+    "opportunity": "Medium",
+    "search_volume": null,
+    "difficulty_score": null,
+    "current_position": null,
+    "current_ranking": null,
+    "serp_features": "Not checked",
+    "recommended_action": "Self-canonical; unique content",
+    "target_url": "https://prestigeazcarpentry.com/GreenValleyAZ",
+    "data_source": "unmeasured_discovery"
+   },
+   {
+    "keyword": "framing contractor nogales az",
+    "cluster": "Location",
+    "intent": "Commercial",
+    "est_difficulty": "Low",
+    "opportunity": "Medium",
+    "search_volume": null,
+    "difficulty_score": null,
+    "current_position": null,
+    "current_ranking": null,
+    "serp_features": "Not checked",
+    "recommended_action": "Self-canonical; rename inconsistent URLs only with 301s",
+    "target_url": "https://prestigeazcarpentry.com/NogalesAZ",
+    "data_source": "unmeasured_discovery"
+   },
+   {
+    "keyword": "framing contractor oro valley az",
+    "cluster": "Location",
+    "intent": "Commercial",
+    "est_difficulty": "Low-Medium",
+    "opportunity": "Medium",
+    "search_volume": null,
+    "difficulty_score": null,
+    "current_position": null,
+    "current_ranking": "No matching page on site",
+    "serp_features": "Houzz Oro Valley builder listings observed",
+    "recommended_action": "New location page (not currently covered); only if service area confirmed (TO CONFIRM)",
+    "target_url": "https://prestigeazcarpentry.com/OroValleyAZ (new)",
+    "data_source": "WebSearch"
+   },
+   {
+    "keyword": "how much does framing cost in tucson",
+    "cluster": "Cost",
+    "intent": "Informational/Commercial",
+    "est_difficulty": "Medium (cost aggregators)",
+    "opportunity": "High",
+    "search_volume": null,
+    "difficulty_score": null,
+    "current_position": null,
+    "current_ranking": "No matching page on site",
+    "serp_features": "Cost aggregators (Angi, Homeyou, CostFlow) with differing $/sq ft figures",
+    "recommended_action": "Publish cost guide with ranges and factors; cite sources; avoid inventing prices",
+    "target_url": "https://prestigeazcarpentry.com/resources/framing-cost-tucson (new)",
+    "data_source": "WebSearch"
+   },
+   {
+    "keyword": "framing cost per square foot arizona",
+    "cluster": "Cost",
+    "intent": "Informational",
+    "est_difficulty": "Medium",
+    "opportunity": "Medium",
+    "search_volume": null,
+    "difficulty_score": null,
+    "current_position": null,
+    "current_ranking": "No matching page on site",
+    "serp_features": "Aggregator calculators",
+    "recommended_action": "Section within cost guide; explain labor-only vs materials+labor spread",
+    "target_url": "https://prestigeazcarpentry.com/resources/framing-cost-tucson (new)",
+    "data_source": "WebSearch"
+   },
+   {
+    "keyword": "do i need a permit for a home addition tucson",
+    "cluster": "Permits",
+    "intent": "Informational",
+    "est_difficulty": "Low-Medium (gov pages rank)",
+    "opportunity": "High",
+    "search_volume": null,
+    "difficulty_score": null,
+    "current_position": null,
+    "current_ranking": "No matching page on site",
+    "serp_features": "tucsonaz.gov permit pages, Oro Valley handbook",
+    "recommended_action": "Permit guide covering City of Tucson vs unincorporated Pima County; link to official pages",
+    "target_url": "https://prestigeazcarpentry.com/resources/home-addition-permits-tucson (new)",
+    "data_source": "WebSearch"
+   },
+   {
+    "keyword": "framing contractor license arizona roc",
+    "cluster": "Trust",
+    "intent": "Informational",
+    "est_difficulty": "Low",
+    "opportunity": "Medium",
+    "search_volume": null,
+    "difficulty_score": null,
+    "current_position": null,
+    "current_ranking": "No matching page on site",
+    "serp_features": "Not checked",
+    "recommended_action": "How to verify ROC licence guide; link to ROC lookup; TO CONFIRM licence details",
+    "target_url": "https://prestigeazcarpentry.com/resources/verify-arizona-contractor-license (new)",
+    "data_source": "WebSearch"
+   },
+   {
+    "keyword": "how long does it take to frame a house",
+    "cluster": "Process",
+    "intent": "Informational",
+    "est_difficulty": "Low-Medium",
+    "opportunity": "Medium",
+    "search_volume": null,
+    "difficulty_score": null,
+    "current_position": null,
+    "current_ranking": null,
+    "serp_features": "Not checked",
+    "recommended_action": "Answer on FAQ page plus standalone timeline guide (TO CONFIRM timelines with owner)",
+    "target_url": "https://prestigeazcarpentry.com/resources/framing-timeline (new)",
+    "data_source": "unmeasured_discovery"
+   },
+   {
+    "keyword": "wood framing vs steel framing arizona",
+    "cluster": "Comparison",
+    "intent": "Informational",
+    "est_difficulty": "Medium",
+    "opportunity": "Medium",
+    "search_volume": null,
+    "difficulty_score": null,
+    "current_position": null,
+    "current_ranking": null,
+    "serp_features": "Not checked",
+    "recommended_action": "Comparison guide (termites, heat, cost) for desert climate",
+    "target_url": "https://prestigeazcarpentry.com/resources/wood-vs-steel-framing-arizona (new)",
+    "data_source": "unmeasured_discovery"
+   },
+   {
+    "keyword": "prestige carpentry tucson",
+    "cluster": "Brand",
+    "intent": "Navigational",
+    "est_difficulty": "Low",
+    "opportunity": "Medium",
+    "search_volume": null,
+    "difficulty_score": null,
+    "current_position": null,
+    "current_ranking": "Brand appears via app.gohighlevel.com preview URLs, not own domain, in WebSearch",
+    "serp_features": "Duplicate GHL preview pages indexed on app.gohighlevel.com",
+    "recommended_action": "Brand query; ensure brand/home page is canonical; claim GBP and fix NAP (two phone numbers)",
+    "target_url": "https://prestigeazcarpentry.com/",
+    "data_source": "WebSearch"
+   },
+   {
+    "keyword": "framing contractors near me",
+    "cluster": "Core service",
+    "intent": "Commercial",
+    "est_difficulty": "High (local pack)",
+    "opportunity": "High",
+    "search_volume": null,
+    "difficulty_score": null,
+    "current_position": null,
+    "current_ranking": null,
+    "serp_features": "Local pack (not observable)",
+    "recommended_action": "GBP optimisation, reviews; local pack not measurable via WebSearch",
+    "target_url": "https://prestigeazcarpentry.com/",
+    "data_source": "unmeasured_discovery"
+   }
+  ]
+ },
+ "paa_and_questions": {
+  "data_source": "Question-mining fallback (live Google PAA box hidden in WebSearch)",
+  "items": [
+   {
+    "question": "How much does framing cost per square foot in Arizona?",
+    "source_type": "inferred_question",
+    "intent": "Informational",
+    "funnel_stage": "Consideration",
+    "answered_on_site": "No",
+    "target_url": "https://prestigeazcarpentry.com/resources/framing-cost-tucson (new)",
+    "serp_format": "Cost range table / featured snippet"
+   },
+   {
+    "question": "How much does a home addition cost in Tucson?",
+    "source_type": "inferred_question",
+    "intent": "Informational",
+    "funnel_stage": "Consideration",
+    "answered_on_site": "No",
+    "target_url": "https://prestigeazcarpentry.com/homeadditions",
+    "serp_format": "Cost range + factors"
+   },
+   {
+    "question": "Do I need a permit to build a home addition in Tucson or Pima County?",
+    "source_type": "inferred_question",
+    "intent": "Informational",
+    "funnel_stage": "Awareness",
+    "answered_on_site": "No (not verified in FAQ)",
+    "target_url": "https://prestigeazcarpentry.com/resources/home-addition-permits-tucson (new)",
+    "serp_format": "Steps list / gov links"
+   },
+   {
+    "question": "How long does it take to frame a custom home?",
+    "source_type": "inferred_question",
+    "intent": "Informational",
+    "funnel_stage": "Consideration",
+    "answered_on_site": "Partly (FAQ mentions several weeks per WebSearch snippet; verify)",
+    "target_url": "https://prestigeazcarpentry.com/FrequentlyAskedQuestions",
+    "serp_format": "Short paragraph"
+   },
+   {
+    "question": "How do I verify a framing contractor's ROC license in Arizona?",
+    "source_type": "inferred_question",
+    "intent": "Informational",
+    "funnel_stage": "Decision",
+    "answered_on_site": "Unverified",
+    "target_url": "https://prestigeazcarpentry.com/resources/verify-arizona-contractor-license (new)",
+    "serp_format": "Steps list"
+   },
+   {
+    "question": "What is the difference between framing and finish carpentry?",
+    "source_type": "inferred_question",
+    "intent": "Informational",
+    "funnel_stage": "Awareness",
+    "answered_on_site": "Unverified",
+    "target_url": "https://prestigeazcarpentry.com/resources/framing-vs-finish-carpentry (new)",
+    "serp_format": "Definition"
+   },
+   {
+    "question": "Wood framing or steel framing for Arizona homes?",
+    "source_type": "autocomplete_or_forum",
+    "intent": "Informational",
+    "funnel_stage": "Consideration",
+    "answered_on_site": "No",
+    "target_url": "https://prestigeazcarpentry.com/resources/wood-vs-steel-framing-arizona (new)",
+    "serp_format": "Comparison table"
+   },
+   {
+    "question": "Is the framing contractor bonded and insured, and what does that mean?",
+    "source_type": "inferred_question",
+    "intent": "Informational",
+    "funnel_stage": "Decision",
+    "answered_on_site": "Partly (claim only, on 18 pages)",
+    "target_url": "https://prestigeazcarpentry.com/about",
+    "serp_format": "Short paragraph"
+   },
+   {
+    "question": "Who is the best framing contractor in Tucson?",
+    "source_type": "inferred_question",
+    "intent": "Commercial",
+    "funnel_stage": "Decision",
+    "answered_on_site": "No",
+    "target_url": "https://prestigeazcarpentry.com/OurProjects",
+    "serp_format": "Reviews/directories"
+   },
+   {
+    "question": "Do framing contractors work with general contractors and builders on commercial jobs?",
+    "source_type": "inferred_question",
+    "intent": "Commercial",
+    "funnel_stage": "Decision",
+    "answered_on_site": "Unverified",
+    "target_url": "https://prestigeazcarpentry.com/commercialframing",
+    "serp_format": "FAQ"
+   },
+   {
+    "question": "Can you frame a second story addition on an existing Tucson home?",
+    "source_type": "inferred_question",
+    "intent": "Commercial",
+    "funnel_stage": "Consideration",
+    "answered_on_site": "No",
+    "target_url": "https://prestigeazcarpentry.com/second-story-addition (new)",
+    "serp_format": "FAQ / guide"
+   },
+   {
+    "question": "Do you serve Marana, Vail, Sahuarita, Green Valley and Nogales?",
+    "source_type": "inferred_question",
+    "intent": "Commercial",
+    "funnel_stage": "Decision",
+    "answered_on_site": "Yes (location pages exist; canonical bug)",
+    "target_url": "https://prestigeazcarpentry.com/MaranaAZ",
+    "serp_format": "Local pack/organic"
+   }
+  ]
+ },
+ "competitor_comparison": {
+  "selection_method": "Top organic results across 'framing contractor Tucson AZ', 'custom home framing Tucson', 'commercial framing contractor Tucson Arizona', 'home addition contractor Tucson'; contractor-owned sites for Majestic Framing and J&L Framing were searched but none surfaced, so the recurring organic domains were used. Competitor attributes come from SERP snippets only, not page inspection.",
+  "competitors": [
+   "bbb.org",
+   "thumbtack.com",
+   "homeadvisor.com (match.angi.com)"
+  ],
+  "dimensions": [
+   {
+    "dimension": "Service pages",
+    "your_site": "4 service pages (custom home, commercial, renovation, home additions), ~525-570 words each; duplicated by case variants; canonical points to /contact",
+    "competitors": "Directory category pages per trade (framing, custom framing, finish carpentry, additions) with many listings; Thumbtack/Angi also have per-service pages",
+    "winner": "Competitors (indexable, canonical-clean)"
+   },
+   {
+    "dimension": "Location pages",
+    "your_site": "10 city pages (Tucson, Marana, Vail, Sahuarita, Green Valley, Tubac, Rio Rico, Nogales, Benson, Greater Phoenix); canonical bug stops them being indexed; WebSearch shows them only via app.gohighlevel.com/v2/preview URLs",
+    "competitors": "HomeAdvisor/Angi publish per-city pages (Tucson, Marana, Vail); BBB per-city categories (Tucson, Marana, Catalina, Nogales)",
+    "winner": "Competitors"
+   },
+   {
+    "dimension": "Projects/portfolio",
+    "your_site": "Single /OurProjects page; no per-service case studies seen",
+    "competitors": "BuildZoom/Houzz profiles show project photos and licence data; Thumbtack shows job photos",
+    "winner": "Competitors (third-party proof)"
+   },
+   {
+    "dimension": "Reviews visibility",
+    "your_site": "On-page testimonials with self-serving Review markup; no third-party review aggregation observed; BBB/Thumbtack profile not found in WebSearch",
+    "competitors": "BBB ratings (A/A+), Thumbtack star counts, HomeAdvisor ratings visible in SERP",
+    "winner": "Competitors"
+   },
+   {
+    "dimension": "Schema",
+    "your_site": "LocalBusiness JSON-LD on some pages only; none on about, OurProjects, contact, FAQ; one review names a different company",
+    "competitors": "Directories expose rating/listing data (exact markup not verified)",
+    "winner": "Unclear (competitor markup not inspected)"
+   },
+   {
+    "dimension": "Content depth (cost/permit guides)",
+    "your_site": "None; no blog or resources hub",
+    "competitors": "Angi, Homeyou, CostFlow publish framing cost pages; tucsonaz.gov publishes permit pages",
+    "winner": "Competitors"
+   }
+  ]
+ },
+ "content_gaps": [
+  {
+   "topic": "Indexable canonical structure for all service/location pages",
+   "gap_type": "Technical-content blocker",
+   "funnel_stage": "All",
+   "why_it_matters": "Canonicals point to /contact or /about, so every service and city page competes to be suppressed; no content gap can be won until fixed",
+   "recommended_format": "CMS canonical fix",
+   "priority": "Critical",
+   "effort": "Low"
+  },
+  {
+   "topic": "Resources/blog hub (no blog exists)",
+   "gap_type": "Missing hub",
+   "funnel_stage": "Awareness",
+   "why_it_matters": "No informational surface to capture cost, permit and process queries; zero internal topical depth",
+   "recommended_format": "Hub page /resources with 6-8 spokes",
+   "priority": "High",
+   "effort": "Medium"
+  },
+  {
+   "topic": "Framing cost guide for Tucson / Southern AZ",
+   "gap_type": "Missing informational",
+   "funnel_stage": "Consideration",
+   "why_it_matters": "Cost-intent queries are served by aggregators with conflicting figures; a local guide with explained ranges earns trust",
+   "recommended_format": "Long-form guide with range table (cite sources, no invented prices)",
+   "priority": "High",
+   "effort": "Medium"
+  },
+  {
+   "topic": "Home addition and framing permit guide (City of Tucson vs Pima County vs other towns)",
+   "gap_type": "Missing informational",
+   "funnel_stage": "Awareness",
+   "why_it_matters": "Gov pages rank but are not contractor-friendly; a plain-language guide supports additions leads",
+   "recommended_format": "Guide with links to official pages",
+   "priority": "High",
+   "effort": "Medium"
+  },
+  {
+   "topic": "Per-service project case studies",
+   "gap_type": "Missing proof",
+   "funnel_stage": "Decision",
+   "why_it_matters": "Single /OurProjects page; competitors show third-party project photos",
+   "recommended_format": "One case study per service (custom home, commercial, renovation, addition) with TO CONFIRM facts",
+   "priority": "High",
+   "effort": "Medium"
+  },
+  {
+   "topic": "Licence verification and trust page (ROC, bonded, insured)",
+   "gap_type": "Trust/E-E-A-T",
+   "funnel_stage": "Decision",
+   "why_it_matters": "Licence claims appear on 18 pages but unverifiable in WebSearch; verification path builds trust",
+   "recommended_format": "Page with ROC lookup steps and certificates (owner to supply)",
+   "priority": "Medium",
+   "effort": "Low"
+  },
+  {
+   "topic": "Third-party reviews (GBP, BBB, Thumbtack)",
+   "gap_type": "Off-site proof",
+   "funnel_stage": "Decision",
+   "why_it_matters": "Competitors' ratings are visible in SERP; target not seen",
+   "recommended_format": "Claim/complete profiles, review request flow",
+   "priority": "High",
+   "effort": "Medium"
+  },
+  {
+   "topic": "Wood vs steel framing for Arizona climate",
+   "gap_type": "Missing informational",
+   "funnel_stage": "Consideration",
+   "why_it_matters": "Differentiates a structural framing specialist; low observed competition from contractors",
+   "recommended_format": "Comparison guide",
+   "priority": "Medium",
+   "effort": "Medium"
+  },
+  {
+   "topic": "Framing vs finish carpentry and what a framing contractor does",
+   "gap_type": "Missing informational",
+   "funnel_stage": "Awareness",
+   "why_it_matters": "Brand name says carpentry; clarifies scope and captures definitional queries",
+   "recommended_format": "Explainer",
+   "priority": "Low",
+   "effort": "Low"
+  },
+  {
+   "topic": "Unique local content on 10 city pages",
+   "gap_type": "Thin/duplicate content",
+   "funnel_stage": "Consideration",
+   "why_it_matters": "City pages share a template (keyword-discovery shows identical phrases across 9 pages); need distinct local detail",
+   "recommended_format": "Rewrite with local projects, permitting authority, neighborhoods",
+   "priority": "High",
+   "effort": "High"
+  },
+  {
+   "topic": "Duplicate GHL preview URLs indexed on app.gohighlevel.com",
+   "gap_type": "Duplicate content",
+   "funnel_stage": "All",
+   "why_it_matters": "WebSearch returned the site's pages under app.gohighlevel.com/v2/preview/*, which can compete with or outrank the domain",
+   "recommended_format": "Disable/noindex previews, confirm in GHL",
+   "priority": "Medium",
+   "effort": "Low"
+  },
+  {
+   "topic": "Oro Valley / Catalina Foothills / Tucson neighbourhood coverage",
+   "gap_type": "Missing location",
+   "funnel_stage": "Commercial",
+   "why_it_matters": "Neighbouring areas seen in competitor SERPs and not covered; confirm service area first",
+   "recommended_format": "New location pages (TO CONFIRM service area)",
+   "priority": "Low",
+   "effort": "Medium"
+  }
+ ],
+ "hub_and_spoke": {
+  "hub": {
+   "url": "https://prestigeazcarpentry.com/resources (new)",
+   "topic": "Framing in Tucson and Southern Arizona: costs, permits, process"
+  },
+  "clusters": [
+   {
+    "name": "Cost and planning",
+    "spokes": [
+     "framing cost guide",
+     "home addition cost",
+     "framing timeline"
+    ]
+   },
+   {
+    "name": "Permits and compliance",
+    "spokes": [
+     "home addition permits Tucson/Pima",
+     "verify ROC licence",
+     "working with GCs on commercial framing"
+    ]
+   },
+   {
+    "name": "Materials and methods",
+    "spokes": [
+     "wood vs steel framing in Arizona",
+     "framing vs finish carpentry",
+     "second-story additions"
+    ]
+   }
+  ],
+  "links": "Each spoke links to /resources and to its closest service page (CustomHomeFraming, commercialframing, renovation, homeadditions); service pages link back to relevant spokes; every city page links to /TucsonAZ and one service page. Wordcount: pillar 2500-4000 and spoke 1200-1800 are coverage floors, not ranking targets.",
+  "cannibalization": "Case-variant duplicates (/Renovation vs /renovation, /HomeAdditions vs /homeadditions, / vs /home) and the 10 near-identical city pages are the main cannibalization risks; canonicals pointing to /contact make all of them equivalent to Google."
+ }
+}
