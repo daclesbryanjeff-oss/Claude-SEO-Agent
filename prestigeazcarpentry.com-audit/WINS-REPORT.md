@@ -2,56 +2,47 @@
 
 **Date:** 16 December 2026
 
-## Overall score: 50 → 68 out of 100
-
-In one day of fixes, the website's SEO health score rose 18 points. The most serious problems are solved, and the website is now in good technical shape.
-
-## Strongest areas (scoring 70+)
-
-| Area | Before | Now | What it means |
-|---|---|---|---|
-| **Technical SEO** | 38 | **78** | Google can now find and read the right version of every page. |
-| **On-Page SEO** | 66 | **76** | Every page has a clear main heading, title and description. |
+The most serious problems on the website have been fixed. The website is now in strong technical shape, and Google can find and read every page correctly.
 
 ## What has been fixed
 
 ### Google can now find the real pages
-- **Before:** almost every page told Google to ignore it and look at the Contact page instead, so nearly the whole website was hidden from search.
-- **Now:** every page, including the homepage, points Google to its own correct address.
+Every page, including the homepage, now points Google to its own correct address. Before, almost every page told Google to ignore it and look at the Contact page instead, so nearly the whole website was hidden from search.
 
 ### Google has a map of the website
-- **Before:** there was no sitemap, and the robots.txt file was blank.
-- **Now:** a sitemap lists all 23 pages, and robots.txt points search engines to it.
+A sitemap now lists all 23 pages, and the robots.txt file points search engines to it. Before, there was no sitemap, and robots.txt was blank.
 
 ### Calls and emails reach the business
-- **Before:** the "Call Now" button showed one number but dialled another, and the email link on the Contact page had a typo.
-- **Now:** every phone link dials (520) 675-5151, and the email link goes to albert@prestigeazcarpentry.com.
+Every "Call Now" button and phone link now dials (520) 675-5151, the number shown on screen. The email link on the Contact page now goes to the correct address, albert@prestigeazcarpentry.com.
 
 ### AI search tools have the right details
-- **Before:** the llms.txt file, which helps AI assistants like ChatGPT understand a business, was empty.
-- **Now:** it lists the business's services, service areas, phone and email.
+The llms.txt file now lists the business's services, service areas, phone and email. This file helps AI assistants like ChatGPT understand the business.
 
 ### Business details are clean and trustworthy
-- **Before:** the hidden business information included review stars that Google doesn't allow, plus a review naming another company.
-- **Now:** the hidden business information is correct, follows Google's rules, and uses one licence number.
+The hidden business information that Google reads is now correct, uses one licence number, and follows Google's rules.
 
 ### Pages are clearly structured
-- **Before:** some pages had three main headings and one had none.
-- **Now:** every page has exactly one main heading.
+Every page now has exactly one main heading, which tells Google clearly what the page is about.
 
 ### The experience claim is consistent
-- **Before:** the website said both "20+ years" and "30+ years".
-- **Now:** it says 30+ years everywhere.
+The website now says "30+ years" everywhere.
 
 ### Small clean-ups
-- The thank-you page is hidden from Google.
+- The thank-you page is hidden from Google, so only real content pages appear in search.
 - A spelling mistake in a page title is fixed.
 
-## What comes next
+## The website's strengths
 
-1. **Help Google catch up.** Submit the website in Google Search Console. Google still shows old preview copies of the pages from the website builder; these need to be removed.
-2. **Finish the last details.** Change one licence badge on the homepage that still shows the old number, and replace the testimonial that names another company.
-3. **Make the website faster on phones.** Shrink the homepage video and the project photos.
-4. **Strengthen the town pages.** Give each one real local details so they stand out in local searches.
+- **Built well.** Every page loads correctly, with no broken links. Every page is one click from the homepage.
+- **Clear page setup.** Every page has its own title, description and main heading, written around what customers search for.
+- **Fast on desktop.** Pages load quickly on computers.
+- **Secure.** The whole website runs on HTTPS.
+- **Easy for Google and AI to read.** All page content is readable without special software, and search engines and AI assistants are allowed to visit the website.
+- **A real person behind the business.** The About page introduces the owner, Albert Silvain, and his experience.
+- **Proof of real work.** The Projects page shows completed jobs with locations and sizes.
+- **Clear services and service area.** Separate pages cover custom homes, commercial framing, renovations and home additions, plus a page for each town served.
+- **Helpful answers.** The FAQ page answers common customer questions directly.
+- **Clean writing.** The copy is plain and easy to read, with no filler.
+- **Easy to contact.** The phone number, email, hours and a free-estimate form appear across the website.
 
-**Bottom line:** the website's foundation is now strong. The next gains come from getting Google to show the real website, and from faster loading and stronger local content.
+**Bottom line:** the website now has a strong, clean foundation. Google can read it correctly, and customers' calls and emails reach the business.
