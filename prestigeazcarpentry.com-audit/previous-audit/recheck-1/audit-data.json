@@ -1,0 +1,2425 @@
+{
+ "meta": {
+  "domain": "prestigeazcarpentry.com",
+  "url": "https://prestigeazcarpentry.com/",
+  "audit_date": "2026-12-16",
+  "pages_crawled": 27,
+  "html_pages": 27,
+  "sitemap_urls": 23,
+  "data_sources": [
+   "Playwright render (system, via proxy)",
+   "curl header checks",
+   "page_checks.py --file",
+   "content_quality.py",
+   "metadata_template.py",
+   "keyword_discover.py",
+   "Playwright lab CWV approximation",
+   "WebSearch"
+  ],
+  "unavailable": [
+   "GSC",
+   "GA4",
+   "CrUX",
+   "PageSpeed Insights (keyless quota 429)",
+   "DataForSEO",
+   "Moz/Bing backlinks",
+   "Common Crawl",
+   "Lighthouse",
+   "transport_check.py (no local DNS)",
+   "HTTP->HTTPS redirect test",
+   "GoHighLevel chat/form backend (blocked hosts)"
+  ],
+  "audit_type": "Re-audit after fixes (previous audit same day, score 50; archived in previous-audit/)"
+ },
+ "summary": {
+  "health_score": 60,
+  "business_type": "Local contractor (hybrid/service-area): structural framing and carpentry, Tucson and Southern Arizona",
+  "verdict": "Re-audit after the GoHighLevel fixes: the score rises from 50 to 60/100. The biggest blocker is fixed: every page except the homepage now tells Google it is the main version of itself, and the phone, email, robots.txt, sitemap and llms.txt are all correct. Two things now hold the site back. First, Google has not caught up yet: searches still show only the builder preview copies, so the site needs Search Console submission and the preview links removed. Second, the trust facts still conflict (two licence numbers, 20+ vs 30+ years, a testimonial naming another company), and the new review markup spreads that testimonial to 19 pages. Mobile speed and the near-identical city pages are unchanged.",
+  "top_findings": [
+   "Google still shows only app.gohighlevel.com preview copies of the site (19 preview URLs, some with the old phone number); the real domain is not yet listed (technical, geo)",
+   "Homepage canonical points to /home instead of /, and /renovation points to /Renovation (technical)",
+   "Self-serving review stars (AggregateRating) added to 19 pages, including a testimonial naming 'Do It All Contracting' (schema, content)",
+   "Licence number still conflicts (ROC 262618 in the hero and footer vs 362618 elsewhere), plus '20+' vs '30+' years (content, local)",
+   "Mobile speed unchanged: 4.4 MB homepage video and ~27 MB project gallery (performance, images)",
+   "10 city pages remain 70-87% identical templates, including Greater Phoenix Valley (content, local)"
+  ],
+  "quick_wins": [
+   "Set the Home page canonical to https://prestigeazcarpentry.com/ and the Renovation page canonical to /renovation; delete or redirect /home, /Renovation and /HomeAdditions",
+   "Verify the site in Google Search Console, submit sitemap.xml and request indexing for the homepage, 4 service pages and 10 city pages",
+   "Ask GoHighLevel support to noindex or expire the app.gohighlevel.com/v2/preview/* links",
+   "Remove aggregateRating and review from the JSON-LD on every page",
+   "Confirm the ROC number on azroc.gov and use only that number in the hero, footer, FAQ and schema; pick one years-in-business figure",
+   "Replace or remove the 'Do It All Contracting' testimonial",
+   "Fix the /thankyou title typo ('Tuscon') and give /sahuarita one H1"
+  ],
+  "progress": [
+   "Canonical tags now point to each page's own URL on 25 of 27 crawled URLs (was 0 of 24); the /about <-> /contact loop is gone",
+   "'Call Now' and phone links on every page now dial (520) 675-5151, matching the number shown (was (520) 445-5824 on 23 pages)",
+   "The /contact email link now goes to albert@prestigeazcarpentry.com (was albert@prestigecarpentry.com)",
+   "robots.txt now allows all crawlers and lists the sitemap (was empty)",
+   "XML sitemap is live with 23 URLs, one per page, no case duplicates (was missing)",
+   "llms.txt is live with the confirmed phone, email, services and service areas (was empty)",
+   "/thankyou is now noindex, nofollow",
+   "JSON-LD on every page now uses the confirmed phone and email"
+  ]
+ },
+ "categories": [
+  {
+   "name": "Technical SEO",
+   "score": 70,
+   "weight": 22,
+   "what_works": [
+    "Fixed since previous audit: Canonical tags now point to each page's own URL on 25 of 27 crawled URLs (was 0 of 24); the /about <-> /contact loop is gone",
+    "Fixed since previous audit: 'Call Now' and phone links on every page now dial (520) 675-5151, matching the number shown (was (520) 445-5824 on 23 pages)",
+    "Fixed since previous audit: The /contact email link now goes to albert@prestigeazcarpentry.com (was albert@prestigecarpentry.com)",
+    "Fixed since previous audit: robots.txt now allows all crawlers and lists the sitemap (was empty)",
+    "Fixed since previous audit: XML sitemap is live with 23 URLs, one per page, no case duplicates (was missing)",
+    "Fixed since previous audit: /thankyou is now noindex, nofollow",
+    "HTTPS + HTTP/2; www 301s to apex in one hop",
+    "Server-side rendered: raw HTML equals rendered DOM for title/H1/canonical/JSON-LD on all 24 pages",
+    "All 24 pages return 200 and sit at click depth 1 from the homepage; no broken internal links",
+    "True 404 status with noindex on missing URLs",
+    "Brotli compression; viewport and lang on every page; no mixed content; no meta robots noindex on content pages",
+    "All 24 crawled URLs return 200",
+    "www to apex 301 works",
+    "Small site, fully discoverable by internal links"
+   ],
+   "findings": [
+    {
+     "title": "Homepage canonical points to /home instead of /",
+     "severity": "High",
+     "description": "Both https://prestigeazcarpentry.com/ and /home declare <link rel=canonical href=https://prestigeazcarpentry.com/home>. The sitemap lists the root URL. The homepage is the most important page, and its canonical names a duplicate URL that is not in the sitemap, so Google gets mixed signals about which homepage to show.",
+     "recommendation": "In GoHighLevel, open the Home page > Settings > SEO Meta Data and set Canonical URL to https://prestigeazcarpentry.com/ (or clear it). If a separate /home page exists in the builder, delete it or set it to redirect to /.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "curl https://prestigeazcarpentry.com/ | grep canonical shows href=\"https://prestigeazcarpentry.com/\""
+    },
+    {
+     "title": "/renovation canonical uses a different URL case than the sitemap",
+     "severity": "Medium",
+     "description": "/renovation and /Renovation both declare canonical https://prestigeazcarpentry.com/Renovation (capital R), while the sitemap lists /renovation. URLs are case-sensitive, so the sitemap and canonical disagree. /HomeAdditions and /homeadditions are already correct (both point to /homeadditions).",
+     "recommendation": "Set the Renovation page's Canonical URL to https://prestigeazcarpentry.com/renovation, then delete or redirect the duplicate /Renovation page.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "Canonical on /renovation equals the sitemap URL /renovation"
+    },
+    {
+     "title": "Google still lists builder preview copies instead of the real domain",
+     "severity": "Critical",
+     "description": "A site:prestigeazcarpentry.com search and a brand search on 2026-12-16 still returned only app.gohighlevel.com/v2/preview/* pages (19 preview URLs), some showing the old phone number (520) 445-5824. The canonical fixes are live but Google has not recrawled yet; the preview copies will keep competing until they are removed.",
+     "recommendation": "In Google Search Console, submit the sitemap and use URL Inspection > Request Indexing on the homepage, service pages and city pages. Ask GoHighLevel support how to make preview links noindex or expire them, and check that no live page links to a preview URL.",
+     "effort": "Medium",
+     "surface": "Off-Site Accounts",
+     "verify_check": "site:prestigeazcarpentry.com returns prestigeazcarpentry.com pages and no app.gohighlevel.com preview pages"
+    },
+    {
+     "title": "No security headers",
+     "severity": "High",
+     "description": "curl -sSI on / and inner pages shows no HSTS, CSP, X-Frame-Options, X-Content-Type-Options, Referrer-Policy or Permissions-Policy. Platform-controlled (GHL behind Cloudflare).",
+     "recommendation": "Add via Cloudflare transform rules only if the owner controls the zone; otherwise record as a platform limitation. Not a direct ranking factor.",
+     "effort": "Medium",
+     "surface": "Hosting/DNS",
+     "verify_check": "curl -sSI https://prestigeazcarpentry.com/ shows strict-transport-security and the other headers"
+    },
+    {
+     "title": "Duplicate URLs: /Renovation vs /renovation, /HomeAdditions vs /homeadditions, / vs /home, trailing slash",
+     "severity": "Medium",
+     "description": "All return 200 with near-identical bytes and no redirect (curl confirmed): /Renovation 533,715 vs /renovation 533,696; /HomeAdditions 572,123 vs /homeadditions 572,101; / 758,205 vs /home 758,200; /about/ also 200. Same title and description on each pair. Internal links split between variants (nav 'Home' -> /home; homepage tiles -> /Renovation, /HomeAdditions).",
+     "recommendation": "Keep one URL per page, delete duplicate pages, 301 /home -> /, /Renovation -> /renovation, /HomeAdditions -> /homeadditions via GHL Redirects, and update nav/tile links.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "curl -sI on each duplicate returns 301 to the preferred URL"
+    },
+    {
+     "title": "First content image lazy-loaded and images lack dimensions; heavy inline payload",
+     "severity": "Medium",
+     "description": "loading=lazy on the first image on 24/24 pages (LCP delay); images without width/height on 24/24 (23 images on /OurProjects; CLS risk). Homepage HTML 758 KB raw (about 86 KB brotli), about 561 KB of it inline script/style (253 KB state JSON, 192 KB CSS). No lab or field CWV data available (PSI quota exhausted, no CrUX).",
+     "recommendation": "Turn off lazy loading on the hero image and set image dimensions in the GHL builder where the option exists (TO CONFIRM); run PageSpeed Insights manually after the canonical fix.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "PageSpeed Insights LCP element not lazy-loaded; CLS under 0.1"
+    },
+    {
+     "title": "404 page is a bare meta-refresh/JS redirect to the www homepage",
+     "severity": "Low",
+     "description": "/nonexistent-page-xyz returns true 404 with x-robots-tag noindex, but body is a bare page that meta-refreshes to https://www.prestigeazcarpentry.com/ (then 301 to apex). Search-safe, poor UX.",
+     "recommendation": "Configure a custom 404 page with navigation if GHL allows (TO CONFIRM).",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "curl -s on a missing URL shows a helpful 404 body with status 404"
+    },
+    {
+     "title": "Inconsistent URL naming and uppercase slugs",
+     "severity": "Low",
+     "description": "14/24 URLs contain uppercase. Mixed conventions: /CustomHomeFraming, /commercialframing, /RioRicOAZ, /FramingContractorinBensonAZ, /sahuarita, /GreaterPhoenixValley.",
+     "recommendation": "Adopt lowercase hyphenated slugs (e.g. /rio-rico-az, /benson-az) with 301s from all old URLs, in one change window together with the canonical fix.",
+     "effort": "Medium",
+     "surface": "Codebase/CMS",
+     "verify_check": "all URLs lowercase; old URLs 301 to new"
+    },
+    {
+     "title": "Console errors (13 on home, 12 on /contact, 7 elsewhere)",
+     "severity": "Info",
+     "description": "Nearly all are ERR_TUNNEL_CONNECTION_FAILED caused by sandbox network blocks (LeadConnector, GTM, Cloudflare), not site defects. One homepage error is a real 404 subresource (URL not captured).",
+     "recommendation": "Re-check in Chrome DevTools on a normal network and fix the 404 resource.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "DevTools console shows no 404 resource errors on /"
+    },
+    {
+     "title": "Tel link inconsistent and malformed; empty llms.txt; links without text",
+     "severity": "Low",
+     "description": "Homepage tel href 'tel: (520) 445-5824' differs from visible text '(520) 675 5151' and schema +1-520-675-5151. /llms.txt is 200 with 0 bytes. Facebook icon link has no accessible name on 24/24 pages. Schema absent on 6 pages (about, OurProjects, contact, FAQ, privacy, terms).",
+     "recommendation": "Use one confirmed phone number in href, text and schema (TO CONFIRM which); add aria-label to the Facebook link; populate or remove llms.txt.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "tel href matches visible number and schema telephone"
+    },
+    {
+     "title": "Case and path duplicates",
+     "severity": "Medium",
+     "description": "/Renovation and /renovation, /HomeAdditions and /homeadditions, and / and /home all return 200 with identical content; /tucsonaz and /renovation/ also 200, so routing is case-insensitive.",
+     "recommendation": "Consolidate with self-canonical on the lowercase/primary URL and 301 where the platform allows; list only one version in the sitemap.",
+     "effort": "Medium",
+     "surface": "Codebase/CMS",
+     "verify_check": "Variant URLs 301 or canonical to the primary URL"
+    },
+    {
+     "title": "Location pages: possible templated content",
+     "severity": "Medium",
+     "description": "10 city pages (609-708 words). Shingle overlap between city pages averages 0.60-0.68 but includes shared boilerplate, so the unique share is unmeasured. Count is under the 30/50 gates.",
+     "recommendation": "Verify at least 60% unique body copy per city page and add local project details before creating more city pages.",
+     "effort": "Medium",
+     "surface": "Codebase/CMS",
+     "verify_check": "Manual diff of main content per city page"
+    },
+    {
+     "title": "Inconsistent URL naming",
+     "severity": "Low",
+     "description": "CamelCase and irregular slugs (/RioRicOAZ, /FramingContractorinBensonAZ, /sahuarita).",
+     "recommendation": "Leave as is unless 301s are implemented; sitemap uses live URLs.",
+     "effort": "Medium",
+     "surface": "Codebase/CMS",
+     "verify_check": "n/a"
+    }
+   ]
+  },
+  {
+   "name": "Content Quality",
+   "score": 58,
+   "weight": 23,
+   "what_works": [
+    "Fixed since previous audit: one phone number, (520) 675-5151, is now used in every link on every page",
+    "Clean, filler-free plain-English copy (content_quality.py filler 0, AI-pattern 0 on all pages)",
+    "Named owner (Albert Silvain) with career history on /about",
+    "/OurProjects lists 6 projects with locations and sizes and descriptive image alt text",
+    "Consistent business hours, service-area list, address and email across pages",
+    "metadata_template.py site_risk low, no shared CTA phrases; titles/descriptions are unique per path",
+    "Privacy and Terms pages present"
+   ],
+   "findings": [
+    {
+     "title": "City pages are near-duplicate templates",
+     "severity": "High",
+     "description": "10 city pages: mean exact-sentence overlap 0.75, 5-gram overlap 0.78; 70-87% of each page appears on a sibling. MaranaAZ vs NogalesAZ differ by city name, one sentence and 2 bullets. No local content.",
+     "recommendation": "Add genuine local detail (named local projects, jurisdictions/permits, service radius) or consolidate low-value cities into one Service Areas page.",
+     "effort": "High",
+     "surface": "Codebase/CMS",
+     "verify_check": "Re-run sentence-overlap on city pages; target <40% shared 5-grams"
+    },
+    {
+     "title": "Service pages thin and overlapping",
+     "severity": "Medium",
+     "description": "4 service pages 417-463 body words; 53-62% of text shared with siblings; no process, materials, timelines, or project photos. Below 800-word service coverage floor (not a ranking factor).",
+     "recommendation": "Expand each with scope, process, materials, timelines, FAQs and 1-2 real projects with photos.",
+     "effort": "Medium",
+     "surface": "Codebase/CMS",
+     "verify_check": "Body word count and unique-text ratio per page"
+    },
+    {
+     "title": "Exact duplicate pages by URL case and /home",
+     "severity": "High",
+     "description": "/Renovation=/renovation, /HomeAdditions=/homeadditions, /=/home: identical text, title, description; all 200.",
+     "recommendation": "301 duplicates to one canonical URL each; update internal links.",
+     "effort": "Low",
+     "surface": "Hosting/DNS",
+     "verify_check": "curl -I each duplicate returns 301 to canonical"
+    },
+    {
+     "title": "Licence number conflicts: ROC 262618 vs 362618",
+     "severity": "High",
+     "description": "Still present after the fixes: the homepage hero and the footer on every page show ROC 262618, while the homepage stats bar, FAQ answers, city pages and JSON-LD show ROC 362618. Homepage hero shows ROC 262618 (2x); 332 other occurrences, schema and footer show 362618. Trust-critical for a contractor.",
+     "recommendation": "Correct the homepage hero text after verifying the number on the AZ Registrar of Contractors lookup (TO CONFIRM).",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "grep '262618' returns nothing; ROC lookup matches"
+    },
+    {
+     "title": "Experience claim inconsistency: 20+ vs 30+ years",
+     "severity": "Medium",
+     "description": "Still present: the homepage says both '20+ years' (Custom Home Framing card) and '30+ years' (hero and stats bar). Homepage Custom Home Framing card says 20+ years; everywhere else 30+/three decades. 30+ and '500+ Structures Framed' lack evidence.",
+     "recommendation": "Fix card text; state a founding/start year and basis for counts (TO CONFIRM).",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "grep '20+ years' returns nothing"
+    },
+    {
+     "title": "Testimonial names a different company and is off-topic",
+     "severity": "High",
+     "description": "Still present after the fixes, on 25 of 27 pages and inside the JSON-LD review markup. First testimonial says 'We had Do It All Contracting complete a bathroom remodel', repeated on all content pages and in homepage Review JSON-LD. Third review credits 'Jerry' and has a grammar gap.",
+     "recommendation": "Verify provenance with owner; remove or correct, replace with framing-specific reviews; drop self-serving Review markup unless compliant.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "Testimonial text and schema reviewBody updated"
+    },
+    {
+     "title": "Identical testimonial and CTA block on every page",
+     "severity": "Medium",
+     "description": "Same 3 testimonials plus CTA/footer text (~120 words) on 23 pages dilutes uniqueness and relevance.",
+     "recommendation": "Show 1 page-relevant testimonial per page; link to Google reviews.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "Distinct testimonial per page type"
+    },
+    {
+     "title": "FAQ content defects",
+     "severity": "Medium",
+     "description": "/home FAQ answers 'custom home framing' with licence text; /FrequentlyAskedQuestions repeats the GC answer for 'What makes Prestige different?'. Meta promises costs and materials not covered. No FAQPage markup.",
+     "recommendation": "Write real answers (including differentiator and cost drivers), then add matching FAQPage JSON-LD.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "Each question has a unique answer"
+    },
+    {
+     "title": "Weak E-E-A-T proof for a contractor",
+     "severity": "Medium",
+     "description": "No bond/insurer detail, ROC lookup link, third-party recognition, dated projects, before/after photos; owner byline absent on service/city pages; Person schema absent.",
+     "recommendation": "Add ROC lookup link, insurance/bond statement (TO CONFIRM), dated project case studies, owner bio box on service pages.",
+     "effort": "Medium",
+     "surface": "Codebase/CMS",
+     "verify_check": "About/service pages show owner byline and verifiable credentials"
+    },
+    {
+     "title": "Metadata: skeleton titles, truncation, brand missing",
+     "severity": "Low",
+     "description": "Nine city titles share one skeleton; 12 titles are 60-66 chars; only /about and policy pages carry brand. metadata_template.py: site_risk low, 9 brand-suffix-in-description flags. FAQ description claims content not on page.",
+     "recommendation": "Apply fixes/04-titles-and-descriptions.csv.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "Titles <=60 chars, unique, include brand"
+    },
+    {
+     "title": "Readability/heading issues",
+     "severity": "Low",
+     "description": "Generic superlatives; homepage and /contact have 3 H1s; /sahuarita has 0 H1; /contact only 258 body words (thin-content flag).",
+     "recommendation": "One H1 per page; add contact details, service area, hours and map to /contact.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "H1 count = 1 on every page"
+    },
+    {
+     "title": "No freshness or authorship signals",
+     "severity": "Low",
+     "description": "No dates on projects, no updated stamps, no blog/resources; llms.txt empty.",
+     "recommendation": "Date project entries; add periodic project write-ups.",
+     "effort": "Medium",
+     "surface": "Codebase/CMS",
+     "verify_check": "Dated entries visible"
+    }
+   ]
+  },
+  {
+   "name": "On-Page SEO",
+   "score": 67,
+   "weight": 20,
+   "what_works": [
+    "Fixed since previous audit: /thankyou is noindex, so the form thank-you page will not appear in Google",
+    "Unique, keyword-first titles on every unique page; meta descriptions present on 24/24 within 132-156 characters",
+    "Exactly one H1 on 20 of 24 URLs with consistent 'Framing Contractor in <City>, AZ' pattern on city pages",
+    "Every page 493 to 1,074 words; no thin pages",
+    "Open Graph and Twitter card tags on every page; lang, viewport and charset present",
+    "Descriptive keyword nav anchors; every page linked from every other page"
+   ],
+   "findings": [
+    {
+     "title": "/sahuarita has no H1 (hero heading is an H2)",
+     "severity": "High",
+     "description": "Raw and rendered HTML on /sahuarita contain 0 H1s; 'Framing Contractor in Sahuarita, AZ' is an h2. All other city pages use an H1 of the same pattern.",
+     "recommendation": "In the GHL page builder set the hero heading element's tag to H1 and demote nothing else; publish and re-check.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "curl -s https://prestigeazcarpentry.com/sahuarita | grep -c '<h1' returns 1"
+    },
+    {
+     "title": "Homepage and /contact have 3 H1s each (shared estimate block)",
+     "severity": "Medium",
+     "description": "Home H1s: 'Expert Structural Framing based in Tucson AZ', 'Get a Free Estimate', 'We respond quickly'. Contact H1s: 'Request Estimate', 'Get a Free Estimate', 'We respond quickly'. The last two come from a shared estimate/CTA block marked up as H1.",
+     "recommendation": "Change the CTA block headings to H2/H3 or paragraph; if it is a global/saved section, fix once. On /contact make the H1 keyworded, e.g. 'Request a Framing Estimate in Tucson, AZ'.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "Each page has exactly one H1"
+    },
+    {
+     "title": "10 titles exceed 60 characters; homepage title lacks brand",
+     "severity": "Medium",
+     "description": "Titles 61-66 chars on /, /home, /TucsonAZ, /MaranaAZ, /NogalesAZ, /GreaterPhoenixValley, /TubacAZ, /VailAZ, /GreenValleyAZ, /sahuarita; the shared 'Residential & Commercial Experts' suffix is the cause. Brand name appears only in titles of /about, /privacy, /terms.",
+     "recommendation": "Trim to about 55-60 characters, e.g. 'Framing Contractor Vail AZ | Prestige Carpentry'; add brand to homepage title.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "All titles at or below 60 characters"
+    },
+    {
+     "title": "Duplicate titles and descriptions on duplicate URL pairs; renovation vs home addition overlap",
+     "severity": "Medium",
+     "description": "/ = /home, /Renovation = /renovation, /HomeAdditions = /homeadditions share identical titles and descriptions. /renovation title also targets 'Home Additions & Remodels', overlapping /homeadditions.",
+     "recommendation": "Remove duplicate pages with 301s (see technical.md); tighten /renovation title to renovation/remodel framing only.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "Each indexable URL has a unique title and description"
+    },
+    {
+     "title": "Weak image alt text; empty alts on every page",
+     "severity": "Medium",
+     "description": "Empty alt on the hero/logo image on all pages (3-4 images per page); /OurProjects has 23 images with formulaic alts ('Custom Luxury Residence 4', used twice) and 3 empty; homepage reuses one image file with 3 different alts.",
+     "recommendation": "Write descriptive, location-aware alts for real project photos; keep empty alt only for decorative images. Do not state project facts not confirmed by owner (TO CONFIRM).",
+     "effort": "Medium",
+     "surface": "Codebase/CMS",
+     "verify_check": "No duplicate or numbered placeholder alts on /OurProjects"
+    },
+    {
+     "title": "Templated city pages with high similarity",
+     "severity": "Medium",
+     "description": "10 city/area pages share a template; Vail vs Tubac sample text similarity about 0.85 (first 6,000 characters, one sample pair only). Word counts 609-708.",
+     "recommendation": "Add unique local content per city (local projects, permitting, nearby landmarks, local testimonials) once canonicals are fixed.",
+     "effort": "High",
+     "surface": "Codebase/CMS",
+     "verify_check": "Each city page has distinct body copy and local proof"
+    },
+    {
+     "title": "Generic and URL-as-text anchors; inconsistent link targets",
+     "severity": "Low",
+     "description": "Four 'Learn More' tiles and three raw-URL anchors ('https://prestigeazcarpentry.com/home') on the homepage; Facebook link has no accessible name on 24/24 pages; nav 'Home' goes to /home (122 links vs 2 to /); tiles link to /Renovation and /HomeAdditions.",
+     "recommendation": "Use descriptive anchors ('Custom home framing in Tucson'), add aria-label to social links, and point all links at the preferred URLs.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "No 'Learn More' anchors; links point to the preferred lowercase URLs"
+    },
+    {
+     "title": "meta keywords and og:keywords on every page",
+     "severity": "Low",
+     "description": "Each page has <meta name=keywords> and <meta property=og:keywords> with 10 comma-separated phrases. Google ignores meta keywords; og:keywords is not an Open Graph property. Reveals targeting to competitors; mild stuffing signal.",
+     "recommendation": "Clear the Keywords field in GHL SEO & Meta Tags (label TO CONFIRM) on all pages; low priority.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "No keywords meta in page source"
+    },
+    {
+     "title": "Repeated generic H2s",
+     "severity": "Low",
+     "description": "'Testimonials' and 'Ready to Start Your Project?' appear as H2 on 22 pages each; heading-level skips on 4 URLs.",
+     "recommendation": "Make CTA H2s contextual to the page topic and fix heading order.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "H2s differ per page; no level skips"
+    },
+    {
+     "title": "/thankyou title misspells Tucson as 'Tuscon'",
+     "severity": "Low",
+     "description": "Title: 'Thank You | Prestige Carpentry – Tuscon AZ Custom Carpentry Services'. The page is noindex, so search impact is small, but it is visible in browser tabs.",
+     "recommendation": "Change 'Tuscon' to 'Tucson' in the page title.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "Title on /thankyou reads 'Tucson'"
+    }
+   ]
+  },
+  {
+   "name": "Schema / Structured Data",
+   "score": 40,
+   "weight": 10,
+   "what_works": [
+    "Fixed since previous audit: every page's JSON-LD uses telephone +1-520-675-5151 and email albert@prestigeazcarpentry.com",
+    "Valid JSON-LD with https://schema.org context on 18 of 24 pages",
+    "PostalAddress, hours, email and image data are consistent with visible content",
+    "Service nodes exist on service pages",
+    "Absolute image URLs on CDN"
+   ],
+   "findings": [
+    {
+     "title": "Self-serving AggregateRating and Review markup now on 19 pages (spread since the previous audit)",
+     "severity": "High",
+     "description": "The updated JSON-LD adds AggregateRating (ratingValue 5, reviewCount 3) on 19 of 27 URLs and Review nodes on 25. These are the business's own testimonials marked up on its own LocalBusiness/GeneralContractor entity. Google does not show review stars for self-serving reviews of a LocalBusiness, and one of the three reviews names a different company ('Do It All Contracting'), which risks a structured-data manual action.",
+     "recommendation": "Remove the aggregateRating and review properties from the JSON-LD on every page. Keep the testimonials as visible text. Earn star ratings through Google Business Profile reviews instead.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "Rich Results Test on /, /TucsonAZ and /contact shows no Review or AggregateRating on the business entity"
+    },
+    {
+     "title": "Review text names a different company ('Do It All Contracting')",
+     "severity": "High",
+     "description": "Review by 'Allen P.' says 'We had Do It All Contracting complete a bathroom remodel' yet is marked as reviewing Prestige Carpentry; a third review says 'Jerry made it smooth' while the owner is Albert. Mismatched, possibly misattributed content in structured data and on page.",
+     "recommendation": "Confirm with the owner whether these are genuine Prestige reviews; correct or remove the text on-page and in markup.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "grep 'Do It All' returns nothing"
+    },
+    {
+     "title": "Inconsistent/incorrect LocalBusiness type",
+     "severity": "Medium",
+     "description": "Generic LocalBusiness used on most pages; HomeAndConstructionBusiness on /MaranaAZ and /RioRicOAZ; /TubacAZ and /CustomHomeFraming differ again. Several pages emit both LocalBusiness and a separate Organization duplicating the same entity.",
+     "recommendation": "Use one GeneralContractor entity (fixes/01-organization-schema.jsonld) site-wide; drop the duplicate Organization nodes.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "Single GeneralContractor with one @id across pages"
+    },
+    {
+     "title": "Missing or relative/fragment-only @id; entities not linked",
+     "severity": "Medium",
+     "description": "Homepage, /about-less pages, city pages /TucsonAZ /NogalesAZ /Sahuarita etc. have no @id. Where present, ids are bare fragments (#localbusiness, #prestige-carpentry, #prestige-org, #organization) that differ per page, so the entity graph does not resolve to one entity. Service providers on /homeadditions are inline copies.",
+     "recommendation": "Use absolute @id https://prestigeazcarpentry.com/#organization everywhere and reference it from Service.provider.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "All provider/publisher refs resolve to the same absolute @id"
+    },
+    {
+     "title": "Logo hosted on storage.googleapis.com",
+     "severity": "Low",
+     "description": "logo = https://storage.googleapis.com/msgsndr/.../68c02a057cf8d6b9057abd86.png (GoHighLevel bucket path), separate from the assets.cdn.filesafe.space images. Not a stable brand-owned URL.",
+     "recommendation": "Re-upload the logo to the site's media library/filesafe CDN (or own domain), at least 112x112 px, and update logo. Fix file retains the current URL until replaced.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "logo URL returns 200 image on a stable host"
+    },
+    {
+     "title": "areaServed is a flat string list including 'Phoenix Valley' and 'Arizona'",
+     "severity": "Medium",
+     "description": "areaServed is ['Tucson','Vail',...,'Phoenix Valley','Arizona'] (plain strings, mixed granularity). Also repeated identically on every city page rather than being page-specific.",
+     "recommendation": "Use City/Place objects (see fix 01); on each city page, set the Service areaServed to that city only.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "areaServed entries are typed objects"
+    },
+    {
+     "title": "Unlinked or missing ID: ROC licence number conflict on homepage",
+     "severity": "Medium",
+     "description": "Homepage raw HTML contains both 'ROC 362618' (most occurrences, as in audit context) and 'ROC 262618' (4 occurrences in visible text). No credential in schema.",
+     "recommendation": "Verify the licence against the AZ ROC lookup, fix the incorrect on-page occurrence, then add hasCredential. Omitted from fix files.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "Single ROC number site-wide"
+    },
+    {
+     "title": "No JSON-LD on 6 pages",
+     "severity": "Medium",
+     "description": "/about, /OurProjects, /contact, /FrequentlyAskedQuestions, /privacy, /terms have no JSON-LD.",
+     "recommendation": "Add WebPage-level nodes: AboutPage (+ Person Albert Silvain, included in fix 01) on /about, ContactPage on /contact; BreadcrumbList on all inner pages. privacy/terms need nothing beyond BreadcrumbList.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "JSON-LD present on /about and /contact"
+    },
+    {
+     "title": "No BreadcrumbList anywhere; Service markup inconsistent",
+     "severity": "Medium",
+     "description": "No page emits BreadcrumbList. Service nodes exist only on /CustomHomeFraming (4 Services, bare-fragment ids), /commercialframing, /renovation, /Renovation, /homeadditions, /HomeAdditions (provider inlined, placeholder-like descriptions such as \"as listed on the page's Services section\"). City pages have no Service.",
+     "recommendation": "Apply template in fixes/02-page-schema.jsonld to each service and city page; replace placeholder descriptions with real page copy.",
+     "effort": "Medium",
+     "surface": "Codebase/CMS",
+     "verify_check": "Rich Results Test / schema validator passes BreadcrumbList and Service"
+    },
+    {
+     "title": "Markup emitted on duplicate/canonical-looped URLs",
+     "severity": "Medium",
+     "description": "Case-duplicate URLs (/Renovation vs /renovation, /HomeAdditions vs /homeadditions, / vs /home) carry identical JSON-LD; canonicals mostly point to /contact (see audit context), so schema URLs and breadcrumb items conflict with canonical targets.",
+     "recommendation": "Fix canonicals first; use only canonical URLs in schema url/item fields.",
+     "effort": "Medium",
+     "surface": "Codebase/CMS",
+     "verify_check": "Schema URLs equal rel=canonical"
+    },
+    {
+     "title": "Inconsistent value types and a stray url on city pages",
+     "severity": "Low",
+     "description": "ratingValue is string '5' on /VailAZ but number elsewhere; /VailAZ url is https://prestigeazcarpentry.com (no trailing slash, not page URL); /homeadditions JSON-LD is 24.9 KB (largest, inline duplicated provider).",
+     "recommendation": "Resolved by removing ratings and consolidating to the shared graph.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "n/a after fix"
+    },
+    {
+     "title": "No FAQPage markup (informational)",
+     "severity": "Info",
+     "description": "/FrequentlyAskedQuestions has no JSON-LD; its H2s are only Testimonials and CTA, so the page has little Q&A structure in headings. FAQ rich results were retired for all sites 2026-05-07.",
+     "recommendation": "Do not add FAQPage for Google SERP benefit. Optional only if accepting unconfirmed AI/GEO value. No QAPage (no user-submitted Q&A).",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "n/a"
+    },
+    {
+     "title": "No sameAs beyond Facebook; Person for owner absent from most pages",
+     "severity": "Low",
+     "description": "Only external profile found on site: https://www.facebook.com/profile.php?id=61586205973539 (plus Google Maps short link maps.app.goo.gl/SUv18etJPYNdkVje8). Owner Albert Silvain only appears as a founder name string on pages with Organization.",
+     "recommendation": "Link Person node via founder (fix 01). Add GBP/Yelp/BBB sameAs only after confirming they exist.",
+     "effort": "Low",
+     "surface": "Off-Site Accounts",
+     "verify_check": "sameAs lists only confirmed profiles"
+    }
+   ]
+  },
+  {
+   "name": "Performance (CWV)",
+   "score": 55,
+   "weight": 10,
+   "what_works": [
+    "TTFB 170-560 ms in lab, 0.23s via curl; HTML brotli compressed (758 KB raw -> 85.8 KB)",
+    "Cloudflare CDN; images/video cache-control 1 year with HIT",
+    "CLS under 0.1 in lab on all tested pages",
+    "Desktop LCP 0.5-1.3s (Good)",
+    "Fonts use display=swap",
+    "Resized webp variants available via images.leadconnectorhq.com"
+   ],
+   "findings": [
+    {
+     "title": "Home hero background video is 4.4 MB with no poster and is the LCP element",
+     "severity": "High",
+     "description": "mp4 4,377,310 bytes, poster empty. Lab mobile LCP median 46,444 ms (1.6Mbps throttled, via proxy); desktop 1,304 ms.",
+     "recommendation": "Add poster image, compress video under 1 MB or replace with static image on mobile, avoid autoplay of large file.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "Re-run PSI mobile on / and confirm LCP element and LCP under 2.5s"
+    },
+    {
+     "title": "Heavy inline JS/CSS and 758 KB home HTML",
+     "severity": "High",
+     "description": "~269 KB inline JS (NUXT config 258 KB), ~291 KB inline CSS, 98 @font-face; lab mobile long-task excess median 784 ms. Real cost likely higher (GTM/widgets blocked).",
+     "recommendation": "Remove unused custom code/sections, minimise page builder blocks, defer third-party widgets.",
+     "effort": "Medium",
+     "surface": "Codebase/CMS",
+     "verify_check": "PSI TBT and INP in CrUX after change"
+    },
+    {
+     "title": "Excess Google Fonts requests",
+     "severity": "Medium",
+     "description": "8+ separate fonts.googleapis.com stylesheet requests with weights 100-900 and italics for Archivo, Inter, Roboto, Poppins.",
+     "recommendation": "Limit to used families/weights in one request or self-host.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "Network panel shows one font CSS request"
+    },
+    {
+     "title": "Inner-page mobile LCP 2.8-3.5s",
+     "severity": "Medium",
+     "description": "/TucsonAZ 2,760 ms; /contact 3,512 ms (hero jpg). Originals served from assets.cdn.filesafe.space (e.g. 663,551 bytes jpg) vs 93,020-byte webp variant.",
+     "recommendation": "Use resized webp variants for hero images, preload the LCP image.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "Lab LCP under 2.5s mobile"
+    },
+    {
+     "title": "Images lack width/height attributes",
+     "severity": "Low",
+     "description": "All imgs on all 24 crawled pages have no width/height; only 3-4 lazy on home (16 of 20 not lazy).",
+     "recommendation": "Set dimensions/aspect ratios; lazy-load below-fold images.",
+     "effort": "Medium",
+     "surface": "Codebase/CMS",
+     "verify_check": "CLS stays under 0.1 in CrUX"
+    },
+    {
+     "title": "/OurProjects mobile load timed out in lab",
+     "severity": "Low",
+     "description": "3/3 mobile runs exceeded 90s goto timeout (23 images). Desktop fine (784 ms LCP). May be proxy/throttle artifact. TO CONFIRM.",
+     "recommendation": "Retest with PSI when quota available; lazy-load gallery images.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "PSI mobile run on /OurProjects"
+    }
+   ]
+  },
+  {
+   "name": "AI Search Readiness",
+   "score": 55,
+   "weight": 10,
+   "what_works": [
+    "Fixed since previous audit: robots.txt now allows all crawlers and lists the sitemap (was empty)",
+    "Fixed since previous audit: llms.txt is live with the confirmed phone, email, services and service areas (was empty)",
+    "Fixed since previous audit: 'Call Now' and phone links on every page now dial (520) 675-5151, matching the number shown (was (520) 445-5824 on 23 pages)",
+    "robots.txt empty = all AI crawlers allowed; GPTBot/ClaudeBot/PerplexityBot/OAI-SearchBot/Claude-SearchBot UAs all got HTTP 200 (758,205 bytes) with no Cloudflare challenge",
+    "Server-rendered HTML contains full content",
+    "FAQ page uses question H2s with direct self-contained answers",
+    "Named owner bio (Albert Silvain) and ROC number displayed",
+    "LocalBusiness JSON-LD with NAP and areaServed on most pages",
+    "Server HTML contains the H1 text, 10 form labels and 1 JSON-LD block, so content is readable without JavaScript",
+    "Contact form fields have visible labels and accessible names in the aria snapshot (First/Last Name, Phone, Email, City, Project Description); Project Start Date has aria-label",
+    "Submit button 'Request Estimate' and nav links expose names and hrefs"
+   ],
+   "findings": [
+    {
+     "title": "Indexed/cited copies are on app.gohighlevel.com preview host, not the real domain",
+     "severity": "Critical",
+     "description": "Re-checked 2026-12-16 after the canonical fixes: Google still returns only app.gohighlevel.com/v2/preview/* copies, some with the old phone (520) 445-5824. All 6 grounding queries returned Prestige content only on app.gohighlevel.com/v2/preview/* URLs; site:prestigeazcarpentry.com returned no pages from the domain. Likely linked to canonical-to-/contact bug; cause unverified.",
+     "recommendation": "Fix self-canonicals; disable/noindex public preview links; submit sitemap and request indexing in GSC/Bing.",
+     "effort": "Medium",
+     "surface": "Codebase/CMS",
+     "verify_check": "Re-run site:prestigeazcarpentry.com and the 6 queries on 2027-01-15"
+    },
+    {
+     "title": "Off-site entity footprint not found",
+     "severity": "High",
+     "description": "No BBB, Yelp, Houzz, Angi, ROC record or surfaced GBP/Facebook for Prestige Carpentry Tucson; GBP and Facebook (profile.php?id=61586205973539) linked from site are unverified. No sameAs in schema.",
+     "recommendation": "Claim/complete GBP, Facebook vanity URL, BBB/Yelp/Houzz/Angi with identical NAP; add sameAs.",
+     "effort": "Medium",
+     "surface": "Off-Site Accounts",
+     "verify_check": "Search brand + phone after 30 days"
+    },
+    {
+     "title": "Conflicting licence number and foreign company name in testimonial",
+     "severity": "High",
+     "description": "Phone is now consistent site-wide. Still present: two ROC numbers and a testimonial naming a different company. (520) 675-5151 vs (520) 445-5824; schema Mon-Fri 6-18 vs 24/7 seen on a preview page; testimonial and schema Review cite 'Do It All Contracting' (no related entity found; do not assert).",
+     "recommendation": "Pick one primary number; align hours; confirm/clarify or replace the testimonial and review schema.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "grep tel links and JSON-LD telephone"
+    },
+    {
+     "title": "Templated city pages and thin verifiable facts reduce citability",
+     "severity": "Medium",
+     "description": "10 city pages share near-identical copy; claims (30+ years, 34-unit job, 6,200 sq ft) are unsourced; FAQ page lacks FAQPage schema; homepage 3 H1s, /sahuarita 0 H1.",
+     "recommendation": "Add unique local facts, dated projects, FAQPage/Person schema, fix heading structure.",
+     "effort": "Medium",
+     "surface": "Codebase/CMS",
+     "verify_check": "Rich results test on FAQ page"
+    },
+    {
+     "title": "Remaining fact conflicts (licence number, years, foreign company in testimonial) mislead agents",
+     "severity": "Medium",
+     "description": "Phone and email are now consistent on the live site. Still conflicting: ROC 262618 vs 362618, 20+ vs 30+ years, and a testimonial naming 'Do It All Contracting'. Builder preview copies in Google still show the old phone.",
+     "recommendation": "Use one phone, one email domain and one verified ROC number everywhere; fix tel/mailto hrefs.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "grep hrefs for tel:/mailto: and 'ROC' in rendered pages"
+    },
+    {
+     "title": "No semantic landmarks in the rendered DOM",
+     "severity": "Medium",
+     "description": "Playwright on / and /contact: header, nav, main, footer elements and equivalent ARIA roles all count 0. Agents and screen readers get a flat tree and no main-content anchor.",
+     "recommendation": "Set section/row elements to the builder's semantic tags or add role=banner/navigation/main/contentinfo via custom code.",
+     "effort": "Medium",
+     "surface": "Codebase/CMS",
+     "verify_check": "aria snapshot shows banner, navigation, main, contentinfo"
+    },
+    {
+     "title": "Multiple H1s (3 on / and /contact); form widget injects two of them",
+     "severity": "Medium",
+     "description": "Homepage H1s: 'Expert Structural Framing based in Tucson AZ', 'Get a Free Estimate', 'We respond quickly'. Contact: 'Request Estimate', 'Get a Free Estimate', 'We respond quickly'. The last two come from the embedded form block.",
+     "recommendation": "Keep one page H1; change the form heading elements to H2/H3 or plain text.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "document.querySelectorAll('h1').length === 1"
+    },
+    {
+     "title": "Cookie banner and form controls with weak names",
+     "severity": "Low",
+     "description": "Project Type combobox exposes a generated name 'JEKitQIfn7P4C145XcPK-searchbox'; Project Start Date textbox has no label association (labels=0, aria-label only); 4 of 20 homepage images and 3 of 3 contact images lack alt. Cookie banner appears first in the tree.",
+     "recommendation": "Give the combobox a readable aria-label ('Project type'); add alt text or alt='' to decorative images.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "Aria snapshot shows readable combobox name; no img without alt"
+    },
+    {
+     "title": "Opportunities (not defects): Markdown delivery, ai-catalog, WebMCP, well-known documents",
+     "severity": "Info",
+     "description": "Accept: text/markdown on / returns HTTP 200 text/html. /ai-catalog.json and /.well-known/{ai-catalog.json,mcp.json,mcp/server-card.json,api-catalog,agent-card.json,security.txt,oauth-protected-resource,http-message-signatures-directory} all return 404. No navigator.modelContext or WebMCP attributes in the corpus or live page. These are draft/proposal formats; GHL hosting limits custom responses.",
+     "recommendation": "No action needed for a local service site; consider security.txt only if the owner wants it.",
+     "effort": "Low",
+     "surface": "Hosting/DNS",
+     "verify_check": "n/a"
+    }
+   ]
+  },
+  {
+   "name": "Images",
+   "score": 55,
+   "weight": 5,
+   "what_works": [
+    "Content/gallery images use descriptive alt text (e.g. 'Custom Home Framing', 'Retail Space Build-Out 1'); 20 of 23 /OurProjects images have alt",
+    "Homepage service/gallery images served in modern formats where processed: logo via images.leadconnectorhq.com f_webp/q_80 with srcset 320/640/768/900 (28KB PNG source -> 9.8KB webp at r_900)",
+    "Long-cache headers (max-age=31536000) on assets.cdn.filesafe.space",
+    "Several gallery images already webp (e.g. 69bc0b14...webp 365KB) and mid-size jpeg (490-628KB)"
+   ],
+   "findings": [
+    {
+     "title": "/OurProjects gallery serves five raw camera originals of 4.5-6.3MB each (about 26.8MB)",
+     "severity": "High",
+     "description": "Rendered currentSrc is the unprocessed assets.cdn.filesafe.space file for the 'Custom Luxury Residence' images: 6a56e825...jpg 6,333,752 B (5712x4284), 6a56e825524a...jpg 5,859,655 B, 6a56ea24...jpg 5,291,194 B, 6a56f2f1...jpg 4,782,422 B, 6a56e825 9c9b...jpg 4,542,303 B (curl -sI content-length). They display at 533x480 CSS px, so about 100x more pixels than needed. Other images on the page are 0.2-0.97MB. Severe for mobile data and LCP/page speed.",
+     "recommendation": "Re-upload resized (max about 1600px wide) compressed jpg/webp (target under 250KB), or use the images.leadconnectorhq.com f_webp/q_80/r_<width> resizer URL, which the site already uses for other images (168KB at r_1200 vs 490KB original).",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "curl -sI each gallery image: content-length under 300KB; Lighthouse 'Properly size images' passes"
+    },
+    {
+     "title": "Alt coverage gaps are the logo, not decorative images: logo has alt=\"\" on every page",
+     "severity": "Medium",
+     "description": "Every page has 3-4 imgs with empty alt (crawl: 4/20 on home, 3/3 on most others, 3/23 on /OurProjects; about 3 per page). Rendered check: these are the same logo file (69bc1515...png, 871x335) used in a hidden duplicate (0x0), the header logo (142x55 desktop, 165x63 mobile) and the footer logo (203x78). The header/footer logo is a meaningful brand image and is linked, so empty alt leaves the link without an accessible name. The 0x0 copy is hidden. Also the home hero image 6ad58c00...jpeg (434x427 photo, alt empty, lazy) likely content, not decorative.",
+     "recommendation": "Set alt='Prestige Carpentry logo' on header/footer logos (or aria-label on link); add alt to the homepage photo at 6ad58c00...jpeg describing it.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "Rendered DOM: no visible img without alt except explicitly decorative ones"
+    },
+    {
+     "title": "Gallery alt text is generic, numbered and duplicated",
+     "severity": "Low",
+     "description": "Alts like 'Custom Luxury Residence 4' appear twice, '... 6' twice on /OurProjects; homepage uses 'Custom luxury residence framing photo 1..4', 'Multi-unit development framing photo 1..4'. Keyword-ish but not descriptive, no location.",
+     "recommendation": "Write unique descriptive alts (e.g. 'Wood-framed second-storey addition under construction, Tucson AZ' TO CONFIRM actual project/location).",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "Unique alt per image"
+    },
+    {
+     "title": "Same image files reused across different gallery categories",
+     "severity": "Medium",
+     "description": "e.g. 69bab6e80d06db2e87bb1572.jpeg is both 'Multi-Unit Residential Development 3' and 'Kitchen and Living Room Renovation 3'; 69bc0bab...webp is both 'Desert Estate Framing 3' and 'Retail Space Build-Out 2'; 69bc0b14...webp is 'Desert Estate Framing 2' and 'Retail Space Build-Out 3'; 69bab6e8dac58449bbc7db50.jpeg is 'Custom Home Framing' and 'Second story addition photo 2'. Captions/alts misdescribe the same photo, and portfolio credibility suffers.",
+     "recommendation": "Use distinct photos per project category, or correct the labels.",
+     "effort": "Medium",
+     "surface": "Codebase/CMS",
+     "verify_check": "Each gallery src is unique and matches its label"
+    },
+    {
+     "title": "Legacy PNG used for photos",
+     "severity": "Medium",
+     "description": "Photographic images are PNG: 69b1e9d98cb259abc64b2c2d.png 966,892 B for an 800x600 image ('Second story addition photo 4'); service-card pngs 800x600/900x675. PNG is inefficient for photos (about 4-5x the size of jpeg/webp).",
+     "recommendation": "Convert to webp/jpeg q80; or use the f_webp resizer URL.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "content-type image/webp or jpeg; size under 150KB"
+    },
+    {
+     "title": "Missing width/height attributes (CLS risk) and inconsistent lazy loading",
+     "severity": "Low",
+     "description": "All 20 homepage imgs and 23 /OurProjects imgs have no width/height attributes (wa/ha null). Logo images are loading=lazy (including the above-the-fold header logo, hidden copy 0x0), while gallery images have loading=auto (not lazy), so below-fold gallery images load eagerly. Measured CLS stays low (0.04-0.05 desktop).",
+     "recommendation": "Add width/height (or aspect-ratio); set logo/hero to eager (fetchpriority=high on LCP) and below-fold gallery to lazy.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "No lazy on LCP image; lazy on below-fold; dimensions present"
+    }
+   ]
+  }
+ ],
+ "keyword_opportunities": {
+  "data_source": "WebSearch + unmeasured_discovery (on-site n-grams; autocomplete disabled)",
+  "note": "Search volume, difficulty and positions are unmeasured (no GSC/DataForSEO/Ahrefs data). Autocomplete not used (no user consent to send keywords to third parties). Current rankings are likely suppressed by the canonical bug (almost all pages canonicalise to /contact). est_difficulty and opportunity are qualitative, inferred from ~10 WebSearch SERP views.",
+  "items": [
+   {
+    "keyword": "framing contractor tucson az",
+    "cluster": "Core service",
+    "intent": "Commercial",
+    "est_difficulty": "Medium (directories + few contractor sites)",
+    "opportunity": "High",
+    "search_volume": null,
+    "difficulty_score": null,
+    "current_position": null,
+    "current_ranking": "Not in top 10 (WebSearch); canonical points to /contact",
+    "serp_features": "Directory-dominated SERP (BBB, Thumbtack, Angi/HomeAdvisor); local pack likely",
+    "recommended_action": "Fix canonical on /TucsonAZ, make it the self-canonical Tucson hub; add project proof and reviews",
+    "target_url": "https://prestigeazcarpentry.com/TucsonAZ",
+    "data_source": "WebSearch"
+   },
+   {
+    "keyword": "framing contractor tucson",
+    "cluster": "Core service",
+    "intent": "Commercial",
+    "est_difficulty": "Medium",
+    "opportunity": "High",
+    "search_volume": null,
+    "difficulty_score": null,
+    "current_position": null,
+    "current_ranking": "Not in top 10 (WebSearch); canonical points to /contact",
+    "serp_features": "Directory-dominated SERP (BBB, Thumbtack, Angi/HomeAdvisor); local pack likely",
+    "recommended_action": "Consolidate / and /home; keep one homepage targeting this term",
+    "target_url": "https://prestigeazcarpentry.com/",
+    "data_source": "WebSearch"
+   },
+   {
+    "keyword": "structural framing tucson",
+    "cluster": "Core service",
+    "intent": "Commercial",
+    "est_difficulty": "Low-Medium",
+    "opportunity": "High",
+    "search_volume": null,
+    "difficulty_score": null,
+    "current_position": null,
+    "current_ranking": null,
+    "serp_features": "Not checked",
+    "recommended_action": "Add dedicated structural framing explainer/service page (engineered lumber, load paths)",
+    "target_url": "https://prestigeazcarpentry.com/structural-framing (new)",
+    "data_source": "unmeasured_discovery"
+   },
+   {
+    "keyword": "custom home framing tucson",
+    "cluster": "Residential",
+    "intent": "Commercial",
+    "est_difficulty": "Medium",
+    "opportunity": "High",
+    "search_volume": null,
+    "difficulty_score": null,
+    "current_position": null,
+    "current_ranking": "Not in top 10 (WebSearch); canonical points to /contact",
+    "serp_features": "Directories (Thumbtack custom home building), BBB custom framing category",
+    "recommended_action": "Self-canonical fix; add 2-3 project case studies with sq ft and scope (TO CONFIRM from owner)",
+    "target_url": "https://prestigeazcarpentry.com/CustomHomeFraming",
+    "data_source": "WebSearch"
+   },
+   {
+    "keyword": "commercial framing contractor tucson",
+    "cluster": "Commercial",
+    "intent": "Commercial",
+    "est_difficulty": "Medium",
+    "opportunity": "High",
+    "search_volume": null,
+    "difficulty_score": null,
+    "current_position": null,
+    "current_ranking": "Not in top 10 (WebSearch); canonical points to /contact",
+    "serp_features": "Blue Book, BBB listings, directories",
+    "recommended_action": "Fix canonical; add commercial project types, GC/developer proof, bid process",
+    "target_url": "https://prestigeazcarpentry.com/commercialframing",
+    "data_source": "WebSearch"
+   },
+   {
+    "keyword": "light gauge steel framing tucson",
+    "cluster": "Commercial",
+    "intent": "Commercial",
+    "est_difficulty": "Medium",
+    "opportunity": "Medium",
+    "search_volume": null,
+    "difficulty_score": null,
+    "current_position": null,
+    "current_ranking": "Not in top 10 (WebSearch)",
+    "serp_features": "Blue Book listing observed for another firm",
+    "recommended_action": "Confirm service offered (TO CONFIRM) then add section/page; competitors cite light-gauge",
+    "target_url": "https://prestigeazcarpentry.com/commercialframing",
+    "data_source": "WebSearch"
+   },
+   {
+    "keyword": "home addition framing tucson",
+    "cluster": "Residential",
+    "intent": "Commercial",
+    "est_difficulty": "Medium",
+    "opportunity": "High",
+    "search_volume": null,
+    "difficulty_score": null,
+    "current_position": null,
+    "current_ranking": "Not in top 10 (WebSearch); canonical points to /contact",
+    "serp_features": "HomeAdvisor/Angi addition pages, Houzz",
+    "recommended_action": "Fix canonical; merge /HomeAdditions and /homeadditions with 301 + self-canonical; add addition process and permit steps",
+    "target_url": "https://prestigeazcarpentry.com/homeadditions",
+    "data_source": "WebSearch"
+   },
+   {
+    "keyword": "room addition contractor tucson",
+    "cluster": "Residential",
+    "intent": "Commercial",
+    "est_difficulty": "High (aggregators, GCs)",
+    "opportunity": "Medium",
+    "search_volume": null,
+    "difficulty_score": null,
+    "current_position": null,
+    "current_ranking": "Not in top 10 (WebSearch)",
+    "serp_features": "Angi, HomeAdvisor, Houzz",
+    "recommended_action": "Target via addition page H2s and a second-story/room addition guide",
+    "target_url": "https://prestigeazcarpentry.com/homeadditions",
+    "data_source": "WebSearch"
+   },
+   {
+    "keyword": "renovation framing tucson",
+    "cluster": "Renovation",
+    "intent": "Commercial",
+    "est_difficulty": "Low-Medium",
+    "opportunity": "Medium",
+    "search_volume": null,
+    "difficulty_score": null,
+    "current_position": null,
+    "current_ranking": null,
+    "serp_features": "Not checked",
+    "recommended_action": "Merge /Renovation and /renovation; self-canonical",
+    "target_url": "https://prestigeazcarpentry.com/renovation",
+    "data_source": "unmeasured_discovery"
+   },
+   {
+    "keyword": "second story addition tucson",
+    "cluster": "Residential",
+    "intent": "Commercial",
+    "est_difficulty": "Medium-High",
+    "opportunity": "Medium",
+    "search_volume": null,
+    "difficulty_score": null,
+    "current_position": null,
+    "current_ranking": "Not in top 10 (WebSearch)",
+    "serp_features": "Angi second-story page observed",
+    "recommended_action": "New page/guide on second-story framing in Tucson",
+    "target_url": "https://prestigeazcarpentry.com/second-story-addition (new)",
+    "data_source": "WebSearch"
+   },
+   {
+    "keyword": "framing contractor marana az",
+    "cluster": "Location",
+    "intent": "Commercial",
+    "est_difficulty": "Low",
+    "opportunity": "High",
+    "search_volume": null,
+    "difficulty_score": null,
+    "current_position": null,
+    "current_ranking": null,
+    "serp_features": "Not checked",
+    "recommended_action": "Self-canonical on /MaranaAZ (currently points to /about); unique local content",
+    "target_url": "https://prestigeazcarpentry.com/MaranaAZ",
+    "data_source": "unmeasured_discovery"
+   },
+   {
+    "keyword": "framing contractor vail az",
+    "cluster": "Location",
+    "intent": "Commercial",
+    "est_difficulty": "Low",
+    "opportunity": "Medium",
+    "search_volume": null,
+    "difficulty_score": null,
+    "current_position": null,
+    "current_ranking": null,
+    "serp_features": "Not checked",
+    "recommended_action": "Self-canonical; unique content, local project",
+    "target_url": "https://prestigeazcarpentry.com/VailAZ",
+    "data_source": "unmeasured_discovery"
+   },
+   {
+    "keyword": "framing contractor sahuarita az",
+    "cluster": "Location",
+    "intent": "Commercial",
+    "est_difficulty": "Low",
+    "opportunity": "Medium",
+    "search_volume": null,
+    "difficulty_score": null,
+    "current_position": null,
+    "current_ranking": null,
+    "serp_features": "Not checked",
+    "recommended_action": "Self-canonical; add H1 (page has 0 H1)",
+    "target_url": "https://prestigeazcarpentry.com/sahuarita",
+    "data_source": "unmeasured_discovery"
+   },
+   {
+    "keyword": "framing contractor green valley az",
+    "cluster": "Location",
+    "intent": "Commercial",
+    "est_difficulty": "Low",
+    "opportunity": "Medium",
+    "search_volume": null,
+    "difficulty_score": null,
+    "current_position": null,
+    "current_ranking": null,
+    "serp_features": "Not checked",
+    "recommended_action": "Self-canonical; unique content",
+    "target_url": "https://prestigeazcarpentry.com/GreenValleyAZ",
+    "data_source": "unmeasured_discovery"
+   },
+   {
+    "keyword": "framing contractor nogales az",
+    "cluster": "Location",
+    "intent": "Commercial",
+    "est_difficulty": "Low",
+    "opportunity": "Medium",
+    "search_volume": null,
+    "difficulty_score": null,
+    "current_position": null,
+    "current_ranking": null,
+    "serp_features": "Not checked",
+    "recommended_action": "Self-canonical; rename inconsistent URLs only with 301s",
+    "target_url": "https://prestigeazcarpentry.com/NogalesAZ",
+    "data_source": "unmeasured_discovery"
+   },
+   {
+    "keyword": "framing contractor oro valley az",
+    "cluster": "Location",
+    "intent": "Commercial",
+    "est_difficulty": "Low-Medium",
+    "opportunity": "Medium",
+    "search_volume": null,
+    "difficulty_score": null,
+    "current_position": null,
+    "current_ranking": "No matching page on site",
+    "serp_features": "Houzz Oro Valley builder listings observed",
+    "recommended_action": "New location page (not currently covered); only if service area confirmed (TO CONFIRM)",
+    "target_url": "https://prestigeazcarpentry.com/OroValleyAZ (new)",
+    "data_source": "WebSearch"
+   },
+   {
+    "keyword": "how much does framing cost in tucson",
+    "cluster": "Cost",
+    "intent": "Informational/Commercial",
+    "est_difficulty": "Medium (cost aggregators)",
+    "opportunity": "High",
+    "search_volume": null,
+    "difficulty_score": null,
+    "current_position": null,
+    "current_ranking": "No matching page on site",
+    "serp_features": "Cost aggregators (Angi, Homeyou, CostFlow) with differing $/sq ft figures",
+    "recommended_action": "Publish cost guide with ranges and factors; cite sources; avoid inventing prices",
+    "target_url": "https://prestigeazcarpentry.com/resources/framing-cost-tucson (new)",
+    "data_source": "WebSearch"
+   },
+   {
+    "keyword": "framing cost per square foot arizona",
+    "cluster": "Cost",
+    "intent": "Informational",
+    "est_difficulty": "Medium",
+    "opportunity": "Medium",
+    "search_volume": null,
+    "difficulty_score": null,
+    "current_position": null,
+    "current_ranking": "No matching page on site",
+    "serp_features": "Aggregator calculators",
+    "recommended_action": "Section within cost guide; explain labor-only vs materials+labor spread",
+    "target_url": "https://prestigeazcarpentry.com/resources/framing-cost-tucson (new)",
+    "data_source": "WebSearch"
+   },
+   {
+    "keyword": "do i need a permit for a home addition tucson",
+    "cluster": "Permits",
+    "intent": "Informational",
+    "est_difficulty": "Low-Medium (gov pages rank)",
+    "opportunity": "High",
+    "search_volume": null,
+    "difficulty_score": null,
+    "current_position": null,
+    "current_ranking": "No matching page on site",
+    "serp_features": "tucsonaz.gov permit pages, Oro Valley handbook",
+    "recommended_action": "Permit guide covering City of Tucson vs unincorporated Pima County; link to official pages",
+    "target_url": "https://prestigeazcarpentry.com/resources/home-addition-permits-tucson (new)",
+    "data_source": "WebSearch"
+   },
+   {
+    "keyword": "framing contractor license arizona roc",
+    "cluster": "Trust",
+    "intent": "Informational",
+    "est_difficulty": "Low",
+    "opportunity": "Medium",
+    "search_volume": null,
+    "difficulty_score": null,
+    "current_position": null,
+    "current_ranking": "No matching page on site",
+    "serp_features": "Not checked",
+    "recommended_action": "How to verify ROC licence guide; link to ROC lookup; TO CONFIRM licence details",
+    "target_url": "https://prestigeazcarpentry.com/resources/verify-arizona-contractor-license (new)",
+    "data_source": "WebSearch"
+   },
+   {
+    "keyword": "how long does it take to frame a house",
+    "cluster": "Process",
+    "intent": "Informational",
+    "est_difficulty": "Low-Medium",
+    "opportunity": "Medium",
+    "search_volume": null,
+    "difficulty_score": null,
+    "current_position": null,
+    "current_ranking": null,
+    "serp_features": "Not checked",
+    "recommended_action": "Answer on FAQ page plus standalone timeline guide (TO CONFIRM timelines with owner)",
+    "target_url": "https://prestigeazcarpentry.com/resources/framing-timeline (new)",
+    "data_source": "unmeasured_discovery"
+   },
+   {
+    "keyword": "wood framing vs steel framing arizona",
+    "cluster": "Comparison",
+    "intent": "Informational",
+    "est_difficulty": "Medium",
+    "opportunity": "Medium",
+    "search_volume": null,
+    "difficulty_score": null,
+    "current_position": null,
+    "current_ranking": null,
+    "serp_features": "Not checked",
+    "recommended_action": "Comparison guide (termites, heat, cost) for desert climate",
+    "target_url": "https://prestigeazcarpentry.com/resources/wood-vs-steel-framing-arizona (new)",
+    "data_source": "unmeasured_discovery"
+   },
+   {
+    "keyword": "prestige carpentry tucson",
+    "cluster": "Brand",
+    "intent": "Navigational",
+    "est_difficulty": "Low",
+    "opportunity": "Medium",
+    "search_volume": null,
+    "difficulty_score": null,
+    "current_position": null,
+    "current_ranking": "Brand appears via app.gohighlevel.com preview URLs, not own domain, in WebSearch",
+    "serp_features": "Duplicate GHL preview pages indexed on app.gohighlevel.com",
+    "recommended_action": "Brand query; ensure brand/home page is canonical; claim GBP and fix NAP (two phone numbers)",
+    "target_url": "https://prestigeazcarpentry.com/",
+    "data_source": "WebSearch"
+   },
+   {
+    "keyword": "framing contractors near me",
+    "cluster": "Core service",
+    "intent": "Commercial",
+    "est_difficulty": "High (local pack)",
+    "opportunity": "High",
+    "search_volume": null,
+    "difficulty_score": null,
+    "current_position": null,
+    "current_ranking": null,
+    "serp_features": "Local pack (not observable)",
+    "recommended_action": "GBP optimisation, reviews; local pack not measurable via WebSearch",
+    "target_url": "https://prestigeazcarpentry.com/",
+    "data_source": "unmeasured_discovery"
+   }
+  ]
+ },
+ "paa_and_questions": {
+  "data_source": "Question-mining fallback (live Google PAA box hidden in WebSearch)",
+  "items": [
+   {
+    "question": "How much does framing cost per square foot in Arizona?",
+    "source_type": "inferred_question",
+    "intent": "Informational",
+    "funnel_stage": "Consideration",
+    "answered_on_site": "No",
+    "target_url": "https://prestigeazcarpentry.com/resources/framing-cost-tucson (new)",
+    "serp_format": "Cost range table / featured snippet"
+   },
+   {
+    "question": "How much does a home addition cost in Tucson?",
+    "source_type": "inferred_question",
+    "intent": "Informational",
+    "funnel_stage": "Consideration",
+    "answered_on_site": "No",
+    "target_url": "https://prestigeazcarpentry.com/homeadditions",
+    "serp_format": "Cost range + factors"
+   },
+   {
+    "question": "Do I need a permit to build a home addition in Tucson or Pima County?",
+    "source_type": "inferred_question",
+    "intent": "Informational",
+    "funnel_stage": "Awareness",
+    "answered_on_site": "No (not verified in FAQ)",
+    "target_url": "https://prestigeazcarpentry.com/resources/home-addition-permits-tucson (new)",
+    "serp_format": "Steps list / gov links"
+   },
+   {
+    "question": "How long does it take to frame a custom home?",
+    "source_type": "inferred_question",
+    "intent": "Informational",
+    "funnel_stage": "Consideration",
+    "answered_on_site": "Partly (FAQ mentions several weeks per WebSearch snippet; verify)",
+    "target_url": "https://prestigeazcarpentry.com/FrequentlyAskedQuestions",
+    "serp_format": "Short paragraph"
+   },
+   {
+    "question": "How do I verify a framing contractor's ROC license in Arizona?",
+    "source_type": "inferred_question",
+    "intent": "Informational",
+    "funnel_stage": "Decision",
+    "answered_on_site": "Unverified",
+    "target_url": "https://prestigeazcarpentry.com/resources/verify-arizona-contractor-license (new)",
+    "serp_format": "Steps list"
+   },
+   {
+    "question": "What is the difference between framing and finish carpentry?",
+    "source_type": "inferred_question",
+    "intent": "Informational",
+    "funnel_stage": "Awareness",
+    "answered_on_site": "Unverified",
+    "target_url": "https://prestigeazcarpentry.com/resources/framing-vs-finish-carpentry (new)",
+    "serp_format": "Definition"
+   },
+   {
+    "question": "Wood framing or steel framing for Arizona homes?",
+    "source_type": "autocomplete_or_forum",
+    "intent": "Informational",
+    "funnel_stage": "Consideration",
+    "answered_on_site": "No",
+    "target_url": "https://prestigeazcarpentry.com/resources/wood-vs-steel-framing-arizona (new)",
+    "serp_format": "Comparison table"
+   },
+   {
+    "question": "Is the framing contractor bonded and insured, and what does that mean?",
+    "source_type": "inferred_question",
+    "intent": "Informational",
+    "funnel_stage": "Decision",
+    "answered_on_site": "Partly (claim only, on 18 pages)",
+    "target_url": "https://prestigeazcarpentry.com/about",
+    "serp_format": "Short paragraph"
+   },
+   {
+    "question": "Who is the best framing contractor in Tucson?",
+    "source_type": "inferred_question",
+    "intent": "Commercial",
+    "funnel_stage": "Decision",
+    "answered_on_site": "No",
+    "target_url": "https://prestigeazcarpentry.com/OurProjects",
+    "serp_format": "Reviews/directories"
+   },
+   {
+    "question": "Do framing contractors work with general contractors and builders on commercial jobs?",
+    "source_type": "inferred_question",
+    "intent": "Commercial",
+    "funnel_stage": "Decision",
+    "answered_on_site": "Unverified",
+    "target_url": "https://prestigeazcarpentry.com/commercialframing",
+    "serp_format": "FAQ"
+   },
+   {
+    "question": "Can you frame a second story addition on an existing Tucson home?",
+    "source_type": "inferred_question",
+    "intent": "Commercial",
+    "funnel_stage": "Consideration",
+    "answered_on_site": "No",
+    "target_url": "https://prestigeazcarpentry.com/second-story-addition (new)",
+    "serp_format": "FAQ / guide"
+   },
+   {
+    "question": "Do you serve Marana, Vail, Sahuarita, Green Valley and Nogales?",
+    "source_type": "inferred_question",
+    "intent": "Commercial",
+    "funnel_stage": "Decision",
+    "answered_on_site": "Yes (location pages exist; canonical bug)",
+    "target_url": "https://prestigeazcarpentry.com/MaranaAZ",
+    "serp_format": "Local pack/organic"
+   }
+  ]
+ },
+ "competitor_comparison": {
+  "selection_method": "Top organic results across 'framing contractor Tucson AZ', 'custom home framing Tucson', 'commercial framing contractor Tucson Arizona', 'home addition contractor Tucson'; contractor-owned sites for Majestic Framing and J&L Framing were searched but none surfaced, so the recurring organic domains were used. Competitor attributes come from SERP snippets only, not page inspection.",
+  "competitors": [
+   "bbb.org",
+   "thumbtack.com",
+   "homeadvisor.com (match.angi.com)"
+  ],
+  "dimensions": [
+   {
+    "dimension": "Service pages",
+    "your_site": "4 service pages (custom home, commercial, renovation, home additions), ~525-570 words each; duplicated by case variants; canonical points to /contact",
+    "competitors": "Directory category pages per trade (framing, custom framing, finish carpentry, additions) with many listings; Thumbtack/Angi also have per-service pages",
+    "winner": "Competitors (indexable, canonical-clean)"
+   },
+   {
+    "dimension": "Location pages",
+    "your_site": "10 city pages (Tucson, Marana, Vail, Sahuarita, Green Valley, Tubac, Rio Rico, Nogales, Benson, Greater Phoenix); canonical bug stops them being indexed; WebSearch shows them only via app.gohighlevel.com/v2/preview URLs",
+    "competitors": "HomeAdvisor/Angi publish per-city pages (Tucson, Marana, Vail); BBB per-city categories (Tucson, Marana, Catalina, Nogales)",
+    "winner": "Competitors"
+   },
+   {
+    "dimension": "Projects/portfolio",
+    "your_site": "Single /OurProjects page; no per-service case studies seen",
+    "competitors": "BuildZoom/Houzz profiles show project photos and licence data; Thumbtack shows job photos",
+    "winner": "Competitors (third-party proof)"
+   },
+   {
+    "dimension": "Reviews visibility",
+    "your_site": "On-page testimonials with self-serving Review markup; no third-party review aggregation observed; BBB/Thumbtack profile not found in WebSearch",
+    "competitors": "BBB ratings (A/A+), Thumbtack star counts, HomeAdvisor ratings visible in SERP",
+    "winner": "Competitors"
+   },
+   {
+    "dimension": "Schema",
+    "your_site": "LocalBusiness JSON-LD on some pages only; none on about, OurProjects, contact, FAQ; one review names a different company",
+    "competitors": "Directories expose rating/listing data (exact markup not verified)",
+    "winner": "Unclear (competitor markup not inspected)"
+   },
+   {
+    "dimension": "Content depth (cost/permit guides)",
+    "your_site": "None; no blog or resources hub",
+    "competitors": "Angi, Homeyou, CostFlow publish framing cost pages; tucsonaz.gov publishes permit pages",
+    "winner": "Competitors"
+   }
+  ]
+ },
+ "content_gaps": [
+  {
+   "topic": "Indexable canonical structure for all service/location pages",
+   "gap_type": "Technical-content blocker",
+   "funnel_stage": "All",
+   "why_it_matters": "Canonicals point to /contact or /about, so every service and city page competes to be suppressed; no content gap can be won until fixed",
+   "recommended_format": "CMS canonical fix",
+   "priority": "Critical",
+   "effort": "Low"
+  },
+  {
+   "topic": "Resources/blog hub (no blog exists)",
+   "gap_type": "Missing hub",
+   "funnel_stage": "Awareness",
+   "why_it_matters": "No informational surface to capture cost, permit and process queries; zero internal topical depth",
+   "recommended_format": "Hub page /resources with 6-8 spokes",
+   "priority": "High",
+   "effort": "Medium"
+  },
+  {
+   "topic": "Framing cost guide for Tucson / Southern AZ",
+   "gap_type": "Missing informational",
+   "funnel_stage": "Consideration",
+   "why_it_matters": "Cost-intent queries are served by aggregators with conflicting figures; a local guide with explained ranges earns trust",
+   "recommended_format": "Long-form guide with range table (cite sources, no invented prices)",
+   "priority": "High",
+   "effort": "Medium"
+  },
+  {
+   "topic": "Home addition and framing permit guide (City of Tucson vs Pima County vs other towns)",
+   "gap_type": "Missing informational",
+   "funnel_stage": "Awareness",
+   "why_it_matters": "Gov pages rank but are not contractor-friendly; a plain-language guide supports additions leads",
+   "recommended_format": "Guide with links to official pages",
+   "priority": "High",
+   "effort": "Medium"
+  },
+  {
+   "topic": "Per-service project case studies",
+   "gap_type": "Missing proof",
+   "funnel_stage": "Decision",
+   "why_it_matters": "Single /OurProjects page; competitors show third-party project photos",
+   "recommended_format": "One case study per service (custom home, commercial, renovation, addition) with TO CONFIRM facts",
+   "priority": "High",
+   "effort": "Medium"
+  },
+  {
+   "topic": "Licence verification and trust page (ROC, bonded, insured)",
+   "gap_type": "Trust/E-E-A-T",
+   "funnel_stage": "Decision",
+   "why_it_matters": "Licence claims appear on 18 pages but unverifiable in WebSearch; verification path builds trust",
+   "recommended_format": "Page with ROC lookup steps and certificates (owner to supply)",
+   "priority": "Medium",
+   "effort": "Low"
+  },
+  {
+   "topic": "Third-party reviews (GBP, BBB, Thumbtack)",
+   "gap_type": "Off-site proof",
+   "funnel_stage": "Decision",
+   "why_it_matters": "Competitors' ratings are visible in SERP; target not seen",
+   "recommended_format": "Claim/complete profiles, review request flow",
+   "priority": "High",
+   "effort": "Medium"
+  },
+  {
+   "topic": "Wood vs steel framing for Arizona climate",
+   "gap_type": "Missing informational",
+   "funnel_stage": "Consideration",
+   "why_it_matters": "Differentiates a structural framing specialist; low observed competition from contractors",
+   "recommended_format": "Comparison guide",
+   "priority": "Medium",
+   "effort": "Medium"
+  },
+  {
+   "topic": "Framing vs finish carpentry and what a framing contractor does",
+   "gap_type": "Missing informational",
+   "funnel_stage": "Awareness",
+   "why_it_matters": "Brand name says carpentry; clarifies scope and captures definitional queries",
+   "recommended_format": "Explainer",
+   "priority": "Low",
+   "effort": "Low"
+  },
+  {
+   "topic": "Unique local content on 10 city pages",
+   "gap_type": "Thin/duplicate content",
+   "funnel_stage": "Consideration",
+   "why_it_matters": "City pages share a template (keyword-discovery shows identical phrases across 9 pages); need distinct local detail",
+   "recommended_format": "Rewrite with local projects, permitting authority, neighborhoods",
+   "priority": "High",
+   "effort": "High"
+  },
+  {
+   "topic": "Duplicate GHL preview URLs indexed on app.gohighlevel.com",
+   "gap_type": "Duplicate content",
+   "funnel_stage": "All",
+   "why_it_matters": "WebSearch returned the site's pages under app.gohighlevel.com/v2/preview/*, which can compete with or outrank the domain",
+   "recommended_format": "Disable/noindex previews, confirm in GHL",
+   "priority": "Medium",
+   "effort": "Low"
+  },
+  {
+   "topic": "Oro Valley / Catalina Foothills / Tucson neighbourhood coverage",
+   "gap_type": "Missing location",
+   "funnel_stage": "Commercial",
+   "why_it_matters": "Neighbouring areas seen in competitor SERPs and not covered; confirm service area first",
+   "recommended_format": "New location pages (TO CONFIRM service area)",
+   "priority": "Low",
+   "effort": "Medium"
+  }
+ ],
+ "ai_readiness": {
+  "summary": "AI crawlers get 200 (robots.txt empty = allow all) and content is server-rendered, but the canonical bug and preview-URL duplicates mean AI search cites GoHighLevel preview copies, not the real domain. llms.txt is an empty file, no sameAs/off-site profiles were found, and contact facts conflict.",
+  "score": 42,
+  "citability_score": 60,
+  "agentic_fraction": "2/7 local checks passed (local approximation run by hand; NOT Lighthouse Agentic Browsing; Lighthouse not run: no DNS, bundled scripts unusable)",
+  "llms_txt": "Empty file (0 bytes)",
+  "crawlers": {
+   "OAI-SearchBot": {
+    "status": "allowed (no rules); curl 200",
+    "governs": "ChatGPT Search"
+   },
+   "GPTBot": {
+    "status": "allowed (no rules); curl 200",
+    "governs": "OpenAI training"
+   },
+   "Claude-SearchBot": {
+    "status": "allowed (no rules); curl 200",
+    "governs": "Claude search"
+   },
+   "ClaudeBot": {
+    "status": "allowed (no rules); curl 200",
+    "governs": "Anthropic training"
+   },
+   "PerplexityBot": {
+    "status": "allowed (no rules); curl 200",
+    "governs": "Perplexity search"
+   },
+   "Google-Extended": {
+    "status": "allowed (no rules)",
+    "governs": "Gemini training/grounding, not Search/AIO"
+   },
+   "Applebot-Extended": {
+    "status": "allowed (no rules)",
+    "governs": "Apple Intelligence training"
+   },
+   "CCBot": {
+    "status": "allowed (no rules)",
+    "governs": "Common Crawl"
+   },
+   "llms_txt": "present but 0 bytes (effectively missing)",
+   "rsl": "absent",
+   "robots_txt": "200, 0 bytes",
+   "cloudflare_challenge_observed": false
+  }
+ },
+ "assistant_visibility": {
+  "tested_date": "2026-12-16",
+  "recheck_date": "2027-01-15",
+  "method": "Search & Entity Grounding Check (WebSearch Proxy)",
+  "disclaimer": "Point-in-time WebSearch results; LLM and search answers vary by model, session and location. Not a Live Assistant Visibility Snapshot and not a citation rate.",
+  "queries": [
+   {
+    "query": "framing contractor Tucson AZ",
+    "query_type": "category",
+    "appeared": "Yes",
+    "domain_cited": "No",
+    "sources_cited": [
+     "app.gohighlevel.com/v2/preview/cRHHykxyEtYO3a8ZYeWi",
+     "app.gohighlevel.com/v2/preview/dEZB0C4tWlsGAdxra9WJ",
+     "bbb.org",
+     "match.angi.com",
+     "thumbtack.com"
+    ],
+    "factual_errors": []
+   },
+   {
+    "query": "custom home framing Tucson",
+    "query_type": "use-case",
+    "appeared": "Yes",
+    "domain_cited": "No",
+    "sources_cited": [
+     "app.gohighlevel.com/v2/preview/QbmlYuhgneHus9eI8o68",
+     "bbb.org",
+     "thumbtack.com",
+     "houzz.com"
+    ],
+    "factual_errors": []
+   },
+   {
+    "query": "commercial framing contractor Southern Arizona",
+    "query_type": "use-case",
+    "appeared": "Yes",
+    "domain_cited": "No",
+    "sources_cited": [
+     "app.gohighlevel.com/v2/preview/dEZB0C4tWlsGAdxra9WJ",
+     "app.gohighlevel.com/v2/preview/fEggzmdTHbtOsiYea4mV",
+     "bbb.org"
+    ],
+    "factual_errors": []
+   },
+   {
+    "query": "Prestige Carpentry Tucson",
+    "query_type": "brand",
+    "appeared": "Yes",
+    "domain_cited": "No",
+    "sources_cited": [
+     "app.gohighlevel.com/v2/preview/aZbeohKHxsnXio0zM09u",
+     "angi.com",
+     "bbb.org"
+    ],
+    "factual_errors": [
+     "no independent profile found; claims self-reported"
+    ]
+   },
+   {
+    "query": "Prestige Carpentry ROC 362618",
+    "query_type": "brand",
+    "appeared": "Yes",
+    "domain_cited": "No",
+    "sources_cited": [
+     "app.gohighlevel.com/v2/preview/LjI2OL1Sg8LVd1UjJGWt",
+     "unrelated Prestige Carpentry LLC Dallas (thumbtack)"
+    ],
+    "factual_errors": [
+     "licence not verifiable at roc.az.gov via search"
+    ]
+   },
+   {
+    "query": "framing contractor Green Valley AZ",
+    "query_type": "category",
+    "appeared": "Yes",
+    "domain_cited": "No",
+    "sources_cited": [
+     "app.gohighlevel.com/v2/preview/OvsRLnHEcEDhWMyjiR2i",
+     "buildzoom.com",
+     "homeadvisor.com",
+     "bbb.org"
+    ],
+    "factual_errors": []
+   },
+   {
+    "query": "site:prestigeazcarpentry.com",
+    "query_type": "index-check",
+    "appeared": "No (real domain)",
+    "domain_cited": "No",
+    "sources_cited": [
+     "app.gohighlevel.com/v2/preview/* only",
+     "homeadvisor.com AZ Carpentry (unrelated)"
+    ],
+    "factual_errors": [
+     "conflicting phone/hours between preview pages"
+    ]
+   }
+  ]
+ },
+ "offsite_entity": {
+  "canonical_name": "Prestige Carpentry",
+  "alternate_names": [
+   "Do It All Contracting (appears in a testimonial; relationship unverified)"
+  ],
+  "profiles": [
+   {
+    "platform": "Google Business Profile",
+    "url": "https://maps.app.goo.gl/SUv18etJPYNdkVje8",
+    "links_to_site": "unverified",
+    "name_match": "unverified",
+    "facts_status": "unverified",
+    "notes": "Linked from site; not surfaced in search; TO CONFIRM"
+   },
+   {
+    "platform": "Facebook",
+    "url": "https://www.facebook.com/profile.php?id=61586205973539",
+    "links_to_site": "unverified",
+    "name_match": "unverified",
+    "facts_status": "unverified",
+    "notes": "numeric ID, no vanity URL"
+   },
+   {
+    "platform": "AZ ROC",
+    "url": "https://azroc.gov",
+    "links_to_site": "n/a",
+    "name_match": "unverified",
+    "facts_status": "unverified",
+    "notes": "362618 only on own pages; check licensee name/status"
+   },
+   {
+    "platform": "BBB",
+    "url": null,
+    "links_to_site": "n/a",
+    "name_match": "n/a",
+    "facts_status": "not found",
+    "notes": ""
+   },
+   {
+    "platform": "Yelp",
+    "url": null,
+    "links_to_site": "n/a",
+    "name_match": "n/a",
+    "facts_status": "not found",
+    "notes": ""
+   },
+   {
+    "platform": "Houzz",
+    "url": null,
+    "links_to_site": "n/a",
+    "name_match": "n/a",
+    "facts_status": "not found",
+    "notes": ""
+   },
+   {
+    "platform": "Angi",
+    "url": null,
+    "links_to_site": "n/a",
+    "name_match": "n/a",
+    "facts_status": "not found",
+    "notes": "only unrelated AZ Carpentry surfaced"
+   },
+   {
+    "platform": "Nextdoor",
+    "url": null,
+    "links_to_site": "n/a",
+    "name_match": "n/a",
+    "facts_status": "not checked",
+    "notes": "not searchable"
+   }
+  ],
+  "fact_contradictions": [
+   "Phone (520) 675-5151 vs (520) 445-5824",
+   "Hours Mon-Fri 06:00-18:00 (schema) vs 24/7 on a preview page",
+   "Testimonial names 'Do It All Contracting' vs Prestige Carpentry; no linking entity found",
+   "Tucson-based vs Greater Phoenix Valley service claim"
+  ]
+ },
+ "fix_kit": {
+  "fixes_dir": "fixes/",
+  "unconfirmed_facts": [
+   "Facebook URL is a profile.php?id= numeric page: confirm it is the business page",
+   "Founding date / '30+ years' claim (foundingDate omitted)",
+   "Geo coordinates, priceRange, paymentAccepted (not found; omitted)",
+   "Licensed/bonded/insured and insurance details (omitted)",
+   "Logo permanence/size of storage.googleapis.com image",
+   "Owner job title (e.g. Owner/Founder) and Person sameAs profiles",
+   "Primary phone: +1-520-675-5151 (schema, used in fixes) vs (520) 445-5824 (homepage tel link)",
+   "ROC licence number: 362618 vs 262618 conflict on homepage; hasCredential omitted",
+   "Review authenticity (Do It All Contracting mismatch); reviews not marked up",
+   "Saturday/Sunday closed is stated on page; Mon-Fri 06:00-18:00 used from schema and page text",
+   "Service descriptions in fix 02 omitted pending real page copy",
+   "TO CONFIRM: Correct contact email domain (prestigeazcarpentry.com vs prestigecarpentry.com)",
+   "TO CONFIRM: Correct primary phone number (520-675-5151 vs 520-445-5824)",
+   "TO CONFIRM: GBP listing URL, category and Facebook business page URL",
+   "TO CONFIRM: ROC licence number and status at the AZ Registrar of Contractors",
+   "TO CONFIRM: Whether 'Do It All Contracting' is a former/related business name or the testimonial is misattributed",
+   "TO CONFIRM: Whether the business genuinely serves the Greater Phoenix Valley",
+   "TO CONFIRM: Years in business (20+ vs 30+) and '500+ structures framed'",
+   "Whether 'Arizona' statewide service area should be declared (omitted)"
+  ],
+  "files": [
+   {
+    "filename": "01-organization-schema.jsonld",
+    "type": "jsonld",
+    "title": "GeneralContractor + Person + WebSite JSON-LD (no self-reviews)",
+    "target": "Every page <head> (replace existing LocalBusiness block)",
+    "impact": "High",
+    "effort": "Low",
+    "ready_to_paste": false
+   },
+   {
+    "filename": "02-page-schema.jsonld",
+    "type": "jsonld",
+    "title": "Service + BreadcrumbList templates (service page, city page)",
+    "target": "Service and city page <head>",
+    "impact": "Medium",
+    "effort": "Low",
+    "ready_to_paste": false
+   },
+   {
+    "filename": "03-robots-or-llms.txt",
+    "type": "txt",
+    "title": "robots.txt with Sitemap line + llms.txt draft",
+    "target": "/robots.txt and /llms.txt",
+    "impact": "Medium",
+    "effort": "Low",
+    "ready_to_paste": false
+   },
+   {
+    "filename": "04-titles-and-descriptions.csv",
+    "type": "csv",
+    "title": "Title & meta description rewrites + duplicate-URL redirects",
+    "target": "GHL page SEO settings",
+    "impact": "Medium",
+    "effort": "Low",
+    "ready_to_paste": false,
+    "has_placeholders": true
+   },
+   {
+    "filename": "05-copy-and-offsite.md",
+    "type": "md",
+    "title": "Copy fixes and off-site profile setup",
+    "target": "Site copy + GBP/directories",
+    "impact": "High",
+    "effort": "Medium",
+    "ready_to_paste": false
+   },
+   {
+    "filename": "06-sitemap.xml",
+    "type": "xml",
+    "title": "XML sitemap (19 canonical URLs)",
+    "target": "/sitemap.xml",
+    "impact": "High",
+    "effort": "Low",
+    "ready_to_paste": true
+   },
+   {
+    "filename": "README.md",
+    "type": "md",
+    "title": "Deployment checklist and TO CONFIRM list",
+    "target": "-",
+    "impact": "-",
+    "effort": "Low",
+    "ready_to_paste": false,
+    "has_placeholders": true
+   }
+  ]
+ },
+ "supplementary": {
+  "local": {
+   "score": 41,
+   "what_works": [
+    "Consistent brand name Prestige Carpentry",
+    "LocalBusiness JSON-LD with full address, hours, ROC identifier",
+    "10 city pages with city-specific titles/H1s",
+    "ROC number and licensed/bonded/insured claim visible",
+    "GBP shortlink and Facebook profile linked"
+   ],
+   "findings": [
+    {
+     "title": "Canonical bug nullifies local landing pages",
+     "severity": "Critical",
+     "description": "Nearly all pages (home, services, 10 city pages) canonicalize to /contact; /contact and /Marana to /about.",
+     "recommendation": "Self-referencing canonical on every page; add sitemap.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "curl each page: canonical equals own URL"
+    },
+    {
+     "title": "Testimonial mentions another company (Do It All Contracting); self-serving review schema",
+     "severity": "Critical",
+     "description": "3 identical testimonials site-wide; one says Do It All Contracting did a bathroom remodel; Review/aggregateRating (5.0, count 3) in LocalBusiness schema on 5 pages.",
+     "recommendation": "Verify/clarify origin or replace with real attributable reviews; drop self-serving aggregateRating; show real Google reviews.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "Rich Results Test; no aggregateRating on LocalBusiness"
+    },
+    {
+     "title": "ROC number conflict on homepage",
+     "severity": "High",
+     "description": "Hero shows ROC 262618; all other places ROC 362618.",
+     "recommendation": "Correct after checking AZ ROC lookup (TO CONFIRM).",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "grep for 262618 returns 0"
+    },
+    {
+     "title": "Two phone numbers and malformed tel links",
+     "severity": "High",
+     "description": "(520) 675-5151 in text/schema; (520) 445-5824 only in home hero tel: link; formats vary; 'tel: (520) 445-5824' malformed.",
+     "recommendation": "One number everywhere; clean tel:+1520... links; match GBP.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "all tel links and schema same E.164"
+    },
+    {
+     "title": "Address only in schema, not visible",
+     "severity": "High",
+     "description": "2920 W Avenida de Las Flores 85746 appears in JSON-LD only; no visible address, Maps embed, or directions.",
+     "recommendation": "Show address with map if a shop; otherwise remove from schema and hide on GBP (SAB).",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "visible text vs schema vs GBP identical or intentionally omitted"
+    },
+    {
+     "title": "GBP not verifiable; no on-site GBP signals beyond a link",
+     "severity": "High",
+     "description": "Only maps.app.goo.gl/SUv18etJPYNdkVje8 shortlink; category, rating, reviews, service areas unobserved (host blocked). seo-maps not run.",
+     "recommendation": "Audit GBP with owner access; confirm primary category and service areas; embed Google reviews.",
+     "effort": "Medium",
+     "surface": "Off-Site Accounts",
+     "verify_check": "GBP export/screenshots"
+    },
+    {
+     "title": "City pages are template-swaps; Phoenix page not credible",
+     "severity": "High",
+     "description": "13-16 of 20-23 substantial lines shared across city pages after city-name swap; same 3 testimonials; /GreaterPhoenixValley is ~110 mi from the Tucson address with no Phoenix projects.",
+     "recommendation": "Write unique local content with real projects/photos/permits; keep Phoenix only with evidence or consolidate.",
+     "effort": "High",
+     "surface": "Codebase/CMS",
+     "verify_check": "unique text >60% per page; named local projects"
+    },
+    {
+     "title": "Local schema incomplete",
+     "severity": "Medium",
+     "description": "Generic LocalBusiness; no url, geo, sameAs, hasMap, @id; areaServed strings; no schema on about, contact, FAQ, projects, privacy, terms; LocalBusiness and Organization unlinked.",
+     "recommendation": "Use HomeAndConstructionBusiness/GeneralContractor with @id, url, geo (5 decimals), sameAs, structured areaServed.",
+     "effort": "Medium",
+     "surface": "Codebase/CMS",
+     "verify_check": "validator shows subtype and properties"
+    },
+    {
+     "title": "Citations unverified",
+     "severity": "Medium",
+     "description": "AZ ROC, BBB, Yelp, Houzz, Angi, HomeAdvisor, Nextdoor, BuildZoom not checkable (hosts unreachable). Only a Facebook profile.php link observed.",
+     "recommendation": "Claim/verify listings with identical NAP and ROC number.",
+     "effort": "Medium",
+     "surface": "Off-Site Accounts",
+     "verify_check": "listing URLs recorded"
+    },
+    {
+     "title": "URL naming inconsistent, case-duplicates",
+     "severity": "Low",
+     "description": "CamelCase, RioRicOAZ, FramingContractorinBensonAZ, /Renovation and /renovation, /HomeAdditions and /homeadditions.",
+     "recommendation": "Lowercase hyphenated URLs with 301s.",
+     "effort": "Medium",
+     "surface": "Codebase/CMS",
+     "verify_check": "single casing returns 200; others 301"
+    },
+    {
+     "title": "Hours Mon-Fri only",
+     "severity": "Low",
+     "description": "Schema openingHoursSpecification Mon-Fri 06:00-18:00.",
+     "recommendation": "Confirm and align with GBP.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "hours identical to GBP"
+    }
+   ],
+   "note": "seo-maps not run (no DataForSEO); GBP listing, rating and directory citations unverified (some hosts unreachable from the sandbox)."
+  },
+  "sxo": {
+   "score": 42,
+   "what_works": [
+    "Page types match contractor SERP slots (service pages per service and per city)",
+    "Clear primary CTA (Get an Estimate) plus click-to-call in the header on all pages",
+    "Owner-led story with ROC number, bonded, insured on every page",
+    "Commercial and custom pages address builders, GCs and developers directly",
+    "Keyword-aligned titles and H1s for all 4 target queries"
+   ],
+   "findings": [
+    {
+     "title": "Canonical loop hides every money page from the SERP",
+     "severity": "Critical",
+     "description": "Every crawled page except /MaranaAZ and /contact canonicalizes to /contact, and those two point to /about (crawl-summary.json). /CustomHomeFraming, /TucsonAZ, /commercialframing and /homeadditions all tell Google to index /contact instead. In the 4 test SERPs, Google instead surfaced app.gohighlevel.com/v2/preview/* copies of this site's pages (framing, custom home, commercial, FAQ, projects) and not prestigeazcarpentry.com itself. The domain was not visible for any of the 4 queries.",
+     "recommendation": "Give each page a self-referencing canonical, or remove the canonical override in the GoHighLevel SEO settings. Then request indexing for the service and city pages. Check whether the app.gohighlevel.com preview URLs can be blocked or noindexed, or redirected.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "Search site:prestigeazcarpentry.com and site:app.gohighlevel.com 'Prestige Carpentry'. View source on /CustomHomeFraming and confirm canonical is self-referencing."
+    },
+    {
+     "title": "Page-type fit is good but invisible: contractor service pages compete with directories",
+     "severity": "High",
+     "description": "Top results for the 4 queries are directories and lead marketplaces (BBB, Thumbtack, Angi/HomeAdvisor, BuildZoom, Houzz, BlueBook) plus a few contractor sites. This site is a contractor homepage and service-page set, which is the right type for the contractor slots. Directory-dominated SERPs mean the site also needs off-site profiles to be visible.",
+     "recommendation": "Fix canonicals first. Then claim or complete BBB, Thumbtack, Houzz, BuildZoom and BlueBook listings with the same NAP and the ROC number.",
+     "effort": "Medium",
+     "surface": "Off-Site Accounts",
+     "verify_check": "Confirm profiles exist and link to the corrected URLs."
+    },
+    {
+     "title": "ROC number is inconsistent on the homepage",
+     "severity": "High",
+     "description": "Homepage shows 'ROC 262618' in the hero (4 occurrences) and 'ROC 362618' elsewhere (12 occurrences, and on all other pages). A GC or homeowner checking the AZ ROC licence would find a mismatch, which damages trust on the page that matters most for B2B vetting.",
+     "recommendation": "Correct the hero text. Verify the licence number on the AZ Registrar of Contractors site (TO CONFIRM which is right).",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "grep for '262618' on the rendered homepage returns nothing."
+    },
+    {
+     "title": "Two phone numbers split the call action",
+     "severity": "Medium",
+     "description": "Header shows (520) 675-5151; a tel link on home, contact and CustomHomeFraming uses (520) 445-5824. Contractors hiring a sub want one quick number to call.",
+     "recommendation": "Use one number in all tel links and in schema (TO CONFIRM which).",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "All tel: links match."
+    },
+    {
+     "title": "Site serves builders/GCs better than homeowners; homeowner journey is thin",
+     "severity": "Medium",
+     "description": "/CustomHomeFraming and /commercialframing speak to builders ('Why Builders Choose Our Framing Services', 'work efficiently alongside general contractors'). The /homeadditions and /renovation pages are about framing only. A homeowner searching 'home addition contractor Tucson' wants a full-service design-build contractor, and those SERPs are dominated by HomeAdvisor/Angi/Houzz with cost ranges. A framing-only sub does not fit that intent and will convert poorly. No pricing or cost guidance and no process or timeline on the addition page. There is no FAQPage markup on /FrequentlyAskedQuestions.",
+     "recommendation": "Decide the primary audience. Position /homeadditions as 'framing for additions, working with your GC or designer' and add a short 'who we work with' block. Add a B2B block (plan review, crew size, schedule, insurance certificate, bid request) to the commercial and custom pages.",
+     "effort": "Medium",
+     "surface": "Codebase/CMS",
+     "verify_check": "Pages state who they are for in the first screen."
+    },
+    {
+     "title": "Estimate form is long and asks for a project start date and a description; there are no B2B shortcuts",
+     "severity": "Medium",
+     "description": "The form on the home and contact pages has 8 required fields (name, last name, phone, email, city, start date, project type, description) plus SMS consent text. A GC wants to send plans or an invite to bid. The widget did not load in our render (blocked host), so this is from the DOM labels only.",
+     "recommendation": "Add a 'Send plans / invite to bid' option (email or upload). Reduce required fields. Test the form live.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "Submit a test lead."
+    },
+    {
+     "title": "Proof is weak or off-target",
+     "severity": "Medium",
+     "description": "Testimonials on every page. One review mentions 'Do It All Contracting', another company, and none names a builder or project. The '500+ Structures Framed' and 'dozens of custom homes 6,500 to over 16,000 sq ft' claims have no project evidence. /OurProjects has 23 images, 3 without alt, and no JSON-LD. Service pages have 3 images each, all without alt.",
+     "recommendation": "Add named project cards (type, sq ft, city, builder). Use only claims you can support (TO CONFIRM). Fix the review that names another company.",
+     "effort": "Medium",
+     "surface": "Codebase/CMS",
+     "verify_check": "Projects page has captions and alt text."
+    },
+    {
+     "title": "Thin differentiation on 9 city pages",
+     "severity": "Medium",
+     "description": "City pages (Marana, Tubac, Nogales, Vail, Green Valley, Rio Rico, Benson, Sahuarita, Phoenix Valley) share ~610-710 words with the same template and the same title pattern. The Phoenix Valley page claims service about 100+ miles away. Template pages with different place names add little for users.",
+     "recommendation": "Add local detail (permits, typical building types, nearby projects), or consolidate the weakest pages.",
+     "effort": "Medium",
+     "surface": "Codebase/CMS",
+     "verify_check": "Each city page has local content."
+    },
+    {
+     "title": "Duplicate URLs and heading problems",
+     "severity": "Low",
+     "description": "/ and /home identical; /Renovation vs /renovation; /HomeAdditions vs /homeadditions. Homepage and /contact have 3 H1s; /sahuarita has 0.",
+     "recommendation": "301 the duplicates. One H1 per page.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "Duplicates redirect."
+    }
+   ]
+  },
+  "visual_mobile": {
+   "score": 72,
+   "what_works": [
+    "No horizontal overflow at 390px or 1366px (scrollWidth == viewport on all 5 pages tested)",
+    "Viewport meta present (width=device-width, initial-scale=1); body font 16px",
+    "Mobile hero: H1 (top 145px), phone bar (top 5px) and 'Free Estimate' CTA (top 547px) all within the 844px first screen",
+    "Clear tap-to-call bar at top of every page; Licensed/Bonded/Insured trust cues in hero",
+    "Low layout shift: CLS 0.0 to 0.0001 on mobile pages, 0.05 homepage desktop, 0.04 /OurProjects desktop (all under 0.1; Playwright, without blocked third-party widgets)"
+   ],
+   "findings": [
+    {
+     "title": "Cookie banner covers ~30% of the mobile first screen and hides the hero CTA",
+     "severity": "High",
+     "description": "On 390x844 the fixed hl-cookie-consent-banner is 390x255px at top 589px. It overlays the 'Free Estimate' hero button (button top 547px, banner starts 589px, so the button is cut off, see screenshots/homepage-mobile.png). The banner is on every page tested (location-mobile, service-mobile). Desktop: 450x159 bottom-left, not obstructive. First-visit only; banner persists until choice.",
+     "recommendation": "Shrink the mobile banner (single line + two compact buttons, or bottom strip ~100px), or move the CTA above it; keep banner non-blocking.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "Re-capture mobile screenshot at 390x844 with cookies unset; hero CTA fully visible and tappable"
+    },
+    {
+     "title": "Two different phone numbers; header tel link text and href disagree",
+     "severity": "High",
+     "description": "Top bar tel link has href 'tel: (520) 445-5824' (with a space) but displays '(520) 675 5151' on every page tested. Other tel links: 'tel:+1 520-675-5151' (desktop hero Call Now) and 'tel:(520) 675 5151' (footer). Tapping the most prominent mobile call link dials (520) 445-5824, not the number shown. Malformed tel: values (spaces, no +1) may also fail on some devices.",
+     "recommendation": "Use one number; set href='tel:+15206755151' (TO CONFIRM which number is correct) on all tel links, matching displayed text and schema.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "grep all a[href^=tel] on rendered pages: all identical E.164 values matching visible text"
+    },
+    {
+     "title": "Licence number inconsistent: hero shows ROC 262618, everywhere else ROC 362618",
+     "severity": "High",
+     "description": "Homepage hero badge reads 'ROC 262618' (2 occurrences in home.raw.html) while schema/body text shows 'ROC 362618' (5 occurrences). Only one can be the real AZ ROC licence; trust/compliance and E-E-A-T risk. Verify at roc.az.gov (TO CONFIRM).",
+     "recommendation": "Correct the hero text to the verified licence number.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "Rendered text contains only one ROC number across all pages"
+    },
+    {
+     "title": "Touch targets below WCAG 2.2 AA 24x24 (SC 2.5.8)",
+     "severity": "Medium",
+     "description": "Measured by script (visible a/button/input). Mobile homepage: 12 of 57 targets below 24px in a dimension; /TucsonAZ and /CustomHomeFraming: 8 of 41 each. Failures: top-bar phone link 150x21; hamburger 'Toggle menu' 20x37; 'Learn More' links 116x21 (4 on home); 'Read more' buttons 75x17; testimonial pager dots 10x10 (3+). Also 36-47 targets under the 48px recommended size on each page. Desktop header email button 261x17.",
+     "recommendation": "Add padding/min-height 44-48px to these controls; enlarge pager dots or add padding; make hamburger at least 44x44.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "Re-run target-size script: 0 targets < 24px"
+    },
+    {
+     "title": "Three H1s on homepage (two visually hidden on mobile)",
+     "severity": "Medium",
+     "description": "Desktop: H1s 'Expert Structural Framing based in Tucson AZ' (top 239), 'Get a Free Estimate' (197), 'We respond quickly' (238), all rendered visible/stacked at similar positions; on mobile the latter two are display:none. Splits heading hierarchy.",
+     "recommendation": "Keep one H1; convert the others to H2/H3 or p.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "Exactly 1 H1 per page in rendered DOM"
+    },
+    {
+     "title": "Testimonial slider elements extend past viewport (clipped carousel)",
+     "severity": "Low",
+     "description": "On mobile, .testimonial-item right edge = 750px in a 390px viewport. Not causing page scroll (scrollWidth 390) because it is clipped by an overflow container, but off-screen slides are in the layout. Pager dots 10px.",
+     "recommendation": "Acceptable if swipe works; verify carousel is keyboard/touch operable.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "Manual swipe test on mobile device"
+    },
+    {
+     "title": "Fixed full-viewport background layer (bg-fixed) on all pages",
+     "severity": "Low",
+     "description": "A position:fixed 'bgCover bg-fixed' div covers the viewport (1366x900 / 390x844). Fixed backgrounds can cause scroll jank on mobile Safari/low-end devices. No sticky header observed other than the fixed layer and cookie banner.",
+     "recommendation": "Use scroll attachment on mobile if jank is reported.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "Test scroll performance on a mid-range phone"
+    },
+    {
+     "title": "Large above-the-fold H1 and heavy hero: homepage DOM 12,664px tall on mobile, 758KB HTML",
+     "severity": "Info",
+     "description": "Mobile homepage is 12,664px tall (about 15 screens); location/service pages 4,750-5,830px. Hero font 73px desktop, 45px mobile; body 16px min with 14px used for small labels (6-8 elements/page), acceptable.",
+     "recommendation": "Consider trimming homepage length / repeated gallery blocks.",
+     "effort": "Medium",
+     "surface": "Codebase/CMS",
+     "verify_check": "n/a"
+    }
+   ]
+  },
+  "sitemap": {
+   "score": 15
+  },
+  "agentic": {
+   "agentic_fraction": "2/7 local checks passed (local approximation run by hand; NOT Lighthouse Agentic Browsing; Lighthouse not run: no DNS, bundled scripts unusable)",
+   "findings": [
+    {
+     "title": "robots.txt is empty (0 bytes): no AI-agent policy, no Content-Signal, no Sitemap line",
+     "severity": "Medium",
+     "description": "GET /robots.txt returns 200 text/plain content-length 0. Training, search and user-triggered agent access are all undeclared (default allow). Content-Signal is an IETF draft proposal, optional.",
+     "recommendation": "Publish the robots.txt in fixes/03-robots-or-llms.txt; add Sitemap line once /sitemap.xml exists (currently 404).",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "curl -s https://prestigeazcarpentry.com/robots.txt returns non-empty body"
+    },
+    {
+     "title": "Contact details conflict, which misleads agents that act on the page",
+     "severity": "High",
+     "description": "Phone link text shows (520) 675 5151 but href is 'tel: (520) 445-5824' in the header; hero Call Now uses tel:+1 520-675-5151. Contact page mailto is albert@prestigecarpentry.com (missing 'az') while the visible text and schema use albert@prestigeazcarpentry.com. License shown as ROC 262618 (4x on homepage) and ROC 362618 (12x homepage, 4x contact). An agent calling or emailing can reach the wrong target.",
+     "recommendation": "Use one phone, one email domain and one verified ROC number everywhere; fix tel/mailto hrefs.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "grep hrefs for tel:/mailto: and 'ROC' in rendered pages"
+    },
+    {
+     "title": "No semantic landmarks in the rendered DOM",
+     "severity": "Medium",
+     "description": "Playwright on / and /contact: header, nav, main, footer elements and equivalent ARIA roles all count 0. Agents and screen readers get a flat tree and no main-content anchor.",
+     "recommendation": "Set section/row elements to the builder's semantic tags or add role=banner/navigation/main/contentinfo via custom code.",
+     "effort": "Medium",
+     "surface": "Codebase/CMS",
+     "verify_check": "aria snapshot shows banner, navigation, main, contentinfo"
+    },
+    {
+     "title": "Multiple H1s (3 on / and /contact); form widget injects two of them",
+     "severity": "Medium",
+     "description": "Homepage H1s: 'Expert Structural Framing based in Tucson AZ', 'Get a Free Estimate', 'We respond quickly'. Contact: 'Request Estimate', 'Get a Free Estimate', 'We respond quickly'. The last two come from the embedded form block.",
+     "recommendation": "Keep one page H1; change the form heading elements to H2/H3 or plain text.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "document.querySelectorAll('h1').length === 1"
+    },
+    {
+     "title": "Cookie banner and form controls with weak names",
+     "severity": "Low",
+     "description": "Project Type combobox exposes a generated name 'JEKitQIfn7P4C145XcPK-searchbox'; Project Start Date textbox has no label association (labels=0, aria-label only); 4 of 20 homepage images and 3 of 3 contact images lack alt. Cookie banner appears first in the tree.",
+     "recommendation": "Give the combobox a readable aria-label ('Project type'); add alt text or alt='' to decorative images.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "Aria snapshot shows readable combobox name; no img without alt"
+    },
+    {
+     "title": "llms.txt is empty (0 bytes)",
+     "severity": "Low",
+     "description": "/llms.txt returns 200 text/plain; charset=utf-8, 0 bytes. llms.txt is a community proposal with no confirmed support from major search engines.",
+     "recommendation": "Optional: publish the draft in fixes/03-robots-or-llms.txt after TO CONFIRM items are resolved, or remove the empty file.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "curl /llms.txt returns Markdown body"
+    },
+    {
+     "title": "Opportunities (not defects): Markdown delivery, ai-catalog, WebMCP, well-known documents",
+     "severity": "Info",
+     "description": "Accept: text/markdown on / returns HTTP 200 text/html. /ai-catalog.json and /.well-known/{ai-catalog.json,mcp.json,mcp/server-card.json,api-catalog,agent-card.json,security.txt,oauth-protected-resource,http-message-signatures-directory} all return 404. No navigator.modelContext or WebMCP attributes in the corpus or live page. These are draft/proposal formats; GHL hosting limits custom responses.",
+     "recommendation": "No action needed for a local service site; consider security.txt only if the owner wants it.",
+     "effort": "Low",
+     "surface": "Hosting/DNS",
+     "verify_check": "n/a"
+    }
+   ]
+  },
+  "lab_cwv": {
+   "method": "Playwright lab approximation (not Lighthouse/PSI). mobile: Moto G4 emulation, 4x CPU throttle, 150ms RTT, 1.6Mbps down; desktop unthrottled; cache disabled; 3 runs each, report median. Requests pass through a sandbox HTTPS proxy which adds latency.",
+   "medians_ms": {
+    "https://prestigeazcarpentry.com/": {
+     "mobile": {
+      "lcp": 46444,
+      "fcp": 1896,
+      "ttfb": 564,
+      "cls": 0.046,
+      "longTasks": 784
+     },
+     "desktop": {
+      "lcp": 1304,
+      "fcp": 392,
+      "ttfb": 220,
+      "cls": 0.037,
+      "longTasks": 5
+     }
+    },
+    "https://prestigeazcarpentry.com/OurProjects": {
+     "mobile": {
+      "lcp": "timeout (90s)",
+      "fcp": null,
+      "ttfb": null,
+      "cls": null,
+      "longTasks": null
+     },
+     "desktop": {
+      "lcp": 784,
+      "fcp": 256,
+      "ttfb": 182,
+      "cls": 0.038,
+      "longTasks": 0
+     }
+    },
+    "https://prestigeazcarpentry.com/TucsonAZ": {
+     "mobile": {
+      "lcp": 2760,
+      "fcp": 396,
+      "ttfb": 203,
+      "cls": 0.002,
+      "longTasks": 190
+     },
+     "desktop": {
+      "lcp": 580,
+      "fcp": 216,
+      "ttfb": 171,
+      "cls": 0.045,
+      "longTasks": 0
+     }
+    },
+    "https://prestigeazcarpentry.com/contact": {
+     "mobile": {
+      "lcp": 3512,
+      "fcp": 1264,
+      "ttfb": 223,
+      "cls": 0.044,
+      "longTasks": 222
+     },
+     "desktop": {
+      "lcp": 524,
+      "fcp": 336,
+      "ttfb": 187,
+      "cls": 0.031,
+      "longTasks": 0
+     }
+    }
+   }
+  },
+  "backlinks": {
+   "status": "Not run: no Moz/Bing credentials and Common Crawl hosts blocked by sandbox network policy."
+  }
+ },
+ "limitations": [
+  "Re-audit: technical, on-page, schema and AI-readiness items were re-checked against a fresh crawl of all 27 URLs (23 sitemap URLs plus 4 known duplicates). Content, performance, images, keyword, competitor and local findings carry over from the earlier audit the same day; the site's copy, video and gallery were unchanged, so they were not re-measured.",
+  "Google indexing was checked with web search, not Search Console; recrawling after canonical changes usually takes days to weeks.",
+  "Audit ran in a cloud sandbox without local DNS: bundled claude-seo fetch/render/crawl/transport scripts could not run; the corpus was built with system Playwright and curl through the session HTTPS proxy.",
+  "Pages were rendered with system Playwright, whose default launch runs Chromium without its sandbox on this container.",
+  "GoHighLevel chat widget, form backend, Google Tag Manager and Cloudflare Turnstile hosts were blocked in the sandbox, so forms were not submitted and real-world JavaScript cost is likely higher than measured.",
+  "No Core Web Vitals field data (no CrUX/GSC; PSI keyless quota 429). Performance figures are a Playwright lab approximation; /OurProjects mobile timed out in all runs (possible proxy artifact).",
+  "No GSC/GA4 data: indexation is inferred from WebSearch and site: checks, not Search Console; keyword volumes/difficulty are null by design.",
+  "Off-site facts (GBP, ROC licence status, directories) could not be fully verified; several hosts were unreachable.",
+  "Backlink profile not assessed.",
+  "Local SEO (41), SXO (42), Visual/Mobile (72) and Sitemap (15) scores are supplementary and not part of the weighted health score."
+ ],
+ "recheck": {
+  "target_date": "2027-01-15",
+  "checks": [
+   "Homepage canonical equals https://prestigeazcarpentry.com/ (curl)",
+   "site:prestigeazcarpentry.com returns the real domain and no app.gohighlevel.com preview pages",
+   "GSC: sitemap processed, 23 URLs discovered; homepage and city pages 'Indexed'",
+   "Rich Results Test: no Review/AggregateRating on the business entity",
+   "Only one ROC number appears anywhere on the site",
+   "PageSpeed Insights mobile for /, /TucsonAZ, /OurProjects",
+   "Re-run the 6 grounding queries from assistant_visibility"
+  ]
+ },
+ "action_plan": {
+  "phases": [
+   {
+    "name": "Phase 1: Critical Fixes",
+    "timeframe": "Week 1",
+    "items": [
+     {
+      "title": "Set the Home page canonical to https://prestigeazcarpentry.com/ and the Renovation page canonical to /renovation; delete or redirect /home, /Renovation, /HomeAdditions",
+      "priority": "High",
+      "surface": "Codebase/CMS",
+      "effort": "Low",
+      "unblocks_or_depends_on": "Finishes the canonical fix",
+      "verify_check": "curl / | grep canonical shows the root URL",
+      "leading_indicator": "Homepage indexed as / in GSC"
+     },
+     {
+      "title": "Verify the domain in Google Search Console and Bing Webmaster Tools, submit sitemap.xml, request indexing for key pages",
+      "priority": "Critical",
+      "surface": "Off-Site Accounts",
+      "effort": "Low",
+      "unblocks_or_depends_on": "Depends on canonical fix (done); unblocks all ranking work",
+      "verify_check": "GSC Sitemaps shows Success, 23 discovered",
+      "leading_indicator": "Real-domain pages appear for site:prestigeazcarpentry.com"
+     },
+     {
+      "title": "Ask GoHighLevel support to noindex/expire app.gohighlevel.com/v2/preview/* links; request removal of any that stay listed",
+      "priority": "Critical",
+      "surface": "Off-Site Accounts",
+      "effort": "Medium",
+      "unblocks_or_depends_on": "Removes competing copies with the old phone number",
+      "verify_check": "Preview URLs return noindex or 404",
+      "leading_indicator": "Preview URLs drop out of search"
+     },
+     {
+      "title": "Remove aggregateRating and review from the JSON-LD on every page",
+      "priority": "High",
+      "surface": "Codebase/CMS",
+      "effort": "Low",
+      "unblocks_or_depends_on": "Avoids a structured-data manual action",
+      "verify_check": "Rich Results Test shows no Review on LocalBusiness",
+      "leading_indicator": "No structured-data warnings in GSC"
+     },
+     {
+      "title": "Confirm the ROC number on azroc.gov and use only that one site-wide; pick one years-in-business figure",
+      "priority": "High",
+      "surface": "Codebase/CMS",
+      "effort": "Low",
+      "unblocks_or_depends_on": "Needs owner confirmation",
+      "verify_check": "grep the live pages: one ROC number only",
+      "leading_indicator": "Consistent facts in AI answers"
+     },
+     {
+      "title": "Replace or remove the 'Do It All Contracting' testimonial",
+      "priority": "High",
+      "surface": "Codebase/CMS",
+      "effort": "Low",
+      "unblocks_or_depends_on": "Needs owner decision",
+      "verify_check": "Text absent from all pages",
+      "leading_indicator": "-"
+     }
+    ]
+   },
+   {
+    "name": "Phase 2: High-Impact Improvements",
+    "timeframe": "Weeks 2-3",
+    "items": [
+     {
+      "title": "Replace homepage hero video (4.4MB, no poster) with an optimized image or add a small poster image and lazy-start the video",
+      "priority": "High",
+      "surface": "Codebase/CMS",
+      "effort": "Low",
+      "unblocks_or_depends_on": "-",
+      "verify_check": "PageSpeed mobile LCP < 2.5s on /",
+      "leading_indicator": "CrUX LCP once eligible"
+     },
+     {
+      "title": "Re-upload /OurProjects gallery photos at web size (five originals 4.5-6.3MB, ~27MB total, 5712px wide shown at 533px) and convert PNG photos to WebP",
+      "priority": "High",
+      "surface": "Codebase/CMS",
+      "effort": "Low",
+      "unblocks_or_depends_on": "-",
+      "verify_check": "Projects page total image weight < 3MB",
+      "leading_indicator": "Projects page engagement"
+     },
+     {
+      "title": "Remove self-serving Review/AggregateRating markup and the off-topic 'Do It All Contracting' testimonial; deploy fixes/01-organization-schema.jsonld (GeneralContractor) and 02-page-schema.jsonld",
+      "priority": "High",
+      "surface": "Codebase/CMS",
+      "effort": "Low",
+      "unblocks_or_depends_on": "Depends on confirmed facts (phone, ROC)",
+      "verify_check": "Schema validator: 0 errors; no Review on LocalBusiness",
+      "leading_indicator": "-"
+     },
+     {
+      "title": "Fix headings: one H1 per page (home and /contact have 3; /sahuarita has none)",
+      "priority": "Medium",
+      "surface": "Codebase/CMS",
+      "effort": "Low",
+      "unblocks_or_depends_on": "-",
+      "verify_check": "page_checks: exactly 1 H1 on each page",
+      "leading_indicator": "-"
+     },
+     {
+      "title": "Apply title/description rewrites from fixes/04-titles-and-descriptions.csv",
+      "priority": "Medium",
+      "surface": "Codebase/CMS",
+      "effort": "Low",
+      "unblocks_or_depends_on": "Depends on canonical fix to matter",
+      "verify_check": "Titles <= 60 chars, brand included",
+      "leading_indicator": "CTR in GSC"
+     },
+     {
+      "title": "Show the business address and a map on /contact; make the cookie banner smaller on mobile so it doesn't cover the Free Estimate button",
+      "priority": "Medium",
+      "surface": "Codebase/CMS",
+      "effort": "Low",
+      "unblocks_or_depends_on": "-",
+      "verify_check": "Address visible on /contact; CTA visible on 390px screen",
+      "leading_indicator": "Form submissions"
+     },
+     {
+      "title": "Claim/complete Google Business Profile and create BBB, Houzz, Angi, Yelp, Nextdoor and BuildZoom profiles with identical name/address/phone; add sameAs",
+      "priority": "High",
+      "surface": "Off-Site Accounts",
+      "effort": "Medium",
+      "unblocks_or_depends_on": "Depends on phone decision",
+      "verify_check": "Profiles live with matching NAP and website link",
+      "leading_indicator": "Directory referral traffic; GBP calls"
+     }
+    ]
+   },
+   {
+    "name": "Phase 3: Content & Authority",
+    "timeframe": "Month 2",
+    "items": [
+     {
+      "title": "Rewrite the 10 city pages with real local content (projects in that town, permitting office, typical builds); drop or rework /GreaterPhoenixValley",
+      "priority": "High",
+      "surface": "Codebase/CMS",
+      "effort": "High",
+      "unblocks_or_depends_on": "Depends on canonical fix",
+      "verify_check": "Pairwise sentence overlap < 30%",
+      "leading_indicator": "City-page impressions in GSC"
+     },
+     {
+      "title": "Expand the 4 service pages (417-463 words) with process, materials, timelines and a matching project case study each",
+      "priority": "Medium",
+      "surface": "Codebase/CMS",
+      "effort": "Medium",
+      "unblocks_or_depends_on": "-",
+      "verify_check": "Each service page >= 800 useful words + 1 case study",
+      "leading_indicator": "Long-tail impressions"
+     },
+     {
+      "title": "Start a /resources hub: framing cost guide for Tucson, permit/inspection guide (Pima County), materials guide",
+      "priority": "Medium",
+      "surface": "Codebase/CMS",
+      "effort": "Medium",
+      "unblocks_or_depends_on": "-",
+      "verify_check": "3 guides published with author and date",
+      "leading_indicator": "Question-query impressions"
+     },
+     {
+      "title": "Collect real Google reviews from builders/GCs and homeowners; show them on site (no self-review markup)",
+      "priority": "High",
+      "surface": "Off-Site Accounts",
+      "effort": "Medium",
+      "unblocks_or_depends_on": "Depends on GBP",
+      "verify_check": "GBP review count rising",
+      "leading_indicator": "Map-pack visibility"
+     },
+     {
+      "title": "Add a 'Send plans / invite to bid' option on /contact for builders and general contractors",
+      "priority": "Medium",
+      "surface": "Codebase/CMS",
+      "effort": "Low",
+      "unblocks_or_depends_on": "-",
+      "verify_check": "Bid-request form live",
+      "leading_indicator": "B2B leads"
+     }
+    ]
+   },
+   {
+    "name": "Phase 4: Monitoring & Iteration",
+    "timeframe": "Ongoing",
+    "items": [
+     {
+      "title": "Re-run grounding queries, site: check and PageSpeed on 2027-01-15",
+      "priority": "Medium",
+      "surface": "Codebase/CMS",
+      "effort": "Low",
+      "unblocks_or_depends_on": "-",
+      "verify_check": "See recheck protocol",
+      "leading_indicator": "Real domain appears in >= 3 of 6 queries"
+     },
+     {
+      "title": "Monthly GSC review: indexed pages, canonical warnings, queries per city page",
+      "priority": "Medium",
+      "surface": "Off-Site Accounts",
+      "effort": "Low",
+      "unblocks_or_depends_on": "Depends on GSC",
+      "verify_check": "No 'Duplicate, Google chose different canonical' errors",
+      "leading_indicator": "Impressions trend"
+     }
+    ]
+   }
+  ]
+ },
+ "artifacts": {
+  "findings_dir": "findings/",
+  "screenshots_dir": "screenshots/",
+  "fixes_dir": "fixes/"
+ }
+}

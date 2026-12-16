@@ -1,28 +1,22 @@
-# Re-audit delta - prestigeazcarpentry.com (2026-12-16, after GoHighLevel fixes)
+# Re-audit 2 delta - prestigeazcarpentry.com (2026-12-16)
 
-Fresh crawl of 27 URLs (23 sitemap URLs + /, /home, /Renovation, /HomeAdditions), 0 errors. Previous audit archived in `previous-audit/` (score 50).
+Fresh crawl of 27 URLs, 0 errors. Earlier versions: `previous-audit/` (score 50) and `previous-audit/recheck-1/` (score 60).
 
-## Fixed
-| Item | Before | Now |
+## Fixed in this round
+| Item | Re-audit 1 | Now |
 |---|---|---|
-| Canonicals | 22 -> /contact, 2 -> /about, loop | Self-referencing on 25/27 URLs |
-| Call Now tel: link | dialled (520) 445-5824 | tel:+15206755151 on every page |
-| /contact mailto | albert@prestigecarpentry.com | albert@prestigeazcarpentry.com |
-| robots.txt | 0 bytes | Allow all + Sitemap line |
-| sitemap.xml | missing | 23 URLs, lowercase, no duplicates |
-| llms.txt | 0 bytes | 1,981 bytes, confirmed NAP |
-| /thankyou | indexable | noindex, nofollow |
-| JSON-LD phone/email | mixed, second number | +1-520-675-5151, correct email |
+| Homepage canonical | /home | / (and /home -> /) |
+| Renovation canonical | /Renovation | /renovation (both case variants) |
+| AggregateRating / Review JSON-LD | 19 / 25 URLs | 0 / 0 |
+| JSON-LD validity | parsed | 27/27 parse; FAQPage on 4; ROC 362618 only |
+| H1 count | 3 on / and /contact, 0 on /sahuarita | exactly 1 on all 27 |
+| Years claim | 20+ and 30+ | 30+ only |
+| /thankyou title | 'Tuscon' | 'Tucson' |
 
-## Still open / new
-- Homepage canonical -> /home (both / and /home); sitemap lists root. High.
-- /renovation and /Renovation canonical -> /Renovation; sitemap lists /renovation. Medium.
-- Google site: and brand searches still return only app.gohighlevel.com/v2/preview/* (19 URLs), some with old phone. Critical (time + GSC + GHL support).
-- NEW: AggregateRating (5, 3 reviews) on 19/27 URLs, Review on 25/27; includes 'Do It All Contracting' testimonial. High.
-- ROC 262618 (hero, footer) vs 362618 (stats, FAQ, city pages, schema) - unchanged.
-- 20+ vs 30+ years - unchanged. 'Do It All Contracting' testimonial - unchanged.
-- H1: 3 on / and /contact, 0 on /sahuarita - unchanged.
-- No security headers; 404 meta-refresh to www - unchanged.
-- tel: hrefs with spaces ('tel:+1 520-675-5151', 'tel:(520) 675 5151') - work on most phones, low.
-- /thankyou title 'Tuscon' - low.
-- Hero video 4,377,310 bytes, poster="" - unchanged. Second video 49,483,324 bytes (preload=metadata, placeholder poster).
+## Still open
+- Google site: search still returns only app.gohighlevel.com/v2/preview/* (some with (520) 445-5824). Live site has no 445-5824 anywhere.
+- Homepage hero: one badge 'ROC 262618' remains beside a 'ROC 362618' badge.
+- 'Do It All Contracting' testimonial visible on 25/27 pages.
+- /home, /Renovation, /HomeAdditions still return 200 (canonicalised correctly; Low).
+- Schema: mixed GeneralContractor (7) / HomeAndConstructionBusiness (17) types, fragment @id, flat areaServed strings, no BreadcrumbList.
+- Unchanged and not re-measured: hero video 4.4 MB, gallery ~27 MB, templated city pages, security headers.

@@ -2,15 +2,22 @@
 
 A step-by-step list of what to fix, in order. Most steps are done inside GoHighLevel (GHL). Menu names can differ slightly between GHL plans. If a setting isn't where this guide says, search GHL's help center for the setting name or ask GHL support.
 
-> **Re-check on 2026-12-16 (after the first round of fixes):**
-> - **Done:** page canonicals, the Call Now phone link, the contact-page email link, robots.txt, sitemap, llms.txt, and noindex on /thankyou.
+> **Re-check on 2026-12-16 (after the second round of fixes, score 68/100):**
+> - **Done:**
+>   - Canonicals on every page, including the homepage and Renovation page.
+>   - The Call Now phone link and the contact-page email link.
+>   - robots.txt, sitemap and llms.txt.
+>   - Noindex on /thankyou.
+>   - Review stars removed from the structured data.
+>   - One H1 heading per page.
+>   - "30+ years" used consistently.
+>   - The /thankyou title typo.
 > - **Still to do:**
->   - Set the Home page canonical to `https://prestigeazcarpentry.com/`. It currently points to `/home`.
->   - Set the Renovation page canonical to `/renovation`.
->   - Remove the new `aggregateRating`/`review` blocks from the page JSON-LD.
->   - Use one ROC number site-wide.
 >   - Submit the site in Google Search Console.
 >   - Ask GHL support to stop the preview links from being indexed.
+>   - Change the last "ROC 262618" badge in the homepage hero.
+>   - Replace the "Do It All Contracting" testimonial.
+>   - Speed up the homepage video and the project photos.
 >
 > See `FULL-AUDIT-REPORT.md` for the details.
 
