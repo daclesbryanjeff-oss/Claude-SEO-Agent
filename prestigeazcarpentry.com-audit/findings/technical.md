@@ -11,7 +11,7 @@ Scope note: no local DNS, so `transport_check.py`, `sitemap_discovery.py` and `r
 | URL structure | FAIL (case/slash/home duplicates, inconsistent naming) |
 | Mobile | PASS (viewport present on all pages; touch targets not measured) |
 | Core Web Vitals (source) | WARN (758KB homepage HTML, lazy-loaded LCP image, no image dimensions; no field data) |
-| Structured data | WARN (JSON-LD on 15/24 pages; see schema findings) |
+| Structured data | WARN (JSON-LD on 18/24 pages; see schema findings) |
 | JS rendering | PASS (server HTML equals rendered DOM for title, H1, canonical, JSON-LD) |
 | IndexNow | N/A (not configured; low value for Google-focused local site) |
 
@@ -25,7 +25,7 @@ Every page has exactly one `<link rel="canonical">`, but it points to the wrong 
 | `/contact` | 22: `/`, `/home`, `/about`, `/CustomHomeFraming`, `/commercialframing`, `/renovation`, `/Renovation`, `/homeadditions`, `/HomeAdditions`, `/OurProjects`, `/TucsonAZ`, `/TubacAZ`, `/NogalesAZ`, `/GreaterPhoenixValley`, `/VailAZ`, `/GreenValleyAZ`, `/RioRicOAZ`, `/FramingContractorinBensonAZ`, `/sahuarita`, `/FrequentlyAskedQuestions`, `/privacy`, `/terms` |
 | `/about` | 2: `/MaranaAZ`, `/contact` |
 
-Tally: 22 URLs canonicalise to `/contact`, 2 URLs (`/MaranaAZ`, `/contact`) canonicalise to `/about`. Not one page is self-canonical (only the `/about` loop target remains unaffected by it being the destination of 2 pages). `/about` -> `/contact` and `/contact` -> `/about` form a canonical loop. Page_checks flags `canonical-points-elsewhere` (High) on 24/24.
+Tally: 22 URLs canonicalise to `/contact`, 2 URLs (`/MaranaAZ`, `/contact`) canonicalise to `/about`. Not one page is self-canonical. `/about` -> `/contact` and `/contact` -> `/about` form a canonical loop. Page_checks flags `canonical-points-elsewhere` (High) on 24/24.
 
 **Indexing impact.** Canonical is a strong hint. Google will likely treat the pages as duplicates of `/contact` and drop them from the index, or pick its own canonical when the hint conflicts with content. The service pages, all 9 city pages and the homepage have distinct titles and 500 to 1,074 words each, so they are not true duplicates, which is why Google may override. That override is unreliable: expect most of the 24 URLs to show as "Duplicate, Google chose different canonical" or "Alternate page with proper canonical tag" in Search Console. Because of the loop, `/about` and `/contact` can be dropped as well. The local-SEO city landing pages (Marana, Vail, Tubac, Nogales, Green Valley, Rio Rico, Benson, Sahuarita, Phoenix) cannot rank for their terms while canonicalised away. This is the single largest ranking blocker on the site.
 
@@ -97,7 +97,7 @@ Recomputed from `internal_link_edges` (553 unique edges): all 23 non-home URLs a
 `links-without-text` 24/24 (the Facebook icon link `facebook.com/profile.php?id=61586205973539` has no label), `wide-dom-node` 24/24 (`<head>` is the widest element, due to the inline blobs), `heading-level-skip` on 4 pages, `generic-anchor-text` on 2 (the four "Learn More" tiles on the homepage). `noindex-header` and `charset-mismatch` could not be evaluated for the file mode runs (no headers supplied); live headers show no noindex on content pages and charset utf-8. No meta robots tags on any page (indexable by default).
 
 ### 13. Structured data and contact data (cross-reference)
-JSON-LD present on 17 of 24 URLs (none on /about, /OurProjects, /contact, /FrequentlyAskedQuestions, /privacy, /terms, which is 6 pages without; 18 with; see crawl). Corrected count: 24 URLs minus 6 = 18 with JSON-LD. Two phone numbers: tel link `tel: (520) 445-5824` (text shows `(520) 675 5151`) versus schema/JSON-LD and other links `+1-520-675-5151`; the homepage's tel href disagrees with its visible text. Note one is malformed: `tel: (520) 445-5824` has a space and parentheses. Defer schema validation to the schema specialist.
+JSON-LD is present on 18 of 24 URLs; the 6 without are /about, /OurProjects, /contact, /FrequentlyAskedQuestions, /privacy, /terms. Two phone numbers: tel link `tel: (520) 445-5824` (text shows `(520) 675 5151`) versus schema/JSON-LD and other links `+1-520-675-5151`; the homepage's tel href disagrees with its visible text. The tel href `tel: (520) 445-5824` is also malformed (space and parentheses; use `tel:+15204455824` if that number is real, TO CONFIRM which number is correct). Defer schema validation to the schema specialist.
 
 ### 14. llms.txt
 `/llms.txt` returns 200 with 0 bytes. An empty file is harmless but pointless; either populate or remove. No ranking impact.
