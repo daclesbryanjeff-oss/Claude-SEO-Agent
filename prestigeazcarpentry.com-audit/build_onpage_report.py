@@ -10,6 +10,45 @@ crawl = json.load(open(os.path.join(D, 'raw/crawl-summary.json')))
 P = {p['url'].rstrip('/'): p for p in crawl['pages']}
 sm = [u.split('</loc>')[0] for u in open(os.path.join(D, 'raw/sitemap.xml')).read().split('<loc>')[1:]]
 content_pages = [u for u in sm if not u.endswith(('/terms', '/privacy', '/thankyou'))]
+
+# ---- Scores: before = first audit (previous-audit/), now = latest audit ----
+before = json.load(open(os.path.join(D, 'previous-audit/audit-data.json')))
+now = json.load(open(os.path.join(D, 'audit-data.json')))
+S0, S1 = before['summary']['health_score'], now['summary']['health_score']
+cats = [(b['name'], b['weight'], b['score'], n['score']) for b, n in zip(before['categories'], now['categories'])]
+def rating(v):
+    if v >= 80: return ('Excellent', '#2d6a4f')
+    if v >= 70: return ('Good', '#2d6a4f')
+    if v >= 50: return ('Fair', '#d4740e')
+    return ('Needs work', '#c53030')
+
+import matplotlib
+matplotlib.use('Agg')
+import matplotlib.pyplot as plt
+os.makedirs(os.path.join(D, 'charts'), exist_ok=True)
+chart = os.path.join(D, 'charts', 'score-progress.png')
+names = [c[0].replace(' / Structured Data', '').replace(' (CWV)', '') for c in cats][::-1]
+b_vals = [c[2] for c in cats][::-1]; n_vals = [c[3] for c in cats][::-1]
+fig, ax = plt.subplots(figsize=(8, 4.2))
+y = range(len(names))
+ax.barh([i + 0.2 for i in y], b_vals, height=0.38, color='#c9ced6', label='Before')
+ax.barh([i - 0.2 for i in y], n_vals, height=0.38, color='#1e3a5f', label='Now')
+for i, v in enumerate(n_vals): ax.text(v + 1, i - 0.2, str(v), va='center', fontsize=9, color='#1e3a5f', fontweight='bold', family='serif')
+for i, v in enumerate(b_vals): ax.text(v + 1, i + 0.2, str(v), va='center', fontsize=8, color='#6b7280', family='serif')
+ax.axvline(70, color='#b8860b', ls='--', lw=1); ax.text(70.5, len(names) - 0.45, 'Good (70+)', color='#b8860b', fontsize=8, family='serif')
+ax.set_yticks(list(y)); ax.set_yticklabels(names, family='serif', fontsize=9.5)
+ax.set_xlim(0, 100); ax.set_xlabel('Score (0-100)', family='serif')
+for sp in ('top', 'right'): ax.spines[sp].set_visible(False)
+ax.legend(loc='lower right', frameon=False, prop={'family': 'serif', 'size': 9})
+fig.tight_layout(); fig.savefig(chart, dpi=200); plt.close(fig)
+
+score_rows = ''
+for name, w, b, n in cats:
+    lab, col = rating(n); d = n - b
+    ch = f"<span style='color:#2d6a4f;font-weight:bold'>+{d}</span>" if d > 0 else "<span style='color:#6b7280'>–</span>"
+    score_rows += (f"<tr><td class='pg'>{html.escape(name)}</td><td class='c'>{w}%</td><td class='c'>{b}</td>"
+                   f"<td class='c'><b>{n}</b></td><td class='c'>{ch}</td><td><span class='pill' style='background:{col}'>{lab}</span></td></tr>")
+olab, ocol = rating(S1)
 e = html.escape
 CHECK = '<span class="ok">&#10003;</span>'
 
@@ -107,6 +146,19 @@ td.c {{ text-align: center; width: 8%; }}
 .card {{ width: 48%; background: #faf9f7; border-left: 3px solid #b8860b; padding: 8px 10px; box-sizing: border-box; }}
 .card h4 {{ margin: 0 0 3px; font-size: 11pt; }}
 .card p {{ margin: 0; font-size: 9.5pt; }}
+.scorebox {{ display: flex; gap: 12px; align-items: stretch; margin: 10px 0 14px; }}
+.big {{ background: #1e3a5f; color: #fff; padding: 14px 18px; text-align: center; width: 42%; }}
+.big .n {{ font-size: 44pt; line-height: 1; font-weight: bold; }}
+.big .n small {{ font-size: 16pt; color: #cbd5e1; }}
+.big .d {{ color: #f3d58a; margin-top: 6px; font-size: 11pt; }}
+.side {{ flex: 1; background: #faf9f7; border-left: 3px solid #b8860b; padding: 10px 12px; font-size: 9.8pt; }}
+.side p {{ margin: 0 0 6px; }}
+.pill {{ color: #fff; padding: 1px 8px; border-radius: 9px; font-size: 8.5pt; }}
+.chart {{ width: 85%; max-height: 120mm; display: block; margin: 12px auto 2px; }}
+.caption {{ text-align: center; font-size: 8.8pt; color: #6b7280; font-style: italic; margin: 0; }}
+.cover .badge {{ display: inline-block; margin: 0 0 18px; border: 2px solid #1e3a5f; padding: 8px 22px; }}
+.cover .badge b {{ font-size: 26pt; color: #1e3a5f; }}
+.cover .badge span {{ display: block; font-size: 9.5pt; color: #b8860b; letter-spacing: 1px; text-transform: uppercase; }}
 .close {{ margin-top: 18px; background: #1e3a5f; color: #fff; padding: 12px 14px; }}
 .close b {{ color: #f3d58a; }}
 </style></head><body>
@@ -117,12 +169,13 @@ td.c {{ text-align: center; width: 8%; }}
   <p class="client">Prestige Carpentry</p>
   <p class="site">prestigeazcarpentry.com</p>
   <div class="rule"></div>
+  <div class="badge"><span>SEO Health Score</span><b>{S1}/100</b><span style="color:#2d6a4f;letter-spacing:0">up from {S0} (+{S1 - S0})</span></div><br>
   {shot_tag}
   <p class="date">December 2026</p>
 </div>
 
 <h2>1. Summary</h2>
-<p class="lead">The Prestige Carpentry website has been optimized for search. The issues that kept most of the website out of Google have been resolved, every page now follows on-page SEO best practice, and customer calls and emails reach the business.</p>
+<p class="lead">The Prestige Carpentry website has been optimized for search, raising its SEO Health Score from {S0} to {S1} out of 100. The issues that kept most of the website out of Google have been resolved, every page now follows on-page SEO best practice, and customer calls and emails reach the business.</p>
 <div class="highlights">
   <div class="hl"><b>23</b><span>pages in the sitemap</span></div>
   <div class="hl"><b>20</b><span>content pages optimized</span></div>
@@ -134,19 +187,32 @@ td.c {{ text-align: center; width: 8%; }}
 <table><tr><th>Area</th><th>What was done</th><th>Result</th></tr>{done_html}</table>
 
 <div class="section">
-<h2>2. On-Page SEO Checklist</h2>
+<h2>2. SEO Health Score</h2>
+<div class="scorebox">
+  <div class="big"><div class="n">{S1}<small>/100</small></div><div class="d">Up from {S0} &nbsp;(+{S1 - S0} points)</div><div style="margin-top:6px"><span class="pill" style="background:{ocol}">{olab}</span></div></div>
+  <div class="side"><p>The SEO Health Score combines seven areas of search performance into one number out of 100. Each area is weighted by how much it affects rankings.</p>
+  <p><b>Before</b> is the first review of the website. <b>Now</b> is the review after the optimization work.</p>
+  <p>Ratings: <b>80+</b> Excellent · <b>70–79</b> Good · <b>50–69</b> Fair · <b>below 50</b> Needs work.</p></div>
+</div>
+<table><tr><th>Area</th><th class="c">Weight</th><th class="c">Before</th><th class="c">Now</th><th class="c">Change</th><th>Rating</th></tr>{score_rows}</table>
+<img class="chart" src="charts/score-progress.png" alt="Score by area, before and now">
+<p class="caption">Figure 1. SEO score by area, before and after the optimization work.</p>
+</div>
+
+<div class="section">
+<h2>3. On-Page SEO Checklist</h2>
 <p>Every core on-page element was reviewed across the website. All items below are in place.</p>
 <table><tr><th>Element</th><th class="c">Status</th><th>Details</th></tr>{check_html}</table>
 </div>
 
 <div class="section">
-<h2>3. Page-by-Page Summary</h2>
+<h2>4. Page-by-Page Summary</h2>
 <p>Each content page has its own title tag, main heading and meta description, and points Google to its own address.</p>
 <table class="pages"><tr><th>Page</th><th>Title tag</th><th>Main heading (H1)</th><th class="c">Meta desc.</th><th class="c">Canonical</th></tr>{''.join(rows)}</table>
 </div>
 
 <div class="section">
-<h2>4. Website Strengths</h2>
+<h2>5. Website Strengths</h2>
 <p>Alongside the technical work, the website already has strong foundations that support search visibility and customer trust.</p>
 <div class="cards">{str_html}</div>
 <div class="close"><b>Bottom line:</b> the website now has a strong, clean foundation. Google can read every page correctly, the business details are consistent, and customers' calls and emails reach the business.</div>
