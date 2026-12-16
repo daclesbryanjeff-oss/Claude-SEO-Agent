@@ -1,0 +1,206 @@
+{
+ "category": "Content Quality",
+ "score": 52,
+ "what_works": [
+  "Clean, filler-free plain-English copy (content_quality.py filler 0, AI-pattern 0 on all pages)",
+  "Named owner (Albert Silvain) with career history on /about",
+  "/OurProjects lists 6 projects with locations and sizes and descriptive image alt text",
+  "Consistent business hours, service-area list, address and email across pages",
+  "metadata_template.py site_risk low, no shared CTA phrases; titles/descriptions are unique per path",
+  "Privacy and Terms pages present"
+ ],
+ "findings": [
+  {
+   "title": "City pages are near-duplicate templates",
+   "severity": "High",
+   "description": "10 city pages: mean exact-sentence overlap 0.75, 5-gram overlap 0.78; 70-87% of each page appears on a sibling. MaranaAZ vs NogalesAZ differ by city name, one sentence and 2 bullets. No local content.",
+   "recommendation": "Add genuine local detail (named local projects, jurisdictions/permits, service radius) or consolidate low-value cities into one Service Areas page.",
+   "effort": "High",
+   "surface": "Codebase/CMS",
+   "verify_check": "Re-run sentence-overlap on city pages; target <40% shared 5-grams"
+  },
+  {
+   "title": "Service pages thin and overlapping",
+   "severity": "Medium",
+   "description": "4 service pages 417-463 body words; 53-62% of text shared with siblings; no process, materials, timelines, or project photos. Below 800-word service coverage floor (not a ranking factor).",
+   "recommendation": "Expand each with scope, process, materials, timelines, FAQs and 1-2 real projects with photos.",
+   "effort": "Medium",
+   "surface": "Codebase/CMS",
+   "verify_check": "Body word count and unique-text ratio per page"
+  },
+  {
+   "title": "Exact duplicate pages by URL case and /home",
+   "severity": "High",
+   "description": "/Renovation=/renovation, /HomeAdditions=/homeadditions, /=/home: identical text, title, description; all 200.",
+   "recommendation": "301 duplicates to one canonical URL each; update internal links.",
+   "effort": "Low",
+   "surface": "Hosting/DNS",
+   "verify_check": "curl -I each duplicate returns 301 to canonical"
+  },
+  {
+   "title": "Licence number conflicts: ROC 262618 vs 362618",
+   "severity": "High",
+   "description": "Homepage hero shows ROC 262618 (2x); 332 other occurrences, schema and footer show 362618. Trust-critical for a contractor.",
+   "recommendation": "Correct the homepage hero text after verifying the number on the AZ Registrar of Contractors lookup (TO CONFIRM).",
+   "effort": "Low",
+   "surface": "Codebase/CMS",
+   "verify_check": "grep '262618' returns nothing; ROC lookup matches"
+  },
+  {
+   "title": "Two phone numbers: (520) 675 5151 vs (520) 445-5824",
+   "severity": "High",
+   "description": "Visible header/footer/schema number is 675-5151; the Call Now tel: link on all 23 pages dials 445-5824.",
+   "recommendation": "Confirm correct number (or declare tracking number) and make visible text, tel: links and schema agree (TO CONFIRM).",
+   "effort": "Low",
+   "surface": "Off-Site Accounts",
+   "verify_check": "All tel: hrefs and schema telephone identical"
+  },
+  {
+   "title": "Experience claim inconsistency: 20+ vs 30+ years",
+   "severity": "Medium",
+   "description": "Homepage Custom Home Framing card says 20+ years; everywhere else 30+/three decades. 30+ and '500+ Structures Framed' lack evidence.",
+   "recommendation": "Fix card text; state a founding/start year and basis for counts (TO CONFIRM).",
+   "effort": "Low",
+   "surface": "Codebase/CMS",
+   "verify_check": "grep '20+ years' returns nothing"
+  },
+  {
+   "title": "Testimonial names a different company and is off-topic",
+   "severity": "High",
+   "description": "First testimonial says 'We had Do It All Contracting complete a bathroom remodel', repeated on all content pages and in homepage Review JSON-LD. Third review credits 'Jerry' and has a grammar gap.",
+   "recommendation": "Verify provenance with owner; remove or correct, replace with framing-specific reviews; drop self-serving Review markup unless compliant.",
+   "effort": "Low",
+   "surface": "Codebase/CMS",
+   "verify_check": "Testimonial text and schema reviewBody updated"
+  },
+  {
+   "title": "Identical testimonial and CTA block on every page",
+   "severity": "Medium",
+   "description": "Same 3 testimonials plus CTA/footer text (~120 words) on 23 pages dilutes uniqueness and relevance.",
+   "recommendation": "Show 1 page-relevant testimonial per page; link to Google reviews.",
+   "effort": "Low",
+   "surface": "Codebase/CMS",
+   "verify_check": "Distinct testimonial per page type"
+  },
+  {
+   "title": "FAQ content defects",
+   "severity": "Medium",
+   "description": "/home FAQ answers 'custom home framing' with licence text; /FrequentlyAskedQuestions repeats the GC answer for 'What makes Prestige different?'. Meta promises costs and materials not covered. No FAQPage markup.",
+   "recommendation": "Write real answers (including differentiator and cost drivers), then add matching FAQPage JSON-LD.",
+   "effort": "Low",
+   "surface": "Codebase/CMS",
+   "verify_check": "Each question has a unique answer"
+  },
+  {
+   "title": "Weak E-E-A-T proof for a contractor",
+   "severity": "Medium",
+   "description": "No bond/insurer detail, ROC lookup link, third-party recognition, dated projects, before/after photos; owner byline absent on service/city pages; Person schema absent.",
+   "recommendation": "Add ROC lookup link, insurance/bond statement (TO CONFIRM), dated project case studies, owner bio box on service pages.",
+   "effort": "Medium",
+   "surface": "Codebase/CMS",
+   "verify_check": "About/service pages show owner byline and verifiable credentials"
+  },
+  {
+   "title": "Metadata: skeleton titles, truncation, brand missing",
+   "severity": "Low",
+   "description": "Nine city titles share one skeleton; 12 titles are 60-66 chars; only /about and policy pages carry brand. metadata_template.py: site_risk low, 9 brand-suffix-in-description flags. FAQ description claims content not on page.",
+   "recommendation": "Apply fixes/04-titles-and-descriptions.csv.",
+   "effort": "Low",
+   "surface": "Codebase/CMS",
+   "verify_check": "Titles <=60 chars, unique, include brand"
+  },
+  {
+   "title": "Readability/heading issues",
+   "severity": "Low",
+   "description": "Generic superlatives; homepage and /contact have 3 H1s; /sahuarita has 0 H1; /contact only 258 body words (thin-content flag).",
+   "recommendation": "One H1 per page; add contact details, service area, hours and map to /contact.",
+   "effort": "Low",
+   "surface": "Codebase/CMS",
+   "verify_check": "H1 count = 1 on every page"
+  },
+  {
+   "title": "No freshness or authorship signals",
+   "severity": "Low",
+   "description": "No dates on projects, no updated stamps, no blog/resources; llms.txt empty.",
+   "recommendation": "Date project entries; add periodic project write-ups.",
+   "effort": "Medium",
+   "surface": "Codebase/CMS",
+   "verify_check": "Dated entries visible"
+  }
+ ],
+ "fact_contradictions": [
+  {
+   "fact": "ROC licence number",
+   "values": [
+    "262618 (homepage hero)",
+    "362618 (all other pages, schema)"
+   ]
+  },
+  {
+   "fact": "Phone",
+   "values": [
+    "(520) 675 5151 (visible, schema)",
+    "(520) 445-5824 (tel: link on 23 pages)"
+   ]
+  },
+  {
+   "fact": "Years of experience",
+   "values": [
+    "20+ years (homepage service card)",
+    "30+ years / three decades (elsewhere)"
+   ]
+  },
+  {
+   "fact": "Reviewed business",
+   "values": [
+    "Prestige Carpentry",
+    "Do It All Contracting (testimonial text)"
+   ]
+  },
+  {
+   "fact": "Service-area wording",
+   "values": [
+    "Southern Arizona (home)",
+    "throughout Arizona (about, city pages)",
+    "Phoenix Valley / Greater Phoenix Valley"
+   ]
+  },
+  {
+   "fact": "Hours",
+   "values": [
+    "Mon-Fri 6am-6pm consistent (no contradiction)"
+   ]
+  }
+ ],
+ "metrics": {
+  "content_quality_range": [
+   77,
+   92
+  ],
+  "metadata_template": {
+   "site_risk": "low",
+   "templated_ratio": 0.0,
+   "brand_suffix_flags": 9
+  },
+  "city_page_overlap": {
+   "mean_sentence": 0.75,
+   "mean_5gram": 0.78
+  },
+  "service_page_overlap": {
+   "mean_sentence": 0.68,
+   "mean_5gram": 0.6
+  },
+  "ai_citation_readiness": 35,
+  "eeat": {
+   "experience": 55,
+   "expertise": 60,
+   "authoritativeness": 35,
+   "trustworthiness": 45
+  }
+ },
+ "notes": [
+  "Saved corpus only; no live fetch. Licence, insurance, 30+ years, 500+ structures and project facts unverified.",
+  "Proposed metadata in /home/user/Claude-SEO-Agent/prestigeazcarpentry.com-audit/fixes/04-titles-and-descriptions.csv",
+  "Widgets blocked in crawl render; not treated as defects."
+ ]
+}

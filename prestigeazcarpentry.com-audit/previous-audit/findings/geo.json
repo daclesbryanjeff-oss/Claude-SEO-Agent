@@ -1,0 +1,45 @@
+{
+ "category":"AI Search Readiness","score":48,"citability_score":60,
+ "dimension_scores":{"citability":60,"structural_readability":60,"multi_modal":40,"authority_brand":35,"technical_access":40},
+ "what_works":["robots.txt empty = all AI crawlers allowed; GPTBot/ClaudeBot/PerplexityBot/OAI-SearchBot/Claude-SearchBot UAs all got HTTP 200 (758,205 bytes) with no Cloudflare challenge","Server-rendered HTML contains full content","FAQ page uses question H2s with direct self-contained answers","Named owner bio (Albert Silvain) and ROC number displayed","LocalBusiness JSON-LD with NAP and areaServed on most pages"],
+ "crawlers":{
+  "OAI-SearchBot":{"status":"allowed (no rules); curl 200","governs":"ChatGPT Search"},
+  "GPTBot":{"status":"allowed (no rules); curl 200","governs":"OpenAI training"},
+  "Claude-SearchBot":{"status":"allowed (no rules); curl 200","governs":"Claude search"},
+  "ClaudeBot":{"status":"allowed (no rules); curl 200","governs":"Anthropic training"},
+  "PerplexityBot":{"status":"allowed (no rules); curl 200","governs":"Perplexity search"},
+  "Google-Extended":{"status":"allowed (no rules)","governs":"Gemini training/grounding, not Search/AIO"},
+  "Applebot-Extended":{"status":"allowed (no rules)","governs":"Apple Intelligence training"},
+  "CCBot":{"status":"allowed (no rules)","governs":"Common Crawl"},
+  "llms_txt":"present but 0 bytes (effectively missing)","rsl":"absent","robots_txt":"200, 0 bytes","cloudflare_challenge_observed":false},
+ "findings":[
+  {"title":"Indexed/cited copies are on app.gohighlevel.com preview host, not the real domain","severity":"Critical","description":"All 6 grounding queries returned Prestige content only on app.gohighlevel.com/v2/preview/* URLs; site:prestigeazcarpentry.com returned no pages from the domain. Likely linked to canonical-to-/contact bug; cause unverified.","recommendation":"Fix self-canonicals; disable/noindex public preview links; submit sitemap and request indexing in GSC/Bing.","effort":"Medium","surface":"Codebase/CMS","verify_check":"Re-run site:prestigeazcarpentry.com and the 6 queries on 2027-01-15"},
+  {"title":"Off-site entity footprint not found","severity":"High","description":"No BBB, Yelp, Houzz, Angi, ROC record or surfaced GBP/Facebook for Prestige Carpentry Tucson; GBP and Facebook (profile.php?id=61586205973539) linked from site are unverified. No sameAs in schema.","recommendation":"Claim/complete GBP, Facebook vanity URL, BBB/Yelp/Houzz/Angi with identical NAP; add sameAs.","effort":"Medium","surface":"Off-Site Accounts","verify_check":"Search brand + phone after 30 days"},
+  {"title":"Conflicting phone/hours and foreign company name in testimonial","severity":"High","description":"(520) 675-5151 vs (520) 445-5824; schema Mon-Fri 6-18 vs 24/7 seen on a preview page; testimonial and schema Review cite 'Do It All Contracting' (no related entity found; do not assert).","recommendation":"Pick one primary number; align hours; confirm/clarify or replace the testimonial and review schema.","effort":"Low","surface":"Codebase/CMS","verify_check":"grep tel links and JSON-LD telephone"},
+  {"title":"Templated city pages and thin verifiable facts reduce citability","severity":"Medium","description":"10 city pages share near-identical copy; claims (30+ years, 34-unit job, 6,200 sq ft) are unsourced; FAQ page lacks FAQPage schema; homepage 3 H1s, /sahuarita 0 H1.","recommendation":"Add unique local facts, dated projects, FAQPage/Person schema, fix heading structure.","effort":"Medium","surface":"Codebase/CMS","verify_check":"Rich results test on FAQ page"},
+  {"title":"Empty llms.txt, empty robots.txt, no sitemap","severity":"Low","description":"llms.txt 0 bytes; robots.txt 0 bytes without Sitemap line; /sitemap.xml 404.","recommendation":"Publish sitemap and reference it in robots.txt; optional factual llms.txt (no instructions).","effort":"Low","surface":"Codebase/CMS","verify_check":"curl /robots.txt /llms.txt"}],
+ "assistant_visibility":{
+  "tested_date":"2026-12-16","recheck_date":"2027-01-15","method":"Search & Entity Grounding Check (WebSearch Proxy)",
+  "disclaimer":"Point-in-time WebSearch results; LLM and search answers vary by model, session and location. Not a Live Assistant Visibility Snapshot and not a citation rate.",
+  "queries":[
+   {"query":"framing contractor Tucson AZ","query_type":"category","appeared":"Yes","domain_cited":"No","sources_cited":["app.gohighlevel.com/v2/preview/cRHHykxyEtYO3a8ZYeWi","app.gohighlevel.com/v2/preview/dEZB0C4tWlsGAdxra9WJ","bbb.org","match.angi.com","thumbtack.com"],"factual_errors":[]},
+   {"query":"custom home framing Tucson","query_type":"use-case","appeared":"Yes","domain_cited":"No","sources_cited":["app.gohighlevel.com/v2/preview/QbmlYuhgneHus9eI8o68","bbb.org","thumbtack.com","houzz.com"],"factual_errors":[]},
+   {"query":"commercial framing contractor Southern Arizona","query_type":"use-case","appeared":"Yes","domain_cited":"No","sources_cited":["app.gohighlevel.com/v2/preview/dEZB0C4tWlsGAdxra9WJ","app.gohighlevel.com/v2/preview/fEggzmdTHbtOsiYea4mV","bbb.org"],"factual_errors":[]},
+   {"query":"Prestige Carpentry Tucson","query_type":"brand","appeared":"Yes","domain_cited":"No","sources_cited":["app.gohighlevel.com/v2/preview/aZbeohKHxsnXio0zM09u","angi.com","bbb.org"],"factual_errors":["no independent profile found; claims self-reported"]},
+   {"query":"Prestige Carpentry ROC 362618","query_type":"brand","appeared":"Yes","domain_cited":"No","sources_cited":["app.gohighlevel.com/v2/preview/LjI2OL1Sg8LVd1UjJGWt","unrelated Prestige Carpentry LLC Dallas (thumbtack)"],"factual_errors":["licence not verifiable at roc.az.gov via search"]},
+   {"query":"framing contractor Green Valley AZ","query_type":"category","appeared":"Yes","domain_cited":"No","sources_cited":["app.gohighlevel.com/v2/preview/OvsRLnHEcEDhWMyjiR2i","buildzoom.com","homeadvisor.com","bbb.org"],"factual_errors":[]},
+   {"query":"site:prestigeazcarpentry.com","query_type":"index-check","appeared":"No (real domain)","domain_cited":"No","sources_cited":["app.gohighlevel.com/v2/preview/* only","homeadvisor.com AZ Carpentry (unrelated)"],"factual_errors":["conflicting phone/hours between preview pages"]}]},
+ "offsite_entity":{
+  "canonical_name":"Prestige Carpentry","alternate_names":["Do It All Contracting (appears in a testimonial; relationship unverified)"],
+  "profiles":[
+   {"platform":"Google Business Profile","url":"https://maps.app.goo.gl/SUv18etJPYNdkVje8","links_to_site":"unverified","name_match":"unverified","facts_status":"unverified","notes":"Linked from site; not surfaced in search; TO CONFIRM"},
+   {"platform":"Facebook","url":"https://www.facebook.com/profile.php?id=61586205973539","links_to_site":"unverified","name_match":"unverified","facts_status":"unverified","notes":"numeric ID, no vanity URL"},
+   {"platform":"AZ ROC","url":"https://azroc.gov","links_to_site":"n/a","name_match":"unverified","facts_status":"unverified","notes":"362618 only on own pages; check licensee name/status"},
+   {"platform":"BBB","url":null,"links_to_site":"n/a","name_match":"n/a","facts_status":"not found","notes":""},
+   {"platform":"Yelp","url":null,"links_to_site":"n/a","name_match":"n/a","facts_status":"not found","notes":""},
+   {"platform":"Houzz","url":null,"links_to_site":"n/a","name_match":"n/a","facts_status":"not found","notes":""},
+   {"platform":"Angi","url":null,"links_to_site":"n/a","name_match":"n/a","facts_status":"not found","notes":"only unrelated AZ Carpentry surfaced"},
+   {"platform":"Nextdoor","url":null,"links_to_site":"n/a","name_match":"n/a","facts_status":"not checked","notes":"not searchable"}],
+  "fact_contradictions":["Phone (520) 675-5151 vs (520) 445-5824","Hours Mon-Fri 06:00-18:00 (schema) vs 24/7 on a preview page","Testimonial names 'Do It All Contracting' vs Prestige Carpentry; no linking entity found","Tucson-based vs Greater Phoenix Valley service claim"]},
+ "notes":["Sandbox: no local DNS; used curl via proxy and WebSearch. Preview host content could not be fetched (blocked).","WebSearch summaries are untrusted; no paid assistant-visibility data."]
+}

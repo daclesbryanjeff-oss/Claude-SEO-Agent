@@ -1,0 +1,1572 @@
+{
+  "data_source": "unmeasured_discovery",
+  "note": "Free discovery (on-site n-grams + optional autocomplete). Search volume and difficulty are unmeasured; connect GSC, DataForSEO, or Ahrefs for measured metrics.",
+  "autocomplete_status": "disabled",
+  "keywords": [
+    {
+      "keyword": "framing contractor",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 34,
+      "doc_frequency": 13,
+      "relevance_score": 342.12,
+      "cluster": "framing",
+      "urls": [
+        "https://prestigeazcarpentry.com/FramingContractorinBensonAZ",
+        "https://prestigeazcarpentry.com/FrequentlyAskedQuestions",
+        "https://prestigeazcarpentry.com/GreaterPhoenixValley",
+        "https://prestigeazcarpentry.com/GreenValleyAZ",
+        "https://prestigeazcarpentry.com/MaranaAZ",
+        "https://prestigeazcarpentry.com/NogalesAZ",
+        "https://prestigeazcarpentry.com/OurProjects",
+        "https://prestigeazcarpentry.com/RioRicOAZ",
+        "https://prestigeazcarpentry.com/TubacAZ",
+        "https://prestigeazcarpentry.com/TucsonAZ",
+        "https://prestigeazcarpentry.com/VailAZ",
+        "https://prestigeazcarpentry.com/commercialframing",
+        "https://prestigeazcarpentry.com/sahuarita"
+      ]
+    },
+    {
+      "keyword": "residential commercial",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 20,
+      "doc_frequency": 11,
+      "relevance_score": 163.12,
+      "cluster": "commercial",
+      "urls": [
+        "https://prestigeazcarpentry.com/FramingContractorinBensonAZ",
+        "https://prestigeazcarpentry.com/GreaterPhoenixValley",
+        "https://prestigeazcarpentry.com/GreenValleyAZ",
+        "https://prestigeazcarpentry.com/MaranaAZ",
+        "https://prestigeazcarpentry.com/NogalesAZ",
+        "https://prestigeazcarpentry.com/RioRicOAZ",
+        "https://prestigeazcarpentry.com/TubacAZ",
+        "https://prestigeazcarpentry.com/TucsonAZ",
+        "https://prestigeazcarpentry.com/VailAZ",
+        "https://prestigeazcarpentry.com/about",
+        "https://prestigeazcarpentry.com/contact"
+      ]
+    },
+    {
+      "keyword": "bonded insured",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 18,
+      "doc_frequency": 18,
+      "relevance_score": 148.5,
+      "cluster": "insured",
+      "urls": [
+        "https://prestigeazcarpentry.com/",
+        "https://prestigeazcarpentry.com/CustomHomeFraming",
+        "https://prestigeazcarpentry.com/FramingContractorinBensonAZ",
+        "https://prestigeazcarpentry.com/GreaterPhoenixValley",
+        "https://prestigeazcarpentry.com/GreenValleyAZ",
+        "https://prestigeazcarpentry.com/MaranaAZ",
+        "https://prestigeazcarpentry.com/NogalesAZ",
+        "https://prestigeazcarpentry.com/RioRicOAZ",
+        "https://prestigeazcarpentry.com/TubacAZ",
+        "https://prestigeazcarpentry.com/TucsonAZ",
+        "https://prestigeazcarpentry.com/VailAZ",
+        "https://prestigeazcarpentry.com/about",
+        "https://prestigeazcarpentry.com/commercialframing",
+        "https://prestigeazcarpentry.com/contact",
+        "https://prestigeazcarpentry.com/home",
+        "https://prestigeazcarpentry.com/homeadditions",
+        "https://prestigeazcarpentry.com/renovation",
+        "https://prestigeazcarpentry.com/sahuarita"
+      ]
+    },
+    {
+      "keyword": "tucson az",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 14,
+      "doc_frequency": 11,
+      "relevance_score": 148.12,
+      "cluster": "az",
+      "urls": [
+        "https://prestigeazcarpentry.com/",
+        "https://prestigeazcarpentry.com/CustomHomeFraming",
+        "https://prestigeazcarpentry.com/FrequentlyAskedQuestions",
+        "https://prestigeazcarpentry.com/OurProjects",
+        "https://prestigeazcarpentry.com/TucsonAZ",
+        "https://prestigeazcarpentry.com/about",
+        "https://prestigeazcarpentry.com/commercialframing",
+        "https://prestigeazcarpentry.com/contact",
+        "https://prestigeazcarpentry.com/home",
+        "https://prestigeazcarpentry.com/homeadditions",
+        "https://prestigeazcarpentry.com/renovation"
+      ]
+    },
+    {
+      "keyword": "commercial framing",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 14,
+      "doc_frequency": 12,
+      "relevance_score": 112.0,
+      "cluster": "framing",
+      "urls": [
+        "https://prestigeazcarpentry.com/",
+        "https://prestigeazcarpentry.com/FramingContractorinBensonAZ",
+        "https://prestigeazcarpentry.com/GreenValleyAZ",
+        "https://prestigeazcarpentry.com/MaranaAZ",
+        "https://prestigeazcarpentry.com/NogalesAZ",
+        "https://prestigeazcarpentry.com/RioRicOAZ",
+        "https://prestigeazcarpentry.com/TubacAZ",
+        "https://prestigeazcarpentry.com/TucsonAZ",
+        "https://prestigeazcarpentry.com/VailAZ",
+        "https://prestigeazcarpentry.com/commercialframing",
+        "https://prestigeazcarpentry.com/home",
+        "https://prestigeazcarpentry.com/sahuarita"
+      ]
+    },
+    {
+      "keyword": "free estimates",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 9,
+      "doc_frequency": 9,
+      "relevance_score": 43.88,
+      "cluster": "free",
+      "urls": [
+        "https://prestigeazcarpentry.com/FramingContractorinBensonAZ",
+        "https://prestigeazcarpentry.com/GreaterPhoenixValley",
+        "https://prestigeazcarpentry.com/GreenValleyAZ",
+        "https://prestigeazcarpentry.com/MaranaAZ",
+        "https://prestigeazcarpentry.com/NogalesAZ",
+        "https://prestigeazcarpentry.com/RioRicOAZ",
+        "https://prestigeazcarpentry.com/TucsonAZ",
+        "https://prestigeazcarpentry.com/VailAZ",
+        "https://prestigeazcarpentry.com/renovation"
+      ]
+    },
+    {
+      "keyword": "residential commercial framing",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 8,
+      "doc_frequency": 8,
+      "relevance_score": 41.4,
+      "cluster": "framing",
+      "urls": [
+        "https://prestigeazcarpentry.com/FramingContractorinBensonAZ",
+        "https://prestigeazcarpentry.com/GreenValleyAZ",
+        "https://prestigeazcarpentry.com/MaranaAZ",
+        "https://prestigeazcarpentry.com/NogalesAZ",
+        "https://prestigeazcarpentry.com/RioRicOAZ",
+        "https://prestigeazcarpentry.com/TubacAZ",
+        "https://prestigeazcarpentry.com/TucsonAZ",
+        "https://prestigeazcarpentry.com/VailAZ"
+      ]
+    },
+    {
+      "keyword": "framing tucson az",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 5,
+      "doc_frequency": 5,
+      "relevance_score": 38.81,
+      "cluster": "framing",
+      "urls": [
+        "https://prestigeazcarpentry.com/",
+        "https://prestigeazcarpentry.com/CustomHomeFraming",
+        "https://prestigeazcarpentry.com/home",
+        "https://prestigeazcarpentry.com/homeadditions",
+        "https://prestigeazcarpentry.com/renovation"
+      ]
+    },
+    {
+      "keyword": "residential commercial experts",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 5,
+      "doc_frequency": 5,
+      "relevance_score": 38.81,
+      "cluster": "commercial",
+      "urls": [
+        "https://prestigeazcarpentry.com/MaranaAZ",
+        "https://prestigeazcarpentry.com/NogalesAZ",
+        "https://prestigeazcarpentry.com/TubacAZ",
+        "https://prestigeazcarpentry.com/TucsonAZ",
+        "https://prestigeazcarpentry.com/VailAZ"
+      ]
+    },
+    {
+      "keyword": "framing experts",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 8,
+      "doc_frequency": 7,
+      "relevance_score": 37.12,
+      "cluster": "framing",
+      "urls": [
+        "https://prestigeazcarpentry.com/FramingContractorinBensonAZ",
+        "https://prestigeazcarpentry.com/FrequentlyAskedQuestions",
+        "https://prestigeazcarpentry.com/GreenValleyAZ",
+        "https://prestigeazcarpentry.com/OurProjects",
+        "https://prestigeazcarpentry.com/TubacAZ",
+        "https://prestigeazcarpentry.com/VailAZ",
+        "https://prestigeazcarpentry.com/about"
+      ]
+    },
+    {
+      "keyword": "free estimate",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 7,
+      "doc_frequency": 7,
+      "relevance_score": 37.12,
+      "cluster": "free",
+      "urls": [
+        "https://prestigeazcarpentry.com/",
+        "https://prestigeazcarpentry.com/CustomHomeFraming",
+        "https://prestigeazcarpentry.com/TubacAZ",
+        "https://prestigeazcarpentry.com/commercialframing",
+        "https://prestigeazcarpentry.com/contact",
+        "https://prestigeazcarpentry.com/home",
+        "https://prestigeazcarpentry.com/homeadditions"
+      ]
+    },
+    {
+      "keyword": "commercial experts",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 5,
+      "doc_frequency": 5,
+      "relevance_score": 33.75,
+      "cluster": "commercial",
+      "urls": [
+        "https://prestigeazcarpentry.com/MaranaAZ",
+        "https://prestigeazcarpentry.com/NogalesAZ",
+        "https://prestigeazcarpentry.com/TubacAZ",
+        "https://prestigeazcarpentry.com/TucsonAZ",
+        "https://prestigeazcarpentry.com/VailAZ"
+      ]
+    },
+    {
+      "keyword": "framing tucson",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 5,
+      "doc_frequency": 5,
+      "relevance_score": 33.75,
+      "cluster": "framing",
+      "urls": [
+        "https://prestigeazcarpentry.com/",
+        "https://prestigeazcarpentry.com/CustomHomeFraming",
+        "https://prestigeazcarpentry.com/home",
+        "https://prestigeazcarpentry.com/homeadditions",
+        "https://prestigeazcarpentry.com/renovation"
+      ]
+    },
+    {
+      "keyword": "free estimates available",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 7,
+      "doc_frequency": 7,
+      "relevance_score": 33.21,
+      "cluster": "free",
+      "urls": [
+        "https://prestigeazcarpentry.com/FramingContractorinBensonAZ",
+        "https://prestigeazcarpentry.com/GreaterPhoenixValley",
+        "https://prestigeazcarpentry.com/GreenValleyAZ",
+        "https://prestigeazcarpentry.com/MaranaAZ",
+        "https://prestigeazcarpentry.com/NogalesAZ",
+        "https://prestigeazcarpentry.com/RioRicOAZ",
+        "https://prestigeazcarpentry.com/VailAZ"
+      ]
+    },
+    {
+      "keyword": "framing in tucson",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 7,
+      "doc_frequency": 5,
+      "relevance_score": 32.34,
+      "cluster": "framing",
+      "urls": [
+        "https://prestigeazcarpentry.com/",
+        "https://prestigeazcarpentry.com/CustomHomeFraming",
+        "https://prestigeazcarpentry.com/home",
+        "https://prestigeazcarpentry.com/homeadditions",
+        "https://prestigeazcarpentry.com/renovation"
+      ]
+    },
+    {
+      "keyword": "estimates available",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 7,
+      "doc_frequency": 7,
+      "relevance_score": 28.88,
+      "cluster": "estimates",
+      "urls": [
+        "https://prestigeazcarpentry.com/FramingContractorinBensonAZ",
+        "https://prestigeazcarpentry.com/GreaterPhoenixValley",
+        "https://prestigeazcarpentry.com/GreenValleyAZ",
+        "https://prestigeazcarpentry.com/MaranaAZ",
+        "https://prestigeazcarpentry.com/NogalesAZ",
+        "https://prestigeazcarpentry.com/RioRicOAZ",
+        "https://prestigeazcarpentry.com/VailAZ"
+      ]
+    },
+    {
+      "keyword": "prestige carpentry",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 7,
+      "doc_frequency": 3,
+      "relevance_score": 28.0,
+      "cluster": "prestige",
+      "urls": [
+        "https://prestigeazcarpentry.com/about",
+        "https://prestigeazcarpentry.com/privacy",
+        "https://prestigeazcarpentry.com/terms"
+      ]
+    },
+    {
+      "keyword": "structural framing",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 6,
+      "doc_frequency": 2,
+      "relevance_score": 21.0,
+      "cluster": "framing",
+      "urls": [
+        "https://prestigeazcarpentry.com/",
+        "https://prestigeazcarpentry.com/home"
+      ]
+    },
+    {
+      "keyword": "custom homes",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 5,
+      "doc_frequency": 3,
+      "relevance_score": 18.38,
+      "cluster": "custom",
+      "urls": [
+        "https://prestigeazcarpentry.com/",
+        "https://prestigeazcarpentry.com/OurProjects",
+        "https://prestigeazcarpentry.com/home"
+      ]
+    },
+    {
+      "keyword": "contractor tucson az",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 3,
+      "doc_frequency": 3,
+      "relevance_score": 18.11,
+      "cluster": "az",
+      "urls": [
+        "https://prestigeazcarpentry.com/OurProjects",
+        "https://prestigeazcarpentry.com/TucsonAZ",
+        "https://prestigeazcarpentry.com/commercialframing"
+      ]
+    },
+    {
+      "keyword": "framing contractor tucson",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 3,
+      "doc_frequency": 3,
+      "relevance_score": 18.11,
+      "cluster": "framing",
+      "urls": [
+        "https://prestigeazcarpentry.com/OurProjects",
+        "https://prestigeazcarpentry.com/TucsonAZ",
+        "https://prestigeazcarpentry.com/commercialframing"
+      ]
+    },
+    {
+      "keyword": "commercial projects",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 5,
+      "doc_frequency": 5,
+      "relevance_score": 16.88,
+      "cluster": "commercial",
+      "urls": [
+        "https://prestigeazcarpentry.com/",
+        "https://prestigeazcarpentry.com/GreaterPhoenixValley",
+        "https://prestigeazcarpentry.com/about",
+        "https://prestigeazcarpentry.com/contact",
+        "https://prestigeazcarpentry.com/home"
+      ]
+    },
+    {
+      "keyword": "contractor tucson",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 3,
+      "doc_frequency": 3,
+      "relevance_score": 15.75,
+      "cluster": "contractor",
+      "urls": [
+        "https://prestigeazcarpentry.com/OurProjects",
+        "https://prestigeazcarpentry.com/TucsonAZ",
+        "https://prestigeazcarpentry.com/commercialframing"
+      ]
+    },
+    {
+      "keyword": "expert framing",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 4,
+      "doc_frequency": 4,
+      "relevance_score": 15.0,
+      "cluster": "framing",
+      "urls": [
+        "https://prestigeazcarpentry.com/CustomHomeFraming",
+        "https://prestigeazcarpentry.com/GreaterPhoenixValley",
+        "https://prestigeazcarpentry.com/RioRicOAZ",
+        "https://prestigeazcarpentry.com/commercialframing"
+      ]
+    },
+    {
+      "keyword": "commercial framing experts",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 4,
+      "doc_frequency": 4,
+      "relevance_score": 13.8,
+      "cluster": "framing",
+      "urls": [
+        "https://prestigeazcarpentry.com/FramingContractorinBensonAZ",
+        "https://prestigeazcarpentry.com/GreenValleyAZ",
+        "https://prestigeazcarpentry.com/TubacAZ",
+        "https://prestigeazcarpentry.com/VailAZ"
+      ]
+    },
+    {
+      "keyword": "contractor in tucson",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 4,
+      "doc_frequency": 2,
+      "relevance_score": 13.8,
+      "cluster": "contractor",
+      "urls": [
+        "https://prestigeazcarpentry.com/TucsonAZ",
+        "https://prestigeazcarpentry.com/commercialframing"
+      ]
+    },
+    {
+      "keyword": "expert structural framing",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 4,
+      "doc_frequency": 2,
+      "relevance_score": 13.8,
+      "cluster": "framing",
+      "urls": [
+        "https://prestigeazcarpentry.com/",
+        "https://prestigeazcarpentry.com/home"
+      ]
+    },
+    {
+      "keyword": "respond quickly",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 3,
+      "doc_frequency": 3,
+      "relevance_score": 13.12,
+      "cluster": "respond",
+      "urls": [
+        "https://prestigeazcarpentry.com/",
+        "https://prestigeazcarpentry.com/contact",
+        "https://prestigeazcarpentry.com/home"
+      ]
+    },
+    {
+      "keyword": "addition framing",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 4,
+      "doc_frequency": 2,
+      "relevance_score": 12.75,
+      "cluster": "framing",
+      "urls": [
+        "https://prestigeazcarpentry.com/homeadditions",
+        "https://prestigeazcarpentry.com/sahuarita"
+      ]
+    },
+    {
+      "keyword": "expert structural",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 4,
+      "doc_frequency": 2,
+      "relevance_score": 12.0,
+      "cluster": "expert",
+      "urls": [
+        "https://prestigeazcarpentry.com/",
+        "https://prestigeazcarpentry.com/home"
+      ]
+    },
+    {
+      "keyword": "custom homes commercial",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 2,
+      "doc_frequency": 2,
+      "relevance_score": 10.35,
+      "cluster": "commercial",
+      "urls": [
+        "https://prestigeazcarpentry.com/",
+        "https://prestigeazcarpentry.com/home"
+      ]
+    },
+    {
+      "keyword": "homes commercial framing",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 2,
+      "doc_frequency": 2,
+      "relevance_score": 10.35,
+      "cluster": "framing",
+      "urls": [
+        "https://prestigeazcarpentry.com/",
+        "https://prestigeazcarpentry.com/home"
+      ]
+    },
+    {
+      "keyword": "structural framing tucson",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 2,
+      "doc_frequency": 2,
+      "relevance_score": 10.35,
+      "cluster": "framing",
+      "urls": [
+        "https://prestigeazcarpentry.com/",
+        "https://prestigeazcarpentry.com/home"
+      ]
+    },
+    {
+      "keyword": "commercial framing contractor",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 3,
+      "doc_frequency": 1,
+      "relevance_score": 10.06,
+      "cluster": "framing",
+      "urls": [
+        "https://prestigeazcarpentry.com/commercialframing"
+      ]
+    },
+    {
+      "keyword": "custom home framing",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 3,
+      "doc_frequency": 1,
+      "relevance_score": 10.06,
+      "cluster": "framing",
+      "urls": [
+        "https://prestigeazcarpentry.com/CustomHomeFraming"
+      ]
+    },
+    {
+      "keyword": "framing services",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 3,
+      "doc_frequency": 3,
+      "relevance_score": 9.62,
+      "cluster": "framing",
+      "urls": [
+        "https://prestigeazcarpentry.com/NogalesAZ",
+        "https://prestigeazcarpentry.com/RioRicOAZ",
+        "https://prestigeazcarpentry.com/renovation"
+      ]
+    },
+    {
+      "keyword": "bonded insured contractors",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 3,
+      "doc_frequency": 3,
+      "relevance_score": 9.06,
+      "cluster": "insured",
+      "urls": [
+        "https://prestigeazcarpentry.com/contact",
+        "https://prestigeazcarpentry.com/homeadditions",
+        "https://prestigeazcarpentry.com/renovation"
+      ]
+    },
+    {
+      "keyword": "residential commercial projects",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 3,
+      "doc_frequency": 3,
+      "relevance_score": 9.06,
+      "cluster": "commercial",
+      "urls": [
+        "https://prestigeazcarpentry.com/GreaterPhoenixValley",
+        "https://prestigeazcarpentry.com/about",
+        "https://prestigeazcarpentry.com/contact"
+      ]
+    },
+    {
+      "keyword": "trusted framing contractor",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 3,
+      "doc_frequency": 3,
+      "relevance_score": 9.06,
+      "cluster": "framing",
+      "urls": [
+        "https://prestigeazcarpentry.com/FramingContractorinBensonAZ",
+        "https://prestigeazcarpentry.com/MaranaAZ",
+        "https://prestigeazcarpentry.com/VailAZ"
+      ]
+    },
+    {
+      "keyword": "homes commercial",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 2,
+      "doc_frequency": 2,
+      "relevance_score": 9.0,
+      "cluster": "commercial",
+      "urls": [
+        "https://prestigeazcarpentry.com/",
+        "https://prestigeazcarpentry.com/home"
+      ]
+    },
+    {
+      "keyword": "valley az",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 2,
+      "doc_frequency": 2,
+      "relevance_score": 9.0,
+      "cluster": "az",
+      "urls": [
+        "https://prestigeazcarpentry.com/GreaterPhoenixValley",
+        "https://prestigeazcarpentry.com/GreenValleyAZ"
+      ]
+    },
+    {
+      "keyword": "green valley",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 3,
+      "doc_frequency": 1,
+      "relevance_score": 8.75,
+      "cluster": "valley",
+      "urls": [
+        "https://prestigeazcarpentry.com/GreenValleyAZ"
+      ]
+    },
+    {
+      "keyword": "phoenix valley",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 3,
+      "doc_frequency": 1,
+      "relevance_score": 8.75,
+      "cluster": "valley",
+      "urls": [
+        "https://prestigeazcarpentry.com/GreaterPhoenixValley"
+      ]
+    },
+    {
+      "keyword": "privacy policy",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 3,
+      "doc_frequency": 1,
+      "relevance_score": 8.75,
+      "cluster": "privacy",
+      "urls": [
+        "https://prestigeazcarpentry.com/privacy"
+      ]
+    },
+    {
+      "keyword": "renovation framing",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 3,
+      "doc_frequency": 1,
+      "relevance_score": 8.75,
+      "cluster": "framing",
+      "urls": [
+        "https://prestigeazcarpentry.com/renovation"
+      ]
+    },
+    {
+      "keyword": "rio rico",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 3,
+      "doc_frequency": 1,
+      "relevance_score": 8.75,
+      "cluster": "rio",
+      "urls": [
+        "https://prestigeazcarpentry.com/RioRicOAZ"
+      ]
+    },
+    {
+      "keyword": "based in tucson",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 2,
+      "doc_frequency": 2,
+      "relevance_score": 8.62,
+      "cluster": "tucson",
+      "urls": [
+        "https://prestigeazcarpentry.com/",
+        "https://prestigeazcarpentry.com/home"
+      ]
+    },
+    {
+      "keyword": "structural framing based",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 2,
+      "doc_frequency": 2,
+      "relevance_score": 8.62,
+      "cluster": "framing",
+      "urls": [
+        "https://prestigeazcarpentry.com/",
+        "https://prestigeazcarpentry.com/home"
+      ]
+    },
+    {
+      "keyword": "insured contractors",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 3,
+      "doc_frequency": 3,
+      "relevance_score": 7.88,
+      "cluster": "insured",
+      "urls": [
+        "https://prestigeazcarpentry.com/contact",
+        "https://prestigeazcarpentry.com/homeadditions",
+        "https://prestigeazcarpentry.com/renovation"
+      ]
+    },
+    {
+      "keyword": "quality craftsmanship",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 3,
+      "doc_frequency": 3,
+      "relevance_score": 7.88,
+      "cluster": "craftsmanship",
+      "urls": [
+        "https://prestigeazcarpentry.com/OurProjects",
+        "https://prestigeazcarpentry.com/homeadditions",
+        "https://prestigeazcarpentry.com/renovation"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "question": "How does bonded insured work?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://prestigeazcarpentry.com/",
+        "https://prestigeazcarpentry.com/CustomHomeFraming",
+        "https://prestigeazcarpentry.com/FramingContractorinBensonAZ",
+        "https://prestigeazcarpentry.com/GreaterPhoenixValley",
+        "https://prestigeazcarpentry.com/GreenValleyAZ",
+        "https://prestigeazcarpentry.com/MaranaAZ",
+        "https://prestigeazcarpentry.com/NogalesAZ",
+        "https://prestigeazcarpentry.com/RioRicOAZ",
+        "https://prestigeazcarpentry.com/TubacAZ",
+        "https://prestigeazcarpentry.com/TucsonAZ",
+        "https://prestigeazcarpentry.com/VailAZ",
+        "https://prestigeazcarpentry.com/about",
+        "https://prestigeazcarpentry.com/commercialframing",
+        "https://prestigeazcarpentry.com/contact",
+        "https://prestigeazcarpentry.com/home",
+        "https://prestigeazcarpentry.com/homeadditions",
+        "https://prestigeazcarpentry.com/renovation",
+        "https://prestigeazcarpentry.com/sahuarita"
+      ]
+    },
+    {
+      "question": "What is bonded insured?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://prestigeazcarpentry.com/",
+        "https://prestigeazcarpentry.com/CustomHomeFraming",
+        "https://prestigeazcarpentry.com/FramingContractorinBensonAZ",
+        "https://prestigeazcarpentry.com/GreaterPhoenixValley",
+        "https://prestigeazcarpentry.com/GreenValleyAZ",
+        "https://prestigeazcarpentry.com/MaranaAZ",
+        "https://prestigeazcarpentry.com/NogalesAZ",
+        "https://prestigeazcarpentry.com/RioRicOAZ",
+        "https://prestigeazcarpentry.com/TubacAZ",
+        "https://prestigeazcarpentry.com/TucsonAZ",
+        "https://prestigeazcarpentry.com/VailAZ",
+        "https://prestigeazcarpentry.com/about",
+        "https://prestigeazcarpentry.com/commercialframing",
+        "https://prestigeazcarpentry.com/contact",
+        "https://prestigeazcarpentry.com/home",
+        "https://prestigeazcarpentry.com/homeadditions",
+        "https://prestigeazcarpentry.com/renovation",
+        "https://prestigeazcarpentry.com/sahuarita"
+      ]
+    },
+    {
+      "question": "How does framing contractor work?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://prestigeazcarpentry.com/FramingContractorinBensonAZ",
+        "https://prestigeazcarpentry.com/FrequentlyAskedQuestions",
+        "https://prestigeazcarpentry.com/GreaterPhoenixValley",
+        "https://prestigeazcarpentry.com/GreenValleyAZ",
+        "https://prestigeazcarpentry.com/MaranaAZ",
+        "https://prestigeazcarpentry.com/NogalesAZ",
+        "https://prestigeazcarpentry.com/OurProjects",
+        "https://prestigeazcarpentry.com/RioRicOAZ",
+        "https://prestigeazcarpentry.com/TubacAZ",
+        "https://prestigeazcarpentry.com/TucsonAZ",
+        "https://prestigeazcarpentry.com/VailAZ",
+        "https://prestigeazcarpentry.com/commercialframing",
+        "https://prestigeazcarpentry.com/sahuarita"
+      ]
+    },
+    {
+      "question": "What is framing contractor?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://prestigeazcarpentry.com/FramingContractorinBensonAZ",
+        "https://prestigeazcarpentry.com/FrequentlyAskedQuestions",
+        "https://prestigeazcarpentry.com/GreaterPhoenixValley",
+        "https://prestigeazcarpentry.com/GreenValleyAZ",
+        "https://prestigeazcarpentry.com/MaranaAZ",
+        "https://prestigeazcarpentry.com/NogalesAZ",
+        "https://prestigeazcarpentry.com/OurProjects",
+        "https://prestigeazcarpentry.com/RioRicOAZ",
+        "https://prestigeazcarpentry.com/TubacAZ",
+        "https://prestigeazcarpentry.com/TucsonAZ",
+        "https://prestigeazcarpentry.com/VailAZ",
+        "https://prestigeazcarpentry.com/commercialframing",
+        "https://prestigeazcarpentry.com/sahuarita"
+      ]
+    },
+    {
+      "question": "How does commercial framing work?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://prestigeazcarpentry.com/",
+        "https://prestigeazcarpentry.com/FramingContractorinBensonAZ",
+        "https://prestigeazcarpentry.com/GreenValleyAZ",
+        "https://prestigeazcarpentry.com/MaranaAZ",
+        "https://prestigeazcarpentry.com/NogalesAZ",
+        "https://prestigeazcarpentry.com/RioRicOAZ",
+        "https://prestigeazcarpentry.com/TubacAZ",
+        "https://prestigeazcarpentry.com/TucsonAZ",
+        "https://prestigeazcarpentry.com/VailAZ",
+        "https://prestigeazcarpentry.com/commercialframing",
+        "https://prestigeazcarpentry.com/home",
+        "https://prestigeazcarpentry.com/sahuarita"
+      ]
+    },
+    {
+      "question": "What is commercial framing?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://prestigeazcarpentry.com/",
+        "https://prestigeazcarpentry.com/FramingContractorinBensonAZ",
+        "https://prestigeazcarpentry.com/GreenValleyAZ",
+        "https://prestigeazcarpentry.com/MaranaAZ",
+        "https://prestigeazcarpentry.com/NogalesAZ",
+        "https://prestigeazcarpentry.com/RioRicOAZ",
+        "https://prestigeazcarpentry.com/TubacAZ",
+        "https://prestigeazcarpentry.com/TucsonAZ",
+        "https://prestigeazcarpentry.com/VailAZ",
+        "https://prestigeazcarpentry.com/commercialframing",
+        "https://prestigeazcarpentry.com/home",
+        "https://prestigeazcarpentry.com/sahuarita"
+      ]
+    },
+    {
+      "question": "How does residential commercial work?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://prestigeazcarpentry.com/FramingContractorinBensonAZ",
+        "https://prestigeazcarpentry.com/GreaterPhoenixValley",
+        "https://prestigeazcarpentry.com/GreenValleyAZ",
+        "https://prestigeazcarpentry.com/MaranaAZ",
+        "https://prestigeazcarpentry.com/NogalesAZ",
+        "https://prestigeazcarpentry.com/RioRicOAZ",
+        "https://prestigeazcarpentry.com/TubacAZ",
+        "https://prestigeazcarpentry.com/TucsonAZ",
+        "https://prestigeazcarpentry.com/VailAZ",
+        "https://prestigeazcarpentry.com/about",
+        "https://prestigeazcarpentry.com/contact"
+      ]
+    },
+    {
+      "question": "How does tucson az work?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://prestigeazcarpentry.com/",
+        "https://prestigeazcarpentry.com/CustomHomeFraming",
+        "https://prestigeazcarpentry.com/FrequentlyAskedQuestions",
+        "https://prestigeazcarpentry.com/OurProjects",
+        "https://prestigeazcarpentry.com/TucsonAZ",
+        "https://prestigeazcarpentry.com/about",
+        "https://prestigeazcarpentry.com/commercialframing",
+        "https://prestigeazcarpentry.com/contact",
+        "https://prestigeazcarpentry.com/home",
+        "https://prestigeazcarpentry.com/homeadditions",
+        "https://prestigeazcarpentry.com/renovation"
+      ]
+    },
+    {
+      "question": "What is residential commercial?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://prestigeazcarpentry.com/FramingContractorinBensonAZ",
+        "https://prestigeazcarpentry.com/GreaterPhoenixValley",
+        "https://prestigeazcarpentry.com/GreenValleyAZ",
+        "https://prestigeazcarpentry.com/MaranaAZ",
+        "https://prestigeazcarpentry.com/NogalesAZ",
+        "https://prestigeazcarpentry.com/RioRicOAZ",
+        "https://prestigeazcarpentry.com/TubacAZ",
+        "https://prestigeazcarpentry.com/TucsonAZ",
+        "https://prestigeazcarpentry.com/VailAZ",
+        "https://prestigeazcarpentry.com/about",
+        "https://prestigeazcarpentry.com/contact"
+      ]
+    },
+    {
+      "question": "What is tucson az?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://prestigeazcarpentry.com/",
+        "https://prestigeazcarpentry.com/CustomHomeFraming",
+        "https://prestigeazcarpentry.com/FrequentlyAskedQuestions",
+        "https://prestigeazcarpentry.com/OurProjects",
+        "https://prestigeazcarpentry.com/TucsonAZ",
+        "https://prestigeazcarpentry.com/about",
+        "https://prestigeazcarpentry.com/commercialframing",
+        "https://prestigeazcarpentry.com/contact",
+        "https://prestigeazcarpentry.com/home",
+        "https://prestigeazcarpentry.com/homeadditions",
+        "https://prestigeazcarpentry.com/renovation"
+      ]
+    },
+    {
+      "question": "How does free estimates work?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://prestigeazcarpentry.com/FramingContractorinBensonAZ",
+        "https://prestigeazcarpentry.com/GreaterPhoenixValley",
+        "https://prestigeazcarpentry.com/GreenValleyAZ",
+        "https://prestigeazcarpentry.com/MaranaAZ",
+        "https://prestigeazcarpentry.com/NogalesAZ",
+        "https://prestigeazcarpentry.com/RioRicOAZ",
+        "https://prestigeazcarpentry.com/TucsonAZ",
+        "https://prestigeazcarpentry.com/VailAZ",
+        "https://prestigeazcarpentry.com/renovation"
+      ]
+    },
+    {
+      "question": "What is free estimates?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://prestigeazcarpentry.com/FramingContractorinBensonAZ",
+        "https://prestigeazcarpentry.com/GreaterPhoenixValley",
+        "https://prestigeazcarpentry.com/GreenValleyAZ",
+        "https://prestigeazcarpentry.com/MaranaAZ",
+        "https://prestigeazcarpentry.com/NogalesAZ",
+        "https://prestigeazcarpentry.com/RioRicOAZ",
+        "https://prestigeazcarpentry.com/TucsonAZ",
+        "https://prestigeazcarpentry.com/VailAZ",
+        "https://prestigeazcarpentry.com/renovation"
+      ]
+    },
+    {
+      "question": "How does residential commercial framing work?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://prestigeazcarpentry.com/FramingContractorinBensonAZ",
+        "https://prestigeazcarpentry.com/GreenValleyAZ",
+        "https://prestigeazcarpentry.com/MaranaAZ",
+        "https://prestigeazcarpentry.com/NogalesAZ",
+        "https://prestigeazcarpentry.com/RioRicOAZ",
+        "https://prestigeazcarpentry.com/TubacAZ",
+        "https://prestigeazcarpentry.com/TucsonAZ",
+        "https://prestigeazcarpentry.com/VailAZ"
+      ]
+    },
+    {
+      "question": "What is residential commercial framing?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://prestigeazcarpentry.com/FramingContractorinBensonAZ",
+        "https://prestigeazcarpentry.com/GreenValleyAZ",
+        "https://prestigeazcarpentry.com/MaranaAZ",
+        "https://prestigeazcarpentry.com/NogalesAZ",
+        "https://prestigeazcarpentry.com/RioRicOAZ",
+        "https://prestigeazcarpentry.com/TubacAZ",
+        "https://prestigeazcarpentry.com/TucsonAZ",
+        "https://prestigeazcarpentry.com/VailAZ"
+      ]
+    },
+    {
+      "question": "How does framing tucson az work?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://prestigeazcarpentry.com/",
+        "https://prestigeazcarpentry.com/CustomHomeFraming",
+        "https://prestigeazcarpentry.com/home",
+        "https://prestigeazcarpentry.com/homeadditions",
+        "https://prestigeazcarpentry.com/renovation"
+      ]
+    },
+    {
+      "question": "What is framing tucson az?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://prestigeazcarpentry.com/",
+        "https://prestigeazcarpentry.com/CustomHomeFraming",
+        "https://prestigeazcarpentry.com/home",
+        "https://prestigeazcarpentry.com/homeadditions",
+        "https://prestigeazcarpentry.com/renovation"
+      ]
+    }
+  ],
+  "cannibalization_candidates": [
+    {
+      "phrase": "framing contractor",
+      "page_count": 13,
+      "urls": [
+        "https://prestigeazcarpentry.com/FramingContractorinBensonAZ",
+        "https://prestigeazcarpentry.com/FrequentlyAskedQuestions",
+        "https://prestigeazcarpentry.com/GreaterPhoenixValley",
+        "https://prestigeazcarpentry.com/GreenValleyAZ",
+        "https://prestigeazcarpentry.com/MaranaAZ",
+        "https://prestigeazcarpentry.com/NogalesAZ",
+        "https://prestigeazcarpentry.com/OurProjects",
+        "https://prestigeazcarpentry.com/RioRicOAZ",
+        "https://prestigeazcarpentry.com/TubacAZ",
+        "https://prestigeazcarpentry.com/TucsonAZ",
+        "https://prestigeazcarpentry.com/VailAZ",
+        "https://prestigeazcarpentry.com/commercialframing",
+        "https://prestigeazcarpentry.com/sahuarita"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "tucson az",
+      "page_count": 11,
+      "urls": [
+        "https://prestigeazcarpentry.com/",
+        "https://prestigeazcarpentry.com/CustomHomeFraming",
+        "https://prestigeazcarpentry.com/FrequentlyAskedQuestions",
+        "https://prestigeazcarpentry.com/OurProjects",
+        "https://prestigeazcarpentry.com/TucsonAZ",
+        "https://prestigeazcarpentry.com/about",
+        "https://prestigeazcarpentry.com/commercialframing",
+        "https://prestigeazcarpentry.com/contact",
+        "https://prestigeazcarpentry.com/home",
+        "https://prestigeazcarpentry.com/homeadditions",
+        "https://prestigeazcarpentry.com/renovation"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "residential commercial",
+      "page_count": 9,
+      "urls": [
+        "https://prestigeazcarpentry.com/FramingContractorinBensonAZ",
+        "https://prestigeazcarpentry.com/GreaterPhoenixValley",
+        "https://prestigeazcarpentry.com/GreenValleyAZ",
+        "https://prestigeazcarpentry.com/MaranaAZ",
+        "https://prestigeazcarpentry.com/NogalesAZ",
+        "https://prestigeazcarpentry.com/RioRicOAZ",
+        "https://prestigeazcarpentry.com/TubacAZ",
+        "https://prestigeazcarpentry.com/TucsonAZ",
+        "https://prestigeazcarpentry.com/VailAZ"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "commercial experts",
+      "page_count": 5,
+      "urls": [
+        "https://prestigeazcarpentry.com/MaranaAZ",
+        "https://prestigeazcarpentry.com/NogalesAZ",
+        "https://prestigeazcarpentry.com/TubacAZ",
+        "https://prestigeazcarpentry.com/TucsonAZ",
+        "https://prestigeazcarpentry.com/VailAZ"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "framing tucson",
+      "page_count": 5,
+      "urls": [
+        "https://prestigeazcarpentry.com/",
+        "https://prestigeazcarpentry.com/CustomHomeFraming",
+        "https://prestigeazcarpentry.com/home",
+        "https://prestigeazcarpentry.com/homeadditions",
+        "https://prestigeazcarpentry.com/renovation"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "framing tucson az",
+      "page_count": 5,
+      "urls": [
+        "https://prestigeazcarpentry.com/",
+        "https://prestigeazcarpentry.com/CustomHomeFraming",
+        "https://prestigeazcarpentry.com/home",
+        "https://prestigeazcarpentry.com/homeadditions",
+        "https://prestigeazcarpentry.com/renovation"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "residential commercial experts",
+      "page_count": 5,
+      "urls": [
+        "https://prestigeazcarpentry.com/MaranaAZ",
+        "https://prestigeazcarpentry.com/NogalesAZ",
+        "https://prestigeazcarpentry.com/TubacAZ",
+        "https://prestigeazcarpentry.com/TucsonAZ",
+        "https://prestigeazcarpentry.com/VailAZ"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "commercial framing",
+      "page_count": 4,
+      "urls": [
+        "https://prestigeazcarpentry.com/",
+        "https://prestigeazcarpentry.com/commercialframing",
+        "https://prestigeazcarpentry.com/home",
+        "https://prestigeazcarpentry.com/sahuarita"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "contractor tucson",
+      "page_count": 3,
+      "urls": [
+        "https://prestigeazcarpentry.com/OurProjects",
+        "https://prestigeazcarpentry.com/TucsonAZ",
+        "https://prestigeazcarpentry.com/commercialframing"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "contractor tucson az",
+      "page_count": 3,
+      "urls": [
+        "https://prestigeazcarpentry.com/OurProjects",
+        "https://prestigeazcarpentry.com/TucsonAZ",
+        "https://prestigeazcarpentry.com/commercialframing"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "framing contractor tucson",
+      "page_count": 3,
+      "urls": [
+        "https://prestigeazcarpentry.com/OurProjects",
+        "https://prestigeazcarpentry.com/TucsonAZ",
+        "https://prestigeazcarpentry.com/commercialframing"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "free estimate",
+      "page_count": 3,
+      "urls": [
+        "https://prestigeazcarpentry.com/",
+        "https://prestigeazcarpentry.com/contact",
+        "https://prestigeazcarpentry.com/home"
+      ],
+      "matched_in": [
+        "h1"
+      ]
+    },
+    {
+      "phrase": "prestige carpentry",
+      "page_count": 3,
+      "urls": [
+        "https://prestigeazcarpentry.com/about",
+        "https://prestigeazcarpentry.com/privacy",
+        "https://prestigeazcarpentry.com/terms"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "respond quickly",
+      "page_count": 3,
+      "urls": [
+        "https://prestigeazcarpentry.com/",
+        "https://prestigeazcarpentry.com/contact",
+        "https://prestigeazcarpentry.com/home"
+      ],
+      "matched_in": [
+        "h1"
+      ]
+    },
+    {
+      "phrase": "based in tucson",
+      "page_count": 2,
+      "urls": [
+        "https://prestigeazcarpentry.com/",
+        "https://prestigeazcarpentry.com/home"
+      ],
+      "matched_in": [
+        "h1"
+      ]
+    },
+    {
+      "phrase": "contractor in tucson",
+      "page_count": 2,
+      "urls": [
+        "https://prestigeazcarpentry.com/TucsonAZ",
+        "https://prestigeazcarpentry.com/commercialframing"
+      ],
+      "matched_in": [
+        "h1"
+      ]
+    },
+    {
+      "phrase": "custom homes",
+      "page_count": 2,
+      "urls": [
+        "https://prestigeazcarpentry.com/",
+        "https://prestigeazcarpentry.com/home"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "custom homes commercial",
+      "page_count": 2,
+      "urls": [
+        "https://prestigeazcarpentry.com/",
+        "https://prestigeazcarpentry.com/home"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "expert structural",
+      "page_count": 2,
+      "urls": [
+        "https://prestigeazcarpentry.com/",
+        "https://prestigeazcarpentry.com/home"
+      ],
+      "matched_in": [
+        "h1"
+      ]
+    },
+    {
+      "phrase": "expert structural framing",
+      "page_count": 2,
+      "urls": [
+        "https://prestigeazcarpentry.com/",
+        "https://prestigeazcarpentry.com/home"
+      ],
+      "matched_in": [
+        "h1"
+      ]
+    },
+    {
+      "phrase": "framing based",
+      "page_count": 2,
+      "urls": [
+        "https://prestigeazcarpentry.com/",
+        "https://prestigeazcarpentry.com/home"
+      ],
+      "matched_in": [
+        "h1"
+      ]
+    },
+    {
+      "phrase": "framing in tucson",
+      "page_count": 2,
+      "urls": [
+        "https://prestigeazcarpentry.com/CustomHomeFraming",
+        "https://prestigeazcarpentry.com/homeadditions"
+      ],
+      "matched_in": [
+        "h1"
+      ]
+    },
+    {
+      "phrase": "homes commercial",
+      "page_count": 2,
+      "urls": [
+        "https://prestigeazcarpentry.com/",
+        "https://prestigeazcarpentry.com/home"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "homes commercial framing",
+      "page_count": 2,
+      "urls": [
+        "https://prestigeazcarpentry.com/",
+        "https://prestigeazcarpentry.com/home"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "structural framing",
+      "page_count": 2,
+      "urls": [
+        "https://prestigeazcarpentry.com/",
+        "https://prestigeazcarpentry.com/home"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "structural framing based",
+      "page_count": 2,
+      "urls": [
+        "https://prestigeazcarpentry.com/",
+        "https://prestigeazcarpentry.com/home"
+      ],
+      "matched_in": [
+        "h1"
+      ]
+    },
+    {
+      "phrase": "structural framing tucson",
+      "page_count": 2,
+      "urls": [
+        "https://prestigeazcarpentry.com/",
+        "https://prestigeazcarpentry.com/home"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "valley az",
+      "page_count": 2,
+      "urls": [
+        "https://prestigeazcarpentry.com/GreaterPhoenixValley",
+        "https://prestigeazcarpentry.com/GreenValleyAZ"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    }
+  ]
+}

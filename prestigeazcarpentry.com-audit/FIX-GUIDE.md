@@ -2,9 +2,21 @@
 
 A step-by-step list of what to fix, in order. Most steps are done inside GoHighLevel (GHL). Menu names can differ slightly between GHL plans. If a setting isn't where this guide says, search GHL's help center for the setting name or ask GHL support.
 
+> **Re-check on 2026-12-16 (after the first round of fixes):**
+> - **Done:** page canonicals, the Call Now phone link, the contact-page email link, robots.txt, sitemap, llms.txt, and noindex on /thankyou.
+> - **Still to do:**
+>   - Set the Home page canonical to `https://prestigeazcarpentry.com/`. It currently points to `/home`.
+>   - Set the Renovation page canonical to `/renovation`.
+>   - Remove the new `aggregateRating`/`review` blocks from the page JSON-LD.
+>   - Use one ROC number site-wide.
+>   - Submit the site in Google Search Console.
+>   - Ask GHL support to stop the preview links from being indexed.
+>
+> See `FULL-AUDIT-REPORT.md` for the details.
+
 **Before starting, get these answers from the owner:**
-- [ ] Which phone number is correct: (520) 675-5151 or (520) 445-5824?
-- [ ] Which email is correct: albert@prestigeazcarpentry.com or albert@prestigecarpentry.com?
+- [x] Which phone number is correct: (520) 675-5151 (confirmed)
+- [x] Which email is correct: albert@prestigeazcarpentry.com (confirmed)
 - [ ] Which licence number is correct: ROC 362618 or ROC 262618?
 - [ ] Years in business: 20+ or 30+?
 - [ ] Is "Do It All Contracting" an old business name, or is that review about someone else?

@@ -3,9 +3,9 @@
   "domain": "prestigeazcarpentry.com",
   "url": "https://prestigeazcarpentry.com/",
   "audit_date": "2026-12-16",
-  "pages_crawled": 24,
-  "html_pages": 24,
-  "sitemap_urls": 0,
+  "pages_crawled": 27,
+  "html_pages": 27,
+  "sitemap_urls": 23,
   "data_sources": [
    "Playwright render (system, via proxy)",
    "curl header checks",
@@ -28,36 +28,53 @@
    "transport_check.py (no local DNS)",
    "HTTP->HTTPS redirect test",
    "GoHighLevel chat/form backend (blocked hosts)"
-  ]
+  ],
+  "audit_type": "Re-audit after fixes (previous audit same day, score 50; archived in previous-audit/)"
  },
  "summary": {
-  "health_score": 50,
+  "health_score": 60,
   "business_type": "Local contractor (hybrid/service-area): structural framing and carpentry, Tucson and Southern Arizona",
-  "verdict": "The site has real strengths (named owner, project portfolio, clear services, fast desktop pages), but a GoHighLevel settings error makes almost every page tell Google to index the contact page instead, so the real domain is effectively invisible in search while builder preview copies show up. Fixing the canonical tags, the preview-URL leak and the sitemap is the single biggest lever and takes about a day. Right behind it are lead-losing errors: the Call Now button dials a different number, the email link goes to the wrong domain, and the licence number conflicts.",
+  "verdict": "Re-audit after the GoHighLevel fixes: the score rises from 50 to 60/100. The biggest blocker is fixed: every page except the homepage now tells Google it is the main version of itself, and the phone, email, robots.txt, sitemap and llms.txt are all correct. Two things now hold the site back. First, Google has not caught up yet: searches still show only the builder preview copies, so the site needs Search Console submission and the preview links removed. Second, the trust facts still conflict (two licence numbers, 20+ vs 30+ years, a testimonial naming another company), and the new review markup spreads that testimonial to 19 pages. Mobile speed and the near-identical city pages are unchanged.",
   "top_findings": [
-   "Canonical tags on all 24 pages point to /contact or /about (with an /about<->/contact loop), telling Google to ignore almost the whole site (technical, sitemap, local)",
-   "Google shows the site only via GoHighLevel preview URLs (app.gohighlevel.com/v2/preview/*); no prestigeazcarpentry.com page appeared in 6 test searches or a site: search (geo, cluster, sxo)",
-   "Lost leads risk: 'Call Now' links on 23 pages dial (520) 445-5824 while showing (520) 675-5151, and the /contact email link goes to albert@prestigecarpentry.com (missing 'az') (content, agentic, visual)",
-   "Conflicting licence number on the homepage (ROC 262618 vs 362618), '20+' vs '30+' years, and a testimonial naming a different company ('Do It All Contracting') (content, schema, local)",
-   "No XML sitemap, empty robots.txt and llms.txt, and duplicate URLs (/ vs /home, upper/lower-case pages) (technical, sitemap)",
-   "Very slow on mobile: 4.4MB homepage hero video (lab mobile LCP ~46s throttled) and a ~27MB project gallery (performance, images)",
-   "10 city pages are 70-87% identical templates, including a 'Greater Phoenix Valley' page ~110 miles from the Tucson base (content, local)"
+   "Google still shows only app.gohighlevel.com preview copies of the site (19 preview URLs, some with the old phone number); the real domain is not yet listed (technical, geo)",
+   "Homepage canonical points to /home instead of /, and /renovation points to /Renovation (technical)",
+   "Self-serving review stars (AggregateRating) added to 19 pages, including a testimonial naming 'Do It All Contracting' (schema, content)",
+   "Licence number still conflicts (ROC 262618 in the hero and footer vs 362618 elsewhere), plus '20+' vs '30+' years (content, local)",
+   "Mobile speed unchanged: 4.4 MB homepage video and ~27 MB project gallery (performance, images)",
+   "10 city pages remain 70-87% identical templates, including Greater Phoenix Valley (content, local)"
   ],
   "quick_wins": [
-   "Set every page's canonical URL to itself in GoHighLevel page SEO settings (22 pages point to /contact, 2 to /about; /about<->/contact loop)",
-   "Stop GoHighLevel preview URLs (app.gohighlevel.com/v2/preview/*) from being indexed: unpublish old previews / ask GHL support for noindex, then request removal",
-   "Fix the 'Call Now' tel: link on all 23 pages (dials 520-445-5824 while showing 520-675-5151) and the /contact mailto (albert@prestigecarpentry.com vs albert@prestigeazcarpentry.com)",
-   "Correct the ROC licence number (homepage hero ROC 262618 vs 362618 elsewhere) after checking the AZ Registrar of Contractors",
-   "Publish an XML sitemap (fixes/06-sitemap.xml or GHL's built-in) and a robots.txt with a Sitemap line (fixes/03-robots-or-llms.txt)",
-   "301-redirect duplicates: /home -> /, /Renovation -> /renovation, /HomeAdditions -> /homeadditions; point nav 'Home' at /"
+   "Set the Home page canonical to https://prestigeazcarpentry.com/ and the Renovation page canonical to /renovation; delete or redirect /home, /Renovation and /HomeAdditions",
+   "Verify the site in Google Search Console, submit sitemap.xml and request indexing for the homepage, 4 service pages and 10 city pages",
+   "Ask GoHighLevel support to noindex or expire the app.gohighlevel.com/v2/preview/* links",
+   "Remove aggregateRating and review from the JSON-LD on every page",
+   "Confirm the ROC number on azroc.gov and use only that number in the hero, footer, FAQ and schema; pick one years-in-business figure",
+   "Replace or remove the 'Do It All Contracting' testimonial",
+   "Fix the /thankyou title typo ('Tuscon') and give /sahuarita one H1"
+  ],
+  "progress": [
+   "Canonical tags now point to each page's own URL on 25 of 27 crawled URLs (was 0 of 24); the /about <-> /contact loop is gone",
+   "'Call Now' and phone links on every page now dial (520) 675-5151, matching the number shown (was (520) 445-5824 on 23 pages)",
+   "The /contact email link now goes to albert@prestigeazcarpentry.com (was albert@prestigecarpentry.com)",
+   "robots.txt now allows all crawlers and lists the sitemap (was empty)",
+   "XML sitemap is live with 23 URLs, one per page, no case duplicates (was missing)",
+   "llms.txt is live with the confirmed phone, email, services and service areas (was empty)",
+   "/thankyou is now noindex, nofollow",
+   "JSON-LD on every page now uses the confirmed phone and email"
   ]
  },
  "categories": [
   {
    "name": "Technical SEO",
-   "score": 38,
+   "score": 70,
    "weight": 22,
    "what_works": [
+    "Fixed since previous audit: Canonical tags now point to each page's own URL on 25 of 27 crawled URLs (was 0 of 24); the /about <-> /contact loop is gone",
+    "Fixed since previous audit: 'Call Now' and phone links on every page now dial (520) 675-5151, matching the number shown (was (520) 445-5824 on 23 pages)",
+    "Fixed since previous audit: The /contact email link now goes to albert@prestigeazcarpentry.com (was albert@prestigecarpentry.com)",
+    "Fixed since previous audit: robots.txt now allows all crawlers and lists the sitemap (was empty)",
+    "Fixed since previous audit: XML sitemap is live with 23 URLs, one per page, no case duplicates (was missing)",
+    "Fixed since previous audit: /thankyou is now noindex, nofollow",
     "HTTPS + HTTP/2; www 301s to apex in one hop",
     "Server-side rendered: raw HTML equals rendered DOM for title/H1/canonical/JSON-LD on all 24 pages",
     "All 24 pages return 200 and sit at click depth 1 from the homepage; no broken internal links",
@@ -69,31 +86,31 @@
    ],
    "findings": [
     {
-     "title": "Canonical tag points to the wrong URL on 24/24 pages (22 -> /contact, 2 -> /about, /about<->/contact loop)",
+     "title": "Homepage canonical points to /home instead of /",
+     "severity": "High",
+     "description": "Both https://prestigeazcarpentry.com/ and /home declare <link rel=canonical href=https://prestigeazcarpentry.com/home>. The sitemap lists the root URL. The homepage is the most important page, and its canonical names a duplicate URL that is not in the sitemap, so Google gets mixed signals about which homepage to show.",
+     "recommendation": "In GoHighLevel, open the Home page > Settings > SEO Meta Data and set Canonical URL to https://prestigeazcarpentry.com/ (or clear it). If a separate /home page exists in the builder, delete it or set it to redirect to /.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "curl https://prestigeazcarpentry.com/ | grep canonical shows href=\"https://prestigeazcarpentry.com/\""
+    },
+    {
+     "title": "/renovation canonical uses a different URL case than the sitemap",
+     "severity": "Medium",
+     "description": "/renovation and /Renovation both declare canonical https://prestigeazcarpentry.com/Renovation (capital R), while the sitemap lists /renovation. URLs are case-sensitive, so the sitemap and canonical disagree. /HomeAdditions and /homeadditions are already correct (both point to /homeadditions).",
+     "recommendation": "Set the Renovation page's Canonical URL to https://prestigeazcarpentry.com/renovation, then delete or redirect the duplicate /Renovation page.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "Canonical on /renovation equals the sitemap URL /renovation"
+    },
+    {
+     "title": "Google still lists builder preview copies instead of the real domain",
      "severity": "Critical",
-     "description": "Single rel=canonical per page in server HTML; no page is self-canonical. 22 URLs (incl. /, /home, all service and city pages, privacy, terms, FAQ, /about) canonicalise to https://prestigeazcarpentry.com/contact; /MaranaAZ and /contact canonicalise to /about. Google will likely treat pages as duplicates of /contact and drop or override them; city landing pages cannot rank.",
-     "recommendation": "In GoHighLevel, for each page open Page Settings > SEO & Meta Tags and set Canonical URL to the page's own URL or clear it (exact field label TO CONFIRM); also check page and site-level Custom Code/Head tracking code for a hand-pasted canonical. Publish, verify with curl, then request indexing in Search Console.",
+     "description": "A site:prestigeazcarpentry.com search and a brand search on 2026-12-16 still returned only app.gohighlevel.com/v2/preview/* pages (19 preview URLs), some showing the old phone number (520) 445-5824. The canonical fixes are live but Google has not recrawled yet; the preview copies will keep competing until they are removed.",
+     "recommendation": "In Google Search Console, submit the sitemap and use URL Inspection > Request Indexing on the homepage, service pages and city pages. Ask GoHighLevel support how to make preview links noindex or expire them, and check that no live page links to a preview URL.",
      "effort": "Medium",
-     "surface": "Codebase/CMS",
-     "verify_check": "curl -s <url> | grep -o '<link rel=\"canonical\"[^>]*>' equals the page's own URL for all 21 unique pages"
-    },
-    {
-     "title": "robots.txt is empty (200, 0 bytes)",
-     "severity": "High",
-     "description": "/robots.txt returns 200 text/plain with content-length 0. Nothing blocked but no Sitemap directive.",
-     "recommendation": "Publish robots.txt with 'User-agent: *', 'Allow: /' and 'Sitemap: https://prestigeazcarpentry.com/sitemap.xml' via GHL site SEO settings (label TO CONFIRM).",
-     "effort": "Low",
-     "surface": "Codebase/CMS",
-     "verify_check": "curl -s https://prestigeazcarpentry.com/robots.txt returns the directives"
-    },
-    {
-     "title": "No XML sitemap",
-     "severity": "High",
-     "description": "/sitemap.xml and /sitemap_index.xml both return 404. GoHighLevel can generate a sitemap per website.",
-     "recommendation": "Enable sitemap generation in GHL website SEO settings (label TO CONFIRM), include only self-canonical pages, reference it in robots.txt, submit in Search Console and Bing Webmaster Tools.",
-     "effort": "Low",
-     "surface": "Codebase/CMS",
-     "verify_check": "https://prestigeazcarpentry.com/sitemap.xml returns 200 XML listing the canonical URLs"
+     "surface": "Off-Site Accounts",
+     "verify_check": "site:prestigeazcarpentry.com returns prestigeazcarpentry.com pages and no app.gohighlevel.com preview pages"
     },
     {
      "title": "No security headers",
@@ -159,24 +176,6 @@
      "verify_check": "tel href matches visible number and schema telephone"
     },
     {
-     "title": "No XML sitemap exists",
-     "severity": "High",
-     "description": "/sitemap.xml, /sitemap_index.xml, /sitemap, /page-sitemap.xml, /sitemap-index.xml, /wp-sitemap.xml all return 404; robots.txt is 200 with 0 bytes and has no Sitemap directive.",
-     "recommendation": "Deploy fixes/06-sitemap.xml at /sitemap.xml, add Sitemap line to robots.txt, submit in GSC and Bing.",
-     "effort": "Low",
-     "surface": "Codebase/CMS",
-     "verify_check": "curl -I https://prestigeazcarpentry.com/sitemap.xml returns 200 application/xml"
-    },
-    {
-     "title": "Canonicals contradict sitemap URLs",
-     "severity": "High",
-     "description": "22 of 24 pages canonical to /contact, /MaranaAZ and /contact to /about, /about to /contact (loop). Sitemap submission will not get these indexed while canonicals point elsewhere.",
-     "recommendation": "Set self-referencing canonicals on every page before/with sitemap submission.",
-     "effort": "Medium",
-     "surface": "Codebase/CMS",
-     "verify_check": "Each sitemap URL's rel=canonical equals its own URL"
-    },
-    {
      "title": "Case and path duplicates",
      "severity": "Medium",
      "description": "/Renovation and /renovation, /HomeAdditions and /homeadditions, and / and /home all return 200 with identical content; /tucsonaz and /renovation/ also 200, so routing is case-insensitive.",
@@ -195,15 +194,6 @@
      "verify_check": "Manual diff of main content per city page"
     },
     {
-     "title": "robots.txt empty, no sitemap reference",
-     "severity": "Low",
-     "description": "robots.txt returns 200 with 0 bytes.",
-     "recommendation": "Add User-agent: * / Allow: / and Sitemap: https://prestigeazcarpentry.com/sitemap.xml",
-     "effort": "Low",
-     "surface": "Codebase/CMS",
-     "verify_check": "curl https://prestigeazcarpentry.com/robots.txt shows Sitemap line"
-    },
-    {
      "title": "Inconsistent URL naming",
      "severity": "Low",
      "description": "CamelCase and irregular slugs (/RioRicOAZ, /FramingContractorinBensonAZ, /sahuarita).",
@@ -216,9 +206,10 @@
   },
   {
    "name": "Content Quality",
-   "score": 52,
+   "score": 58,
    "weight": 23,
    "what_works": [
+    "Fixed since previous audit: one phone number, (520) 675-5151, is now used in every link on every page",
     "Clean, filler-free plain-English copy (content_quality.py filler 0, AI-pattern 0 on all pages)",
     "Named owner (Albert Silvain) with career history on /about",
     "/OurProjects lists 6 projects with locations and sizes and descriptive image alt text",
@@ -257,25 +248,16 @@
     {
      "title": "Licence number conflicts: ROC 262618 vs 362618",
      "severity": "High",
-     "description": "Homepage hero shows ROC 262618 (2x); 332 other occurrences, schema and footer show 362618. Trust-critical for a contractor.",
+     "description": "Still present after the fixes: the homepage hero and the footer on every page show ROC 262618, while the homepage stats bar, FAQ answers, city pages and JSON-LD show ROC 362618. Homepage hero shows ROC 262618 (2x); 332 other occurrences, schema and footer show 362618. Trust-critical for a contractor.",
      "recommendation": "Correct the homepage hero text after verifying the number on the AZ Registrar of Contractors lookup (TO CONFIRM).",
      "effort": "Low",
      "surface": "Codebase/CMS",
      "verify_check": "grep '262618' returns nothing; ROC lookup matches"
     },
     {
-     "title": "Two phone numbers: (520) 675 5151 vs (520) 445-5824",
-     "severity": "High",
-     "description": "Visible header/footer/schema number is 675-5151; the Call Now tel: link on all 23 pages dials 445-5824.",
-     "recommendation": "Confirm correct number (or declare tracking number) and make visible text, tel: links and schema agree (TO CONFIRM).",
-     "effort": "Low",
-     "surface": "Off-Site Accounts",
-     "verify_check": "All tel: hrefs and schema telephone identical"
-    },
-    {
      "title": "Experience claim inconsistency: 20+ vs 30+ years",
      "severity": "Medium",
-     "description": "Homepage Custom Home Framing card says 20+ years; everywhere else 30+/three decades. 30+ and '500+ Structures Framed' lack evidence.",
+     "description": "Still present: the homepage says both '20+ years' (Custom Home Framing card) and '30+ years' (hero and stats bar). Homepage Custom Home Framing card says 20+ years; everywhere else 30+/three decades. 30+ and '500+ Structures Framed' lack evidence.",
      "recommendation": "Fix card text; state a founding/start year and basis for counts (TO CONFIRM).",
      "effort": "Low",
      "surface": "Codebase/CMS",
@@ -284,7 +266,7 @@
     {
      "title": "Testimonial names a different company and is off-topic",
      "severity": "High",
-     "description": "First testimonial says 'We had Do It All Contracting complete a bathroom remodel', repeated on all content pages and in homepage Review JSON-LD. Third review credits 'Jerry' and has a grammar gap.",
+     "description": "Still present after the fixes, on 25 of 27 pages and inside the JSON-LD review markup. First testimonial says 'We had Do It All Contracting complete a bathroom remodel', repeated on all content pages and in homepage Review JSON-LD. Third review credits 'Jerry' and has a grammar gap.",
      "recommendation": "Verify provenance with owner; remove or correct, replace with framing-specific reviews; drop self-serving Review markup unless compliant.",
      "effort": "Low",
      "surface": "Codebase/CMS",
@@ -348,9 +330,10 @@
   },
   {
    "name": "On-Page SEO",
-   "score": 66,
+   "score": 67,
    "weight": 20,
    "what_works": [
+    "Fixed since previous audit: /thankyou is noindex, so the form thank-you page will not appear in Google",
     "Unique, keyword-first titles on every unique page; meta descriptions present on 24/24 within 132-156 characters",
     "Exactly one H1 on 20 of 24 URLs with consistent 'Framing Contractor in <City>, AZ' pattern on city pages",
     "Every page 493 to 1,074 words; no thin pages",
@@ -438,14 +421,24 @@
      "effort": "Low",
      "surface": "Codebase/CMS",
      "verify_check": "H2s differ per page; no level skips"
+    },
+    {
+     "title": "/thankyou title misspells Tucson as 'Tuscon'",
+     "severity": "Low",
+     "description": "Title: 'Thank You | Prestige Carpentry – Tuscon AZ Custom Carpentry Services'. The page is noindex, so search impact is small, but it is visible in browser tabs.",
+     "recommendation": "Change 'Tuscon' to 'Tucson' in the page title.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "Title on /thankyou reads 'Tucson'"
     }
    ]
   },
   {
    "name": "Schema / Structured Data",
-   "score": 38,
+   "score": 40,
    "weight": 10,
    "what_works": [
+    "Fixed since previous audit: every page's JSON-LD uses telephone +1-520-675-5151 and email albert@prestigeazcarpentry.com",
     "Valid JSON-LD with https://schema.org context on 18 of 24 pages",
     "PostalAddress, hours, email and image data are consistent with visible content",
     "Service nodes exist on service pages",
@@ -453,13 +446,13 @@
    ],
    "findings": [
     {
-     "title": "Self-serving Review/AggregateRating markup on LocalBusiness",
+     "title": "Self-serving AggregateRating and Review markup now on 19 pages (spread since the previous audit)",
      "severity": "High",
-     "description": "Site-authored reviews (3 testimonials, ratingValue 5, reviewCount 3) are marked up as review/aggregateRating on the business itself on /, /home, /CustomHomeFraming, /commercialframing, /renovation, /Renovation, /VailAZ, /RioRicOAZ, /MaranaAZ, /GreenValleyAZ. Google does not show review stars for self-serving LocalBusiness/Organization reviews and may treat it as a spam/manual-action risk. Reviews are duplicated as top-level Review nodes on the homepage.",
-     "recommendation": "Remove review, aggregateRating and standalone Review nodes from all JSON-LD. Keep testimonials as visible page content only.",
+     "description": "The updated JSON-LD adds AggregateRating (ratingValue 5, reviewCount 3) on 19 of 27 URLs and Review nodes on 25. These are the business's own testimonials marked up on its own LocalBusiness/GeneralContractor entity. Google does not show review stars for self-serving reviews of a LocalBusiness, and one of the three reviews names a different company ('Do It All Contracting'), which risks a structured-data manual action.",
+     "recommendation": "Remove the aggregateRating and review properties from the JSON-LD on every page. Keep the testimonials as visible text. Earn star ratings through Google Business Profile reviews instead.",
      "effort": "Low",
      "surface": "Codebase/CMS",
-     "verify_check": "No 'Review' or 'aggregateRating' in any page JSON-LD"
+     "verify_check": "Rich Results Test on /, /TucsonAZ and /contact shows no Review or AggregateRating on the business entity"
     },
     {
      "title": "Review text names a different company ('Do It All Contracting')",
@@ -487,15 +480,6 @@
      "effort": "Low",
      "surface": "Codebase/CMS",
      "verify_check": "All provider/publisher refs resolve to the same absolute @id"
-    },
-    {
-     "title": "Inconsistent telephone formats and a second phone number",
-     "severity": "Medium",
-     "description": "Schema uses +1-520-675-5151, (520) 675 5151 and +15206755151 across pages. Homepage visible tel link is (520) 445-5824, which appears in no schema.",
-     "recommendation": "Standardise on E.164 (+1-520-675-5151) in schema; confirm which number is primary and make on-page, GBP and schema match.",
-     "effort": "Low",
-     "surface": "Codebase/CMS",
-     "verify_check": "One phone value in all JSON-LD and visible NAP"
     },
     {
      "title": "Logo hosted on storage.googleapis.com",
@@ -651,9 +635,12 @@
   },
   {
    "name": "AI Search Readiness",
-   "score": 42,
+   "score": 55,
    "weight": 10,
    "what_works": [
+    "Fixed since previous audit: robots.txt now allows all crawlers and lists the sitemap (was empty)",
+    "Fixed since previous audit: llms.txt is live with the confirmed phone, email, services and service areas (was empty)",
+    "Fixed since previous audit: 'Call Now' and phone links on every page now dial (520) 675-5151, matching the number shown (was (520) 445-5824 on 23 pages)",
     "robots.txt empty = all AI crawlers allowed; GPTBot/ClaudeBot/PerplexityBot/OAI-SearchBot/Claude-SearchBot UAs all got HTTP 200 (758,205 bytes) with no Cloudflare challenge",
     "Server-rendered HTML contains full content",
     "FAQ page uses question H2s with direct self-contained answers",
@@ -667,7 +654,7 @@
     {
      "title": "Indexed/cited copies are on app.gohighlevel.com preview host, not the real domain",
      "severity": "Critical",
-     "description": "All 6 grounding queries returned Prestige content only on app.gohighlevel.com/v2/preview/* URLs; site:prestigeazcarpentry.com returned no pages from the domain. Likely linked to canonical-to-/contact bug; cause unverified.",
+     "description": "Re-checked 2026-12-16 after the canonical fixes: Google still returns only app.gohighlevel.com/v2/preview/* copies, some with the old phone (520) 445-5824. All 6 grounding queries returned Prestige content only on app.gohighlevel.com/v2/preview/* URLs; site:prestigeazcarpentry.com returned no pages from the domain. Likely linked to canonical-to-/contact bug; cause unverified.",
      "recommendation": "Fix self-canonicals; disable/noindex public preview links; submit sitemap and request indexing in GSC/Bing.",
      "effort": "Medium",
      "surface": "Codebase/CMS",
@@ -683,9 +670,9 @@
      "verify_check": "Search brand + phone after 30 days"
     },
     {
-     "title": "Conflicting phone/hours and foreign company name in testimonial",
+     "title": "Conflicting licence number and foreign company name in testimonial",
      "severity": "High",
-     "description": "(520) 675-5151 vs (520) 445-5824; schema Mon-Fri 6-18 vs 24/7 seen on a preview page; testimonial and schema Review cite 'Do It All Contracting' (no related entity found; do not assert).",
+     "description": "Phone is now consistent site-wide. Still present: two ROC numbers and a testimonial naming a different company. (520) 675-5151 vs (520) 445-5824; schema Mon-Fri 6-18 vs 24/7 seen on a preview page; testimonial and schema Review cite 'Do It All Contracting' (no related entity found; do not assert).",
      "recommendation": "Pick one primary number; align hours; confirm/clarify or replace the testimonial and review schema.",
      "effort": "Low",
      "surface": "Codebase/CMS",
@@ -701,27 +688,9 @@
      "verify_check": "Rich results test on FAQ page"
     },
     {
-     "title": "Empty llms.txt, empty robots.txt, no sitemap",
-     "severity": "Low",
-     "description": "llms.txt 0 bytes; robots.txt 0 bytes without Sitemap line; /sitemap.xml 404.",
-     "recommendation": "Publish sitemap and reference it in robots.txt; optional factual llms.txt (no instructions).",
-     "effort": "Low",
-     "surface": "Codebase/CMS",
-     "verify_check": "curl /robots.txt /llms.txt"
-    },
-    {
-     "title": "robots.txt is empty (0 bytes): no AI-agent policy, no Content-Signal, no Sitemap line",
+     "title": "Remaining fact conflicts (licence number, years, foreign company in testimonial) mislead agents",
      "severity": "Medium",
-     "description": "GET /robots.txt returns 200 text/plain content-length 0. Training, search and user-triggered agent access are all undeclared (default allow). Content-Signal is an IETF draft proposal, optional.",
-     "recommendation": "Publish the robots.txt in fixes/03-robots-or-llms.txt; add Sitemap line once /sitemap.xml exists (currently 404).",
-     "effort": "Low",
-     "surface": "Codebase/CMS",
-     "verify_check": "curl -s https://prestigeazcarpentry.com/robots.txt returns non-empty body"
-    },
-    {
-     "title": "Contact details conflict, which misleads agents that act on the page",
-     "severity": "High",
-     "description": "Phone link text shows (520) 675 5151 but href is 'tel: (520) 445-5824' in the header; hero Call Now uses tel:+1 520-675-5151. Contact page mailto is albert@prestigecarpentry.com (missing 'az') while the visible text and schema use albert@prestigeazcarpentry.com. License shown as ROC 262618 (4x on homepage) and ROC 362618 (12x homepage, 4x contact). An agent calling or emailing can reach the wrong target.",
+     "description": "Phone and email are now consistent on the live site. Still conflicting: ROC 262618 vs 362618, 20+ vs 30+ years, and a testimonial naming 'Do It All Contracting'. Builder preview copies in Google still show the old phone.",
      "recommendation": "Use one phone, one email domain and one verified ROC number everywhere; fix tel/mailto hrefs.",
      "effort": "Low",
      "surface": "Codebase/CMS",
@@ -753,15 +722,6 @@
      "effort": "Low",
      "surface": "Codebase/CMS",
      "verify_check": "Aria snapshot shows readable combobox name; no img without alt"
-    },
-    {
-     "title": "llms.txt is empty (0 bytes)",
-     "severity": "Low",
-     "description": "/llms.txt returns 200 text/plain; charset=utf-8, 0 bytes. llms.txt is a community proposal with no confirmed support from major search engines.",
-     "recommendation": "Optional: publish the draft in fixes/03-robots-or-llms.txt after TO CONFIRM items are resolved, or remove the empty file.",
-     "effort": "Low",
-     "surface": "Codebase/CMS",
-     "verify_check": "curl /llms.txt returns Markdown body"
     },
     {
      "title": "Opportunities (not defects): Markdown delivery, ai-catalog, WebMCP, well-known documents",
@@ -2226,9 +2186,10 @@
   }
  },
  "limitations": [
+  "Re-audit: technical, on-page, schema and AI-readiness items were re-checked against a fresh crawl of all 27 URLs (23 sitemap URLs plus 4 known duplicates). Content, performance, images, keyword, competitor and local findings carry over from the earlier audit the same day; the site's copy, video and gallery were unchanged, so they were not re-measured.",
+  "Google indexing was checked with web search, not Search Console; recrawling after canonical changes usually takes days to weeks.",
   "Audit ran in a cloud sandbox without local DNS: bundled claude-seo fetch/render/crawl/transport scripts could not run; the corpus was built with system Playwright and curl through the session HTTPS proxy.",
   "Pages were rendered with system Playwright, whose default launch runs Chromium without its sandbox on this container.",
-  "No sitemap exists, so the crawl followed homepage links (24 pages, complete). Pages not linked from the site would be missed.",
   "GoHighLevel chat widget, form backend, Google Tag Manager and Cloudflare Turnstile hosts were blocked in the sandbox, so forms were not submitted and real-world JavaScript cost is likely higher than measured.",
   "No Core Web Vitals field data (no CrUX/GSC; PSI keyless quota 429). Performance figures are a Playwright lab approximation; /OurProjects mobile timed out in all runs (possible proxy artifact).",
   "No GSC/GA4 data: indexation is inferred from WebSearch and site: checks, not Search Console; keyword volumes/difficulty are null by design.",
@@ -2239,13 +2200,13 @@
  "recheck": {
   "target_date": "2027-01-15",
   "checks": [
-   "Every page's canonical equals its own URL (curl)",
-   "site:prestigeazcarpentry.com returns the real domain's pages",
-   "Re-run the 6 grounding queries from assistant_visibility",
-   "/sitemap.xml 200 and processed in GSC; robots.txt has Sitemap line",
-   "Tap-to-call and mailto links match the confirmed phone/email",
+   "Homepage canonical equals https://prestigeazcarpentry.com/ (curl)",
+   "site:prestigeazcarpentry.com returns the real domain and no app.gohighlevel.com preview pages",
+   "GSC: sitemap processed, 23 URLs discovered; homepage and city pages 'Indexed'",
+   "Rich Results Test: no Review/AggregateRating on the business entity",
+   "Only one ROC number appears anywhere on the site",
    "PageSpeed Insights mobile for /, /TucsonAZ, /OurProjects",
-   "Schema validator on home, one service and one city page: no Review on LocalBusiness"
+   "Re-run the 6 grounding queries from assistant_visibility"
   ]
  },
  "action_plan": {
@@ -2255,67 +2216,58 @@
     "timeframe": "Week 1",
     "items": [
      {
-      "title": "Set every page's canonical URL to itself in GoHighLevel page SEO settings (22 pages point to /contact, 2 to /about; /about<->/contact loop)",
-      "priority": "Critical",
+      "title": "Set the Home page canonical to https://prestigeazcarpentry.com/ and the Renovation page canonical to /renovation; delete or redirect /home, /Renovation, /HomeAdditions",
+      "priority": "High",
       "surface": "Codebase/CMS",
       "effort": "Low",
-      "unblocks_or_depends_on": "Unblocks all indexing, ranking and local visibility work",
-      "verify_check": "curl each URL: <link rel=canonical> equals the page's own URL; GSC URL Inspection shows 'User-declared canonical' = page",
+      "unblocks_or_depends_on": "Finishes the canonical fix",
+      "verify_check": "curl / | grep canonical shows the root URL",
+      "leading_indicator": "Homepage indexed as / in GSC"
+     },
+     {
+      "title": "Verify the domain in Google Search Console and Bing Webmaster Tools, submit sitemap.xml, request indexing for key pages",
+      "priority": "Critical",
+      "surface": "Off-Site Accounts",
+      "effort": "Low",
+      "unblocks_or_depends_on": "Depends on canonical fix (done); unblocks all ranking work",
+      "verify_check": "GSC Sitemaps shows Success, 23 discovered",
       "leading_indicator": "Real-domain pages appear for site:prestigeazcarpentry.com"
      },
      {
-      "title": "Stop GoHighLevel preview URLs (app.gohighlevel.com/v2/preview/*) from being indexed: unpublish old previews / ask GHL support for noindex, then request removal",
+      "title": "Ask GoHighLevel support to noindex/expire app.gohighlevel.com/v2/preview/* links; request removal of any that stay listed",
       "priority": "Critical",
       "surface": "Off-Site Accounts",
       "effort": "Medium",
-      "unblocks_or_depends_on": "Depends on canonical fix",
-      "verify_check": "Searches for the brand no longer return app.gohighlevel.com preview pages",
-      "leading_indicator": "Brand query shows prestigeazcarpentry.com"
+      "unblocks_or_depends_on": "Removes competing copies with the old phone number",
+      "verify_check": "Preview URLs return noindex or 404",
+      "leading_indicator": "Preview URLs drop out of search"
      },
      {
-      "title": "Fix the 'Call Now' tel: link on all 23 pages (dials 520-445-5824 while showing 520-675-5151) and the /contact mailto (albert@prestigecarpentry.com vs albert@prestigeazcarpentry.com)",
-      "priority": "Critical",
-      "surface": "Codebase/CMS",
-      "effort": "Low",
-      "unblocks_or_depends_on": "Owner confirms correct phone and email",
-      "verify_check": "Tap-to-call dials the number shown; mailto matches visible email",
-      "leading_indicator": "Call and email lead volume"
-     },
-     {
-      "title": "Correct the ROC licence number (homepage hero ROC 262618 vs 362618 elsewhere) after checking the AZ Registrar of Contractors",
+      "title": "Remove aggregateRating and review from the JSON-LD on every page",
       "priority": "High",
       "surface": "Codebase/CMS",
       "effort": "Low",
-      "unblocks_or_depends_on": "Owner confirms licence",
-      "verify_check": "Only one ROC number appears site-wide and matches the ROC lookup",
+      "unblocks_or_depends_on": "Avoids a structured-data manual action",
+      "verify_check": "Rich Results Test shows no Review on LocalBusiness",
+      "leading_indicator": "No structured-data warnings in GSC"
+     },
+     {
+      "title": "Confirm the ROC number on azroc.gov and use only that one site-wide; pick one years-in-business figure",
+      "priority": "High",
+      "surface": "Codebase/CMS",
+      "effort": "Low",
+      "unblocks_or_depends_on": "Needs owner confirmation",
+      "verify_check": "grep the live pages: one ROC number only",
+      "leading_indicator": "Consistent facts in AI answers"
+     },
+     {
+      "title": "Replace or remove the 'Do It All Contracting' testimonial",
+      "priority": "High",
+      "surface": "Codebase/CMS",
+      "effort": "Low",
+      "unblocks_or_depends_on": "Needs owner decision",
+      "verify_check": "Text absent from all pages",
       "leading_indicator": "-"
-     },
-     {
-      "title": "Publish an XML sitemap (fixes/06-sitemap.xml or GHL's built-in) and a robots.txt with a Sitemap line (fixes/03-robots-or-llms.txt)",
-      "priority": "High",
-      "surface": "Codebase/CMS",
-      "effort": "Low",
-      "unblocks_or_depends_on": "Depends on canonical fix",
-      "verify_check": "/sitemap.xml returns 200 with 19 URLs; robots.txt not empty",
-      "leading_indicator": "GSC sitemap processed"
-     },
-     {
-      "title": "301-redirect duplicates: /home -> /, /Renovation -> /renovation, /HomeAdditions -> /homeadditions; point nav 'Home' at /",
-      "priority": "High",
-      "surface": "Codebase/CMS",
-      "effort": "Low",
-      "unblocks_or_depends_on": "-",
-      "verify_check": "curl -sI shows 301 to the lowercase/root URL",
-      "leading_indicator": "Single URL per page in GSC"
-     },
-     {
-      "title": "Verify Google Search Console + Bing Webmaster Tools and submit the sitemap",
-      "priority": "High",
-      "surface": "Off-Site Accounts",
-      "effort": "Low",
-      "unblocks_or_depends_on": "Depends on sitemap",
-      "verify_check": "Sitemap status Success",
-      "leading_indicator": "Indexed page count rises from ~0"
      }
     ]
    },
