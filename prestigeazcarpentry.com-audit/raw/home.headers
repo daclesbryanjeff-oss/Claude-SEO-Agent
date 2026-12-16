@@ -1,0 +1,15 @@
+HTTP/1.1 200 Connection Established
+
+HTTP/2 200 
+date: Wed, 16 Dec 2026 01:20:31 GMT
+content-type: text/html; charset=utf-8
+x-ghl-serve-region: us
+x-ghl-cache: HIT
+set-cookie: __cf_bm=2xRbYHLiq_tdu2mPC43yqTMPGbFP7oQxhuEYl7XkRro-1797384031.1134498-1.0.1.1-zFiiIskKJsKHRj1vavAbIqgGw90NoKJcpDG5aEl_20sq5N0lgBb2.MQkXHKY41l0uDw8F5u5vYBV12OdJoJwbhG8K2XL.z_m2GzP8.0fihxHQvrYclj_xJvu2uS16da4; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=prestigeazcarpentry.com; Expires=Wed, 16 Dec 2026 01:50:31 GMT
+cache-control: max-age=60, stale-while-revalidate=30, stale-if-error=1800
+vary: Accept-Encoding
+via: 1.1 google
+cf-cache-status: DYNAMIC
+server: cloudflare
+cf-ray: a6a9ddb278f6c6d7-IAD
+
