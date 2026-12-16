@@ -1,0 +1,100 @@
+{
+ "category": "SXO",
+ "score": 42,
+ "what_works": [
+  "Page types match contractor SERP slots (service pages per service and per city)",
+  "Clear primary CTA (Get an Estimate) plus click-to-call in the header on all pages",
+  "Owner-led story with ROC number, bonded, insured on every page",
+  "Commercial and custom pages address builders, GCs and developers directly",
+  "Keyword-aligned titles and H1s for all 4 target queries"
+ ],
+ "findings": [
+  {
+   "title": "Canonical loop hides every money page from the SERP",
+   "severity": "Critical",
+   "description": "Every crawled page except /MaranaAZ and /contact canonicalizes to /contact, and those two point to /about (crawl-summary.json). /CustomHomeFraming, /TucsonAZ, /commercialframing and /homeadditions all tell Google to index /contact instead. In the 4 test SERPs, Google instead surfaced app.gohighlevel.com/v2/preview/* copies of this site's pages (framing, custom home, commercial, FAQ, projects) and not prestigeazcarpentry.com itself. The domain was not visible for any of the 4 queries.",
+   "recommendation": "Give each page a self-referencing canonical, or remove the canonical override in the GoHighLevel SEO settings. Then request indexing for the service and city pages. Check whether the app.gohighlevel.com preview URLs can be blocked or noindexed, or redirected.",
+   "effort": "Low",
+   "surface": "Codebase/CMS",
+   "verify_check": "Search site:prestigeazcarpentry.com and site:app.gohighlevel.com 'Prestige Carpentry'. View source on /CustomHomeFraming and confirm canonical is self-referencing."
+  },
+  {
+   "title": "Page-type fit is good but invisible: contractor service pages compete with directories",
+   "severity": "High",
+   "description": "Top results for the 4 queries are directories and lead marketplaces (BBB, Thumbtack, Angi/HomeAdvisor, BuildZoom, Houzz, BlueBook) plus a few contractor sites. This site is a contractor homepage and service-page set, which is the right type for the contractor slots. Directory-dominated SERPs mean the site also needs off-site profiles to be visible.",
+   "recommendation": "Fix canonicals first. Then claim or complete BBB, Thumbtack, Houzz, BuildZoom and BlueBook listings with the same NAP and the ROC number.",
+   "effort": "Medium",
+   "surface": "Off-Site Accounts",
+   "verify_check": "Confirm profiles exist and link to the corrected URLs."
+  },
+  {
+   "title": "ROC number is inconsistent on the homepage",
+   "severity": "High",
+   "description": "Homepage shows 'ROC 262618' in the hero (4 occurrences) and 'ROC 362618' elsewhere (12 occurrences, and on all other pages). A GC or homeowner checking the AZ ROC licence would find a mismatch, which damages trust on the page that matters most for B2B vetting.",
+   "recommendation": "Correct the hero text. Verify the licence number on the AZ Registrar of Contractors site (TO CONFIRM which is right).",
+   "effort": "Low",
+   "surface": "Codebase/CMS",
+   "verify_check": "grep for '262618' on the rendered homepage returns nothing."
+  },
+  {
+   "title": "Two phone numbers split the call action",
+   "severity": "Medium",
+   "description": "Header shows (520) 675-5151; a tel link on home, contact and CustomHomeFraming uses (520) 445-5824. Contractors hiring a sub want one quick number to call.",
+   "recommendation": "Use one number in all tel links and in schema (TO CONFIRM which).",
+   "effort": "Low",
+   "surface": "Codebase/CMS",
+   "verify_check": "All tel: links match."
+  },
+  {
+   "title": "Site serves builders/GCs better than homeowners; homeowner journey is thin",
+   "severity": "Medium",
+   "description": "/CustomHomeFraming and /commercialframing speak to builders ('Why Builders Choose Our Framing Services', 'work efficiently alongside general contractors'). The /homeadditions and /renovation pages are about framing only. A homeowner searching 'home addition contractor Tucson' wants a full-service design-build contractor, and those SERPs are dominated by HomeAdvisor/Angi/Houzz with cost ranges. A framing-only sub does not fit that intent and will convert poorly. No pricing or cost guidance and no process or timeline on the addition page. There is no FAQPage markup on /FrequentlyAskedQuestions.",
+   "recommendation": "Decide the primary audience. Position /homeadditions as 'framing for additions, working with your GC or designer' and add a short 'who we work with' block. Add a B2B block (plan review, crew size, schedule, insurance certificate, bid request) to the commercial and custom pages.",
+   "effort": "Medium",
+   "surface": "Codebase/CMS",
+   "verify_check": "Pages state who they are for in the first screen."
+  },
+  {
+   "title": "Estimate form is long and asks for a project start date and a description; there are no B2B shortcuts",
+   "severity": "Medium",
+   "description": "The form on the home and contact pages has 8 required fields (name, last name, phone, email, city, start date, project type, description) plus SMS consent text. A GC wants to send plans or an invite to bid. The widget did not load in our render (blocked host), so this is from the DOM labels only.",
+   "recommendation": "Add a 'Send plans / invite to bid' option (email or upload). Reduce required fields. Test the form live.",
+   "effort": "Low",
+   "surface": "Codebase/CMS",
+   "verify_check": "Submit a test lead."
+  },
+  {
+   "title": "Proof is weak or off-target",
+   "severity": "Medium",
+   "description": "Testimonials on every page. One review mentions 'Do It All Contracting', another company, and none names a builder or project. The '500+ Structures Framed' and 'dozens of custom homes 6,500 to over 16,000 sq ft' claims have no project evidence. /OurProjects has 23 images, 3 without alt, and no JSON-LD. Service pages have 3 images each, all without alt.",
+   "recommendation": "Add named project cards (type, sq ft, city, builder). Use only claims you can support (TO CONFIRM). Fix the review that names another company.",
+   "effort": "Medium",
+   "surface": "Codebase/CMS",
+   "verify_check": "Projects page has captions and alt text."
+  },
+  {
+   "title": "Thin differentiation on 9 city pages",
+   "severity": "Medium",
+   "description": "City pages (Marana, Tubac, Nogales, Vail, Green Valley, Rio Rico, Benson, Sahuarita, Phoenix Valley) share ~610-710 words with the same template and the same title pattern. The Phoenix Valley page claims service about 100+ miles away. Template pages with different place names add little for users.",
+   "recommendation": "Add local detail (permits, typical building types, nearby projects), or consolidate the weakest pages.",
+   "effort": "Medium",
+   "surface": "Codebase/CMS",
+   "verify_check": "Each city page has local content."
+  },
+  {
+   "title": "Duplicate URLs and heading problems",
+   "severity": "Low",
+   "description": "/ and /home identical; /Renovation vs /renovation; /HomeAdditions vs /homeadditions. Homepage and /contact have 3 H1s; /sahuarita has 0.",
+   "recommendation": "301 the duplicates. One H1 per page.",
+   "effort": "Low",
+   "surface": "Codebase/CMS",
+   "verify_check": "Duplicates redirect."
+  }
+ ],
+ "notes": [
+  "SXO Gap Score estimate 42/100: page type 11/15, depth 8/15, UX 8/15, schema 6/15, media 4/15, authority 3/15, freshness 2/10. Scores are judgement from the corpus, not measured.",
+  "SERP evidence is from WebSearch snippets only. Live PAA, AI Overview and featured snippet boxes could not be seen. Question-mining fallback: the questions seen were about licence verification, cost ranges (HomeAdvisor $22,752-$59,505 for additions, may be outdated), timelines and references.",
+  "Persona scores (out of 100) for home / CustomHomeFraming / TucsonAZ / contact: GC hiring a framing sub 62/68/60/50; custom home builder 60/72/58/48; homeowner adding a room 45/40/45/55; commercial TI project manager 58/50/55/48. The weakest persona is the homeowner. The lowest page for B2B is /contact because it has no bid or plans option and shows two phone numbers.",
+  "Limitations: no local DNS, so no live render. Widgets and forms were blocked. No rankings, traffic, or Search Console data. No wireframes were requested."
+ ]
+}
