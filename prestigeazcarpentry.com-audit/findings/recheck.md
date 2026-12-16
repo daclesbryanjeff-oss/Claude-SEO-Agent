@@ -20,3 +20,10 @@ Fresh crawl of 27 URLs, 0 errors. Earlier versions: `previous-audit/` (score 50)
 - /home, /Renovation, /HomeAdditions still return 200 (canonicalised correctly; Low).
 - Schema: mixed GeneralContractor (7) / HomeAndConstructionBusiness (17) types, fragment @id, flat areaServed strings, no BreadcrumbList.
 - Unchanged and not re-measured: hero video 4.4 MB, gallery ~27 MB, templated city pages, security headers.
+
+## Re-check 3 (2026-12-16, later)
+Fresh crawl of 27 URLs. No visible content, canonical, title, heading or media changes. JSON-LD was edited on 3 pages and review markup came back:
+- /ourservices and /sahuarita: Review nodes (incl. 'Do It All Contracting' text) re-added.
+- /thankyou: AggregateRating (5, 3 reviews) + Review nodes re-added.
+Still open: homepage 'ROC 262618' badge, 'Do It All Contracting' visible testimonial, 4.4 MB hero video (unchanged, 4,377,310 bytes), gallery originals.
+Score unchanged at 68 (schema 68 -> 66 offset by rounding; overall 67.9).
