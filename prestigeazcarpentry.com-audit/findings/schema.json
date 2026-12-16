@@ -1,0 +1,167 @@
+{
+ "category": "Schema / Structured Data",
+ "score": 38,
+ "what_works": [
+  "Valid JSON-LD with https://schema.org context on 18 of 24 pages",
+  "PostalAddress, hours, email and image data are consistent with visible content",
+  "Service nodes exist on service pages",
+  "Absolute image URLs on CDN"
+ ],
+ "findings": [
+  {
+   "title": "Self-serving Review/AggregateRating markup on LocalBusiness",
+   "severity": "High",
+   "description": "Site-authored reviews (3 testimonials, ratingValue 5, reviewCount 3) are marked up as review/aggregateRating on the business itself on /, /home, /CustomHomeFraming, /commercialframing, /renovation, /Renovation, /VailAZ, /RioRicOAZ, /MaranaAZ, /GreenValleyAZ. Google does not show review stars for self-serving LocalBusiness/Organization reviews and may treat it as a spam/manual-action risk. Reviews are duplicated as top-level Review nodes on the homepage.",
+   "recommendation": "Remove review, aggregateRating and standalone Review nodes from all JSON-LD. Keep testimonials as visible page content only.",
+   "effort": "Low",
+   "surface": "Codebase/CMS",
+   "verify_check": "No 'Review' or 'aggregateRating' in any page JSON-LD"
+  },
+  {
+   "title": "Review text names a different company ('Do It All Contracting')",
+   "severity": "High",
+   "description": "Review by 'Allen P.' says 'We had Do It All Contracting complete a bathroom remodel' yet is marked as reviewing Prestige Carpentry; a third review says 'Jerry made it smooth' while the owner is Albert. Mismatched, possibly misattributed content in structured data and on page.",
+   "recommendation": "Confirm with the owner whether these are genuine Prestige reviews; correct or remove the text on-page and in markup.",
+   "effort": "Low",
+   "surface": "Codebase/CMS",
+   "verify_check": "grep 'Do It All' returns nothing"
+  },
+  {
+   "title": "Inconsistent/incorrect LocalBusiness type",
+   "severity": "Medium",
+   "description": "Generic LocalBusiness used on most pages; HomeAndConstructionBusiness on /MaranaAZ and /RioRicOAZ; /TubacAZ and /CustomHomeFraming differ again. Several pages emit both LocalBusiness and a separate Organization duplicating the same entity.",
+   "recommendation": "Use one GeneralContractor entity (fixes/01-organization-schema.jsonld) site-wide; drop the duplicate Organization nodes.",
+   "effort": "Low",
+   "surface": "Codebase/CMS",
+   "verify_check": "Single GeneralContractor with one @id across pages"
+  },
+  {
+   "title": "Missing or relative/fragment-only @id; entities not linked",
+   "severity": "Medium",
+   "description": "Homepage, /about-less pages, city pages /TucsonAZ /NogalesAZ /Sahuarita etc. have no @id. Where present, ids are bare fragments (#localbusiness, #prestige-carpentry, #prestige-org, #organization) that differ per page, so the entity graph does not resolve to one entity. Service providers on /homeadditions are inline copies.",
+   "recommendation": "Use absolute @id https://prestigeazcarpentry.com/#organization everywhere and reference it from Service.provider.",
+   "effort": "Low",
+   "surface": "Codebase/CMS",
+   "verify_check": "All provider/publisher refs resolve to the same absolute @id"
+  },
+  {
+   "title": "Inconsistent telephone formats and a second phone number",
+   "severity": "Medium",
+   "description": "Schema uses +1-520-675-5151, (520) 675 5151 and +15206755151 across pages. Homepage visible tel link is (520) 445-5824, which appears in no schema.",
+   "recommendation": "Standardise on E.164 (+1-520-675-5151) in schema; confirm which number is primary and make on-page, GBP and schema match.",
+   "effort": "Low",
+   "surface": "Codebase/CMS",
+   "verify_check": "One phone value in all JSON-LD and visible NAP"
+  },
+  {
+   "title": "Logo hosted on storage.googleapis.com",
+   "severity": "Low",
+   "description": "logo = https://storage.googleapis.com/msgsndr/.../68c02a057cf8d6b9057abd86.png (GoHighLevel bucket path), separate from the assets.cdn.filesafe.space images. Not a stable brand-owned URL.",
+   "recommendation": "Re-upload the logo to the site's media library/filesafe CDN (or own domain), at least 112x112 px, and update logo. Fix file retains the current URL until replaced.",
+   "effort": "Low",
+   "surface": "Codebase/CMS",
+   "verify_check": "logo URL returns 200 image on a stable host"
+  },
+  {
+   "title": "areaServed is a flat string list including 'Phoenix Valley' and 'Arizona'",
+   "severity": "Medium",
+   "description": "areaServed is ['Tucson','Vail',...,'Phoenix Valley','Arizona'] (plain strings, mixed granularity). Also repeated identically on every city page rather than being page-specific.",
+   "recommendation": "Use City/Place objects (see fix 01); on each city page, set the Service areaServed to that city only.",
+   "effort": "Low",
+   "surface": "Codebase/CMS",
+   "verify_check": "areaServed entries are typed objects"
+  },
+  {
+   "title": "Unlinked or missing ID: ROC licence number conflict on homepage",
+   "severity": "Medium",
+   "description": "Homepage raw HTML contains both 'ROC 362618' (most occurrences, as in audit context) and 'ROC 262618' (4 occurrences in visible text). No credential in schema.",
+   "recommendation": "Verify the licence against the AZ ROC lookup, fix the incorrect on-page occurrence, then add hasCredential. Omitted from fix files.",
+   "effort": "Low",
+   "surface": "Codebase/CMS",
+   "verify_check": "Single ROC number site-wide"
+  },
+  {
+   "title": "No JSON-LD on 6 pages",
+   "severity": "Medium",
+   "description": "/about, /OurProjects, /contact, /FrequentlyAskedQuestions, /privacy, /terms have no JSON-LD.",
+   "recommendation": "Add WebPage-level nodes: AboutPage (+ Person Albert Silvain, included in fix 01) on /about, ContactPage on /contact; BreadcrumbList on all inner pages. privacy/terms need nothing beyond BreadcrumbList.",
+   "effort": "Low",
+   "surface": "Codebase/CMS",
+   "verify_check": "JSON-LD present on /about and /contact"
+  },
+  {
+   "title": "No BreadcrumbList anywhere; Service markup inconsistent",
+   "severity": "Medium",
+   "description": "No page emits BreadcrumbList. Service nodes exist only on /CustomHomeFraming (4 Services, bare-fragment ids), /commercialframing, /renovation, /Renovation, /homeadditions, /HomeAdditions (provider inlined, placeholder-like descriptions such as \"as listed on the page's Services section\"). City pages have no Service.",
+   "recommendation": "Apply template in fixes/02-page-schema.jsonld to each service and city page; replace placeholder descriptions with real page copy.",
+   "effort": "Medium",
+   "surface": "Codebase/CMS",
+   "verify_check": "Rich Results Test / schema validator passes BreadcrumbList and Service"
+  },
+  {
+   "title": "Markup emitted on duplicate/canonical-looped URLs",
+   "severity": "Medium",
+   "description": "Case-duplicate URLs (/Renovation vs /renovation, /HomeAdditions vs /homeadditions, / vs /home) carry identical JSON-LD; canonicals mostly point to /contact (see audit context), so schema URLs and breadcrumb items conflict with canonical targets.",
+   "recommendation": "Fix canonicals first; use only canonical URLs in schema url/item fields.",
+   "effort": "Medium",
+   "surface": "Codebase/CMS",
+   "verify_check": "Schema URLs equal rel=canonical"
+  },
+  {
+   "title": "Inconsistent value types and a stray url on city pages",
+   "severity": "Low",
+   "description": "ratingValue is string '5' on /VailAZ but number elsewhere; /VailAZ url is https://prestigeazcarpentry.com (no trailing slash, not page URL); /homeadditions JSON-LD is 24.9 KB (largest, inline duplicated provider).",
+   "recommendation": "Resolved by removing ratings and consolidating to the shared graph.",
+   "effort": "Low",
+   "surface": "Codebase/CMS",
+   "verify_check": "n/a after fix"
+  },
+  {
+   "title": "No FAQPage markup (informational)",
+   "severity": "Info",
+   "description": "/FrequentlyAskedQuestions has no JSON-LD; its H2s are only Testimonials and CTA, so the page has little Q&A structure in headings. FAQ rich results were retired for all sites 2026-05-07.",
+   "recommendation": "Do not add FAQPage for Google SERP benefit. Optional only if accepting unconfirmed AI/GEO value. No QAPage (no user-submitted Q&A).",
+   "effort": "Low",
+   "surface": "Codebase/CMS",
+   "verify_check": "n/a"
+  },
+  {
+   "title": "No sameAs beyond Facebook; Person for owner absent from most pages",
+   "severity": "Low",
+   "description": "Only external profile found on site: https://www.facebook.com/profile.php?id=61586205973539 (plus Google Maps short link maps.app.goo.gl/SUv18etJPYNdkVje8). Owner Albert Silvain only appears as a founder name string on pages with Organization.",
+   "recommendation": "Link Person node via founder (fix 01). Add GBP/Yelp/BBB sameAs only after confirming they exist.",
+   "effort": "Low",
+   "surface": "Off-Site Accounts",
+   "verify_check": "sameAs lists only confirmed profiles"
+  }
+ ],
+ "unconfirmed_facts": [
+  "ROC licence number: 362618 vs 262618 conflict on homepage; hasCredential omitted",
+  "Primary phone: +1-520-675-5151 (schema, used in fixes) vs (520) 445-5824 (homepage tel link)",
+  "Owner job title (e.g. Owner/Founder) and Person sameAs profiles",
+  "Founding date / '30+ years' claim (foundingDate omitted)",
+  "Saturday/Sunday closed is stated on page; Mon-Fri 06:00-18:00 used from schema and page text",
+  "Whether 'Arizona' statewide service area should be declared (omitted)",
+  "Geo coordinates, priceRange, paymentAccepted (not found; omitted)",
+  "Licensed/bonded/insured and insurance details (omitted)",
+  "Review authenticity (Do It All Contracting mismatch); reviews not marked up",
+  "Logo permanence/size of storage.googleapis.com image",
+  "Service descriptions in fix 02 omitted pending real page copy",
+  "Facebook URL is a profile.php?id= numeric page: confirm it is the business page"
+ ],
+ "fix_files": [
+  {
+   "file": "fixes/01-organization-schema.jsonld",
+   "description": "GeneralContractor with absolute @id, address, phone, hours, City areaServed, hasMap, Facebook sameAs, Person founder, WebSite; no reviews"
+  },
+  {
+   "file": "fixes/02-page-schema.jsonld",
+   "description": "Array of two blocks: Service + BreadcrumbList for /CustomHomeFraming and /TucsonAZ templates"
+  }
+ ],
+ "notes": [
+  "24 pages checked from raw/crawl-summary.json jsonld field; 18 have JSON-LD (6 none).",
+  "Rendered without live fetch (no DNS); JSON-LD taken from crawl corpus.",
+  "No Google structured-data validator run; fix files validated as JSON only."
+ ]
+}

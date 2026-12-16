@@ -1,0 +1,117 @@
+{
+ "category": "Local SEO",
+ "score": 41,
+ "what_works": [
+  "Consistent brand name Prestige Carpentry",
+  "LocalBusiness JSON-LD with full address, hours, ROC identifier",
+  "10 city pages with city-specific titles/H1s",
+  "ROC number and licensed/bonded/insured claim visible",
+  "GBP shortlink and Facebook profile linked"
+ ],
+ "findings": [
+  {
+   "title": "Canonical bug nullifies local landing pages",
+   "severity": "Critical",
+   "description": "Nearly all pages (home, services, 10 city pages) canonicalize to /contact; /contact and /Marana to /about.",
+   "recommendation": "Self-referencing canonical on every page; add sitemap.",
+   "effort": "Low",
+   "surface": "Codebase/CMS",
+   "verify_check": "curl each page: canonical equals own URL"
+  },
+  {
+   "title": "Testimonial mentions another company (Do It All Contracting); self-serving review schema",
+   "severity": "Critical",
+   "description": "3 identical testimonials site-wide; one says Do It All Contracting did a bathroom remodel; Review/aggregateRating (5.0, count 3) in LocalBusiness schema on 5 pages.",
+   "recommendation": "Verify/clarify origin or replace with real attributable reviews; drop self-serving aggregateRating; show real Google reviews.",
+   "effort": "Low",
+   "surface": "Codebase/CMS",
+   "verify_check": "Rich Results Test; no aggregateRating on LocalBusiness"
+  },
+  {
+   "title": "ROC number conflict on homepage",
+   "severity": "High",
+   "description": "Hero shows ROC 262618; all other places ROC 362618.",
+   "recommendation": "Correct after checking AZ ROC lookup (TO CONFIRM).",
+   "effort": "Low",
+   "surface": "Codebase/CMS",
+   "verify_check": "grep for 262618 returns 0"
+  },
+  {
+   "title": "Two phone numbers and malformed tel links",
+   "severity": "High",
+   "description": "(520) 675-5151 in text/schema; (520) 445-5824 only in home hero tel: link; formats vary; 'tel: (520) 445-5824' malformed.",
+   "recommendation": "One number everywhere; clean tel:+1520... links; match GBP.",
+   "effort": "Low",
+   "surface": "Codebase/CMS",
+   "verify_check": "all tel links and schema same E.164"
+  },
+  {
+   "title": "Address only in schema, not visible",
+   "severity": "High",
+   "description": "2920 W Avenida de Las Flores 85746 appears in JSON-LD only; no visible address, Maps embed, or directions.",
+   "recommendation": "Show address with map if a shop; otherwise remove from schema and hide on GBP (SAB).",
+   "effort": "Low",
+   "surface": "Codebase/CMS",
+   "verify_check": "visible text vs schema vs GBP identical or intentionally omitted"
+  },
+  {
+   "title": "GBP not verifiable; no on-site GBP signals beyond a link",
+   "severity": "High",
+   "description": "Only maps.app.goo.gl/SUv18etJPYNdkVje8 shortlink; category, rating, reviews, service areas unobserved (host blocked). seo-maps not run.",
+   "recommendation": "Audit GBP with owner access; confirm primary category and service areas; embed Google reviews.",
+   "effort": "Medium",
+   "surface": "Off-Site Accounts",
+   "verify_check": "GBP export/screenshots"
+  },
+  {
+   "title": "City pages are template-swaps; Phoenix page not credible",
+   "severity": "High",
+   "description": "13-16 of 20-23 substantial lines shared across city pages after city-name swap; same 3 testimonials; /GreaterPhoenixValley is ~110 mi from the Tucson address with no Phoenix projects.",
+   "recommendation": "Write unique local content with real projects/photos/permits; keep Phoenix only with evidence or consolidate.",
+   "effort": "High",
+   "surface": "Codebase/CMS",
+   "verify_check": "unique text >60% per page; named local projects"
+  },
+  {
+   "title": "Local schema incomplete",
+   "severity": "Medium",
+   "description": "Generic LocalBusiness; no url, geo, sameAs, hasMap, @id; areaServed strings; no schema on about, contact, FAQ, projects, privacy, terms; LocalBusiness and Organization unlinked.",
+   "recommendation": "Use HomeAndConstructionBusiness/GeneralContractor with @id, url, geo (5 decimals), sameAs, structured areaServed.",
+   "effort": "Medium",
+   "surface": "Codebase/CMS",
+   "verify_check": "validator shows subtype and properties"
+  },
+  {
+   "title": "Citations unverified",
+   "severity": "Medium",
+   "description": "AZ ROC, BBB, Yelp, Houzz, Angi, HomeAdvisor, Nextdoor, BuildZoom not checkable (hosts unreachable). Only a Facebook profile.php link observed.",
+   "recommendation": "Claim/verify listings with identical NAP and ROC number.",
+   "effort": "Medium",
+   "surface": "Off-Site Accounts",
+   "verify_check": "listing URLs recorded"
+  },
+  {
+   "title": "URL naming inconsistent, case-duplicates",
+   "severity": "Low",
+   "description": "CamelCase, RioRicOAZ, FramingContractorinBensonAZ, /Renovation and /renovation, /HomeAdditions and /homeadditions.",
+   "recommendation": "Lowercase hyphenated URLs with 301s.",
+   "effort": "Medium",
+   "surface": "Codebase/CMS",
+   "verify_check": "single casing returns 200; others 301"
+  },
+  {
+   "title": "Hours Mon-Fri only",
+   "severity": "Low",
+   "description": "Schema openingHoursSpecification Mon-Fri 06:00-18:00.",
+   "recommendation": "Confirm and align with GBP.",
+   "effort": "Low",
+   "surface": "Codebase/CMS",
+   "verify_check": "hours identical to GBP"
+  }
+ ],
+ "notes": [
+  "Dimension scores: GBP 10/25, Reviews 6/20, On-page 11/20, NAP+citations 6/15, Schema 5/10, Links/authority 3/10",
+  "seo-maps not run (no DataForSEO); WebSearch not available to this agent; maps.app.goo.gl and bbb.org not resolvable",
+  "Proximity (about 55% of ranking variance) is outside control"
+ ]
+}
