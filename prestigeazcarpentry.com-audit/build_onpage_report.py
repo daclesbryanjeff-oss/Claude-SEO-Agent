@@ -68,9 +68,10 @@ done = [
     ("Robots.txt", "The empty robots.txt file was set up to welcome search engines and point them to the sitemap.", "Search engines know where to find every page."),
     ("Phone links", "Every \"Call Now\" button and phone link now dials (520) 675-5151, the number shown on screen.", "Phone leads reach the business."),
     ("Email link", "The Contact page email link was corrected to albert@prestigeazcarpentry.com.", "Email enquiries reach the right inbox."),
-    ("Structured data", "The business information read by Google was cleaned up: correct phone, email and licence number, valid on every page.", "Google reads accurate, trustworthy business details."),
+    ("Structured data", "The business information read by Google was cleaned up: correct phone, email and licence number, valid on every page, with no self-review markup.", "Google reads accurate, trustworthy business details."),
     ("Page headings", "Each page was given exactly one main heading (H1).", "Every page clearly tells Google what it is about."),
     ("Business facts", "The years-in-business claim now reads \"30+ years\" consistently across the site.", "Customers and Google see one consistent message."),
+    ("Testimonials", "The customer testimonial shown across the site was corrected so it no longer names a different company.", "Reviews read as genuine feedback about Prestige Carpentry."),
     ("AI search file", "An llms.txt file was published with the business's services, service areas and contact details.", "AI assistants such as ChatGPT can describe the business accurately."),
     ("Thank-you page", "The form thank-you page was hidden from search results, and a spelling error in its title was fixed.", "Only real content pages appear in Google."),
 ]

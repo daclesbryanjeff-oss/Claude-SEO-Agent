@@ -32,26 +32,24 @@
   "audit_type": "Second re-audit after fixes (score 50 -> 60 -> this audit); earlier versions in previous-audit/"
  },
  "summary": {
-  "health_score": 69,
+  "health_score": 70,
   "business_type": "Local contractor (hybrid/service-area): structural framing and carpentry, Tucson and Southern Arizona",
-  "verdict": "Latest re-audit: the score rises to 69/100 (50 this morning, 60 after the first fixes). The website itself is now technically clean: every page points Google to the right address, the structured data is valid and free of self-reviews, every page has one main heading, and the phone, email and licence number are consistent except for one homepage badge. The main blocker is now outside the website: Google still shows only the old GoHighLevel preview copies, so Search Console submission and removing the preview links are the next step. After that, growth depends on content and speed: the near-identical city pages, the 'Do It All Contracting' testimonial, the 4.4 MB homepage video and the ~27 MB project gallery.",
+  "verdict": "Latest re-audit: the score reaches 70/100 (50 at the first audit). The website is now technically clean and consistent: every page points Google to the right address, the structured data is valid with no self-reviews, every page has one main heading, and the phone, email, licence number and years in business match everywhere. The main remaining blocker is outside the website: Google still shows the old GoHighLevel preview copies, so Search Console submission and removing the preview links come next. Further gains depend on mobile speed (the 4.4 MB homepage video and ~27 MB project gallery) and on more distinct city pages.",
   "top_findings": [
    "Google still shows only app.gohighlevel.com preview copies (some with the old phone number); the real domain is not listed yet (technical, geo)",
-   "Review markup came back on 3 pages (/ourservices, /sahuarita, /thankyou) (schema)",
-   "The 'Do It All Contracting' testimonial is still visible on 25 pages (content)",
    "Mobile speed unchanged: 4.4 MB homepage video and ~27 MB project gallery (performance, images)",
    "10 city pages remain 70-87% identical templates, including Greater Phoenix Valley (content, local)",
    "No Google Business Profile or directory listings found under the business name (local, geo)"
   ],
   "quick_wins": [
-   "Remove the review markup again from /ourservices, /sahuarita and /thankyou, and publish",
    "Verify the site in Google Search Console, submit sitemap.xml and request indexing for the homepage, service pages and city pages",
    "Ask GoHighLevel support to noindex or expire the app.gohighlevel.com/v2/preview/* links",
-   "Replace or remove the 'Do It All Contracting' testimonial",
    "Add a poster image to the homepage video and compress it below 1 MB (or hide it on mobile)",
    "Resize the 5 raw camera photos on /OurProjects (4.5-6.3 MB each) to under 300 KB"
   ],
   "progress": [
+   "'Do It All Contracting' removed from the testimonial on all 25 pages",
+   "Review markup removed again from /ourservices, /sahuarita and /thankyou (0 of 27 URLs now)",
    "Homepage hero licence badge corrected: ROC 362618 is now the only licence number on the site",
    "Homepage canonical now points to https://prestigeazcarpentry.com/ (was /home); /home, /Renovation and /HomeAdditions canonicalise to their main versions",
    "Renovation canonical now matches the sitemap (/renovation)",
@@ -190,9 +188,10 @@
   },
   {
    "name": "Content Quality",
-   "score": 67,
+   "score": 70,
    "weight": 23,
    "what_works": [
+    "Fixed in this round: the testimonial no longer names a different company ('Do It All Contracting' removed from all 25 pages)",
     "Fixed in this round: one licence number, ROC 362618, now appears on every page, including the homepage hero",
     "Fixed in this round: '20+ years' removed; the site now says 30+ years consistently",
     "Fixed since previous audit: one phone number, (520) 675-5151, is now used in every link on every page",
@@ -230,15 +229,6 @@
      "effort": "Low",
      "surface": "Hosting/DNS",
      "verify_check": "curl -I each duplicate returns 301 to canonical"
-    },
-    {
-     "title": "Testimonial names a different company and is off-topic",
-     "severity": "High",
-     "description": "Still visible as page text on 25 of 27 pages (removed from the structured data): 'We had Do It All Contracting complete a bathroom remodel of us.' Still present after the fixes, on 25 of 27 pages and inside the JSON-LD review markup. First testimonial says 'We had Do It All Contracting complete a bathroom remodel', repeated on all content pages and in homepage Review JSON-LD. Third review credits 'Jerry' and has a grammar gap.",
-     "recommendation": "Verify provenance with owner; remove or correct, replace with framing-specific reviews; drop self-serving Review markup unless compliant.",
-     "effort": "Low",
-     "surface": "Codebase/CMS",
-     "verify_check": "Testimonial text and schema reviewBody updated"
     },
     {
      "title": "Identical testimonial and CTA block on every page",
@@ -378,9 +368,10 @@
   },
   {
    "name": "Schema / Structured Data",
-   "score": 66,
+   "score": 68,
    "weight": 10,
    "what_works": [
+    "Fixed in this round: review markup removed again from /ourservices, /sahuarita and /thankyou; no Review or AggregateRating on any of the 27 URLs",
     "Fixed in this round: Self-serving AggregateRating and Review markup removed from all 27 URLs (was on 19 and 25)",
     "Fixed in this round: JSON-LD on all 27 URLs parses without errors; FAQPage markup on 4 pages; one ROC number (362618) in all schema",
     "Fixed since previous audit: every page's JSON-LD uses telephone +1-520-675-5151 and email albert@prestigeazcarpentry.com",
@@ -390,15 +381,6 @@
     "Absolute image URLs on CDN"
    ],
    "findings": [
-    {
-     "title": "Review markup re-added on 3 pages (/ourservices, /sahuarita, /thankyou)",
-     "severity": "Medium",
-     "description": "After being removed site-wide, Review nodes reappeared in the JSON-LD of /ourservices and /sahuarita, and AggregateRating (5, 3 reviews) plus Review nodes on /thankyou. They include the 'Do It All Contracting' testimonial. The other 24 URLs are clean.",
-     "recommendation": "Delete the aggregateRating and review blocks from the JSON-LD on these 3 pages and publish.",
-     "effort": "Low",
-     "surface": "Codebase/CMS",
-     "verify_check": "View source on the 3 pages: no aggregateRating or \"review\""
-    },
     {
      "title": "Inconsistent/incorrect LocalBusiness type",
      "severity": "Medium",
@@ -535,9 +517,10 @@
   },
   {
    "name": "AI Search Readiness",
-   "score": 62,
+   "score": 65,
    "weight": 10,
    "what_works": [
+    "Fixed in this round: business facts are now consistent site-wide (one phone, one email, one licence number, 30+ years, no foreign company name)",
     "Fixed in this round: one H1 per page and clean, review-free structured data",
     "Fixed since previous audit: robots.txt now allows all crawlers and lists the sitemap (was empty)",
     "Fixed since previous audit: llms.txt is live with the confirmed phone, email, services and service areas (was empty)",
@@ -569,15 +552,6 @@
      "effort": "Medium",
      "surface": "Off-Site Accounts",
      "verify_check": "Search brand + phone after 30 days"
-    },
-    {
-     "title": "Foreign company name in testimonial misleads agents",
-     "severity": "Medium",
-     "description": "Licence number is now consistent (ROC 362618). Still present: a visible testimonial naming 'Do It All Contracting'. Builder preview copies in Google still show the old phone.",
-     "recommendation": "Pick one primary number; align hours; confirm/clarify or replace the testimonial and review schema.",
-     "effort": "Low",
-     "surface": "Codebase/CMS",
-     "verify_check": "grep tel links and JSON-LD telephone"
     },
     {
      "title": "Templated city pages and thin verifiable facts reduce citability",
@@ -1467,9 +1441,7 @@
  },
  "offsite_entity": {
   "canonical_name": "Prestige Carpentry",
-  "alternate_names": [
-   "Do It All Contracting (appears in a testimonial; relationship unverified)"
-  ],
+  "alternate_names": [],
   "profiles": [
    {
     "platform": "Google Business Profile",
@@ -1539,7 +1511,6 @@
   "fact_contradictions": [
    "Phone (520) 675-5151 vs (520) 445-5824",
    "Hours Mon-Fri 06:00-18:00 (schema) vs 24/7 on a preview page",
-   "Testimonial names 'Do It All Contracting' vs Prestige Carpentry; no linking entity found",
    "Tucson-based vs Greater Phoenix Valley service claim"
   ]
  },
@@ -1554,14 +1525,12 @@
    "Owner job title (e.g. Owner/Founder) and Person sameAs profiles",
    "Primary phone: +1-520-675-5151 (schema, used in fixes) vs (520) 445-5824 (homepage tel link)",
    "ROC licence number: the site now uses ROC 362618 everywhere; confirm it on azroc.gov before adding hasCredential",
-   "Review authenticity (Do It All Contracting mismatch); reviews not marked up",
    "Saturday/Sunday closed is stated on page; Mon-Fri 06:00-18:00 used from schema and page text",
    "Service descriptions in fix 02 omitted pending real page copy",
    "TO CONFIRM: Correct contact email domain (prestigeazcarpentry.com vs prestigecarpentry.com)",
    "TO CONFIRM: Correct primary phone number (520-675-5151 vs 520-445-5824)",
    "TO CONFIRM: GBP listing URL, category and Facebook business page URL",
    "TO CONFIRM: ROC licence number and status at the AZ Registrar of Contractors",
-   "TO CONFIRM: Whether 'Do It All Contracting' is a former/related business name or the testimonial is misattributed",
    "TO CONFIRM: Whether the business genuinely serves the Greater Phoenix Valley",
    "TO CONFIRM: Years in business (20+ vs 30+) and '500+ structures framed'",
    "Whether 'Arizona' statewide service area should be declared (omitted)"
@@ -1653,15 +1622,6 @@
      "effort": "Low",
      "surface": "Codebase/CMS",
      "verify_check": "curl each page: canonical equals own URL"
-    },
-    {
-     "title": "Testimonial mentions another company (Do It All Contracting); self-serving review schema",
-     "severity": "Critical",
-     "description": "3 identical testimonials site-wide; one says Do It All Contracting did a bathroom remodel; Review/aggregateRating (5.0, count 3) in LocalBusiness schema on 5 pages.",
-     "recommendation": "Verify/clarify origin or replace with real attributable reviews; drop self-serving aggregateRating; show real Google reviews.",
-     "effort": "Low",
-     "surface": "Codebase/CMS",
-     "verify_check": "Rich Results Test; no aggregateRating on LocalBusiness"
     },
     {
      "title": "Two phone numbers and malformed tel links",
@@ -1796,7 +1756,7 @@
     {
      "title": "Proof is weak or off-target",
      "severity": "Medium",
-     "description": "Testimonials on every page. One review mentions 'Do It All Contracting', another company, and none names a builder or project. The '500+ Structures Framed' and 'dozens of custom homes 6,500 to over 16,000 sq ft' claims have no project evidence. /OurProjects has 23 images, 3 without alt, and no JSON-LD. Service pages have 3 images each, all without alt.",
+     "description": "Testimonials on every page. None names a builder or project. The '500+ Structures Framed' and 'dozens of custom homes 6,500 to over 16,000 sq ft' claims have no project evidence. /OurProjects has 23 images, 3 without alt, and no JSON-LD. Service pages have 3 images each, all without alt.",
      "recommendation": "Add named project cards (type, sq ft, city, builder). Use only claims you can support (TO CONFIRM). Fix the review that names another company.",
      "effort": "Medium",
      "surface": "Codebase/CMS",
@@ -2078,15 +2038,6 @@
       "unblocks_or_depends_on": "Removes competing copies with the old phone number",
       "verify_check": "Preview URLs return noindex or 404",
       "leading_indicator": "Preview URLs drop out of search"
-     },
-     {
-      "title": "Replace or remove the 'Do It All Contracting' testimonial",
-      "priority": "High",
-      "surface": "Codebase/CMS",
-      "effort": "Low",
-      "unblocks_or_depends_on": "Needs owner decision",
-      "verify_check": "Text absent from all pages",
-      "leading_indicator": "-"
      }
     ]
    },
@@ -2111,15 +2062,6 @@
       "unblocks_or_depends_on": "-",
       "verify_check": "Projects page total image weight < 3MB",
       "leading_indicator": "Projects page engagement"
-     },
-     {
-      "title": "Remove self-serving Review/AggregateRating markup and the off-topic 'Do It All Contracting' testimonial; deploy fixes/01-organization-schema.jsonld (GeneralContractor) and 02-page-schema.jsonld",
-      "priority": "High",
-      "surface": "Codebase/CMS",
-      "effort": "Low",
-      "unblocks_or_depends_on": "Depends on confirmed facts (phone, ROC)",
-      "verify_check": "Schema validator: 0 errors; no Review on LocalBusiness",
-      "leading_indicator": "-"
      },
      {
       "title": "Fix headings: one H1 per page (home and /contact have 3; /sahuarita has none)",

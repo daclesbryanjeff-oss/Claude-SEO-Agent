@@ -30,3 +30,6 @@ Score unchanged at 68 (schema 68 -> 66 offset by rounding; overall 67.9).
 
 ## Re-check 4 (2026-12-16)
 Homepage hero badge now ROC 362618: one licence number site-wide. Review markup still on /ourservices, /sahuarita, /thankyou. Do It All testimonial and 4.4 MB video unchanged. Score 68 -> 69 (Content 64->67, AI 60->62, Schema 68->66).
+
+## Re-check 5 (2026-12-16)
+Review markup removed from /ourservices, /sahuarita, /thankyou (0 of 27 URLs). Do It All Contracting removed from the testimonial on all pages. Video unchanged (4.4 MB). Score 69 -> 70 (Content 67->70, AI 62->65, Schema 66->68; weighted 70.01).

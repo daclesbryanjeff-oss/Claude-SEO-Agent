@@ -20,21 +20,22 @@
    "headers": {
     "cache-control": "max-age=60, stale-while-revalidate=30, stale-if-error=1800",
     "cf-cache-status": "DYNAMIC",
-    "cf-ray": "a6ac8a541dfb2d76-IAD",
+    "cf-ray": "a6ad75776c8aef66-IAD",
     "connection": "close\nkeep-alive",
     "content-encoding": "br",
-    "content-type": "text/html; charset=utf-8",
-    "date": "Wed, 16 Dec 2026 09:07:53 GMT",
+    "content-type": "text/html;charset=utf-8",
+    "date": "Wed, 16 Dec 2026 11:48:26 GMT",
     "server": "cloudflare",
-    "server-timing": "cfCacheStatus;desc=\"DYNAMIC\"\ncfEdge;dur=10,cfOrigin;dur=35",
+    "server-timing": "cfCacheStatus;desc=\"DYNAMIC\"\ncfEdge;dur=13,cfOrigin;dur=1393",
     "transfer-encoding": "chunked",
     "vary": "Accept-Encoding",
     "via": "1.1 google",
-    "x-ghl-cache": "HIT",
+    "x-cloud-trace-context": "9041d97beba5af718df76fec45581646",
+    "x-ghl-cache": "MISS",
     "x-ghl-serve-region": "us"
    },
-   "raw_html_bytes": 749909,
-   "render_ms": 6945,
+   "raw_html_bytes": 749925,
+   "render_ms": 8292,
    "file": "pages/home.html",
    "title": "Structural Framing Tucson AZ | Custom Homes & Commercial Framing",
    "meta_description": "Expert structural framing in Tucson & Southern Arizona. Custom homes, renovations & commercial projects. Licensed, bonded & insured. ROC 362618",
@@ -68,7 +69,7 @@
    "jsonld": [
     "{\n  \"@context\": \"https://schema.org\",\n  \"@graph\": [\n    {\n      \"@id\": \"#prestige-carpentry\",\n      \"@type\": \"GeneralContractor\",\n      \"address\": {\n        \"@type\": \"PostalAddress\",\n        \"addressCountry\": \"US\",\n        \"addressLocality\": \"Tucson\",\n        \"addressRegion\": \"AZ\"\n      },\n      \"areaServed\": [\n        \"Tucson\",\n        \"Vail\",\n        \"Marana\",\n        \"Green Valley\",\n        \"Tubac\",\n        \"Rio Rico\",\n        \"Nogales\",\n        \"Benson\",\n        \"Sahuarita\",\n        \"Phoenix Valley\",\n        \"Arizona\"\n      ],\n      \"contactPoint\": [\n        {\n          \"@type\": \"ContactPoint\",\n          \"areaServed\": \"AZ\",\n          \"contactType\": \"Customer Service\",\n          \"telephone\": \"+1-520-675-5151\"\n        }\n      ],\n      \"description\": \"Expert Structural Framing based in Tucson AZ — 30+ years of precision framing for custom homes, commercial buildings, renovations, and additions.\",\n      \"email\": \"albert@prestigeazcarpentry.com\",\n      \"founder\": {\n        \"@type\": \"Person\",\n        \"description\": \"Owner and lead framer with more than 30 years of hands-on framing experience serving Tucson and Southern Arizona.\",\n        \"name\": \"Albert Silvain\"\n      },\n      \"identifier\": {\n        \"@type\": \"PropertyValue\",\n        \"propertyID\": \"ROC\",\n        \"value\": \"362618\"\n      },\n      \"image\": \"https://assets.cdn.filesafe.space/en3oNO4kfKzVSByVwBPS/media/6ad58c003cacdd9117b91063.jpeg\",\n      \"logo\": {\n        \"@type\": \"ImageObject\",\n        \"url\": \"https://storage.googleapis.com/msgsndr/YzdUoBRFcujSI4N6tUdf/media/68c02a057cf8d6b9057abd86.png\"\n      },\n      \"name\": \"Prestige Carpentry\",\n      \"openingHoursSpecification\": [\n        {\n          \"@type\": \"OpeningHoursSpecification\",\n          \"closes\": \"18:00\",\n          \"dayOfWeek\": [\n            \"https://schema.org/Monday\",\n            \"https://schema.org/Tuesday\",\n            \"https://schema.org/Wednesday\",\n            \"https://schema.org/Thursday\",\n            \"https://schema.org/Friday\"\n          ],\n          \"opens\": \"06:00\"\n        }\n      ],\n      \"telephone\": \"+1-520-675-5151\"\n    },\n    {\n      \"@type\": \"FAQPage\",\n      \"mainEntity\": [\n        {\n          \"@type\": \"Question\",\n          \"acceptedAnswer\": {\n            \"@type\": \"Answer\",\n            \"text\": \"A framing contractor builds the structural framework of a building — walls, floors, roof systems, and structural supports that form the skeleton of a home or commercial building. With more than 30 years of experience, our team provides precise structural framing that serves as the foundation for successful construction projects.\"\n          },\n          \"name\": \"What does a framing contractor do?\"\n        },\n        {\n          \"@type\": \"Question\",\n          \"acceptedAnswer\": {\n            \"@type\": \"Answer\",\n            \"text\": \"We serve Tucson, Vail, Marana, Green Valley, Tubac, Rio Rico, Nogales, Benson, the Phoenix Valley, and Sahuarita. We can also take on projects anywhere in Arizona.\"\n          },\n          \"name\": \"What areas do you work in?\"\n        },\n        {\n          \"@type\": \"Question\",\n          \"acceptedAnswer\": {\n            \"@type\": \"Answer\",\n            \"text\": \"Yes. We are a licensed, bonded, and insured Arizona framing contractor (ROC 362618). Our team follows professional construction standards and building codes.\"\n          },\n          \"name\": \"Are you licensed to perform framing work in Arizona?\"\n        },\n        {\n          \"@type\": \"Question\",\n          \"acceptedAnswer\": {\n            \"@type\": \"Answer\",\n            \"text\": \"Yes. We are a licensed, bonded, and insured Arizona framing contractor (ROC 362618). Our team follows professional construction standards and building codes.\"\n          },\n          \"name\": \"Do you offer custom home framing?\"\n        }\n      ]\n    },\n    {\n      \"@type\": \"WebPage\",\n      \"description\": \"Prestige Carpentry — Professional framing contractor serving Tucson and throughout Arizona for over 30 years. Licensed, Bonded \\u0026 Insured ROC 362618.\",\n      \"mainEntity\": {\n        \"@id\": \"#prestige-carpentry\"\n      },\n      \"name\": \"Expert Structural Framing based in Tucson AZ\"\n    }\n  ]\n}"
    ],
-   "word_count": 1074,
+   "word_count": 1062,
    "links": [
     {
      "href": "tel:+15206755151",
@@ -709,21 +710,21 @@
    "headers": {
     "cache-control": "max-age=60, stale-while-revalidate=30, stale-if-error=1800",
     "cf-cache-status": "DYNAMIC",
-    "cf-ray": "a6ac8a7d9c512d76-IAD",
+    "cf-ray": "a6ad75a99a9f7bbc-IAD",
     "connection": "close\nkeep-alive",
     "content-encoding": "br",
     "content-type": "text/html; charset=utf-8",
-    "date": "Wed, 16 Dec 2026 09:08:00 GMT",
+    "date": "Wed, 16 Dec 2026 11:48:32 GMT",
     "server": "cloudflare",
-    "server-timing": "cfCacheStatus;desc=\"DYNAMIC\"\ncfEdge;dur=27,cfOrigin;dur=42",
+    "server-timing": "cfCacheStatus;desc=\"DYNAMIC\"\ncfEdge;dur=14,cfOrigin;dur=35",
     "transfer-encoding": "chunked",
     "vary": "Accept-Encoding",
     "via": "1.1 google",
     "x-ghl-cache": "HIT",
     "x-ghl-serve-region": "us"
    },
-   "raw_html_bytes": 749909,
-   "render_ms": 6357,
+   "raw_html_bytes": 749925,
+   "render_ms": 6196,
    "file": "pages/home.html",
    "title": "Structural Framing Tucson AZ | Custom Homes & Commercial Framing",
    "meta_description": "Expert structural framing in Tucson & Southern Arizona. Custom homes, renovations & commercial projects. Licensed, bonded & insured. ROC 362618",
@@ -757,7 +758,7 @@
    "jsonld": [
     "{\n  \"@context\": \"https://schema.org\",\n  \"@graph\": [\n    {\n      \"@id\": \"#prestige-carpentry\",\n      \"@type\": \"GeneralContractor\",\n      \"address\": {\n        \"@type\": \"PostalAddress\",\n        \"addressCountry\": \"US\",\n        \"addressLocality\": \"Tucson\",\n        \"addressRegion\": \"AZ\"\n      },\n      \"areaServed\": [\n        \"Tucson\",\n        \"Vail\",\n        \"Marana\",\n        \"Green Valley\",\n        \"Tubac\",\n        \"Rio Rico\",\n        \"Nogales\",\n        \"Benson\",\n        \"Sahuarita\",\n        \"Phoenix Valley\",\n        \"Arizona\"\n      ],\n      \"contactPoint\": [\n        {\n          \"@type\": \"ContactPoint\",\n          \"areaServed\": \"AZ\",\n          \"contactType\": \"Customer Service\",\n          \"telephone\": \"+1-520-675-5151\"\n        }\n      ],\n      \"description\": \"Expert Structural Framing based in Tucson AZ — 30+ years of precision framing for custom homes, commercial buildings, renovations, and additions.\",\n      \"email\": \"albert@prestigeazcarpentry.com\",\n      \"founder\": {\n        \"@type\": \"Person\",\n        \"description\": \"Owner and lead framer with more than 30 years of hands-on framing experience serving Tucson and Southern Arizona.\",\n        \"name\": \"Albert Silvain\"\n      },\n      \"identifier\": {\n        \"@type\": \"PropertyValue\",\n        \"propertyID\": \"ROC\",\n        \"value\": \"362618\"\n      },\n      \"image\": \"https://assets.cdn.filesafe.space/en3oNO4kfKzVSByVwBPS/media/6ad58c003cacdd9117b91063.jpeg\",\n      \"logo\": {\n        \"@type\": \"ImageObject\",\n        \"url\": \"https://storage.googleapis.com/msgsndr/YzdUoBRFcujSI4N6tUdf/media/68c02a057cf8d6b9057abd86.png\"\n      },\n      \"name\": \"Prestige Carpentry\",\n      \"openingHoursSpecification\": [\n        {\n          \"@type\": \"OpeningHoursSpecification\",\n          \"closes\": \"18:00\",\n          \"dayOfWeek\": [\n            \"https://schema.org/Monday\",\n            \"https://schema.org/Tuesday\",\n            \"https://schema.org/Wednesday\",\n            \"https://schema.org/Thursday\",\n            \"https://schema.org/Friday\"\n          ],\n          \"opens\": \"06:00\"\n        }\n      ],\n      \"telephone\": \"+1-520-675-5151\"\n    },\n    {\n      \"@type\": \"FAQPage\",\n      \"mainEntity\": [\n        {\n          \"@type\": \"Question\",\n          \"acceptedAnswer\": {\n            \"@type\": \"Answer\",\n            \"text\": \"A framing contractor builds the structural framework of a building — walls, floors, roof systems, and structural supports that form the skeleton of a home or commercial building. With more than 30 years of experience, our team provides precise structural framing that serves as the foundation for successful construction projects.\"\n          },\n          \"name\": \"What does a framing contractor do?\"\n        },\n        {\n          \"@type\": \"Question\",\n          \"acceptedAnswer\": {\n            \"@type\": \"Answer\",\n            \"text\": \"We serve Tucson, Vail, Marana, Green Valley, Tubac, Rio Rico, Nogales, Benson, the Phoenix Valley, and Sahuarita. We can also take on projects anywhere in Arizona.\"\n          },\n          \"name\": \"What areas do you work in?\"\n        },\n        {\n          \"@type\": \"Question\",\n          \"acceptedAnswer\": {\n            \"@type\": \"Answer\",\n            \"text\": \"Yes. We are a licensed, bonded, and insured Arizona framing contractor (ROC 362618). Our team follows professional construction standards and building codes.\"\n          },\n          \"name\": \"Are you licensed to perform framing work in Arizona?\"\n        },\n        {\n          \"@type\": \"Question\",\n          \"acceptedAnswer\": {\n            \"@type\": \"Answer\",\n            \"text\": \"Yes. We are a licensed, bonded, and insured Arizona framing contractor (ROC 362618). Our team follows professional construction standards and building codes.\"\n          },\n          \"name\": \"Do you offer custom home framing?\"\n        }\n      ]\n    },\n    {\n      \"@type\": \"WebPage\",\n      \"description\": \"Prestige Carpentry — Professional framing contractor serving Tucson and throughout Arizona for over 30 years. Licensed, Bonded \\u0026 Insured ROC 362618.\",\n      \"mainEntity\": {\n        \"@id\": \"#prestige-carpentry\"\n      },\n      \"name\": \"Expert Structural Framing based in Tucson AZ\"\n    }\n  ]\n}"
    ],
-   "word_count": 1074,
+   "word_count": 1062,
    "links": [
     {
      "href": "tel:+15206755151",
@@ -1398,21 +1399,22 @@
    "headers": {
     "cache-control": "max-age=60, stale-while-revalidate=30, stale-if-error=1800",
     "cf-cache-status": "DYNAMIC",
-    "cf-ray": "a6ac8aa5d8af2d76-IAD",
+    "cf-ray": "a6ad75d0f8313c60-IAD",
     "connection": "close\nkeep-alive",
     "content-encoding": "br",
-    "content-type": "text/html; charset=utf-8",
-    "date": "Wed, 16 Dec 2026 09:08:06 GMT",
+    "content-type": "text/html;charset=utf-8",
+    "date": "Wed, 16 Dec 2026 11:48:40 GMT",
     "server": "cloudflare",
-    "server-timing": "cfCacheStatus;desc=\"DYNAMIC\"\ncfEdge;dur=9,cfOrigin;dur=40",
+    "server-timing": "cfCacheStatus;desc=\"DYNAMIC\"\ncfEdge;dur=74,cfOrigin;dur=1291",
     "transfer-encoding": "chunked",
     "vary": "Accept-Encoding",
     "via": "1.1 google",
-    "x-ghl-cache": "HIT",
+    "x-cloud-trace-context": "dd46f95c90675fb6c0d32f1baa1d83f5",
+    "x-ghl-cache": "MISS",
     "x-ghl-serve-region": "us"
    },
-   "raw_html_bytes": 484863,
-   "render_ms": 4247,
+   "raw_html_bytes": 484812,
+   "render_ms": 5341,
    "file": "pages/about.html",
    "title": "About Prestige Carpentry | Tucson AZ Framing Experts",
    "meta_description": "Learn about Prestige Carpentry, Tucson AZ framing experts with 30+ years experience in residential & commercial projects. Licensed, bonded & insured.",
@@ -1441,7 +1443,7 @@
    "jsonld": [
     "{\n  \"@context\": \"https://schema.org\",\n  \"@graph\": [\n    {\n      \"@type\": \"HomeAndConstructionBusiness\",\n      \"address\": {\n        \"@type\": \"PostalAddress\",\n        \"addressCountry\": \"US\",\n        \"addressLocality\": \"Tucson\",\n        \"addressRegion\": \"AZ\"\n      },\n      \"areaServed\": [\n        \"Tucson, AZ\",\n        \"Vail, AZ\",\n        \"Marana, AZ\",\n        \"Green Valley, AZ\",\n        \"Tubac, AZ\",\n        \"Rio Rico, AZ\",\n        \"Nogales, AZ\",\n        \"Benson, AZ\",\n        \"Sahuarita, AZ\",\n        \"Phoenix Valley, AZ\",\n        \"Arizona\"\n      ],\n      \"description\": \"Professional framing contractor serving Tucson and throughout Arizona for over 30 years. Licensed, Bonded \\u0026 Insured ROC 362618\",\n      \"email\": \"albert@prestigeazcarpentry.com\",\n      \"founder\": {\n        \"@type\": \"Person\",\n        \"description\": \"Albert built his career working for major framing companies, including serving as a Superintendent for large contractors such as KBI and Select Build. After decades in the industry, Albert decided to build something of his own — a company that reflects the skill, craftsmanship, and pride he brings to every project. Licensed, bonded, and insured contractor (ROC 362618).\",\n        \"jobTitle\": \"Owner\",\n        \"name\": \"Albert Silvain\"\n      },\n      \"image\": [\n        \"https://assets.cdn.filesafe.space/en3oNO4kfKzVSByVwBPS/media/69bc15150a31c717fe2cab2e.png\",\n        \"https://assets.cdn.filesafe.space/en3oNO4kfKzVSByVwBPS/media/6ad58c003cacdd9117b91063.jpeg\"\n      ],\n      \"logo\": \"https://storage.googleapis.com/msgsndr/YzdUoBRFcujSI4N6tUdf/media/68c02a057cf8d6b9057abd86.png\",\n      \"name\": \"Prestige Carpentry\",\n      \"openingHoursSpecification\": [\n        {\n          \"@type\": \"OpeningHoursSpecification\",\n          \"closes\": \"18:00\",\n          \"dayOfWeek\": [\n            \"https://schema.org/Monday\",\n            \"https://schema.org/Tuesday\",\n            \"https://schema.org/Wednesday\",\n            \"https://schema.org/Thursday\",\n            \"https://schema.org/Friday\"\n          ],\n          \"opens\": \"06:00\"\n        }\n      ],\n      \"telephone\": \"+15206755151\"\n    }\n  ]\n}"
    ],
-   "word_count": 569,
+   "word_count": 557,
    "links": [
     {
      "href": "tel:+15206755151",
@@ -1842,22 +1844,22 @@
    "headers": {
     "cache-control": "max-age=60, stale-while-revalidate=30, stale-if-error=1800",
     "cf-cache-status": "DYNAMIC",
-    "cf-ray": "a6ac8ac14b6e061d-IAD",
+    "cf-ray": "a6ad75f21cd82e26-IAD",
     "connection": "close\nkeep-alive",
     "content-encoding": "br",
     "content-type": "text/html;charset=utf-8",
-    "date": "Wed, 16 Dec 2026 09:08:12 GMT",
+    "date": "Wed, 16 Dec 2026 11:48:46 GMT",
     "server": "cloudflare",
-    "server-timing": "cfCacheStatus;desc=\"DYNAMIC\"\ncfEdge;dur=16,cfOrigin;dur=1339",
+    "server-timing": "cfCacheStatus;desc=\"DYNAMIC\"\ncfEdge;dur=9,cfOrigin;dur=2076",
     "transfer-encoding": "chunked",
     "vary": "Accept-Encoding",
     "via": "1.1 google",
-    "x-cloud-trace-context": "0b0109228a3c0f52464d518ee6b3be55",
+    "x-cloud-trace-context": "46a31be427a8c05cfba87f3527a29df7",
     "x-ghl-cache": "MISS",
     "x-ghl-serve-region": "us"
    },
-   "raw_html_bytes": 535726,
-   "render_ms": 5511,
+   "raw_html_bytes": 535688,
+   "render_ms": 7184,
    "file": "pages/CustomHomeFraming.html",
    "title": "Custom Home Framing Tucson AZ | Expert Framing Contractors",
    "meta_description": "Custom home framing in Tucson, AZ. Expert craftsmanship for new builds. Licensed, bonded & insured framing contractors. Request a free estimate today.",
@@ -1886,7 +1888,7 @@
    "jsonld": [
     "{\n  \"@context\": \"https://schema.org\",\n  \"@graph\": [\n    {\n      \"@id\": \"#business-1\",\n      \"@type\": \"HomeAndConstructionBusiness\",\n      \"address\": {\n        \"@type\": \"PostalAddress\",\n        \"addressCountry\": \"US\",\n        \"addressLocality\": \"Tucson\",\n        \"addressRegion\": \"AZ\"\n      },\n      \"areaServed\": [\n        \"Tucson\",\n        \"Vail\",\n        \"Marana\",\n        \"Green Valley\",\n        \"Tubac\",\n        \"Rio Rico\",\n        \"Nogales\",\n        \"Benson\",\n        \"Sahuarita\",\n        \"Phoenix Valley\"\n      ],\n      \"contactPoint\": {\n        \"@type\": \"ContactPoint\",\n        \"contactType\": \"customer service\",\n        \"email\": \"albert@prestigeazcarpentry.com\",\n        \"telephone\": \"(520) 675 5151\"\n      },\n      \"description\": \"Building a custom home starts with a solid and precisely constructed frame. We provide professional custom home framing services in Tucson, Arizona, bringing over 30 years of hands-on framing experience to residential construction projects of all sizes. Our team has successfully framed dozens of custom homes ranging from 6,500 to over 16,000 square feet, delivering high-quality structural frameworks that builders and homeowners trust. As a licensed, bonded, and insured framing contractor (ROC 362618), we follow strict construction standards to ensure each project meets building codes and structural requirements.\",\n      \"image\": [\n        \"https://assets.cdn.filesafe.space/en3oNO4kfKzVSByVwBPS/media/69bc15150a31c717fe2cab2e.png\",\n        \"https://storage.googleapis.com/msgsndr/YzdUoBRFcujSI4N6tUdf/media/68c02a057cf8d6b9057abd86.png\"\n      ],\n      \"keywords\": \"Custom Home Framing, Commercial Framing, Renovations, Home Additions\",\n      \"logo\": {\n        \"@type\": \"ImageObject\",\n        \"url\": \"https://storage.googleapis.com/msgsndr/YzdUoBRFcujSI4N6tUdf/media/68c02a057cf8d6b9057abd86.png\"\n      },\n      \"name\": \"Prestige Carpentry\",\n      \"openingHoursSpecification\": {\n        \"@type\": \"OpeningHoursSpecification\",\n        \"closes\": \"18:00\",\n        \"dayOfWeek\": [\n          \"https://schema.org/Monday\",\n          \"https://schema.org/Tuesday\",\n          \"https://schema.org/Wednesday\",\n          \"https://schema.org/Thursday\",\n          \"https://schema.org/Friday\"\n        ],\n        \"opens\": \"06:00\"\n      },\n      \"telephone\": \"(520) 675 5151\"\n    },\n    {\n      \"@type\": \"WebPage\",\n      \"description\": \"Precision framing for luxury and custom homes with over 30 years of experience\",\n      \"mainEntity\": {\n        \"@id\": \"#business-1\"\n      },\n      \"name\": \"Custom Home Framing in Tucson, AZ\"\n    }\n  ]\n}"
    ],
-   "word_count": 572,
+   "word_count": 560,
    "links": [
     {
      "href": "tel:+15206755151",
@@ -2278,21 +2280,22 @@
    "headers": {
     "cache-control": "max-age=60, stale-while-revalidate=30, stale-if-error=1800",
     "cf-cache-status": "DYNAMIC",
-    "cf-ray": "a6ac8ae3bfe72d76-IAD",
+    "cf-ray": "a6ad761f6e048e10-IAD",
     "connection": "close\nkeep-alive",
     "content-encoding": "br",
-    "content-type": "text/html; charset=utf-8",
-    "date": "Wed, 16 Dec 2026 09:08:16 GMT",
+    "content-type": "text/html;charset=utf-8",
+    "date": "Wed, 16 Dec 2026 11:48:52 GMT",
     "server": "cloudflare",
-    "server-timing": "cfCacheStatus;desc=\"DYNAMIC\"\ncfEdge;dur=14,cfOrigin;dur=34",
+    "server-timing": "cfCacheStatus;desc=\"DYNAMIC\"\ncfEdge;dur=10,cfOrigin;dur=650",
     "transfer-encoding": "chunked",
     "vary": "Accept-Encoding",
     "via": "1.1 google",
-    "x-ghl-cache": "HIT",
+    "x-cloud-trace-context": "2c73f80e9b4bdf2a90f7184f5f43e0a9",
+    "x-ghl-cache": "MISS",
     "x-ghl-serve-region": "us"
    },
-   "raw_html_bytes": 532882,
-   "render_ms": 4176,
+   "raw_html_bytes": 532831,
+   "render_ms": 4670,
    "file": "pages/commercialframing.html",
    "title": "Commercial Framing Contractor Tucson AZ | Expert Builders",
    "meta_description": "Trusted commercial framing contractor in Tucson, AZ. Expert framing for offices, retail & large projects. Licensed, bonded & insured. Get a free estimate.",
@@ -2322,7 +2325,7 @@
    "jsonld": [
     "{\n  \"@context\": \"https://schema.org\",\n  \"@graph\": [\n    {\n      \"@type\": \"HomeAndConstructionBusiness\",\n      \"address\": {\n        \"@type\": \"PostalAddress\",\n        \"addressCountry\": \"US\",\n        \"addressLocality\": \"Tucson\",\n        \"addressRegion\": \"AZ\"\n      },\n      \"areaServed\": [\n        \"Tucson\",\n        \"Vail\",\n        \"Marana\",\n        \"Green Valley\",\n        \"Tubac\",\n        \"Rio Rico\",\n        \"Nogales\",\n        \"Benson\",\n        \"Sahuarita\",\n        \"Phoenix Valley\"\n      ],\n      \"contactPoint\": [\n        {\n          \"@type\": \"ContactPoint\",\n          \"contactType\": \"customer service\",\n          \"email\": \"albert@prestigeazcarpentry.com\",\n          \"telephone\": \"(520) 675 5151\"\n        }\n      ],\n      \"description\": \"Professional commercial wood framing for builders and developers across Tucson and throughout Arizona. Licensed, Bonded \\u0026 Insured ROC 362618 with over 30 years of precision framing experience.\",\n      \"email\": \"albert@prestigeazcarpentry.com\",\n      \"identifier\": {\n        \"@type\": \"PropertyValue\",\n        \"name\": \"ROC\",\n        \"value\": \"362618\"\n      },\n      \"image\": \"https://assets.cdn.filesafe.space/en3oNO4kfKzVSByVwBPS/media/69bc15150a31c717fe2cab2e.png\",\n      \"logo\": \"https://storage.googleapis.com/msgsndr/YzdUoBRFcujSI4N6tUdf/media/68c02a057cf8d6b9057abd86.png\",\n      \"name\": \"Prestige Carpentry\",\n      \"openingHoursSpecification\": [\n        {\n          \"@type\": \"OpeningHoursSpecification\",\n          \"closes\": \"18:00\",\n          \"dayOfWeek\": [\n            \"Monday\",\n            \"Tuesday\",\n            \"Wednesday\",\n            \"Thursday\",\n            \"Friday\"\n          ],\n          \"opens\": \"06:00\"\n        }\n      ],\n      \"service\": [\n        {\n          \"@type\": \"Service\",\n          \"description\": \"Professional commercial wood framing for large-scale and multi-unit projects including retail, office, and tenant improvements.\",\n          \"name\": \"Commercial Framing\"\n        },\n        {\n          \"@type\": \"Service\",\n          \"name\": \"Custom Home Framing\"\n        },\n        {\n          \"@type\": \"Service\",\n          \"name\": \"Renovations\"\n        },\n        {\n          \"@type\": \"Service\",\n          \"name\": \"Home Additions\"\n        }\n      ],\n      \"telephone\": \"(520) 675 5151\"\n    },\n    {\n      \"@type\": \"WebPage\",\n      \"description\": \"Commercial framing contractor in Tucson — professional commercial wood framing for builders and developers across Tucson and throughout Arizona.\",\n      \"mainEntity\": {\n        \"@type\": \"HomeAndConstructionBusiness\",\n        \"address\": {\n          \"@type\": \"PostalAddress\",\n          \"addressCountry\": \"US\",\n          \"addressLocality\": \"Tucson\",\n          \"addressRegion\": \"AZ\"\n        },\n        \"areaServed\": [\n          \"Tucson\",\n          \"Vail\",\n          \"Marana\",\n          \"Green Valley\",\n          \"Tubac\",\n          \"Rio Rico\",\n          \"Nogales\",\n          \"Benson\",\n          \"Sahuarita\",\n          \"Phoenix Valley\"\n        ],\n        \"contactPoint\": [\n          {\n            \"@type\": \"ContactPoint\",\n            \"contactType\": \"customer service\",\n            \"email\": \"albert@prestigeazcarpentry.com\",\n            \"telephone\": \"(520) 675 5151\"\n          }\n        ],\n        \"description\": \"Professional commercial wood framing for builders and developers across Tucson and throughout Arizona. Licensed, Bonded \\u0026 Insured ROC 362618 with over 30 years of precision framing experience.\",\n        \"email\": \"albert@prestigeazcarpentry.com\",\n        \"identifier\": {\n          \"@type\": \"PropertyValue\",\n          \"name\": \"ROC\",\n          \"value\": \"362618\"\n        },\n        \"image\": \"https://assets.cdn.filesafe.space/en3oNO4kfKzVSByVwBPS/media/69bc15150a31c717fe2cab2e.png\",\n        \"logo\": \"https://storage.googleapis.com/msgsndr/YzdUoBRFcujSI4N6tUdf/media/68c02a057cf8d6b9057abd86.png\",\n        \"name\": \"Prestige Carpentry\",\n        \"openingHoursSpecification\": [\n          {\n            \"@type\": \"OpeningHoursSpecification\",\n            \"closes\": \"18:00\",\n            \"dayOfWeek\": [\n              \"Monday\",\n              \"Tuesday\",\n              \"Wednesday\",\n              \"Thursday\",\n              \"Friday\"\n            ],\n            \"opens\": \"06:00\"\n          }\n        ],\n        \"service\": [\n          {\n            \"@type\": \"Service\",\n            \"description\": \"Professional commercial wood framing for large-scale and multi-unit projects including retail, office, and tenant improvements.\",\n            \"name\": \"Commercial Framing\"\n          },\n          {\n            \"@type\": \"Service\",\n            \"name\": \"Custom Home Framing\"\n          },\n          {\n            \"@type\": \"Service\",\n            \"name\": \"Renovations\"\n          },\n          {\n            \"@type\": \"Service\",\n            \"name\": \"Home Additions\"\n          }\n        ],\n        \"telephone\": \"(520) 675 5151\"\n      },\n      \"name\": \"Commercial Framing Contractor in Tucson\"\n    }\n  ]\n}"
    ],
-   "word_count": 536,
+   "word_count": 524,
    "links": [
     {
      "href": "tel:+15206755151",
@@ -2714,21 +2717,22 @@
    "headers": {
     "cache-control": "max-age=60, stale-while-revalidate=30, stale-if-error=1800",
     "cf-cache-status": "DYNAMIC",
-    "cf-ray": "a6ac8afe68636124-IAD",
+    "cf-ray": "a6ad763cddee2e26-IAD",
     "connection": "close\nkeep-alive",
     "content-encoding": "br",
-    "content-type": "text/html; charset=utf-8",
-    "date": "Wed, 16 Dec 2026 09:08:20 GMT",
+    "content-type": "text/html;charset=utf-8",
+    "date": "Wed, 16 Dec 2026 11:48:57 GMT",
     "server": "cloudflare",
-    "server-timing": "cfCacheStatus;desc=\"DYNAMIC\"\ncfEdge;dur=8,cfOrigin;dur=35",
+    "server-timing": "cfCacheStatus;desc=\"DYNAMIC\"\ncfEdge;dur=7,cfOrigin;dur=558",
     "transfer-encoding": "chunked",
     "vary": "Accept-Encoding",
     "via": "1.1 google",
-    "x-ghl-cache": "HIT",
+    "x-cloud-trace-context": "603c6e115c07e24d0cc6d261a4c71be8",
+    "x-ghl-cache": "MISS",
     "x-ghl-serve-region": "us"
    },
-   "raw_html_bytes": 530842,
-   "render_ms": 4361,
+   "raw_html_bytes": 530804,
+   "render_ms": 4592,
    "file": "pages/renovation.html",
    "title": "Renovation Framing Tucson AZ | Home Additions & Remodels",
    "meta_description": "Expert renovation framing in Tucson, AZ for home additions & remodels. Licensed, bonded & insured contractors. Quality craftsmanship. Free estimates.",
@@ -2758,7 +2762,7 @@
    "jsonld": [
     "{\n  \"@context\": \"https://schema.org\",\n  \"@graph\": [\n    {\n      \"@id\": \"#business\",\n      \"@type\": \"HomeAndConstructionBusiness\",\n      \"address\": {\n        \"@type\": \"PostalAddress\",\n        \"addressCountry\": \"US\",\n        \"addressLocality\": \"Tucson\",\n        \"addressRegion\": \"AZ\"\n      },\n      \"areaServed\": [\n        \"Tucson\",\n        \"Vail\",\n        \"Marana\",\n        \"Green Valley\",\n        \"Tubac\",\n        \"Rio Rico\",\n        \"Nogales\",\n        \"Benson\",\n        \"Sahuarita\",\n        \"Phoenix Valley\"\n      ],\n      \"description\": \"Professional framing contractor serving Tucson and throughout Arizona for over 30 years. Licensed, Bonded \\u0026 Insured ROC 362618. We provide skilled framing for renovation and remodeling projects in Tucson and throughout Arizona, safely modifying existing structures while maintaining stability and structural integrity.\",\n      \"email\": \"albert@prestigeazcarpentry.com\",\n      \"image\": \"https://assets.cdn.filesafe.space/en3oNO4kfKzVSByVwBPS/media/69bc15150a31c717fe2cab2e.png\",\n      \"logo\": {\n        \"@type\": \"ImageObject\",\n        \"url\": \"https://storage.googleapis.com/msgsndr/YzdUoBRFcujSI4N6tUdf/media/68c02a057cf8d6b9057abd86.png\"\n      },\n      \"name\": \"Prestige Carpentry\",\n      \"openingHoursSpecification\": [\n        {\n          \"@type\": \"OpeningHoursSpecification\",\n          \"closes\": \"18:00\",\n          \"dayOfWeek\": [\n            \"https://schema.org/Monday\",\n            \"https://schema.org/Tuesday\",\n            \"https://schema.org/Wednesday\",\n            \"https://schema.org/Thursday\",\n            \"https://schema.org/Friday\"\n          ],\n          \"opens\": \"06:00\"\n        }\n      ],\n      \"telephone\": \"(520) 675 5151\",\n      \"url\": \"https://prestigeazcarpentry.com\"\n    },\n    {\n      \"@id\": \"#service-renovation-framing\",\n      \"@type\": \"Service\",\n      \"description\": \"Professional framing for renovation and remodeling projects in Tucson and throughout Arizona. Services include structural wall modifications, load-bearing wall adjustments, opening expansions for doors and windows, layout changes, and structural reinforcement. 30+ years of framing experience with safe structural modification expertise and precise integration with existing structures.\",\n      \"name\": \"Renovation Framing Services\",\n      \"provider\": {\n        \"@id\": \"#business\"\n      },\n      \"serviceType\": \"Renovation framing and remodeling framing services\"\n    },\n    {\n      \"@type\": \"WebPage\",\n      \"description\": \"Professional framing for renovation and remodeling projects in Tucson and throughout Arizona.\",\n      \"mainEntity\": {\n        \"@id\": \"#service-renovation-framing\"\n      },\n      \"name\": \"Renovation Framing Services in Tucson, AZ\",\n      \"publisher\": {\n        \"@id\": \"#business\"\n      }\n    }\n  ]\n}"
    ],
-   "word_count": 539,
+   "word_count": 527,
    "links": [
     {
      "href": "tel:+15206755151",
@@ -3150,22 +3154,22 @@
    "headers": {
     "cache-control": "max-age=60, stale-while-revalidate=30, stale-if-error=1800",
     "cf-cache-status": "DYNAMIC",
-    "cf-ray": "a6ac8b1a4e3f50a5-IAD",
+    "cf-ray": "a6ad765a8e359312-IAD",
     "connection": "close\nkeep-alive",
     "content-encoding": "br",
     "content-type": "text/html;charset=utf-8",
-    "date": "Wed, 16 Dec 2026 09:08:26 GMT",
+    "date": "Wed, 16 Dec 2026 11:49:02 GMT",
     "server": "cloudflare",
-    "server-timing": "cfCacheStatus;desc=\"DYNAMIC\"\ncfEdge;dur=11,cfOrigin;dur=1498",
+    "server-timing": "cfCacheStatus;desc=\"DYNAMIC\"\ncfEdge;dur=16,cfOrigin;dur=1281",
     "transfer-encoding": "chunked",
     "vary": "Accept-Encoding",
     "via": "1.1 google",
-    "x-cloud-trace-context": "a7245432b087c24ba855397f35078e5b",
+    "x-cloud-trace-context": "cdc8edc624a46132821dc6d699ce7a7e",
     "x-ghl-cache": "MISS",
     "x-ghl-serve-region": "us"
    },
-   "raw_html_bytes": 531570,
-   "render_ms": 5806,
+   "raw_html_bytes": 531532,
+   "render_ms": 5381,
    "file": "pages/homeadditions.html",
    "title": "Home Addition Framing Tucson AZ | Expert Remodeling Framing",
    "meta_description": "Professional home addition framing in Tucson, AZ. Licensed, bonded & insured contractors delivering quality craftsmanship. Free estimate available.",
@@ -3195,7 +3199,7 @@
    "jsonld": [
     "{\n  \"@context\": \"https://schema.org\",\n  \"@graph\": [\n    {\n      \"@id\": \"#business\",\n      \"@type\": \"HomeAndConstructionBusiness\",\n      \"address\": {\n        \"@type\": \"PostalAddress\",\n        \"addressCountry\": \"US\",\n        \"addressLocality\": \"Tucson\",\n        \"addressRegion\": \"AZ\"\n      },\n      \"areaServed\": [\n        \"Tucson\",\n        \"Vail\",\n        \"Marana\",\n        \"Green Valley\",\n        \"Tubac\",\n        \"Rio Rico\",\n        \"Nogales\",\n        \"Benson\",\n        \"Sahuarita\",\n        \"Phoenix Valley\"\n      ],\n      \"description\": \"Professional framing contractor serving Tucson and throughout Arizona for over 30 years. Licensed, Bonded \\u0026 Insured ROC 362618\",\n      \"email\": \"albert@prestigeazcarpentry.com\",\n      \"image\": [\n        \"https://assets.cdn.filesafe.space/en3oNO4kfKzVSByVwBPS/media/69bc15150a31c717fe2cab2e.png\"\n      ],\n      \"logo\": {\n        \"@type\": \"ImageObject\",\n        \"url\": \"https://storage.googleapis.com/msgsndr/YzdUoBRFcujSI4N6tUdf/media/68c02a057cf8d6b9057abd86.png\"\n      },\n      \"name\": \"Prestige Carpentry\",\n      \"openingHoursSpecification\": [\n        {\n          \"@type\": \"OpeningHoursSpecification\",\n          \"closes\": \"18:00\",\n          \"dayOfWeek\": [\n            \"https://schema.org/Monday\",\n            \"https://schema.org/Tuesday\",\n            \"https://schema.org/Wednesday\",\n            \"https://schema.org/Thursday\",\n            \"https://schema.org/Friday\"\n          ],\n          \"opens\": \"06:00\"\n        }\n      ],\n      \"telephone\": \"(520) 675 5151\"\n    },\n    {\n      \"@id\": \"#service-home-addition-framing\",\n      \"@type\": \"Service\",\n      \"areaServed\": [\n        \"Tucson\",\n        \"Vail\",\n        \"Marana\",\n        \"Green Valley\",\n        \"Tubac\",\n        \"Rio Rico\",\n        \"Nogales\",\n        \"Benson\",\n        \"Sahuarita\",\n        \"Phoenix Valley\"\n      ],\n      \"description\": \"Seamless home addition framing that integrates with your existing structure\",\n      \"name\": \"Home Addition Framing\",\n      \"provider\": {\n        \"@id\": \"#business\"\n      },\n      \"serviceType\": \"Home Addition Framing\"\n    },\n    {\n      \"@id\": \"#webpage\",\n      \"@type\": \"WebPage\",\n      \"description\": \"Seamless home addition framing that integrates with your existing structure\",\n      \"mainEntity\": {\n        \"@id\": \"#service-home-addition-framing\"\n      },\n      \"name\": \"Home Addition Framing in Tucson, AZ\"\n    }\n  ]\n}"
    ],
-   "word_count": 526,
+   "word_count": 514,
    "links": [
     {
      "href": "tel:+15206755151",
@@ -3587,22 +3591,22 @@
    "headers": {
     "cache-control": "max-age=60, stale-while-revalidate=30, stale-if-error=1800",
     "cf-cache-status": "DYNAMIC",
-    "cf-ray": "a6ac8b3e2d478544-IAD",
+    "cf-ray": "a6ad767c2946c96c-IAD",
     "connection": "close\nkeep-alive",
     "content-encoding": "br",
     "content-type": "text/html;charset=utf-8",
-    "date": "Wed, 16 Dec 2026 09:08:32 GMT",
+    "date": "Wed, 16 Dec 2026 11:49:07 GMT",
     "server": "cloudflare",
-    "server-timing": "cfCacheStatus;desc=\"DYNAMIC\"\ncfEdge;dur=10,cfOrigin;dur=1684",
+    "server-timing": "cfCacheStatus;desc=\"DYNAMIC\"\ncfEdge;dur=10,cfOrigin;dur=677",
     "transfer-encoding": "chunked",
     "vary": "Accept-Encoding",
     "via": "1.1 google",
-    "x-cloud-trace-context": "d1a4e4ecb3a3a8bb9610bfe85a6334ff",
+    "x-cloud-trace-context": "d12a255bf0fa4463c83083d35a9d7cc4",
     "x-ghl-cache": "MISS",
     "x-ghl-serve-region": "us"
    },
-   "raw_html_bytes": 562710,
-   "render_ms": 5660,
+   "raw_html_bytes": 562672,
+   "render_ms": 4578,
    "file": "pages/TucsonAZ.html",
    "title": "Framing Contractor Tucson AZ | Residential & Commercial Experts",
    "meta_description": "Top framing contractor in Tucson, AZ. Expert residential & commercial framing. Licensed, bonded & insured. Free estimates for your project today.",
@@ -3632,7 +3636,7 @@
    "jsonld": [
     "{\n  \"@context\": \"https://schema.org\",\n  \"@graph\": [\n    {\n      \"@id\": \"#business\",\n      \"@type\": \"HomeAndConstructionBusiness\",\n      \"address\": {\n        \"@type\": \"PostalAddress\",\n        \"addressCountry\": \"US\",\n        \"addressLocality\": \"Tucson\",\n        \"addressRegion\": \"AZ\"\n      },\n      \"areaServed\": [\n        \"Tucson, AZ\",\n        \"Arizona\"\n      ],\n      \"description\": \"Professional framing contractor serving Tucson and throughout Arizona with over 30 years of experience\",\n      \"email\": \"albert@prestigeazcarpentry.com\",\n      \"identifier\": \"ROC 362618\",\n      \"image\": \"https://assets.cdn.filesafe.space/en3oNO4kfKzVSByVwBPS/media/69bc15150a31c717fe2cab2e.png\",\n      \"logo\": {\n        \"@type\": \"ImageObject\",\n        \"url\": \"https://storage.googleapis.com/msgsndr/YzdUoBRFcujSI4N6tUdf/media/68c02a057cf8d6b9057abd86.png\"\n      },\n      \"makesOffer\": [\n        {\n          \"@type\": \"Offer\",\n          \"itemOffered\": {\n            \"@type\": \"Service\",\n            \"description\": \"Custom home framing\",\n            \"name\": \"Custom home framing\"\n          }\n        },\n        {\n          \"@type\": \"Offer\",\n          \"itemOffered\": {\n            \"@type\": \"Service\",\n            \"description\": \"Commercial wood framing\",\n            \"name\": \"Commercial wood framing\"\n          }\n        },\n        {\n          \"@type\": \"Offer\",\n          \"itemOffered\": {\n            \"@type\": \"Service\",\n            \"description\": \"Renovation framing\",\n            \"name\": \"Renovation framing\"\n          }\n        },\n        {\n          \"@type\": \"Offer\",\n          \"itemOffered\": {\n            \"@type\": \"Service\",\n            \"description\": \"Home addition framing\",\n            \"name\": \"Home addition framing\"\n          }\n        },\n        {\n          \"@type\": \"Offer\",\n          \"itemOffered\": {\n            \"@type\": \"Service\",\n            \"description\": \"Structural framing and layout\",\n            \"name\": \"Structural framing and layout\"\n          }\n        }\n      ],\n      \"name\": \"Prestige Carpentry\",\n      \"openingHoursSpecification\": {\n        \"@type\": \"OpeningHoursSpecification\",\n        \"closes\": \"18:00\",\n        \"dayOfWeek\": [\n          \"https://schema.org/Monday\",\n          \"https://schema.org/Tuesday\",\n          \"https://schema.org/Wednesday\",\n          \"https://schema.org/Thursday\",\n          \"https://schema.org/Friday\"\n        ],\n        \"opens\": \"06:00\"\n      },\n      \"telephone\": \"+1-520-675-5151\"\n    },\n    {\n      \"@type\": \"WebPage\",\n      \"description\": \"Professional framing contractor serving Tucson and throughout Arizona with over 30 years of experience\",\n      \"image\": \"https://assets.cdn.filesafe.space/en3oNO4kfKzVSByVwBPS/media/69bc15150a31c717fe2cab2e.png\",\n      \"inLanguage\": \"en-US\",\n      \"mainEntity\": {\n        \"@id\": \"#business\"\n      },\n      \"name\": \"Framing Contractor in Tucson, AZ\"\n    }\n  ]\n}"
    ],
-   "word_count": 695,
+   "word_count": 683,
    "links": [
     {
      "href": "tel:+15206755151",
@@ -4024,22 +4028,22 @@
    "headers": {
     "cache-control": "max-age=60, stale-while-revalidate=30, stale-if-error=1800",
     "cf-cache-status": "DYNAMIC",
-    "cf-ray": "a6ac8b62187e8544-IAD",
+    "cf-ray": "a6ad76994bcf0a93-IAD",
     "connection": "close\nkeep-alive",
     "content-encoding": "br",
     "content-type": "text/html;charset=utf-8",
-    "date": "Wed, 16 Dec 2026 09:08:37 GMT",
+    "date": "Wed, 16 Dec 2026 11:49:11 GMT",
     "server": "cloudflare",
-    "server-timing": "cfCacheStatus;desc=\"DYNAMIC\"\ncfEdge;dur=13,cfOrigin;dur=710",
+    "server-timing": "cfCacheStatus;desc=\"DYNAMIC\"\ncfEdge;dur=7,cfOrigin;dur=726",
     "transfer-encoding": "chunked",
     "vary": "Accept-Encoding",
     "via": "1.1 google",
-    "x-cloud-trace-context": "43b62947b0fd3d155d58155c4b83514c",
+    "x-cloud-trace-context": "68021e8a6842d3ff743f14e8789d70c9",
     "x-ghl-cache": "MISS",
     "x-ghl-serve-region": "us"
    },
-   "raw_html_bytes": 556662,
-   "render_ms": 4488,
+   "raw_html_bytes": 556624,
+   "render_ms": 6752,
    "file": "pages/MaranaAZ.html",
    "title": "Framing Contractor in Marana, AZ | Prestige Carpentry",
    "meta_description": "Prestige Carpentry provides residential and commercial framing services in Marana, AZ. Licensed, bonded, and insured. Request an estimate today.",
@@ -4069,7 +4073,7 @@
    "jsonld": [
     "{\n  \"@context\": \"https://schema.org\",\n  \"@graph\": [\n    {\n      \"@type\": \"GeneralContractor\",\n      \"address\": {\n        \"@type\": \"PostalAddress\",\n        \"addressCountry\": \"US\",\n        \"addressLocality\": \"Tucson\",\n        \"addressRegion\": \"AZ\"\n      },\n      \"areaServed\": [\n        \"Tucson, AZ\",\n        \"Marana, AZ\",\n        \"Vail, AZ\",\n        \"Green Valley, AZ\",\n        \"Tubac, AZ\",\n        \"Rio Rico, AZ\",\n        \"Nogales, AZ\",\n        \"Benson, AZ\",\n        \"Sahuarita, AZ\",\n        \"Phoenix Valley, AZ\"\n      ],\n      \"description\": \"Residential and commercial framing services in Marana, Arizona. Licensed, Bonded \\u0026 Insured ROC 362618 with more than 30 years of experience providing professional structural framing for custom homes, commercial projects, multi-unit residential framing, structural renovations, and home additions.\",\n      \"email\": \"albert@prestigeazcarpentry.com\",\n      \"identifier\": {\n        \"@type\": \"PropertyValue\",\n        \"propertyID\": \"ROC\",\n        \"value\": \"362618\"\n      },\n      \"image\": \"https://assets.cdn.filesafe.space/en3oNO4kfKzVSByVwBPS/media/69bc15150a31c717fe2cab2e.png\",\n      \"logo\": {\n        \"@type\": \"ImageObject\",\n        \"url\": \"https://storage.googleapis.com/msgsndr/YzdUoBRFcujSI4N6tUdf/media/68c02a057cf8d6b9057abd86.png\"\n      },\n      \"makesOffer\": [\n        {\n          \"@type\": \"Offer\",\n          \"itemOffered\": {\n            \"@type\": \"Service\",\n            \"name\": \"Custom home framing\"\n          }\n        },\n        {\n          \"@type\": \"Offer\",\n          \"itemOffered\": {\n            \"@type\": \"Service\",\n            \"name\": \"Commercial framing\"\n          }\n        },\n        {\n          \"@type\": \"Offer\",\n          \"itemOffered\": {\n            \"@type\": \"Service\",\n            \"name\": \"Multi-unit residential framing\"\n          }\n        },\n        {\n          \"@type\": \"Offer\",\n          \"itemOffered\": {\n            \"@type\": \"Service\",\n            \"name\": \"Structural renovations\"\n          }\n        },\n        {\n          \"@type\": \"Offer\",\n          \"itemOffered\": {\n            \"@type\": \"Service\",\n            \"name\": \"Home additions\"\n          }\n        },\n        {\n          \"@type\": \"Offer\",\n          \"itemOffered\": {\n            \"@type\": \"Service\",\n            \"name\": \"Renovations\"\n          }\n        }\n      ],\n      \"name\": \"Prestige Carpentry\",\n      \"openingHoursSpecification\": [\n        {\n          \"@type\": \"OpeningHoursSpecification\",\n          \"closes\": \"18:00\",\n          \"dayOfWeek\": [\n            \"https://schema.org/Monday\",\n            \"https://schema.org/Tuesday\",\n            \"https://schema.org/Wednesday\",\n            \"https://schema.org/Thursday\",\n            \"https://schema.org/Friday\"\n          ],\n          \"opens\": \"06:00\"\n        }\n      ],\n      \"telephone\": \"+1-520-675-5151\",\n      \"url\": \"https://prestigeazcarpentry.com\"\n    }\n  ]\n}"
    ],
-   "word_count": 608,
+   "word_count": 596,
    "links": [
     {
      "href": "tel:+15206755151",
@@ -4461,22 +4465,22 @@
    "headers": {
     "cache-control": "max-age=60, stale-while-revalidate=30, stale-if-error=1800",
     "cf-cache-status": "DYNAMIC",
-    "cf-ray": "a6ac8b7e7ddb7bbc-IAD",
+    "cf-ray": "a6ad76c34ab01dd5-IAD",
     "connection": "close\nkeep-alive",
     "content-encoding": "br",
     "content-type": "text/html;charset=utf-8",
-    "date": "Wed, 16 Dec 2026 09:08:42 GMT",
+    "date": "Wed, 16 Dec 2026 11:49:18 GMT",
     "server": "cloudflare",
-    "server-timing": "cfCacheStatus;desc=\"DYNAMIC\"\ncfEdge;dur=8,cfOrigin;dur=1416",
+    "server-timing": "cfCacheStatus;desc=\"DYNAMIC\"\ncfEdge;dur=9,cfOrigin;dur=577",
     "transfer-encoding": "chunked",
     "vary": "Accept-Encoding",
     "via": "1.1 google",
-    "x-cloud-trace-context": "d51e7ab990e2d93acad4491ea24bb1f0",
+    "x-cloud-trace-context": "daafa218685d0727254be92f67d30655",
     "x-ghl-cache": "MISS",
     "x-ghl-serve-region": "us"
    },
-   "raw_html_bytes": 556688,
-   "render_ms": 5906,
+   "raw_html_bytes": 556650,
+   "render_ms": 4598,
    "file": "pages/TubacAZ.html",
    "title": "Framing Contractor Tubac AZ | Residential & Commercial Experts",
    "meta_description": "Reliable framing contractor in Tubac, AZ. Residential & commercial framing experts. Licensed, bonded & insured. Request a free estimate today.",
@@ -4506,7 +4510,7 @@
    "jsonld": [
     "{\n  \"@context\": \"https://schema.org\",\n  \"@graph\": [\n    {\n      \"@type\": \"WebPage\",\n      \"description\": \"Framing contractor page for Prestige Carpentry offering custom home framing, structural residential framing, renovation framing, and home additions in Tubac and throughout Arizona.\",\n      \"headline\": \"Framing Contractor in Tubac, AZ\",\n      \"image\": \"https://assets.cdn.filesafe.space/en3oNO4kfKzVSByVwBPS/media/69bc15150a31c717fe2cab2e.png\",\n      \"mainEntity\": {\n        \"@type\": \"HomeAndConstructionBusiness\",\n        \"address\": {\n          \"@type\": \"PostalAddress\",\n          \"addressCountry\": \"US\",\n          \"addressLocality\": \"Tucson\",\n          \"addressRegion\": \"AZ\"\n        },\n        \"areaServed\": [\n          \"Tucson, AZ\",\n          \"Vail, AZ\",\n          \"Marana, AZ\",\n          \"Green Valley, AZ\",\n          \"Tubac, AZ\",\n          \"Rio Rico, AZ\",\n          \"Nogales, AZ\",\n          \"Benson, AZ\",\n          \"Sahuarita, AZ\",\n          \"Phoenix Valley, AZ\"\n        ],\n        \"description\": \"Custom home framing services in Tubac and throughout Arizona. Licensed, bonded, and insured framing contractor (ROC 362618) with more than 30 years of experience.\",\n        \"email\": \"albert@prestigeazcarpentry.com\",\n        \"identifier\": {\n          \"@type\": \"PropertyValue\",\n          \"propertyID\": \"ROC\",\n          \"value\": \"362618\"\n        },\n        \"image\": \"https://assets.cdn.filesafe.space/en3oNO4kfKzVSByVwBPS/media/69bc15150a31c717fe2cab2e.png\",\n        \"logo\": \"https://storage.googleapis.com/msgsndr/YzdUoBRFcujSI4N6tUdf/media/68c02a057cf8d6b9057abd86.png\",\n        \"name\": \"Prestige Carpentry\",\n        \"openingHours\": [\n          \"Mo-Fr 06:00-18:00\"\n        ],\n        \"service\": [\n          {\n            \"@type\": \"Service\",\n            \"serviceType\": \"Custom home framing\"\n          },\n          {\n            \"@type\": \"Service\",\n            \"serviceType\": \"Structural residential framing\"\n          },\n          {\n            \"@type\": \"Service\",\n            \"serviceType\": \"Renovation framing\"\n          },\n          {\n            \"@type\": \"Service\",\n            \"serviceType\": \"Home additions\"\n          },\n          {\n            \"@type\": \"Service\",\n            \"serviceType\": \"Contractor framing services\"\n          },\n          {\n            \"@type\": \"Service\",\n            \"serviceType\": \"Commercial Framing\"\n          },\n          {\n            \"@type\": \"Service\",\n            \"serviceType\": \"Renovations\"\n          }\n        ],\n        \"telephone\": \"+1-520-675-5151\"\n      },\n      \"name\": \"Framing Contractor in Tubac, AZ\"\n    }\n  ]\n}"
    ],
-   "word_count": 620,
+   "word_count": 608,
    "links": [
     {
      "href": "tel:+15206755151",
@@ -4898,22 +4902,22 @@
    "headers": {
     "cache-control": "max-age=60, stale-while-revalidate=30, stale-if-error=1800",
     "cf-cache-status": "DYNAMIC",
-    "cf-ray": "a6ac8ba39e7e4a0b-IAD",
+    "cf-ray": "a6ad76e0589faf3f-IAD",
     "connection": "close\nkeep-alive",
     "content-encoding": "br",
     "content-type": "text/html;charset=utf-8",
-    "date": "Wed, 16 Dec 2026 09:08:48 GMT",
+    "date": "Wed, 16 Dec 2026 11:49:23 GMT",
     "server": "cloudflare",
-    "server-timing": "cfCacheStatus;desc=\"DYNAMIC\"\ncfEdge;dur=11,cfOrigin;dur=951",
+    "server-timing": "cfCacheStatus;desc=\"DYNAMIC\"\ncfEdge;dur=14,cfOrigin;dur=853",
     "transfer-encoding": "chunked",
     "vary": "Accept-Encoding",
     "via": "1.1 google",
-    "x-cloud-trace-context": "c39ecdad5aabdcfb9c5ea60a47a1e6f3",
+    "x-cloud-trace-context": "d7f9bd8b1680b59bd9d5f231a4e34ad7",
     "x-ghl-cache": "MISS",
     "x-ghl-serve-region": "us"
    },
-   "raw_html_bytes": 558873,
-   "render_ms": 5052,
+   "raw_html_bytes": 558835,
+   "render_ms": 4739,
    "file": "pages/NogalesAZ.html",
    "title": "Framing Contractor Nogales AZ | Residential & Commercial Experts",
    "meta_description": "Professional framing contractor in Nogales, AZ. Residential & commercial framing services. Licensed, bonded & insured. Free estimates available.",
@@ -4943,7 +4947,7 @@
    "jsonld": [
     "{\n  \"@context\": \"https://schema.org\",\n  \"@graph\": [\n    {\n      \"@id\": \"#business\",\n      \"@type\": \"GeneralContractor\",\n      \"address\": {\n        \"@type\": \"PostalAddress\",\n        \"addressCountry\": \"US\",\n        \"addressLocality\": \"Tucson\",\n        \"addressRegion\": \"AZ\"\n      },\n      \"areaServed\": [\n        \"Tucson, AZ\",\n        \"Vail, AZ\",\n        \"Marana, AZ\",\n        \"Green Valley, AZ\",\n        \"Tubac, AZ\",\n        \"Rio Rico, AZ\",\n        \"Nogales, AZ\",\n        \"Benson, AZ\",\n        \"Sahuarita, AZ\",\n        \"Phoenix Valley, AZ\"\n      ],\n      \"description\": \"Professional framing contractor serving Tucson and throughout Arizona for over 30 years. Licensed, Bonded \\u0026 Insured ROC 362618. Residential and commercial framing in Nogales, Arizona.\",\n      \"email\": \"albert@prestigeazcarpentry.com\",\n      \"hasOfferCatalog\": {\n        \"@type\": \"OfferCatalog\",\n        \"itemListElement\": [\n          {\n            \"@type\": \"ListItem\",\n            \"item\": {\n              \"@type\": \"Service\",\n              \"name\": \"Custom home framing\"\n            },\n            \"position\": 1\n          },\n          {\n            \"@type\": \"ListItem\",\n            \"item\": {\n              \"@type\": \"Service\",\n              \"name\": \"Commercial wood framing\"\n            },\n            \"position\": 2\n          },\n          {\n            \"@type\": \"ListItem\",\n            \"item\": {\n              \"@type\": \"Service\",\n              \"name\": \"Structural renovations\"\n            },\n            \"position\": 3\n          },\n          {\n            \"@type\": \"ListItem\",\n            \"item\": {\n              \"@type\": \"Service\",\n              \"name\": \"Home additions\"\n            },\n            \"position\": 4\n          },\n          {\n            \"@type\": \"ListItem\",\n            \"item\": {\n              \"@type\": \"Service\",\n              \"name\": \"Contractor framing services\"\n            },\n            \"position\": 5\n          }\n        ],\n        \"name\": \"Framing Services\"\n      },\n      \"identifier\": {\n        \"@type\": \"PropertyValue\",\n        \"propertyID\": \"ROC\",\n        \"value\": \"362618\"\n      },\n      \"image\": \"https://assets.cdn.filesafe.space/en3oNO4kfKzVSByVwBPS/media/69bc15150a31c717fe2cab2e.png\",\n      \"logo\": \"https://storage.googleapis.com/msgsndr/YzdUoBRFcujSI4N6tUdf/media/68c02a057cf8d6b9057abd86.png\",\n      \"name\": \"Prestige Carpentry\",\n      \"openingHoursSpecification\": [\n        {\n          \"@type\": \"OpeningHoursSpecification\",\n          \"closes\": \"18:00\",\n          \"dayOfWeek\": \"https://schema.org/Monday\",\n          \"opens\": \"06:00\"\n        },\n        {\n          \"@type\": \"OpeningHoursSpecification\",\n          \"closes\": \"18:00\",\n          \"dayOfWeek\": \"https://schema.org/Tuesday\",\n          \"opens\": \"06:00\"\n        },\n        {\n          \"@type\": \"OpeningHoursSpecification\",\n          \"closes\": \"18:00\",\n          \"dayOfWeek\": \"https://schema.org/Wednesday\",\n          \"opens\": \"06:00\"\n        },\n        {\n          \"@type\": \"OpeningHoursSpecification\",\n          \"closes\": \"18:00\",\n          \"dayOfWeek\": \"https://schema.org/Thursday\",\n          \"opens\": \"06:00\"\n        },\n        {\n          \"@type\": \"OpeningHoursSpecification\",\n          \"closes\": \"18:00\",\n          \"dayOfWeek\": \"https://schema.org/Friday\",\n          \"opens\": \"06:00\"\n        }\n      ],\n      \"telephone\": \"(520) 675 5151\"\n    },\n    {\n      \"@type\": \"WebPage\",\n      \"description\": \"Residential and commercial framing in Nogales, Arizona. Get an estimate from Prestige Carpentry, a licensed, bonded \\u0026 insured framing contractor with 30+ years of experience.\",\n      \"image\": \"https://assets.cdn.filesafe.space/en3oNO4kfKzVSByVwBPS/media/69bc15150a31c717fe2cab2e.png\",\n      \"mainEntity\": {\n        \"@id\": \"#business\"\n      },\n      \"name\": \"Framing Contractor in Nogales, AZ\"\n    }\n  ]\n}"
    ],
-   "word_count": 609,
+   "word_count": 597,
    "links": [
     {
      "href": "tel:+15206755151",
@@ -5335,22 +5339,22 @@
    "headers": {
     "cache-control": "max-age=60, stale-while-revalidate=30, stale-if-error=1800",
     "cf-cache-status": "DYNAMIC",
-    "cf-ray": "a6ac8bc3ebffc99d-IAD",
+    "cf-ray": "a6ad76fe2d2c9698-IAD",
     "connection": "close\nkeep-alive",
     "content-encoding": "br",
     "content-type": "text/html;charset=utf-8",
-    "date": "Wed, 16 Dec 2026 09:08:53 GMT",
+    "date": "Wed, 16 Dec 2026 11:49:28 GMT",
     "server": "cloudflare",
-    "server-timing": "cfCacheStatus;desc=\"DYNAMIC\"\ncfEdge;dur=10,cfOrigin;dur=649",
+    "server-timing": "cfCacheStatus;desc=\"DYNAMIC\"\ncfEdge;dur=8,cfOrigin;dur=836",
     "transfer-encoding": "chunked",
     "vary": "Accept-Encoding",
     "via": "1.1 google",
-    "x-cloud-trace-context": "2971ed2069055344376de4eecbb72f2b",
+    "x-cloud-trace-context": "a790dfc9edc5fe4b5b3fea220efb8f70",
     "x-ghl-cache": "MISS",
     "x-ghl-serve-region": "us"
    },
-   "raw_html_bytes": 561796,
-   "render_ms": 4524,
+   "raw_html_bytes": 561758,
+   "render_ms": 4830,
    "file": "pages/GreaterPhoenixValley.html",
    "title": "Framing Contractor Phoenix Valley AZ | Residential & Commercial",
    "meta_description": "Expert framing contractor serving the Greater Phoenix Valley. Residential & commercial projects. Licensed, bonded & insured. Free estimates available.",
@@ -5380,7 +5384,7 @@
    "jsonld": [
     "{\n  \"@context\": \"https://schema.org\",\n  \"@graph\": [\n    {\n      \"@id\": \"#business\",\n      \"@type\": \"HomeAndConstructionBusiness\",\n      \"address\": {\n        \"@type\": \"PostalAddress\",\n        \"addressCountry\": \"US\",\n        \"addressLocality\": \"Tucson\",\n        \"addressRegion\": \"AZ\"\n      },\n      \"areaServed\": [\n        \"Tucson\",\n        \"Vail\",\n        \"Marana\",\n        \"Green Valley\",\n        \"Tubac\",\n        \"Rio Rico\",\n        \"Nogales\",\n        \"Benson\",\n        \"Sahuarita\",\n        \"Phoenix Valley\",\n        \"Mesa\",\n        \"Chandler\",\n        \"Scottsdale\"\n      ],\n      \"description\": \"Professional framing contractor serving Tucson and throughout Arizona for over 30 years. Licensed, Bonded \\u0026 Insured ROC 362618. We provide professional structural framing for select projects throughout the Phoenix metropolitan area, supporting builders and developers with custom home, production home, commercial, renovation framing and home additions.\",\n      \"email\": \"albert@prestigeazcarpentry.com\",\n      \"identifier\": {\n        \"@type\": \"PropertyValue\",\n        \"propertyID\": \"ROC\",\n        \"value\": \"362618\"\n      },\n      \"image\": \"https://assets.cdn.filesafe.space/en3oNO4kfKzVSByVwBPS/media/69bc15150a31c717fe2cab2e.png\",\n      \"logo\": {\n        \"@type\": \"ImageObject\",\n        \"url\": \"https://storage.googleapis.com/msgsndr/YzdUoBRFcujSI4N6tUdf/media/68c02a057cf8d6b9057abd86.png\"\n      },\n      \"name\": \"Prestige Carpentry\",\n      \"openingHoursSpecification\": [\n        {\n          \"@type\": \"OpeningHoursSpecification\",\n          \"closes\": \"18:00\",\n          \"dayOfWeek\": [\n            \"https://schema.org/Monday\",\n            \"https://schema.org/Tuesday\",\n            \"https://schema.org/Wednesday\",\n            \"https://schema.org/Thursday\",\n            \"https://schema.org/Friday\"\n          ],\n          \"opens\": \"06:00\"\n        }\n      ],\n      \"telephone\": \"(520) 675 5151\"\n    },\n    {\n      \"@type\": \"WebPage\",\n      \"description\": \"Professional structural framing for select projects throughout the Phoenix metropolitan area.\",\n      \"mainEntity\": {\n        \"@id\": \"#business\"\n      },\n      \"name\": \"Framing Contractor Serving the Greater Phoenix Valley\"\n    }\n  ]\n}"
    ],
-   "word_count": 675,
+   "word_count": 663,
    "links": [
     {
      "href": "tel:+15206755151",
@@ -5772,22 +5776,22 @@
    "headers": {
     "cache-control": "max-age=60, stale-while-revalidate=30, stale-if-error=1800",
     "cf-cache-status": "DYNAMIC",
-    "cf-ray": "a6ac8be029f24a0b-IAD",
+    "cf-ray": "a6ad771cb833af3f-IAD",
     "connection": "close\nkeep-alive",
     "content-encoding": "br",
     "content-type": "text/html;charset=utf-8",
-    "date": "Wed, 16 Dec 2026 09:08:57 GMT",
+    "date": "Wed, 16 Dec 2026 11:49:33 GMT",
     "server": "cloudflare",
-    "server-timing": "cfCacheStatus;desc=\"DYNAMIC\"\ncfEdge;dur=10,cfOrigin;dur=551",
+    "server-timing": "cfCacheStatus;desc=\"DYNAMIC\"\ncfEdge;dur=11,cfOrigin;dur=1523",
     "transfer-encoding": "chunked",
     "vary": "Accept-Encoding",
     "via": "1.1 google",
-    "x-cloud-trace-context": "634b8d2c42095a9c088a3453e21dff51",
+    "x-cloud-trace-context": "7154e0fb0858b6b81502a6d8d6445596",
     "x-ghl-cache": "MISS",
     "x-ghl-serve-region": "us"
    },
-   "raw_html_bytes": 562209,
-   "render_ms": 4608,
+   "raw_html_bytes": 562171,
+   "render_ms": 5783,
    "file": "pages/VailAZ.html",
    "title": "Framing Contractor Vail AZ | Residential & Commercial Experts",
    "meta_description": "Trusted framing contractor in Vail, AZ. Residential & commercial framing experts. Licensed, bonded & insured. Free estimates available.",
@@ -5817,7 +5821,7 @@
    "jsonld": [
     "{\n  \"@context\": \"https://schema.org\",\n  \"@graph\": [\n    {\n      \"@type\": \"WebPage\",\n      \"description\": \"Professional framing contractor serving Tucson and throughout Arizona for over 30 years. Licensed, Bonded \\u0026 Insured ROC 362618\",\n      \"headline\": \"Framing Contractor in Vail, AZ\",\n      \"image\": \"https://assets.cdn.filesafe.space/en3oNO4kfKzVSByVwBPS/media/69bc15150a31c717fe2cab2e.png\",\n      \"mainEntity\": {\n        \"@type\": \"HomeAndConstructionBusiness\",\n        \"address\": {\n          \"@type\": \"PostalAddress\",\n          \"addressCountry\": \"US\",\n          \"addressLocality\": \"Tucson\",\n          \"addressRegion\": \"AZ\"\n        },\n        \"areaServed\": [\n          \"Tucson, AZ\",\n          \"Vail, AZ\",\n          \"Marana, AZ\",\n          \"Green Valley, AZ\",\n          \"Tubac, AZ\",\n          \"Rio Rico, AZ\",\n          \"Nogales, AZ\",\n          \"Benson, AZ\",\n          \"Sahuarita, AZ\",\n          \"Phoenix Valley, AZ\"\n        ],\n        \"description\": \"Professional framing contractor serving Tucson and throughout Arizona for over 30 years. Licensed, Bonded \\u0026 Insured ROC 362618\",\n        \"email\": \"albert@prestigeazcarpentry.com\",\n        \"image\": \"https://assets.cdn.filesafe.space/en3oNO4kfKzVSByVwBPS/media/69bc15150a31c717fe2cab2e.png\",\n        \"logo\": \"https://storage.googleapis.com/msgsndr/YzdUoBRFcujSI4N6tUdf/media/68c02a057cf8d6b9057abd86.png\",\n        \"makesOffer\": [\n          {\n            \"@type\": \"Offer\",\n            \"itemOffered\": {\n              \"@type\": \"Service\",\n              \"name\": \"Custom home framing\"\n            }\n          },\n          {\n            \"@type\": \"Offer\",\n            \"itemOffered\": {\n              \"@type\": \"Service\",\n              \"name\": \"Residential structural framing\"\n            }\n          },\n          {\n            \"@type\": \"Offer\",\n            \"itemOffered\": {\n              \"@type\": \"Service\",\n              \"name\": \"Home additions\"\n            }\n          },\n          {\n            \"@type\": \"Offer\",\n            \"itemOffered\": {\n              \"@type\": \"Service\",\n              \"name\": \"Remodeling framing\"\n            }\n          },\n          {\n            \"@type\": \"Offer\",\n            \"itemOffered\": {\n              \"@type\": \"Service\",\n              \"name\": \"Contractor framing support\"\n            }\n          },\n          {\n            \"@type\": \"Offer\",\n            \"itemOffered\": {\n              \"@type\": \"Service\",\n              \"name\": \"Commercial framing\"\n            }\n          },\n          {\n            \"@type\": \"Offer\",\n            \"itemOffered\": {\n              \"@type\": \"Service\",\n              \"name\": \"Renovations\"\n            }\n          }\n        ],\n        \"name\": \"Prestige Carpentry\",\n        \"openingHoursSpecification\": [\n          {\n            \"@type\": \"OpeningHoursSpecification\",\n            \"closes\": \"18:00\",\n            \"dayOfWeek\": [\n              \"Monday\",\n              \"Tuesday\",\n              \"Wednesday\",\n              \"Thursday\",\n              \"Friday\"\n            ],\n            \"opens\": \"06:00\"\n          }\n        ],\n        \"telephone\": \"+1-520-675-5151\"\n      },\n      \"name\": \"Framing Contractor in Vail, AZ\"\n    }\n  ]\n}"
    ],
-   "word_count": 647,
+   "word_count": 635,
    "links": [
     {
      "href": "tel:+15206755151",
@@ -6209,22 +6213,22 @@
    "headers": {
     "cache-control": "max-age=60, stale-while-revalidate=30, stale-if-error=1800",
     "cf-cache-status": "DYNAMIC",
-    "cf-ray": "a6ac8bfdbdecd471-IAD",
+    "cf-ray": "a6ad77415eac6124-IAD",
     "connection": "close\nkeep-alive",
     "content-encoding": "br",
     "content-type": "text/html;charset=utf-8",
-    "date": "Wed, 16 Dec 2026 09:09:02 GMT",
+    "date": "Wed, 16 Dec 2026 11:49:38 GMT",
     "server": "cloudflare",
-    "server-timing": "cfCacheStatus;desc=\"DYNAMIC\"\ncfEdge;dur=10,cfOrigin;dur=945",
+    "server-timing": "cfCacheStatus;desc=\"DYNAMIC\"\ncfEdge;dur=11,cfOrigin;dur=688",
     "transfer-encoding": "chunked",
     "vary": "Accept-Encoding",
     "via": "1.1 google",
-    "x-cloud-trace-context": "3ebc00c4e6fd51a5fca6dc49033e3e32",
+    "x-cloud-trace-context": "7214fdd1f731abf32d9fa551b9fbeac6",
     "x-ghl-cache": "MISS",
     "x-ghl-serve-region": "us"
    },
-   "raw_html_bytes": 555678,
-   "render_ms": 5252,
+   "raw_html_bytes": 555640,
+   "render_ms": 4628,
    "file": "pages/GreenValleyAZ.html",
    "title": "Framing Contractor Green Valley AZ | Residential & Commercial",
    "meta_description": "Reliable framing contractor in Green Valley, AZ. Residential & commercial framing experts. Licensed, bonded & insured. Free estimates available.",
@@ -6254,7 +6258,7 @@
    "jsonld": [
     "{\n  \"@context\": \"https://schema.org\",\n  \"@graph\": [\n    {\n      \"@type\": \"WebPage\",\n      \"description\": \"Trusted framing services in Green Valley, Arizona\",\n      \"mainEntity\": {\n        \"@type\": \"HomeAndConstructionBusiness\",\n        \"address\": {\n          \"@type\": \"PostalAddress\",\n          \"addressLocality\": \"Tucson\",\n          \"addressRegion\": \"AZ\"\n        },\n        \"areaServed\": [\n          \"Tucson\",\n          \"Vail\",\n          \"Marana\",\n          \"Green Valley\",\n          \"Tubac\",\n          \"Rio Rico\",\n          \"Nogales\",\n          \"Benson\",\n          \"Sahuarita\",\n          \"Phoenix Valley\"\n        ],\n        \"description\": \"We provide dependable framing services in Green Valley, Arizona, helping contractors and homeowners complete construction projects with strong, precise structural framing. With over 30 years of framing experience, our team has the expertise needed to handle a wide range of projects, from residential renovations to new construction framing. As a licensed, bonded, and insured contractor (ROC 362618), we bring professionalism and reliability to every project we take on.\",\n        \"email\": \"albert@prestigeazcarpentry.com\",\n        \"identifier\": {\n          \"@type\": \"PropertyValue\",\n          \"propertyID\": \"ROC\",\n          \"value\": \"362618\"\n        },\n        \"image\": \"https://assets.cdn.filesafe.space/en3oNO4kfKzVSByVwBPS/media/69bc15150a31c717fe2cab2e.png\",\n        \"logo\": \"https://storage.googleapis.com/msgsndr/YzdUoBRFcujSI4N6tUdf/media/68c02a057cf8d6b9057abd86.png\",\n        \"name\": \"Prestige Carpentry\",\n        \"openingHours\": [\n          \"Mo-Fr 06:00-18:00\"\n        ],\n        \"telephone\": \"(520) 675 5151\"\n      },\n      \"name\": \"Framing Contractor in Green Valley, AZ\"\n    }\n  ]\n}"
    ],
-   "word_count": 622,
+   "word_count": 610,
    "links": [
     {
      "href": "tel:+15206755151",
@@ -6646,22 +6650,22 @@
    "headers": {
     "cache-control": "max-age=60, stale-while-revalidate=30, stale-if-error=1800",
     "cf-cache-status": "DYNAMIC",
-    "cf-ray": "a6ac8c1e7c7fc99d-IAD",
+    "cf-ray": "a6ad775e3b1baf3f-IAD",
     "connection": "close\nkeep-alive",
     "content-encoding": "br",
     "content-type": "text/html;charset=utf-8",
-    "date": "Wed, 16 Dec 2026 09:09:08 GMT",
+    "date": "Wed, 16 Dec 2026 11:49:43 GMT",
     "server": "cloudflare",
-    "server-timing": "cfCacheStatus;desc=\"DYNAMIC\"\ncfEdge;dur=4,cfOrigin;dur=1065",
+    "server-timing": "cfCacheStatus;desc=\"DYNAMIC\"\ncfEdge;dur=12,cfOrigin;dur=576",
     "transfer-encoding": "chunked",
     "vary": "Accept-Encoding",
     "via": "1.1 google",
-    "x-cloud-trace-context": "b6bdcedefbd74264a7a607d50448feb0",
+    "x-cloud-trace-context": "6db6fd8464694a84ff550bed759807dd",
     "x-ghl-cache": "MISS",
     "x-ghl-serve-region": "us"
    },
-   "raw_html_bytes": 555075,
-   "render_ms": 5213,
+   "raw_html_bytes": 555037,
+   "render_ms": 4568,
    "file": "pages/RioRicOAZ.html",
    "title": "Framing Contractor Rio Rico AZ | Residential & Commercial",
    "meta_description": "Expert framing contractor in Rio Rico, AZ. Residential & commercial framing services. Licensed, bonded & insured. Free estimates available.",
@@ -6691,7 +6695,7 @@
    "jsonld": [
     "{\n  \"@context\": \"https://schema.org\",\n  \"@graph\": [\n    {\n      \"@type\": \"GeneralContractor\",\n      \"address\": {\n        \"@type\": \"PostalAddress\",\n        \"addressLocality\": \"Tucson\",\n        \"addressRegion\": \"AZ\"\n      },\n      \"areaServed\": [\n        \"Tucson\",\n        \"Vail\",\n        \"Marana\",\n        \"Green Valley\",\n        \"Tubac\",\n        \"Rio Rico\",\n        \"Nogales\",\n        \"Benson\",\n        \"Sahuarita\",\n        \"Phoenix Valley\"\n      ],\n      \"description\": \"Professional framing contractor serving Tucson and throughout Arizona for over 30 years. Licensed, Bonded \\u0026 Insured ROC 362618\",\n      \"email\": \"albert@prestigeazcarpentry.com\",\n      \"identifier\": {\n        \"@type\": \"PropertyValue\",\n        \"name\": \"ROC\",\n        \"value\": \"362618\"\n      },\n      \"image\": \"https://assets.cdn.filesafe.space/en3oNO4kfKzVSByVwBPS/media/69bc15150a31c717fe2cab2e.png\",\n      \"logo\": {\n        \"@type\": \"ImageObject\",\n        \"url\": \"https://storage.googleapis.com/msgsndr/YzdUoBRFcujSI4N6tUdf/media/68c02a057cf8d6b9057abd86.png\"\n      },\n      \"name\": \"Prestige Carpentry\",\n      \"openingHoursSpecification\": [\n        {\n          \"@type\": \"OpeningHoursSpecification\",\n          \"closes\": \"18:00\",\n          \"dayOfWeek\": [\n            \"https://schema.org/Monday\",\n            \"https://schema.org/Tuesday\",\n            \"https://schema.org/Wednesday\",\n            \"https://schema.org/Thursday\",\n            \"https://schema.org/Friday\"\n          ],\n          \"opens\": \"06:00\"\n        }\n      ],\n      \"telephone\": \"(520) 675 5151\"\n    }\n  ]\n}"
    ],
-   "word_count": 615,
+   "word_count": 603,
    "links": [
     {
      "href": "tel:+15206755151",
@@ -7083,22 +7087,22 @@
    "headers": {
     "cache-control": "max-age=60, stale-while-revalidate=30, stale-if-error=1800",
     "cf-cache-status": "DYNAMIC",
-    "cf-ray": "a6ac8c3fda6c4a0b-IAD",
+    "cf-ray": "a6ad777afc0baf3f-IAD",
     "connection": "close\nkeep-alive",
     "content-encoding": "br",
     "content-type": "text/html;charset=utf-8",
-    "date": "Wed, 16 Dec 2026 09:09:13 GMT",
+    "date": "Wed, 16 Dec 2026 11:49:48 GMT",
     "server": "cloudflare",
-    "server-timing": "cfCacheStatus;desc=\"DYNAMIC\"\ncfEdge;dur=9,cfOrigin;dur=1581",
+    "server-timing": "cfCacheStatus;desc=\"DYNAMIC\"\ncfEdge;dur=7,cfOrigin;dur=847",
     "transfer-encoding": "chunked",
     "vary": "Accept-Encoding",
     "via": "1.1 google",
-    "x-cloud-trace-context": "3567f7570c0c37421fe0204dc5b17fac",
+    "x-cloud-trace-context": "c7aa69886d0c5d6a485f01c520a9720b",
     "x-ghl-cache": "MISS",
     "x-ghl-serve-region": "us"
    },
-   "raw_html_bytes": 556783,
-   "render_ms": 5659,
+   "raw_html_bytes": 556745,
+   "render_ms": 4750,
    "file": "pages/FramingContractorinBensonAZ.html",
    "title": "Framing Contractor Benson AZ | Residential & Commercial",
    "meta_description": "Trusted framing contractor in Benson, AZ. Residential & commercial framing experts. Licensed, bonded & insured. Free estimates available.",
@@ -7128,7 +7132,7 @@
    "jsonld": [
     "{\n  \"@context\": \"https://schema.org\",\n  \"@graph\": [\n    {\n      \"@id\": \"#business\",\n      \"@type\": \"HomeAndConstructionBusiness\",\n      \"address\": {\n        \"@type\": \"PostalAddress\",\n        \"addressCountry\": \"US\",\n        \"addressLocality\": \"Tucson\",\n        \"addressRegion\": \"AZ\"\n      },\n      \"areaServed\": [\n        \"Tucson\",\n        \"Vail\",\n        \"Marana\",\n        \"Green Valley\",\n        \"Tubac\",\n        \"Rio Rico\",\n        \"Nogales\",\n        \"Benson\",\n        \"Sahuarita\",\n        \"Phoenix Valley\"\n      ],\n      \"description\": \"We provide professional framing services in Benson, Arizona, supporting residential construction projects with high-quality structural framing. With over 30 years of experience, our team understands the importance of building strong, accurate structural frameworks that serve as the foundation of every successful construction project. Licensed, Bonded \\u0026 Insured ROC 362618.\",\n      \"email\": \"albert@prestigeazcarpentry.com\",\n      \"identifier\": {\n        \"@type\": \"PropertyValue\",\n        \"name\": \"ROC\",\n        \"value\": \"362618\"\n      },\n      \"image\": [\n        \"https://assets.cdn.filesafe.space/en3oNO4kfKzVSByVwBPS/media/69bc15150a31c717fe2cab2e.png\"\n      ],\n      \"logo\": {\n        \"@type\": \"ImageObject\",\n        \"url\": \"https://storage.googleapis.com/msgsndr/YzdUoBRFcujSI4N6tUdf/media/68c02a057cf8d6b9057abd86.png\"\n      },\n      \"name\": \"Prestige Carpentry\",\n      \"openingHoursSpecification\": [\n        {\n          \"@type\": \"OpeningHoursSpecification\",\n          \"closes\": \"18:00\",\n          \"dayOfWeek\": [\n            \"https://schema.org/Monday\",\n            \"https://schema.org/Tuesday\",\n            \"https://schema.org/Wednesday\",\n            \"https://schema.org/Thursday\",\n            \"https://schema.org/Friday\"\n          ],\n          \"opens\": \"06:00\"\n        }\n      ],\n      \"telephone\": \"+1-520-675-5151\"\n    },\n    {\n      \"@id\": \"#service-framing\",\n      \"@type\": \"Service\",\n      \"description\": \"Custom home framing; Residential structural framing; Home additions; Renovation framing; Contractor framing support.\",\n      \"name\": \"Framing Services in Benson\",\n      \"provider\": {\n        \"@id\": \"#business\"\n      }\n    },\n    {\n      \"@type\": \"WebPage\",\n      \"description\": \"Custom home and residential framing in Benson, Arizona\",\n      \"mainEntity\": {\n        \"@id\": \"#service-framing\"\n      },\n      \"name\": \"Framing Contractor in Benson, AZ\"\n    }\n  ]\n}"
    ],
-   "word_count": 613,
+   "word_count": 601,
    "links": [
     {
      "href": "tel:+15206755151",
@@ -7520,22 +7524,22 @@
    "headers": {
     "cache-control": "max-age=60, stale-while-revalidate=30, stale-if-error=1800",
     "cf-cache-status": "DYNAMIC",
-    "cf-ray": "a6ac8c63abef3c60-IAD",
+    "cf-ray": "a6ad77993dd5819a-IAD",
     "connection": "close\nkeep-alive",
     "content-encoding": "br",
     "content-type": "text/html;charset=utf-8",
-    "date": "Wed, 16 Dec 2026 09:09:18 GMT",
+    "date": "Wed, 16 Dec 2026 11:49:52 GMT",
     "server": "cloudflare",
-    "server-timing": "cfCacheStatus;desc=\"DYNAMIC\"\ncfEdge;dur=10,cfOrigin;dur=609",
+    "server-timing": "cfCacheStatus;desc=\"DYNAMIC\"\ncfEdge;dur=20,cfOrigin;dur=603",
     "transfer-encoding": "chunked",
     "vary": "Accept-Encoding",
     "via": "1.1 google",
-    "x-cloud-trace-context": "00d18db006b44d639cacab35b8d40845",
+    "x-cloud-trace-context": "e8d522b7d609a972343c4c150ca27fdd",
     "x-ghl-cache": "MISS",
     "x-ghl-serve-region": "us"
    },
-   "raw_html_bytes": 490333,
-   "render_ms": 4665,
+   "raw_html_bytes": 490295,
+   "render_ms": 4657,
    "file": "pages/FrequentlyAskedQuestions.html",
    "title": "Framing Contractor FAQ Tucson AZ | Common Questions Answered",
    "meta_description": "Get answers to common framing questions in Tucson, AZ. Learn about costs, timelines, materials & more from licensed framing experts.",
@@ -7563,7 +7567,7 @@
    "jsonld": [
     "{\n  \"@context\": \"https://schema.org\",\n  \"@graph\": [\n    {\n      \"@type\": \"HomeAndConstructionBusiness\",\n      \"address\": {\n        \"@type\": \"PostalAddress\",\n        \"addressCountry\": \"US\",\n        \"addressLocality\": \"Tucson\",\n        \"addressRegion\": \"AZ\"\n      },\n      \"areaServed\": [\n        \"Tucson\",\n        \"Vail\",\n        \"Marana\",\n        \"Green Valley\",\n        \"Tubac\",\n        \"Rio Rico\",\n        \"Nogales\",\n        \"Benson\",\n        \"Sahuarita\",\n        \"Phoenix Valley\"\n      ],\n      \"contactPoint\": {\n        \"@type\": \"ContactPoint\",\n        \"contactType\": \"customer service\",\n        \"email\": \"albert@prestigeazcarpentry.com\",\n        \"telephone\": \"+1-520-675-5151\"\n      },\n      \"description\": \"Professional framing contractor serving Tucson and throughout Arizona for over 30 years. Licensed, Bonded \\u0026 Insured ROC 362618\",\n      \"email\": \"albert@prestigeazcarpentry.com\",\n      \"image\": \"https://assets.cdn.filesafe.space/en3oNO4kfKzVSByVwBPS/media/69bc15150a31c717fe2cab2e.png\",\n      \"logo\": \"https://storage.googleapis.com/msgsndr/YzdUoBRFcujSI4N6tUdf/media/68c02a057cf8d6b9057abd86.png\",\n      \"name\": \"Prestige Carpentry\",\n      \"openingHoursSpecification\": [\n        {\n          \"@type\": \"OpeningHoursSpecification\",\n          \"closes\": \"18:00\",\n          \"dayOfWeek\": [\n            \"https://schema.org/Monday\",\n            \"https://schema.org/Tuesday\",\n            \"https://schema.org/Wednesday\",\n            \"https://schema.org/Thursday\",\n            \"https://schema.org/Friday\"\n          ],\n          \"opens\": \"06:00\"\n        }\n      ],\n      \"service\": [\n        {\n          \"@type\": \"Service\",\n          \"name\": \"Custom Home Framing\"\n        },\n        {\n          \"@type\": \"Service\",\n          \"name\": \"Commercial Framing\"\n        },\n        {\n          \"@type\": \"Service\",\n          \"name\": \"Renovations\"\n        },\n        {\n          \"@type\": \"Service\",\n          \"name\": \"Home Additions\"\n        },\n        {\n          \"@type\": \"Service\",\n          \"name\": \"Structural Framing for New Construction\"\n        }\n      ],\n      \"telephone\": \"+1-520-675-5151\"\n    },\n    {\n      \"@type\": \"FAQPage\",\n      \"mainEntity\": [\n        {\n          \"@type\": \"Question\",\n          \"acceptedAnswer\": {\n            \"@type\": \"Answer\",\n            \"text\": \"A framing contractor builds the structural framework of a building. This includes constructing the walls, floors, roof systems, and structural supports that form the skeleton of a home or commercial building. Proper framing ensures the structure is strong, level, and built according to architectural plans and building codes. With more than 30 years of framing experience, our team provides precise structural framing that serves as the foundation for successful construction projects.\"\n          },\n          \"name\": \"What does a framing contractor do?\"\n        },\n        {\n          \"@type\": \"Question\",\n          \"acceptedAnswer\": {\n            \"@type\": \"Answer\",\n            \"text\": \"We provide framing services throughout Southern Arizona and across the state. Our primary service areas include Tucson, Vail, Marana, Green Valley, Tubac, Rio Rico, Nogales, Benson, and surrounding communities. We also take on select projects throughout the Greater Phoenix Valley.\"\n          },\n          \"name\": \"What areas do you work in?\"\n        },\n        {\n          \"@type\": \"Question\",\n          \"acceptedAnswer\": {\n            \"@type\": \"Answer\",\n            \"text\": \"We handle custom home framing, commercial wood framing, home additions, renovation and remodeling framing, multi-unit residential framing, and structural framing for new construction. Whether it's a large custom home, commercial project, or residential addition, we bring the experience and craftsmanship needed.\"\n          },\n          \"name\": \"What types of framing projects do you handle?\"\n        },\n        {\n          \"@type\": \"Question\",\n          \"acceptedAnswer\": {\n            \"@type\": \"Answer\",\n            \"text\": \"Yes. We are a licensed, bonded, and insured Arizona framing contractor (ROC 362618). Our team follows professional construction standards and building codes to ensure every framing project is completed safely and correctly.\"\n          },\n          \"name\": \"Are you licensed to perform framing work in Arizona?\"\n        },\n        {\n          \"@type\": \"Question\",\n          \"acceptedAnswer\": {\n            \"@type\": \"Answer\",\n            \"text\": \"Yes. Custom home framing is one of our specialties. With more than 30 years of experience in residential construction, we work closely with builders, contractors, and homeowners to frame custom homes of all sizes.\"\n          },\n          \"name\": \"Do you offer custom home framing?\"\n        },\n        {\n          \"@type\": \"Question\",\n          \"acceptedAnswer\": {\n            \"@type\": \"Answer\",\n            \"text\": \"The timeline depends on the size and complexity of the project. A typical custom home framing project can take several weeks, while smaller additions or renovations may be completed in days. We always communicate timelines clearly with our clients.\"\n          },\n          \"name\": \"How long does a framing project typically take?\"\n        },\n        {\n          \"@type\": \"Question\",\n          \"acceptedAnswer\": {\n            \"@type\": \"Answer\",\n            \"text\": \"Absolutely. We regularly work alongside general contractors, builders, architects, and project managers. Clear communication and coordination are core to how we operate on every job.\"\n          },\n          \"name\": \"Do you work with general contractors?\"\n        },\n        {\n          \"@type\": \"Question\",\n          \"acceptedAnswer\": {\n            \"@type\": \"Answer\",\n            \"text\": \"Absolutely. We regularly work alongside general contractors, builders, architects, and project managers. Clear communication and coordination are core to how we operate on every job.\"\n          },\n          \"name\": \"What makes Prestige Carpentry different from other framing contractors?\"\n        }\n      ]\n    }\n  ]\n}"
    ],
-   "word_count": 741,
+   "word_count": 729,
    "links": [
     {
      "href": "tel:+15206755151",
@@ -7950,22 +7954,22 @@
    "headers": {
     "cache-control": "max-age=60, stale-while-revalidate=30, stale-if-error=1800",
     "cf-cache-status": "DYNAMIC",
-    "cf-ray": "a6ac8c812fb7e615-IAD",
+    "cf-ray": "a6ad77b68fa27fe2-IAD",
     "connection": "close\nkeep-alive",
     "content-encoding": "br",
     "content-type": "text/html;charset=utf-8",
-    "date": "Wed, 16 Dec 2026 09:09:23 GMT",
+    "date": "Wed, 16 Dec 2026 11:49:57 GMT",
     "server": "cloudflare",
-    "server-timing": "cfCacheStatus;desc=\"DYNAMIC\"\ncfEdge;dur=6,cfOrigin;dur=523",
+    "server-timing": "cfCacheStatus;desc=\"DYNAMIC\"\ncfEdge;dur=21,cfOrigin;dur=628",
     "transfer-encoding": "chunked",
     "vary": "Accept-Encoding",
     "via": "1.1 google",
-    "x-cloud-trace-context": "714ce7c8fc1105c91f8e8b25bbc85ab0",
+    "x-cloud-trace-context": "da16f4032bd69ae4c8cd0072fcd6dc3f",
     "x-ghl-cache": "MISS",
     "x-ghl-serve-region": "us"
    },
-   "raw_html_bytes": 486789,
-   "render_ms": 4535,
+   "raw_html_bytes": 486751,
+   "render_ms": 4816,
    "file": "pages/OurProjects.html",
    "title": "Our Projects | Framing Contractor Tucson AZ Portfolio",
    "meta_description": "View our framing projects in Tucson, AZ. Custom homes, remodels & commercial builds. Quality craftsmanship from licensed framing experts.",
@@ -7993,7 +7997,7 @@
    "jsonld": [
     "{\n  \"@context\": \"https://schema.org\",\n  \"@graph\": [\n    {\n      \"@type\": \"HomeAndConstructionBusiness\",\n      \"address\": {\n        \"@type\": \"PostalAddress\",\n        \"addressCountry\": \"US\",\n        \"addressLocality\": \"Tucson\",\n        \"addressRegion\": \"AZ\"\n      },\n      \"areaServed\": [\n        \"Tucson\",\n        \"Vail\",\n        \"Marana\",\n        \"Green Valley\",\n        \"Tubac\",\n        \"Rio Rico\",\n        \"Nogales\",\n        \"Benson\",\n        \"Sahuarita\",\n        \"Phoenix Valley\"\n      ],\n      \"description\": \"Professional framing contractor serving Tucson and throughout Arizona for over 30 years. Licensed, Bonded \\u0026 Insured ROC 362618\",\n      \"email\": \"albert@prestigeazcarpentry.com\",\n      \"geo\": {\n        \"@type\": \"GeoCoordinates\",\n        \"latitude\": 32.2226,\n        \"longitude\": -110.9747\n      },\n      \"image\": [\n        \"https://assets.cdn.filesafe.space/en3oNO4kfKzVSByVwBPS/media/69bc15150a31c717fe2cab2e.png\",\n        \"https://storage.googleapis.com/msgsndr/YzdUoBRFcujSI4N6tUdf/media/68c02a057cf8d6b9057abd86.png\"\n      ],\n      \"logo\": {\n        \"@type\": \"ImageObject\",\n        \"url\": \"https://storage.googleapis.com/msgsndr/YzdUoBRFcujSI4N6tUdf/media/68c02a057cf8d6b9057abd86.png\"\n      },\n      \"name\": \"Prestige Carpentry\",\n      \"openingHoursSpecification\": [\n        {\n          \"@type\": \"OpeningHoursSpecification\",\n          \"closes\": \"18:00\",\n          \"dayOfWeek\": [\n            \"https://schema.org/Monday\",\n            \"https://schema.org/Tuesday\",\n            \"https://schema.org/Wednesday\",\n            \"https://schema.org/Thursday\",\n            \"https://schema.org/Friday\"\n          ],\n          \"opens\": \"06:00\"\n        }\n      ],\n      \"priceRange\": \"$$$\",\n      \"telephone\": \"+1-520-675-5151\",\n      \"url\": \"https://prestigeazcarpentry.com\"\n    }\n  ]\n}"
    ],
-   "word_count": 564,
+   "word_count": 552,
    "links": [
     {
      "href": "tel:+15206755151",
@@ -8560,21 +8564,22 @@
    "headers": {
     "cache-control": "max-age=60, stale-while-revalidate=30, stale-if-error=1800",
     "cf-cache-status": "DYNAMIC",
-    "cf-ray": "a6ac8c9d9ff1e615-IAD",
+    "cf-ray": "a6ad77d53df2e613-IAD",
     "connection": "close\nkeep-alive",
     "content-encoding": "br",
-    "content-type": "text/html; charset=utf-8",
-    "date": "Wed, 16 Dec 2026 09:09:27 GMT",
+    "content-type": "text/html;charset=utf-8",
+    "date": "Wed, 16 Dec 2026 11:50:02 GMT",
     "server": "cloudflare",
-    "server-timing": "cfCacheStatus;desc=\"DYNAMIC\"\ncfEdge;dur=4,cfOrigin;dur=35",
+    "server-timing": "cfCacheStatus;desc=\"DYNAMIC\"\ncfEdge;dur=16,cfOrigin;dur=999",
     "transfer-encoding": "chunked",
     "vary": "Accept-Encoding",
     "via": "1.1 google",
-    "x-ghl-cache": "HIT",
+    "x-cloud-trace-context": "babbd0629680263135cdfc337c883b28",
+    "x-ghl-cache": "MISS",
     "x-ghl-serve-region": "us"
    },
-   "raw_html_bytes": 549624,
-   "render_ms": 4394,
+   "raw_html_bytes": 549581,
+   "render_ms": 5537,
    "file": "pages/contact.html",
    "title": "Request a Framing Estimate Tucson AZ | Free Project Quote",
    "meta_description": "Request a free framing estimate in Tucson, AZ. Residential & commercial projects. Licensed, bonded & insured contractors. Fast response.",
@@ -8603,7 +8608,7 @@
    "jsonld": [
     "{\n  \"@context\": \"https://schema.org\",\n  \"@graph\": [\n    {\n      \"@id\": \"#prestige-carpentry\",\n      \"@type\": \"GeneralContractor\",\n      \"address\": {\n        \"@type\": \"PostalAddress\",\n        \"addressCountry\": \"US\",\n        \"addressLocality\": \"Tucson\",\n        \"addressRegion\": \"AZ\"\n      },\n      \"areaServed\": [\n        \"Tucson, AZ\",\n        \"Vail, AZ\",\n        \"Marana, AZ\",\n        \"Green Valley, AZ\",\n        \"Tubac, AZ\",\n        \"Rio Rico, AZ\",\n        \"Nogales, AZ\",\n        \"Benson, AZ\",\n        \"Sahuarita, AZ\",\n        \"Phoenix Valley, AZ\"\n      ],\n      \"contactPoint\": {\n        \"@type\": \"ContactPoint\",\n        \"contactType\": \"Customer Service\",\n        \"email\": \"albert@prestigeazcarpentry.com\",\n        \"telephone\": \"+1-520-675-5151\"\n      },\n      \"description\": \"Professional framing contractor serving Tucson and throughout Arizona for over 30 years. Licensed, Bonded \\u0026 Insured ROC 362618\",\n      \"email\": \"albert@prestigeazcarpentry.com\",\n      \"image\": [\n        \"https://assets.cdn.filesafe.space/en3oNO4kfKzVSByVwBPS/media/69bc15150a31c717fe2cab2e.png\"\n      ],\n      \"logo\": {\n        \"@type\": \"ImageObject\",\n        \"url\": \"https://storage.googleapis.com/msgsndr/YzdUoBRFcujSI4N6tUdf/media/68c02a057cf8d6b9057abd86.png\"\n      },\n      \"name\": \"Prestige Carpentry\",\n      \"openingHoursSpecification\": [\n        {\n          \"@type\": \"OpeningHoursSpecification\",\n          \"closes\": \"18:00\",\n          \"dayOfWeek\": \"https://schema.org/Monday\",\n          \"opens\": \"06:00\"\n        },\n        {\n          \"@type\": \"OpeningHoursSpecification\",\n          \"closes\": \"18:00\",\n          \"dayOfWeek\": \"https://schema.org/Tuesday\",\n          \"opens\": \"06:00\"\n        },\n        {\n          \"@type\": \"OpeningHoursSpecification\",\n          \"closes\": \"18:00\",\n          \"dayOfWeek\": \"https://schema.org/Wednesday\",\n          \"opens\": \"06:00\"\n        },\n        {\n          \"@type\": \"OpeningHoursSpecification\",\n          \"closes\": \"18:00\",\n          \"dayOfWeek\": \"https://schema.org/Thursday\",\n          \"opens\": \"06:00\"\n        },\n        {\n          \"@type\": \"OpeningHoursSpecification\",\n          \"closes\": \"18:00\",\n          \"dayOfWeek\": \"https://schema.org/Friday\",\n          \"opens\": \"06:00\"\n        }\n      ],\n      \"telephone\": \"+1-520-675-5151\",\n      \"url\": \"https://prestigeazcarpentry.com\"\n    },\n    {\n      \"@type\": \"WebPage\",\n      \"description\": \"Get in touch to request a professional framing estimate from Prestige Carpentry serving Tucson and throughout Arizona.\",\n      \"headline\": \"Request Estimate\",\n      \"mainEntity\": {\n        \"@id\": \"#prestige-carpentry\"\n      },\n      \"name\": \"Request Estimate — Prestige Carpentry\"\n    }\n  ]\n}"
    ],
-   "word_count": 493,
+   "word_count": 481,
    "links": [
     {
      "href": "tel:+15206755151",
@@ -9000,22 +9005,22 @@
    "headers": {
     "cache-control": "max-age=60, stale-while-revalidate=30, stale-if-error=1800",
     "cf-cache-status": "DYNAMIC",
-    "cf-ray": "a6ac8cb9d8a515b7-IAD",
+    "cf-ray": "a6ad77f7b961211a-IAD",
     "connection": "close\nkeep-alive",
     "content-encoding": "br",
     "content-type": "text/html;charset=utf-8",
-    "date": "Wed, 16 Dec 2026 09:09:32 GMT",
+    "date": "Wed, 16 Dec 2026 11:50:08 GMT",
     "server": "cloudflare",
-    "server-timing": "cfCacheStatus;desc=\"DYNAMIC\"\ncfEdge;dur=18,cfOrigin;dur=610",
+    "server-timing": "cfCacheStatus;desc=\"DYNAMIC\"\ncfEdge;dur=7,cfOrigin;dur=1058",
     "transfer-encoding": "chunked",
     "vary": "Accept-Encoding",
     "via": "1.1 google",
-    "x-cloud-trace-context": "699cb9a948cafd348db5e159a5f942c1",
+    "x-cloud-trace-context": "81b623eb23803399ec19229c2270bdc9",
     "x-ghl-cache": "MISS",
     "x-ghl-serve-region": "us"
    },
-   "raw_html_bytes": 554848,
-   "render_ms": 4973,
+   "raw_html_bytes": 551319,
+   "render_ms": 5050,
    "file": "pages/ourservices.html",
    "title": "Our Framing Services Tucson AZ | Residential & Commercial",
    "meta_description": "Explore our framing services in Tucson, AZ. Custom homes, renovations & commercial projects. Licensed, bonded & insured framing experts.",
@@ -9045,9 +9050,9 @@
     "og:type": "website"
    },
    "jsonld": [
-    "{\n  \"@context\": \"https://schema.org\",\n  \"@graph\": [\n    {\n      \"@type\": \"HomeAndConstructionBusiness\",\n      \"name\": \"Prestige Carpentry\",\n      \"image\": \"https://assets.cdn.filesafe.space/en3oNO4kfKzVSByVwBPS/media/69bc15150a31c717fe2cab2e.png\",\n      \"logo\": \"https://storage.googleapis.com/msgsndr/YzdUoBRFcujSI4N6tUdf/media/68c02a057cf8d6b9057abd86.png\",\n      \"telephone\": \"(520) 675 5151\",\n      \"email\": \"albert@prestigeazcarpentry.com\",\n      \"address\": {\n        \"@type\": \"PostalAddress\",\n        \"addressLocality\": \"Tucson\",\n        \"addressRegion\": \"AZ\"\n      },\n      \"description\": \"Professional framing contractor serving Tucson and throughout Arizona for over 30 years. Licensed, Bonded \\u0026 Insured ROC 362618\",\n      \"openingHoursSpecification\": [\n        {\n          \"@type\": \"OpeningHoursSpecification\",\n          \"dayOfWeek\": \"https://schema.org/Monday\",\n          \"opens\": \"06:00\",\n          \"closes\": \"18:00\"\n        },\n        {\n          \"@type\": \"OpeningHoursSpecification\",\n          \"dayOfWeek\": \"https://schema.org/Tuesday\",\n          \"opens\": \"06:00\",\n          \"closes\": \"18:00\"\n        },\n        {\n          \"@type\": \"OpeningHoursSpecification\",\n          \"dayOfWeek\": \"https://schema.org/Wednesday\",\n          \"opens\": \"06:00\",\n          \"closes\": \"18:00\"\n        },\n        {\n          \"@type\": \"OpeningHoursSpecification\",\n          \"dayOfWeek\": \"https://schema.org/Thursday\",\n          \"opens\": \"06:00\",\n          \"closes\": \"18:00\"\n        },\n        {\n          \"@type\": \"OpeningHoursSpecification\",\n          \"dayOfWeek\": \"https://schema.org/Friday\",\n          \"opens\": \"06:00\",\n          \"closes\": \"18:00\"\n        }\n      ],\n      \"areaServed\": [\n        \"Tucson\",\n        \"Vail\",\n        \"Marana\",\n        \"Green Valley\",\n        \"Tubac\",\n        \"Rio Rico\",\n        \"Nogales\",\n        \"Benson\",\n        \"Sahuarita\",\n        \"Phoenix Valley\"\n      ],\n      \"service\": [\n        {\n          \"@type\": \"Service\",\n          \"name\": \"Custom Home Framing\",\n          \"description\": \"Building a custom home requires precision, experience, and craftsmanship. We specialize in custom home framing in Tucson, AZ, delivering structurally sound frameworks that builders and homeowners can rely on.\"\n        },\n        {\n          \"@type\": \"Service\",\n          \"name\": \"Commercial Framing\",\n          \"description\": \"Dependable commercial framing services in Tucson and Southern Arizona for builders, developers, and general contractors who require efficient and accurate structural framing.\"\n        },\n        {\n          \"@type\": \"Service\",\n          \"name\": \"Renovations\",\n          \"description\": \"Professional framing for renovation projects in Tucson, including structural modifications, wall reconfigurations, and opening expansions.\"\n        },\n        {\n          \"@type\": \"Service\",\n          \"name\": \"Home Additions\",\n          \"description\": \"Framing for home additions in Tucson, integrating new framing with existing structures for safe and efficient expansions.\"\n        }\n      ],\n      \"review\": [\n        {\n          \"@type\": \"Review\",\n          \"author\": {\n            \"@type\": \"Person\",\n            \"name\": \"Allen P.\"\n          },\n          \"reviewBody\": \"\\\"Albert is great to work with! We had Do It All Contracting complete a bathroom remodel of us. It was a great experience from beginning to end. Albert is really talented and made sure the whole thing went smoothly. He communicated well, gave us options, always showed up, and left everything clean. The whole crew was very respectful of our home. Albert was great to work with! Highly recommended!\\\"\",\n          \"reviewRating\": {\n            \"@type\": \"Rating\",\n            \"ratingValue\": 5,\n            \"bestRating\": 5\n          }\n        },\n        {\n          \"@type\": \"Review\",\n          \"author\": {\n            \"@type\": \"Person\",\n            \"name\": \"Ashwin Santiago\"\n          },\n          \"reviewBody\": \"\\\"Can't say enough good things. I hired Albert to do some commercial TIs on a new project for us. He was great to work with. Super reliable and I can tell he cares about the details. Can't say enough good things about working with him. Definitely will be doing our next project with him.\\\"\",\n          \"reviewRating\": {\n            \"@type\": \"Rating\",\n            \"ratingValue\": 5,\n            \"bestRating\": 5\n          }\n        },\n        {\n          \"@type\": \"Review\",\n          \"author\": {\n            \"@type\": \"Person\",\n            \"name\": \"Kaden Scott\"\n          },\n          \"reviewBody\": \"\\\"Finished product is outstanding! Albert and his team the framing, drywall, and tile for our remodeled kitchen. It's always a little daunting to start a project like this, but Jerry made it smooth all the way through. It turned out beautiful and the workmanship on the finished product is outstanding!\\\"\",\n          \"reviewRating\": {\n            \"@type\": \"Rating\",\n            \"ratingValue\": 5,\n            \"bestRating\": 5\n          }\n        }\n      ]\n    }\n  ]\n}"
+    "{\n  \"@context\": \"https://schema.org\",\n  \"@graph\": [\n    {\n      \"@type\": \"HomeAndConstructionBusiness\",\n      \"address\": {\n        \"@type\": \"PostalAddress\",\n        \"addressLocality\": \"Tucson\",\n        \"addressRegion\": \"AZ\"\n      },\n      \"areaServed\": [\n        \"Tucson\",\n        \"Vail\",\n        \"Marana\",\n        \"Green Valley\",\n        \"Tubac\",\n        \"Rio Rico\",\n        \"Nogales\",\n        \"Benson\",\n        \"Sahuarita\",\n        \"Phoenix Valley\"\n      ],\n      \"description\": \"Professional framing contractor serving Tucson and throughout Arizona for over 30 years. Licensed, Bonded \\u0026 Insured ROC 362618\",\n      \"email\": \"albert@prestigeazcarpentry.com\",\n      \"image\": \"https://assets.cdn.filesafe.space/en3oNO4kfKzVSByVwBPS/media/69bc15150a31c717fe2cab2e.png\",\n      \"logo\": \"https://storage.googleapis.com/msgsndr/YzdUoBRFcujSI4N6tUdf/media/68c02a057cf8d6b9057abd86.png\",\n      \"name\": \"Prestige Carpentry\",\n      \"openingHoursSpecification\": [\n        {\n          \"@type\": \"OpeningHoursSpecification\",\n          \"closes\": \"18:00\",\n          \"dayOfWeek\": \"https://schema.org/Monday\",\n          \"opens\": \"06:00\"\n        },\n        {\n          \"@type\": \"OpeningHoursSpecification\",\n          \"closes\": \"18:00\",\n          \"dayOfWeek\": \"https://schema.org/Tuesday\",\n          \"opens\": \"06:00\"\n        },\n        {\n          \"@type\": \"OpeningHoursSpecification\",\n          \"closes\": \"18:00\",\n          \"dayOfWeek\": \"https://schema.org/Wednesday\",\n          \"opens\": \"06:00\"\n        },\n        {\n          \"@type\": \"OpeningHoursSpecification\",\n          \"closes\": \"18:00\",\n          \"dayOfWeek\": \"https://schema.org/Thursday\",\n          \"opens\": \"06:00\"\n        },\n        {\n          \"@type\": \"OpeningHoursSpecification\",\n          \"closes\": \"18:00\",\n          \"dayOfWeek\": \"https://schema.org/Friday\",\n          \"opens\": \"06:00\"\n        }\n      ],\n      \"service\": [\n        {\n          \"@type\": \"Service\",\n          \"description\": \"Building a custom home requires precision, experience, and craftsmanship. We specialize in custom home framing in Tucson, AZ, delivering structurally sound frameworks that builders and homeowners can rely on.\",\n          \"name\": \"Custom Home Framing\"\n        },\n        {\n          \"@type\": \"Service\",\n          \"description\": \"Dependable commercial framing services in Tucson and Southern Arizona for builders, developers, and general contractors who require efficient and accurate structural framing.\",\n          \"name\": \"Commercial Framing\"\n        },\n        {\n          \"@type\": \"Service\",\n          \"description\": \"Professional framing for renovation projects in Tucson, including structural modifications, wall reconfigurations, and opening expansions.\",\n          \"name\": \"Renovations\"\n        },\n        {\n          \"@type\": \"Service\",\n          \"description\": \"Framing for home additions in Tucson, integrating new framing with existing structures for safe and efficient expansions.\",\n          \"name\": \"Home Additions\"\n        }\n      ],\n      \"telephone\": \"(520) 675 5151\"\n    }\n  ]\n}"
    ],
-   "word_count": 555,
+   "word_count": 543,
    "links": [
     {
      "href": "tel:+15206755151",
@@ -9454,22 +9459,22 @@
    "headers": {
     "cache-control": "max-age=60, stale-while-revalidate=30, stale-if-error=1800",
     "cf-cache-status": "DYNAMIC",
-    "cf-ray": "a6ac8cd91db615b7-IAD",
+    "cf-ray": "a6ad78178d80211a-IAD",
     "connection": "close\nkeep-alive",
     "content-encoding": "br",
     "content-type": "text/html;charset=utf-8",
-    "date": "Wed, 16 Dec 2026 09:09:37 GMT",
+    "date": "Wed, 16 Dec 2026 11:50:13 GMT",
     "server": "cloudflare",
-    "server-timing": "cfCacheStatus;desc=\"DYNAMIC\"\ncfEdge;dur=9,cfOrigin;dur=800",
+    "server-timing": "cfCacheStatus;desc=\"DYNAMIC\"\ncfEdge;dur=13,cfOrigin;dur=714",
     "transfer-encoding": "chunked",
     "vary": "Accept-Encoding",
     "via": "1.1 google",
-    "x-cloud-trace-context": "e1525f09f50863b66c48e8f0a569c478",
+    "x-cloud-trace-context": "156d0680cd61e6f8cc60a6288b7d1d14",
     "x-ghl-cache": "MISS",
     "x-ghl-serve-region": "us"
    },
-   "raw_html_bytes": 565054,
-   "render_ms": 4849,
+   "raw_html_bytes": 562224,
+   "render_ms": 4684,
    "file": "pages/sahuarita.html",
    "title": "Framing Contractor Sahuarita AZ | Custom Home & Commercial Framing",
    "meta_description": "Experienced framing contractor in Sahuarita, AZ with 30+ years in custom home, commercial, and addition framing. Licensed, bonded & insured. Call today.",
@@ -9497,9 +9502,9 @@
     "og:type": "website"
    },
    "jsonld": [
-    "{\n  \"@context\": \"https://schema.org\",\n  \"@graph\": [\n    {\n      \"@type\": \"HomeAndConstructionBusiness\",\n      \"name\": \"Prestige Carpentry\",\n      \"description\": \"Professional framing contractor serving Tucson, Sahuarita and throughout Arizona with over 30 years of experience. Licensed, Bonded \\u0026 Insured (ROC 362618).\",\n      \"telephone\": \"+1-520-675-5151\",\n      \"email\": \"albert@prestigeazcarpentry.com\",\n      \"image\": \"https://assets.cdn.filesafe.space/en3oNO4kfKzVSByVwBPS/media/69bc15150a31c717fe2cab2e.png\",\n      \"logo\": \"https://storage.googleapis.com/msgsndr/YzdUoBRFcujSI4N6tUdf/media/68c02a057cf8d6b9057abd86.png\",\n      \"address\": {\n        \"@type\": \"PostalAddress\",\n        \"addressLocality\": \"Tucson\",\n        \"addressRegion\": \"AZ\",\n        \"addressCountry\": \"US\"\n      },\n      \"openingHoursSpecification\": [\n        {\n          \"@type\": \"OpeningHoursSpecification\",\n          \"dayOfWeek\": [\n            \"https://schema.org/Monday\",\n            \"https://schema.org/Tuesday\",\n            \"https://schema.org/Wednesday\",\n            \"https://schema.org/Thursday\",\n            \"https://schema.org/Friday\"\n          ],\n          \"opens\": \"06:00\",\n          \"closes\": \"18:00\"\n        }\n      ],\n      \"service\": [\n        {\n          \"@type\": \"Service\",\n          \"name\": \"Custom home framing\"\n        },\n        {\n          \"@type\": \"Service\",\n          \"name\": \"Commercial wood framing\"\n        },\n        {\n          \"@type\": \"Service\",\n          \"name\": \"Home additions\"\n        },\n        {\n          \"@type\": \"Service\",\n          \"name\": \"Renovation framing\"\n        },\n        {\n          \"@type\": \"Service\",\n          \"name\": \"Structural framing and layout\"\n        }\n      ],\n      \"areaServed\": [\n        \"Tucson, AZ\",\n        \"Sahuarita, AZ\",\n        \"Vail, AZ\",\n        \"Marana, AZ\",\n        \"Green Valley, AZ\",\n        \"Tubac, AZ\",\n        \"Rio Rico, AZ\",\n        \"Nogales, AZ\",\n        \"Benson, AZ\",\n        \"Phoenix Valley, AZ\"\n      ],\n      \"review\": [\n        {\n          \"@type\": \"Review\",\n          \"author\": {\n            \"@type\": \"Person\",\n            \"name\": \"Allen P., Marketing Director\"\n          },\n          \"reviewBody\": \"\\\"Albert is great to work with!\\\" We had Do It All Contracting complete a bathroom remodel of us. It was a great experience from beginning to end. Albert is really talented and made sure the whole thing went smoothly. He communicated well, gave us options, always showed up, and left everything clean. The whole crew was very respectful of our home. Albert was great to work with! Highly recommended!\",\n          \"reviewRating\": {\n            \"@type\": \"Rating\",\n            \"ratingValue\": 5,\n            \"bestRating\": 5\n          }\n        },\n        {\n          \"@type\": \"Review\",\n          \"author\": {\n            \"@type\": \"Person\",\n            \"name\": \"Ashwin Santiago, CEO \\u0026 Founder\"\n          },\n          \"reviewBody\": \"\\\"Can't say enough good things\\\" I hired Albert to do some commercial TIs on a new project for us. He was great to work with. Super reliable and I can tell he cares about the details. Can't say enough good things about working with him. Definitely will be doing our next project with him.\",\n          \"reviewRating\": {\n            \"@type\": \"Rating\",\n            \"ratingValue\": 5,\n            \"bestRating\": 5\n          }\n        },\n        {\n          \"@type\": \"Review\",\n          \"author\": {\n            \"@type\": \"Person\",\n            \"name\": \"Kaden Scott, Sales Manager\"\n          },\n          \"reviewBody\": \"\\\"Finished product is outstanding!\\\" Albert and his team the framing, drywall, and tile for our remodeled kitchen. It's always a little daunting to start a project like this, but Jerry made it smooth all the way through. It turned out beautiful and the workmanship on the finished product is outstanding!\",\n          \"reviewRating\": {\n            \"@type\": \"Rating\",\n            \"ratingValue\": 5,\n            \"bestRating\": 5\n          }\n        }\n      ],\n      \"contactPoint\": {\n        \"@type\": \"ContactPoint\",\n        \"telephone\": \"+1-520-675-5151\",\n        \"contactType\": \"customer service\",\n        \"email\": \"albert@prestigeazcarpentry.com\"\n      }\n    }\n  ]\n}"
+    "{\n  \"@context\": \"https://schema.org\",\n  \"@graph\": [\n    {\n      \"@type\": \"HomeAndConstructionBusiness\",\n      \"address\": {\n        \"@type\": \"PostalAddress\",\n        \"addressCountry\": \"US\",\n        \"addressLocality\": \"Tucson\",\n        \"addressRegion\": \"AZ\"\n      },\n      \"areaServed\": [\n        \"Tucson, AZ\",\n        \"Sahuarita, AZ\",\n        \"Vail, AZ\",\n        \"Marana, AZ\",\n        \"Green Valley, AZ\",\n        \"Tubac, AZ\",\n        \"Rio Rico, AZ\",\n        \"Nogales, AZ\",\n        \"Benson, AZ\",\n        \"Phoenix Valley, AZ\"\n      ],\n      \"contactPoint\": {\n        \"@type\": \"ContactPoint\",\n        \"contactType\": \"customer service\",\n        \"email\": \"albert@prestigeazcarpentry.com\",\n        \"telephone\": \"+1-520-675-5151\"\n      },\n      \"description\": \"Professional framing contractor serving Tucson, Sahuarita and throughout Arizona with over 30 years of experience. Licensed, Bonded \\u0026 Insured (ROC 362618).\",\n      \"email\": \"albert@prestigeazcarpentry.com\",\n      \"hasOfferCatalog\": {\n        \"@type\": \"OfferCatalog\",\n        \"itemListElement\": [\n          {\n            \"@type\": \"Offer\",\n            \"itemOffered\": {\n              \"@type\": \"Service\",\n              \"name\": \"Custom home framing\"\n            }\n          },\n          {\n            \"@type\": \"Offer\",\n            \"itemOffered\": {\n              \"@type\": \"Service\",\n              \"name\": \"Commercial wood framing\"\n            }\n          },\n          {\n            \"@type\": \"Offer\",\n            \"itemOffered\": {\n              \"@type\": \"Service\",\n              \"name\": \"Home additions\"\n            }\n          },\n          {\n            \"@type\": \"Offer\",\n            \"itemOffered\": {\n              \"@type\": \"Service\",\n              \"name\": \"Renovation framing\"\n            }\n          },\n          {\n            \"@type\": \"Offer\",\n            \"itemOffered\": {\n              \"@type\": \"Service\",\n              \"name\": \"Structural framing and layout\"\n            }\n          }\n        ],\n        \"name\": \"Services\"\n      },\n      \"image\": \"https://assets.cdn.filesafe.space/en3oNO4kfKzVSByVwBPS/media/69bc15150a31c717fe2cab2e.png\",\n      \"logo\": \"https://storage.googleapis.com/msgsndr/YzdUoBRFcujSI4N6tUdf/media/68c02a057cf8d6b9057abd86.png\",\n      \"name\": \"Prestige Carpentry\",\n      \"openingHoursSpecification\": [\n        {\n          \"@type\": \"OpeningHoursSpecification\",\n          \"closes\": \"18:00\",\n          \"dayOfWeek\": [\n            \"https://schema.org/Monday\",\n            \"https://schema.org/Tuesday\",\n            \"https://schema.org/Wednesday\",\n            \"https://schema.org/Thursday\",\n            \"https://schema.org/Friday\"\n          ],\n          \"opens\": \"06:00\"\n        }\n      ],\n      \"telephone\": \"+1-520-675-5151\"\n    }\n  ]\n}"
    ],
-   "word_count": 708,
+   "word_count": 696,
    "links": [
     {
      "href": "tel:+15206755151",
@@ -9891,22 +9896,22 @@
    "headers": {
     "cache-control": "max-age=60, stale-while-revalidate=30, stale-if-error=1800",
     "cf-cache-status": "DYNAMIC",
-    "cf-ray": "a6ac8cf7ad3515b7-IAD",
+    "cf-ray": "a6ad78358afed6d7-IAD",
     "connection": "close\nkeep-alive",
     "content-encoding": "br",
     "content-type": "text/html;charset=utf-8",
-    "date": "Wed, 16 Dec 2026 09:09:42 GMT",
+    "date": "Wed, 16 Dec 2026 11:50:18 GMT",
     "server": "cloudflare",
-    "server-timing": "cfCacheStatus;desc=\"DYNAMIC\"\ncfEdge;dur=12,cfOrigin;dur=683",
+    "server-timing": "cfCacheStatus;desc=\"DYNAMIC\"\ncfEdge;dur=270,cfOrigin;dur=1023",
     "transfer-encoding": "chunked",
     "vary": "Accept-Encoding",
     "via": "1.1 google",
-    "x-cloud-trace-context": "488c6b52a2c98cfe5d52f76e43789b79",
+    "x-cloud-trace-context": "d96e94de89f773c5774a704f04547df5",
     "x-ghl-cache": "MISS",
     "x-ghl-serve-region": "us"
    },
    "raw_html_bytes": 405544,
-   "render_ms": 5029,
+   "render_ms": 5131,
    "file": "pages/terms.html",
    "title": "Terms and Conditions | Prestige Carpentry",
    "meta_description": "Read the Terms and Conditions for Prestige Carpentry. Understand our policies on services, website use, liabilities, and customer responsibilities.",
@@ -10308,22 +10313,22 @@
    "headers": {
     "cache-control": "max-age=60, stale-while-revalidate=30, stale-if-error=1800",
     "cf-cache-status": "DYNAMIC",
-    "cf-ray": "a6ac8d175d7715b7-IAD",
+    "cf-ray": "a6ad78557faf211a-IAD",
     "connection": "close\nkeep-alive",
     "content-encoding": "br",
     "content-type": "text/html;charset=utf-8",
-    "date": "Wed, 16 Dec 2026 09:09:47 GMT",
+    "date": "Wed, 16 Dec 2026 11:50:22 GMT",
     "server": "cloudflare",
-    "server-timing": "cfCacheStatus;desc=\"DYNAMIC\"\ncfEdge;dur=11,cfOrigin;dur=977",
+    "server-timing": "cfCacheStatus;desc=\"DYNAMIC\"\ncfEdge;dur=9,cfOrigin;dur=617",
     "transfer-encoding": "chunked",
     "vary": "Accept-Encoding",
     "via": "1.1 google",
-    "x-cloud-trace-context": "937ad6f8939d6b8b5cb8aab892d1c8bb",
+    "x-cloud-trace-context": "36e51336c3b94337b4aacc83da067b5a",
     "x-ghl-cache": "MISS",
     "x-ghl-serve-region": "us"
    },
-   "raw_html_bytes": 438678,
-   "render_ms": 5106,
+   "raw_html_bytes": 436176,
+   "render_ms": 4327,
    "file": "pages/thankyou.html",
    "title": "Thank You | Prestige Carpentry – Tucson AZ Custom Carpentry Services",
    "meta_description": "Thank you for contacting Prestige Carpentry. We’ll reach out soon about your project. Serving Phoenix, AZ with expert custom carpentry services.",
@@ -10348,9 +10353,9 @@
     "og:type": "website"
    },
    "jsonld": [
-    "{\n  \"@context\": \"https://schema.org\",\n  \"@graph\": [\n    {\n      \"@type\": \"HomeAndConstructionBusiness\",\n      \"name\": \"Prestige Carpentry\",\n      \"description\": \"Professional framing contractor serving Tucson and throughout Arizona for over 30 years. Licensed, Bonded \\u0026 Insured ROC 362618\",\n      \"image\": \"https://assets.cdn.filesafe.space/en3oNO4kfKzVSByVwBPS/media/69bc15150a31c717fe2cab2e.png\",\n      \"logo\": \"https://storage.googleapis.com/msgsndr/YzdUoBRFcujSI4N6tUdf/media/68c02a057cf8d6b9057abd86.png\",\n      \"telephone\": \"+1-520-675-5151\",\n      \"email\": \"albert@prestigeazcarpentry.com\",\n      \"address\": {\n        \"@type\": \"PostalAddress\",\n        \"addressLocality\": \"Tucson\",\n        \"addressRegion\": \"AZ\",\n        \"addressCountry\": \"US\"\n      },\n      \"areaServed\": [\n        \"Tucson\",\n        \"Vail\",\n        \"Marana\",\n        \"Green Valley\",\n        \"Tubac\",\n        \"Rio Rico\",\n        \"Nogales\",\n        \"Benson\",\n        \"Sahuarita\",\n        \"Phoenix Valley\"\n      ],\n      \"openingHoursSpecification\": [\n        {\n          \"@type\": \"OpeningHoursSpecification\",\n          \"dayOfWeek\": [\n            \"https://schema.org/Monday\",\n            \"https://schema.org/Tuesday\",\n            \"https://schema.org/Wednesday\",\n            \"https://schema.org/Thursday\",\n            \"https://schema.org/Friday\"\n          ],\n          \"opens\": \"06:00\",\n          \"closes\": \"18:00\"\n        }\n      ],\n      \"aggregateRating\": {\n        \"@type\": \"AggregateRating\",\n        \"ratingValue\": \"5\",\n        \"reviewCount\": 3\n      },\n      \"review\": [\n        {\n          \"@type\": \"Review\",\n          \"author\": {\n            \"@type\": \"Person\",\n            \"name\": \"Allen P., Marketing Director\"\n          },\n          \"reviewBody\": \"\\\"Albert is great to work with!\\\" We had Do It All Contracting complete a bathroom remodel of us. It was a great experience from beginning to end. Albert is really talented and made sure the whole thing went smoothly. He communicated well, gave us options, always showed up, and left everything clean. The whole crew was very respectful of our home. Albert was great to work with! Highly recommended!\",\n          \"reviewRating\": {\n            \"@type\": \"Rating\",\n            \"ratingValue\": 5\n          }\n        },\n        {\n          \"@type\": \"Review\",\n          \"author\": {\n            \"@type\": \"Person\",\n            \"name\": \"Ashwin Santiago, CEO \\u0026 Founder\"\n          },\n          \"reviewBody\": \"\\\"Can't say enough good things\\\" I hired Albert to do some commercial TIs on a new project for us. He was great to work with. Super reliable and I can tell he cares about the details. Can't say enough good things about working with him. Definitely will be doing our next project with him.\",\n          \"reviewRating\": {\n            \"@type\": \"Rating\",\n            \"ratingValue\": 5\n          }\n        },\n        {\n          \"@type\": \"Review\",\n          \"author\": {\n            \"@type\": \"Person\",\n            \"name\": \"Kaden Scott, Sales Manager\"\n          },\n          \"reviewBody\": \"\\\"Finished product is outstanding!\\\" Albert and his team the framing, drywall, and tile for our remodeled kitchen. It's always a little daunting to start a project like this, but Jerry made it smooth all the way through. It turned out beautiful and the workmanship on the finished product is outstanding!\",\n          \"reviewRating\": {\n            \"@type\": \"Rating\",\n            \"ratingValue\": 5\n          }\n        }\n      ],\n      \"identifier\": \"ROC 362618\"\n    },\n    {\n      \"@type\": \"WebPage\",\n      \"name\": \"Prestige Carpentry — Professional framing contractor serving Tucson and throughout Arizona\",\n      \"description\": \"Professional framing contractor serving Tucson and throughout Arizona for over 30 years. Licensed, Bonded \\u0026 Insured ROC 362618\",\n      \"mainEntity\": {\n        \"@type\": \"HomeAndConstructionBusiness\",\n        \"name\": \"Prestige Carpentry\",\n        \"description\": \"Professional framing contractor serving Tucson and throughout Arizona for over 30 years. Licensed, Bonded \\u0026 Insured ROC 362618\",\n        \"telephone\": \"+1-520-675-5151\",\n        \"email\": \"albert@prestigeazcarpentry.com\",\n        \"address\": {\n          \"@type\": \"PostalAddress\",\n          \"addressLocality\": \"Tucson\",\n          \"addressRegion\": \"AZ\",\n          \"addressCountry\": \"US\"\n        }\n      }\n    }\n  ]\n}"
+    "{\n  \"@context\": \"https://schema.org\",\n  \"@graph\": [\n    {\n      \"@type\": \"HomeAndConstructionBusiness\",\n      \"address\": {\n        \"@type\": \"PostalAddress\",\n        \"addressCountry\": \"US\",\n        \"addressLocality\": \"Tucson\",\n        \"addressRegion\": \"AZ\"\n      },\n      \"areaServed\": [\n        \"Tucson\",\n        \"Vail\",\n        \"Marana\",\n        \"Green Valley\",\n        \"Tubac\",\n        \"Rio Rico\",\n        \"Nogales\",\n        \"Benson\",\n        \"Sahuarita\",\n        \"Phoenix Valley\"\n      ],\n      \"description\": \"Professional framing contractor serving Tucson and throughout Arizona for over 30 years. Licensed, Bonded \\u0026 Insured ROC 362618\",\n      \"email\": \"albert@prestigeazcarpentry.com\",\n      \"identifier\": \"ROC 362618\",\n      \"image\": \"https://assets.cdn.filesafe.space/en3oNO4kfKzVSByVwBPS/media/69bc15150a31c717fe2cab2e.png\",\n      \"logo\": \"https://storage.googleapis.com/msgsndr/YzdUoBRFcujSI4N6tUdf/media/68c02a057cf8d6b9057abd86.png\",\n      \"name\": \"Prestige Carpentry\",\n      \"openingHoursSpecification\": [\n        {\n          \"@type\": \"OpeningHoursSpecification\",\n          \"closes\": \"18:00\",\n          \"dayOfWeek\": [\n            \"https://schema.org/Monday\",\n            \"https://schema.org/Tuesday\",\n            \"https://schema.org/Wednesday\",\n            \"https://schema.org/Thursday\",\n            \"https://schema.org/Friday\"\n          ],\n          \"opens\": \"06:00\"\n        }\n      ],\n      \"telephone\": \"+1-520-675-5151\"\n    },\n    {\n      \"@type\": \"WebPage\",\n      \"description\": \"Professional framing contractor serving Tucson and throughout Arizona for over 30 years. Licensed, Bonded \\u0026 Insured ROC 362618\",\n      \"mainEntity\": {\n        \"@type\": \"HomeAndConstructionBusiness\",\n        \"address\": {\n          \"@type\": \"PostalAddress\",\n          \"addressCountry\": \"US\",\n          \"addressLocality\": \"Tucson\",\n          \"addressRegion\": \"AZ\"\n        },\n        \"description\": \"Professional framing contractor serving Tucson and throughout Arizona for over 30 years. Licensed, Bonded \\u0026 Insured ROC 362618\",\n        \"email\": \"albert@prestigeazcarpentry.com\",\n        \"image\": \"https://assets.cdn.filesafe.space/en3oNO4kfKzVSByVwBPS/media/69bc15150a31c717fe2cab2e.png\",\n        \"logo\": \"https://storage.googleapis.com/msgsndr/YzdUoBRFcujSI4N6tUdf/media/68c02a057cf8d6b9057abd86.png\",\n        \"name\": \"Prestige Carpentry\",\n        \"openingHoursSpecification\": [\n          {\n            \"@type\": \"OpeningHoursSpecification\",\n            \"closes\": \"18:00\",\n            \"dayOfWeek\": [\n              \"https://schema.org/Monday\",\n              \"https://schema.org/Tuesday\",\n              \"https://schema.org/Wednesday\",\n              \"https://schema.org/Thursday\",\n              \"https://schema.org/Friday\"\n            ],\n            \"opens\": \"06:00\"\n          }\n        ],\n        \"telephone\": \"+1-520-675-5151\"\n      },\n      \"name\": \"Prestige Carpentry — Professional framing contractor serving Tucson and throughout Arizona\"\n    }\n  ]\n}"
    ],
-   "word_count": 365,
+   "word_count": 353,
    "links": [
     {
      "href": "tel:+15206755151",
@@ -10727,22 +10732,22 @@
    "headers": {
     "cache-control": "max-age=60, stale-while-revalidate=30, stale-if-error=1800",
     "cf-cache-status": "DYNAMIC",
-    "cf-ray": "a6ac8d3778a58027-IAD",
+    "cf-ray": "a6ad7870a99fd6d7-IAD",
     "connection": "close\nkeep-alive",
     "content-encoding": "br",
     "content-type": "text/html;charset=utf-8",
-    "date": "Wed, 16 Dec 2026 09:09:54 GMT",
+    "date": "Wed, 16 Dec 2026 11:50:27 GMT",
     "server": "cloudflare",
-    "server-timing": "cfCacheStatus;desc=\"DYNAMIC\"\ncfEdge;dur=11,cfOrigin;dur=2071",
+    "server-timing": "cfCacheStatus;desc=\"DYNAMIC\"\ncfEdge;dur=167,cfOrigin;dur=722",
     "transfer-encoding": "chunked",
     "vary": "Accept-Encoding",
     "via": "1.1 google",
-    "x-cloud-trace-context": "86404c666015f952b0bd28ad40b6a120",
+    "x-cloud-trace-context": "33f08ca7904b62da0a0cdd5364a3b1fd",
     "x-ghl-cache": "MISS",
     "x-ghl-serve-region": "us"
    },
    "raw_html_bytes": 413342,
-   "render_ms": 6002,
+   "render_ms": 4859,
    "file": "pages/privacy.html",
    "title": "Privacy Policy | Prestige Carpentry",
    "meta_description": "Learn how Prestige Carpentry collects, uses, and protects your personal information. Read our privacy policy for full details on data handling and security.",
@@ -11139,21 +11144,22 @@
    "headers": {
     "cache-control": "max-age=60, stale-while-revalidate=30, stale-if-error=1800",
     "cf-cache-status": "DYNAMIC",
-    "cf-ray": "a6ac8d5d09f68027-IAD",
+    "cf-ray": "a6ad788ffd44e9c2-IAD",
     "connection": "close\nkeep-alive",
     "content-encoding": "br",
-    "content-type": "text/html; charset=utf-8",
-    "date": "Wed, 16 Dec 2026 09:09:58 GMT",
+    "content-type": "text/html;charset=utf-8",
+    "date": "Wed, 16 Dec 2026 11:50:33 GMT",
     "server": "cloudflare",
-    "server-timing": "cfCacheStatus;desc=\"DYNAMIC\"\ncfEdge;dur=17,cfOrigin;dur=35",
+    "server-timing": "cfCacheStatus;desc=\"DYNAMIC\"\ncfEdge;dur=11,cfOrigin;dur=1393",
     "transfer-encoding": "chunked",
     "vary": "Accept-Encoding",
     "via": "1.1 google",
-    "x-ghl-cache": "HIT",
+    "x-cloud-trace-context": "44729928ac239d5d198d19e3b7fa6804",
+    "x-ghl-cache": "MISS",
     "x-ghl-serve-region": "us"
    },
-   "raw_html_bytes": 749909,
-   "render_ms": 6207,
+   "raw_html_bytes": 749920,
+   "render_ms": 7671,
    "file": "pages/home.html",
    "title": "Structural Framing Tucson AZ | Custom Homes & Commercial Framing",
    "meta_description": "Expert structural framing in Tucson & Southern Arizona. Custom homes, renovations & commercial projects. Licensed, bonded & insured. ROC 362618",
@@ -11187,7 +11193,7 @@
    "jsonld": [
     "{\n  \"@context\": \"https://schema.org\",\n  \"@graph\": [\n    {\n      \"@id\": \"#prestige-carpentry\",\n      \"@type\": \"GeneralContractor\",\n      \"address\": {\n        \"@type\": \"PostalAddress\",\n        \"addressCountry\": \"US\",\n        \"addressLocality\": \"Tucson\",\n        \"addressRegion\": \"AZ\"\n      },\n      \"areaServed\": [\n        \"Tucson\",\n        \"Vail\",\n        \"Marana\",\n        \"Green Valley\",\n        \"Tubac\",\n        \"Rio Rico\",\n        \"Nogales\",\n        \"Benson\",\n        \"Sahuarita\",\n        \"Phoenix Valley\",\n        \"Arizona\"\n      ],\n      \"contactPoint\": [\n        {\n          \"@type\": \"ContactPoint\",\n          \"areaServed\": \"AZ\",\n          \"contactType\": \"Customer Service\",\n          \"telephone\": \"+1-520-675-5151\"\n        }\n      ],\n      \"description\": \"Expert Structural Framing based in Tucson AZ — 30+ years of precision framing for custom homes, commercial buildings, renovations, and additions.\",\n      \"email\": \"albert@prestigeazcarpentry.com\",\n      \"founder\": {\n        \"@type\": \"Person\",\n        \"description\": \"Owner and lead framer with more than 30 years of hands-on framing experience serving Tucson and Southern Arizona.\",\n        \"name\": \"Albert Silvain\"\n      },\n      \"identifier\": {\n        \"@type\": \"PropertyValue\",\n        \"propertyID\": \"ROC\",\n        \"value\": \"362618\"\n      },\n      \"image\": \"https://assets.cdn.filesafe.space/en3oNO4kfKzVSByVwBPS/media/6ad58c003cacdd9117b91063.jpeg\",\n      \"logo\": {\n        \"@type\": \"ImageObject\",\n        \"url\": \"https://storage.googleapis.com/msgsndr/YzdUoBRFcujSI4N6tUdf/media/68c02a057cf8d6b9057abd86.png\"\n      },\n      \"name\": \"Prestige Carpentry\",\n      \"openingHoursSpecification\": [\n        {\n          \"@type\": \"OpeningHoursSpecification\",\n          \"closes\": \"18:00\",\n          \"dayOfWeek\": [\n            \"https://schema.org/Monday\",\n            \"https://schema.org/Tuesday\",\n            \"https://schema.org/Wednesday\",\n            \"https://schema.org/Thursday\",\n            \"https://schema.org/Friday\"\n          ],\n          \"opens\": \"06:00\"\n        }\n      ],\n      \"telephone\": \"+1-520-675-5151\"\n    },\n    {\n      \"@type\": \"FAQPage\",\n      \"mainEntity\": [\n        {\n          \"@type\": \"Question\",\n          \"acceptedAnswer\": {\n            \"@type\": \"Answer\",\n            \"text\": \"A framing contractor builds the structural framework of a building — walls, floors, roof systems, and structural supports that form the skeleton of a home or commercial building. With more than 30 years of experience, our team provides precise structural framing that serves as the foundation for successful construction projects.\"\n          },\n          \"name\": \"What does a framing contractor do?\"\n        },\n        {\n          \"@type\": \"Question\",\n          \"acceptedAnswer\": {\n            \"@type\": \"Answer\",\n            \"text\": \"We serve Tucson, Vail, Marana, Green Valley, Tubac, Rio Rico, Nogales, Benson, the Phoenix Valley, and Sahuarita. We can also take on projects anywhere in Arizona.\"\n          },\n          \"name\": \"What areas do you work in?\"\n        },\n        {\n          \"@type\": \"Question\",\n          \"acceptedAnswer\": {\n            \"@type\": \"Answer\",\n            \"text\": \"Yes. We are a licensed, bonded, and insured Arizona framing contractor (ROC 362618). Our team follows professional construction standards and building codes.\"\n          },\n          \"name\": \"Are you licensed to perform framing work in Arizona?\"\n        },\n        {\n          \"@type\": \"Question\",\n          \"acceptedAnswer\": {\n            \"@type\": \"Answer\",\n            \"text\": \"Yes. We are a licensed, bonded, and insured Arizona framing contractor (ROC 362618). Our team follows professional construction standards and building codes.\"\n          },\n          \"name\": \"Do you offer custom home framing?\"\n        }\n      ]\n    },\n    {\n      \"@type\": \"WebPage\",\n      \"description\": \"Prestige Carpentry — Professional framing contractor serving Tucson and throughout Arizona for over 30 years. Licensed, Bonded \\u0026 Insured ROC 362618.\",\n      \"mainEntity\": {\n        \"@id\": \"#prestige-carpentry\"\n      },\n      \"name\": \"Expert Structural Framing based in Tucson AZ\"\n    }\n  ]\n}"
    ],
-   "word_count": 1074,
+   "word_count": 1062,
    "links": [
     {
      "href": "tel:+15206755151",
@@ -11828,22 +11834,22 @@
    "headers": {
     "cache-control": "max-age=60, stale-while-revalidate=30, stale-if-error=1800",
     "cf-cache-status": "DYNAMIC",
-    "cf-ray": "a6ac8d845fecaf78-IAD",
+    "cf-ray": "a6ad78bfef1c2c79-IAD",
     "connection": "close\nkeep-alive",
     "content-encoding": "br",
     "content-type": "text/html;charset=utf-8",
-    "date": "Wed, 16 Dec 2026 09:10:05 GMT",
+    "date": "Wed, 16 Dec 2026 11:50:40 GMT",
     "server": "cloudflare",
-    "server-timing": "cfCacheStatus;desc=\"DYNAMIC\"\ncfEdge;dur=8,cfOrigin;dur=979",
+    "server-timing": "cfCacheStatus;desc=\"DYNAMIC\"\ncfEdge;dur=10,cfOrigin;dur=1271",
     "transfer-encoding": "chunked",
     "vary": "Accept-Encoding",
     "via": "1.1 google",
-    "x-cloud-trace-context": "12b56a382fd517167b15d08cf7f6b146",
+    "x-cloud-trace-context": "79498d6ceb8b0dcae764dceb3c761461",
     "x-ghl-cache": "MISS",
     "x-ghl-serve-region": "us"
    },
-   "raw_html_bytes": 530861,
-   "render_ms": 5135,
+   "raw_html_bytes": 530823,
+   "render_ms": 5442,
    "file": "pages/Renovation.html",
    "title": "Renovation Framing Tucson AZ | Home Additions & Remodels",
    "meta_description": "Expert renovation framing in Tucson, AZ for home additions & remodels. Licensed, bonded & insured contractors. Quality craftsmanship. Free estimates.",
@@ -11873,7 +11879,7 @@
    "jsonld": [
     "{\n  \"@context\": \"https://schema.org\",\n  \"@graph\": [\n    {\n      \"@id\": \"#business\",\n      \"@type\": \"HomeAndConstructionBusiness\",\n      \"address\": {\n        \"@type\": \"PostalAddress\",\n        \"addressCountry\": \"US\",\n        \"addressLocality\": \"Tucson\",\n        \"addressRegion\": \"AZ\"\n      },\n      \"areaServed\": [\n        \"Tucson\",\n        \"Vail\",\n        \"Marana\",\n        \"Green Valley\",\n        \"Tubac\",\n        \"Rio Rico\",\n        \"Nogales\",\n        \"Benson\",\n        \"Sahuarita\",\n        \"Phoenix Valley\"\n      ],\n      \"description\": \"Professional framing contractor serving Tucson and throughout Arizona for over 30 years. Licensed, Bonded \\u0026 Insured ROC 362618. We provide skilled framing for renovation and remodeling projects in Tucson and throughout Arizona, safely modifying existing structures while maintaining stability and structural integrity.\",\n      \"email\": \"albert@prestigeazcarpentry.com\",\n      \"image\": \"https://assets.cdn.filesafe.space/en3oNO4kfKzVSByVwBPS/media/69bc15150a31c717fe2cab2e.png\",\n      \"logo\": {\n        \"@type\": \"ImageObject\",\n        \"url\": \"https://storage.googleapis.com/msgsndr/YzdUoBRFcujSI4N6tUdf/media/68c02a057cf8d6b9057abd86.png\"\n      },\n      \"name\": \"Prestige Carpentry\",\n      \"openingHoursSpecification\": [\n        {\n          \"@type\": \"OpeningHoursSpecification\",\n          \"closes\": \"18:00\",\n          \"dayOfWeek\": [\n            \"https://schema.org/Monday\",\n            \"https://schema.org/Tuesday\",\n            \"https://schema.org/Wednesday\",\n            \"https://schema.org/Thursday\",\n            \"https://schema.org/Friday\"\n          ],\n          \"opens\": \"06:00\"\n        }\n      ],\n      \"telephone\": \"(520) 675 5151\",\n      \"url\": \"https://prestigeazcarpentry.com\"\n    },\n    {\n      \"@id\": \"#service-renovation-framing\",\n      \"@type\": \"Service\",\n      \"description\": \"Professional framing for renovation and remodeling projects in Tucson and throughout Arizona. Services include structural wall modifications, load-bearing wall adjustments, opening expansions for doors and windows, layout changes, and structural reinforcement. 30+ years of framing experience with safe structural modification expertise and precise integration with existing structures.\",\n      \"name\": \"Renovation Framing Services\",\n      \"provider\": {\n        \"@id\": \"#business\"\n      },\n      \"serviceType\": \"Renovation framing and remodeling framing services\"\n    },\n    {\n      \"@type\": \"WebPage\",\n      \"description\": \"Professional framing for renovation and remodeling projects in Tucson and throughout Arizona.\",\n      \"mainEntity\": {\n        \"@id\": \"#service-renovation-framing\"\n      },\n      \"name\": \"Renovation Framing Services in Tucson, AZ\",\n      \"publisher\": {\n        \"@id\": \"#business\"\n      }\n    }\n  ]\n}"
    ],
-   "word_count": 539,
+   "word_count": 527,
    "links": [
     {
      "href": "tel:+15206755151",
@@ -12265,22 +12271,22 @@
    "headers": {
     "cache-control": "max-age=60, stale-while-revalidate=30, stale-if-error=1800",
     "cf-cache-status": "DYNAMIC",
-    "cf-ray": "a6ac8da51e916e77-IAD",
+    "cf-ray": "a6ad78e1f9351329-IAD",
     "connection": "close\nkeep-alive",
     "content-encoding": "br",
     "content-type": "text/html;charset=utf-8",
-    "date": "Wed, 16 Dec 2026 09:10:10 GMT",
+    "date": "Wed, 16 Dec 2026 11:50:46 GMT",
     "server": "cloudflare",
-    "server-timing": "cfCacheStatus;desc=\"DYNAMIC\"\ncfEdge;dur=13,cfOrigin;dur=855",
+    "server-timing": "cfCacheStatus;desc=\"DYNAMIC\"\ncfEdge;dur=9,cfOrigin;dur=1408",
     "transfer-encoding": "chunked",
     "vary": "Accept-Encoding",
     "via": "1.1 google",
-    "x-cloud-trace-context": "263be916bb8911f02684497691414418",
+    "x-cloud-trace-context": "267da0023eeb6b33ce417fad57f6b74e",
     "x-ghl-cache": "MISS",
     "x-ghl-serve-region": "us"
    },
-   "raw_html_bytes": 531592,
-   "render_ms": 5340,
+   "raw_html_bytes": 531554,
+   "render_ms": 5550,
    "file": "pages/HomeAdditions.html",
    "title": "Home Addition Framing Tucson AZ | Expert Remodeling Framing",
    "meta_description": "Professional home addition framing in Tucson, AZ. Licensed, bonded & insured contractors delivering quality craftsmanship. Free estimate available.",
@@ -12310,7 +12316,7 @@
    "jsonld": [
     "{\n  \"@context\": \"https://schema.org\",\n  \"@graph\": [\n    {\n      \"@id\": \"#business\",\n      \"@type\": \"HomeAndConstructionBusiness\",\n      \"address\": {\n        \"@type\": \"PostalAddress\",\n        \"addressCountry\": \"US\",\n        \"addressLocality\": \"Tucson\",\n        \"addressRegion\": \"AZ\"\n      },\n      \"areaServed\": [\n        \"Tucson\",\n        \"Vail\",\n        \"Marana\",\n        \"Green Valley\",\n        \"Tubac\",\n        \"Rio Rico\",\n        \"Nogales\",\n        \"Benson\",\n        \"Sahuarita\",\n        \"Phoenix Valley\"\n      ],\n      \"description\": \"Professional framing contractor serving Tucson and throughout Arizona for over 30 years. Licensed, Bonded \\u0026 Insured ROC 362618\",\n      \"email\": \"albert@prestigeazcarpentry.com\",\n      \"image\": [\n        \"https://assets.cdn.filesafe.space/en3oNO4kfKzVSByVwBPS/media/69bc15150a31c717fe2cab2e.png\"\n      ],\n      \"logo\": {\n        \"@type\": \"ImageObject\",\n        \"url\": \"https://storage.googleapis.com/msgsndr/YzdUoBRFcujSI4N6tUdf/media/68c02a057cf8d6b9057abd86.png\"\n      },\n      \"name\": \"Prestige Carpentry\",\n      \"openingHoursSpecification\": [\n        {\n          \"@type\": \"OpeningHoursSpecification\",\n          \"closes\": \"18:00\",\n          \"dayOfWeek\": [\n            \"https://schema.org/Monday\",\n            \"https://schema.org/Tuesday\",\n            \"https://schema.org/Wednesday\",\n            \"https://schema.org/Thursday\",\n            \"https://schema.org/Friday\"\n          ],\n          \"opens\": \"06:00\"\n        }\n      ],\n      \"telephone\": \"(520) 675 5151\"\n    },\n    {\n      \"@id\": \"#service-home-addition-framing\",\n      \"@type\": \"Service\",\n      \"areaServed\": [\n        \"Tucson\",\n        \"Vail\",\n        \"Marana\",\n        \"Green Valley\",\n        \"Tubac\",\n        \"Rio Rico\",\n        \"Nogales\",\n        \"Benson\",\n        \"Sahuarita\",\n        \"Phoenix Valley\"\n      ],\n      \"description\": \"Seamless home addition framing that integrates with your existing structure\",\n      \"name\": \"Home Addition Framing\",\n      \"provider\": {\n        \"@id\": \"#business\"\n      },\n      \"serviceType\": \"Home Addition Framing\"\n    },\n    {\n      \"@id\": \"#webpage\",\n      \"@type\": \"WebPage\",\n      \"description\": \"Seamless home addition framing that integrates with your existing structure\",\n      \"mainEntity\": {\n        \"@id\": \"#service-home-addition-framing\"\n      },\n      \"name\": \"Home Addition Framing in Tucson, AZ\"\n    }\n  ]\n}"
    ],
-   "word_count": 526,
+   "word_count": 514,
    "links": [
     {
      "href": "tel:+15206755151",
