@@ -3506,7 +3506,7 @@
     "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
     "https://rtc.multiscreensite.com/performance/metrics",
     "https://api.housecallpro.com/website_builder/api/configurations/94a876c0",
-    "https://api.mapbox.com/styles/v1/dannyb123/cj1nokhth002h2ro98mhwrfje?access_token=pk.eyJ1IjoiZGFubnl",
+    "https://api.mapbox.com/styles/v1/dannyb123/cj1nokhth002h2ro98mhwrfje?access_token=pk.REDACTED_MAPBOX_TOKEN",
     "https://rtc.multiscreensite.com/feature/metrics"
    ],
    "bytes_by_type": {
@@ -3968,7 +3968,7 @@
     "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
     "https://api.housecallpro.com/website_builder/api/configurations/94a876c0",
     "https://api.housecallpro.com/website_builder/api/configurations/94a876c0",
-    "https://api.mapbox.com/styles/v1/dannyb123/cj1nokhth002h2ro98mhwrfje?access_token=pk.eyJ1IjoiZGFubnl",
+    "https://api.mapbox.com/styles/v1/dannyb123/cj1nokhth002h2ro98mhwrfje?access_token=pk.REDACTED_MAPBOX_TOKEN",
     "https://rtc.multiscreensite.com/feature/metrics"
    ],
    "bytes_by_type": {
@@ -4020,7 +4020,7 @@
     "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
     "https://rtc.multiscreensite.com/performance/metrics",
     "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
-    "https://api.mapbox.com/styles/v1/dannyb123/cj1nokhth002h2ro98mhwrfje?access_token=pk.eyJ1IjoiZGFubnl",
+    "https://api.mapbox.com/styles/v1/dannyb123/cj1nokhth002h2ro98mhwrfje?access_token=pk.REDACTED_MAPBOX_TOKEN",
     "https://rtc.multiscreensite.com/feature/metrics"
    ],
    "bytes_by_type": {
