@@ -1,0 +1,81 @@
+{
+ "category": "Performance (CWV)",
+ "score": 62,
+ "what_works": [
+  "Desktop lab LCP 0.46-0.72s, CLS <=0.05 on all pages (lab approximation)",
+  "TTFB ~0.1-0.25s in lab; HTTP/2, brotli, HSTS, speculation-rules prerender",
+  "Hero preloaded with fetchpriority=high; gallery images lazy-loaded",
+  "Long-cache CDN assets; DOM 569-1016 elements; font-display:swap on most fonts"
+ ],
+ "findings": [
+  {
+   "title": "Mobile LCP exceeds 2.5s in throttled lab (home 6.5s, carpet 5.3s, reviews 3.9s)",
+   "severity": "High",
+   "description": "Lab approximation (4x CPU, 150ms RTT, 1.6Mbps), not field data. LCP element is the hero PNG background in a Duda flex DIV on every page.",
+   "recommendation": "Replace hero with a compressed WebP/AVIF/JPEG (<100KB mobile), make it a real <img> or smaller preload; reduce above-fold weight. Confirm with PSI/CrUX when available.",
+   "effort": "Medium",
+   "surface": "Codebase/CMS",
+   "verify_check": "Run PSI mobile on /, /carpet-cleaning, /reviews and compare LCP; check CrUX once traffic suffices"
+  },
+  {
+   "title": "Hero preload points at 1920w PNG, 6.45MB source",
+   "severity": "High",
+   "description": "link header preloads Extra+Touch+Cleaning+Specialist+(1)-1920w.png; curl -I content-length 6450011. Mobile lab LCP used the 543h variant (~140KB), so the preload is likely wasted bandwidth competing with the real LCP resource.",
+   "recommendation": "Re-upload the hero as an optimised image (<=300KB desktop); remove or correct the oversized preload in Duda settings.",
+   "effort": "Low",
+   "surface": "Codebase/CMS",
+   "verify_check": "curl -sI the hero URL; DevTools Network on mobile emulation shows which hero file loads and whether preload is unused warning appears"
+  },
+  {
+   "title": "Images are PNG/JPEG with no modern formats; large PNGs and off-CDN logo",
+   "severity": "Medium",
+   "description": "Hero/service graphics are PNG; '(3)-2452h.png' 541KB; Housecall S3 logo PNG 180KB shown at ~180x98; gallery JPGs 40-90KB each at 640w.",
+   "recommendation": "Export service graphics as WebP/JPEG, resize the logo to its display size, host on the Duda CDN.",
+   "effort": "Low",
+   "surface": "Codebase/CMS",
+   "verify_check": "Re-check image weights in Network panel; target homepage <1MB mobile"
+  },
+  {
+   "title": "Render-blocking CSS and ~27 scripts incl. jQuery and Duda modules",
+   "severity": "Medium",
+   "description": "Server HTML has 27 script tags and multiple head stylesheets plus font CSS; 2-5 long tasks (165-497ms total) on mobile 4x CPU.",
+   "recommendation": "Remove unused widgets/sections, limit font families (5 loaded), avoid extra font weights. Platform limits deeper fixes.",
+   "effort": "Medium",
+   "surface": "Codebase/CMS",
+   "verify_check": "Lighthouse 'Reduce unused JS/CSS' and TBT after changes"
+  },
+  {
+   "title": "Third-party Housecall Pro widget and Duda/GTM scripts unmeasured",
+   "severity": "Info",
+   "description": "api.housecallpro.com, rtc.multiscreensite.com, static-cdn.dwhitelabel.com, GTM, cloudfront, Mapbox were blocked in the sandbox (limitation, not a site defect). Real mobile INP/LCP may be worse.",
+   "recommendation": "Test in PSI/WebPageTest from an unrestricted network; load booking widget on interaction if possible.",
+   "effort": "Low",
+   "surface": "Codebase/CMS",
+   "verify_check": "Run PSI and look at third-party summary"
+  },
+  {
+   "title": "No field data obtained",
+   "severity": "Info",
+   "description": "PSI returned 429 (daily quota). No CrUX.",
+   "recommendation": "Retry PSI with an API key; check Search Console Core Web Vitals report.",
+   "effort": "Low",
+   "surface": "Off-Site Accounts",
+   "verify_check": "Search Console > Core Web Vitals"
+  },
+  {
+   "title": "HTML served no-cache",
+   "severity": "Low",
+   "description": "cache-control: no-cache, must-revalidate on documents (Duda default); d-cache from-cache and lab TTFB 0.1-0.25s so impact is small.",
+   "recommendation": "No action needed beyond monitoring TTFB.",
+   "effort": "Low",
+   "surface": "Hosting/DNS",
+   "verify_check": "curl -sI page; TTFB <0.8s"
+  }
+ ],
+ "notes": [
+  "All metrics are lab approximations via Playwright through a proxy, 3 runs each, not Lighthouse and not field data.",
+  "PSI API returned 429; no retry.",
+  "Score 62 is a judgement: strong desktop and server basics, weak mobile LCP in lab driven by heavy hero PNG.",
+  "raw/lab-cwv.json holds per-run data including resource lists."
+ ]
+}

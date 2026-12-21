@@ -1,0 +1,41 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Service",
+      "@id": "https://www.extratouchcleaningspecialist.com/carpet-cleaning#service",
+      "name": "Carpet Cleaning",
+      "serviceType": "Carpet cleaning",
+      "description": "Deep carpet cleaning, stain removal, odor removal, carpet protection, water damage and flood restoration, and carpet stretching and repair.",
+      "url": "https://www.extratouchcleaningspecialist.com/carpet-cleaning",
+      "provider": {"@id": "https://www.extratouchcleaningspecialist.com/#business"},
+      "areaServed": {"@type": "City", "name": "Sandy"}
+    },
+    {
+      "@type": "Service",
+      "@id": "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning#service",
+      "name": "Floor and Vent Cleaning",
+      "serviceType": "Floor and vent cleaning",
+      "description": "Air duct and dryer vent cleaning, tile and grout cleaning, and hardwood floor cleaning.",
+      "url": "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning",
+      "provider": {"@id": "https://www.extratouchcleaningspecialist.com/#business"},
+      "areaServed": {"@type": "City", "name": "Sandy"}
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.extratouchcleaningspecialist.com/carpet-cleaning#breadcrumb",
+      "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.extratouchcleaningspecialist.com/"},
+        {"@type": "ListItem", "position": 2, "name": "Carpet Cleaning", "item": "https://www.extratouchcleaningspecialist.com/carpet-cleaning"}
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning#breadcrumb",
+      "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.extratouchcleaningspecialist.com/"},
+        {"@type": "ListItem", "position": 2, "name": "Floor and Vent Cleaning", "item": "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning"}
+      ]
+    }
+  ]
+}

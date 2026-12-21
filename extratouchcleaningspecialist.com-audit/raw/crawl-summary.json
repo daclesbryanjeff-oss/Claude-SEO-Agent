@@ -1,0 +1,4444 @@
+{
+ "meta": {
+  "start_url": "https://www.extratouchcleaningspecialist.com/",
+  "pages_crawled": 6,
+  "max_pages": 100,
+  "truncated": false,
+  "crawl_complete": true,
+  "errors_count": 1,
+  "robots_status": "ok",
+  "method": "system Playwright via session HTTPS proxy (bundled crawl_site.py unusable: url_safety requires local DNS)",
+  "sitemap_seeded": true
+ },
+ "pages": [
+  {
+   "url": "https://www.extratouchcleaningspecialist.com/",
+   "depth": 0,
+   "discovered_from": "sitemap",
+   "status": 200,
+   "final_url": "https://www.extratouchcleaningspecialist.com/",
+   "headers": {
+    "cache-control": "no-cache, must-revalidate",
+    "connection": "close",
+    "content-encoding": "br",
+    "content-length": "40783",
+    "content-type": "text/html;charset=utf-8",
+    "d-cache": "from-cache",
+    "d-geo": "US",
+    "date": "Mon, 21 Dec 2026 10:14:45 GMT",
+    "etag": "\"-382969821\"",
+    "expires": "Thu, 01 Jan 1970 00:00:00 GMT",
+    "link": "<https://irp.cdn-website.com/94a876c0/dms3rep/multi/opt/Extra+Touch+Cleaning+Specialist+%281%29-1920w.png>; rel=preload; as=image; fetchpriority=high",
+    "server": "nginx",
+    "speculation-rules": "\"https://static.cdn-website.com/speculations/rules/prerender-1.0.3.json\"",
+    "strict-transport-security": "max-age=31536000; preload",
+    "vary": "User-Agent\nAccept-Encoding",
+    "x-content-type-options": "nosniff"
+   },
+   "raw_html_bytes": 240850,
+   "render_ms": 2746,
+   "file": "pages/home.html",
+   "title": "Extra Touch Cleaning | Your Partner for a Clean Home",
+   "meta_description": "Discover Extra Touch Cleaning Specialist, your trusted partner for comprehensive cleaning services. Experience cleanliness and care in every corner of your home",
+   "canonical": "https://www.extratouchcleaningspecialist.com/",
+   "robots_meta": null,
+   "lang": "en",
+   "viewport": "initial-scale=1, minimum-scale=1, maximum-scale=5, viewport-fit=cover",
+   "h1": [
+    "Discover the Extra Touch Difference"
+   ],
+   "h2": [
+    "Extra Touch Cleaning Specialist serving your Carpet Cleaning needs in Sandy, UT",
+    "All your Carpet Cleaning needs",
+    "Read our Reviews",
+    "Areas we Serve",
+    "See our work",
+    "We're here when you need us"
+   ],
+   "og": {
+    "og:type": "website",
+    "og:url": "https://www.extratouchcleaningspecialist.com/",
+    "og:image": "https://irp.cdn-website.com/94a876c0/dms3rep/multi/opt/Extra+Touch+Cleaning+Specialist+page-1920w.png",
+    "twitter:card": "summary",
+    "twitter:title": "Extra Touch Cleaning | Your Partner for a Clean Home",
+    "twitter:description": "Discover Extra Touch Cleaning Specialist, your trusted partner for comprehensive cleaning services. Experience cleanliness and care in every corner of your home",
+    "og:description": "Discover Extra Touch Cleaning Specialist, your trusted partner for comprehensive cleaning services. Experience cleanliness and care in every corner of your home",
+    "og:title": "Extra Touch Cleaning | Your Partner for a Clean Home"
+   },
+   "jsonld": [
+    "\n    {\n        \"@context\" : \"https://schema.org\",\n        \"@type\" : \"WebSite\",\n        \"name\" : \"Extra Touch Cleaning Specialist\",\n        \"url\" : \"https://www.extratouchcleaningspecialist.com/\"\n    }\n",
+    "\n{\n  \"@context\" : {\n    \"@vocab\" : \"http://schema.org/\"\n  },\n  \"@type\" : \"HomeAndConstructionBusiness\",\n  \"name\" : \"Extra Touch Cleaning Specialist\",\n  \"address\" : {\n    \"@type\" : \"PostalAddress\",\n    \"streetAddress\" : \"440 E 11000 S\",\n    \"addressLocality\" : \"Sandy\",\n    \"addressRegion\" : \"UT\",\n    \"postalCode\" : \"84070\",\n    \"addressCountry\" : \"US\"\n  },\n  \"geo\" : {\n    \"@type\" : \"GeoCoordinates\",\n    \"latitude\" : \"40.55124\",\n    \"longitude\" : \"-111.87864\"\n  },\n  \"url\" : \"https://www.extratouchcleaningspecialist.com\",\n  \"telephone\" : \"8016749509\",\n  \"email\" : \"extratouchcleaningspecialist@yahoo.com\",\n  \"logo\" : \"https://housecall-attachments-production.s3.us-west-1.amazonaws.com/organizations/logos/000/024/533/original/image_1587088350.png\",\n  \"openingHoursSpecification\" : [ {\n    \"@type\" : \"OpeningHoursSpecification\",\n    \"dayOfWeek\" : [ \"Friday\", \"Monday\", \"Thursday\", \"Tuesday\", \"Wednesday\" ],\n    \"opens\" : \"10:00\",\n    \"closes\" : \"16:00\"\n  } ],\n  \"@id\" : \"https://www.extratouchcleaningspecialist.com\"\n}\n"
+   ],
+   "word_count": 359,
+   "links": [
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/",
+     "text": "Home",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/about-us",
+     "text": "About Us",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/carpet-cleaning",
+     "text": "Carpet Cleaning",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/carpet-cleaning#DeepCarpetCleaning",
+     "text": "Deep Carpet Cleaning",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/carpet-cleaning#StainRemoval",
+     "text": "Stain Removal",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/carpet-cleaning#OdorElimination",
+     "text": "Odor Elimination",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/carpet-cleaning#CarpetProtection",
+     "text": "Carpet Protection",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/carpet-cleaning#WaterDamageCarpetClean",
+     "text": "Water Damage Carpet Clean",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/carpet-cleaning#FloodRestoration",
+     "text": "Flood Restoration",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/carpet-cleaning#CarpetStretchingandRepair",
+     "text": "Carpet Stretching and Repair",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning",
+     "text": "Floor and Vent Cleaning",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning#AirDuctandDryerVentClean",
+     "text": "Air Duct and Dryer Vent Clean",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning#TileandGroutClean",
+     "text": "Tile and Grout Clean",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning#HardwoodFloorClean",
+     "text": "Hardwood Floor Clean",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/reviews",
+     "text": "Reviews",
+     "rel": ""
+    },
+    {
+     "href": "mailto:extratouchcleaningspecialist@yahoo.com",
+     "text": "",
+     "rel": ""
+    },
+    {
+     "href": "tel:8016749509",
+     "text": "",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/",
+     "text": "",
+     "rel": ""
+    },
+    {
+     "href": "tel:8016749509",
+     "text": "(801) 674-9509",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/",
+     "text": "",
+     "rel": ""
+    },
+    {
+     "href": "tel:8016749509",
+     "text": "(801) 674-9509",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/",
+     "text": "Home",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/about-us",
+     "text": "About Us",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/carpet-cleaning",
+     "text": "Carpet Cleaning",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/carpet-cleaning#DeepCarpetCleaning",
+     "text": "Deep Carpet Cleaning",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/carpet-cleaning#StainRemoval",
+     "text": "Stain Removal",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/carpet-cleaning#OdorElimination",
+     "text": "Odor Elimination",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/carpet-cleaning#CarpetProtection",
+     "text": "Carpet Protection",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/carpet-cleaning#WaterDamageCarpetClean",
+     "text": "Water Damage Carpet Clean",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/carpet-cleaning#FloodRestoration",
+     "text": "Flood Restoration",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/carpet-cleaning#CarpetStretchingandRepair",
+     "text": "Carpet Stretching and Repair",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning",
+     "text": "Floor and Vent Cleaning",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning#AirDuctandDryerVentClean",
+     "text": "Air Duct and Dryer Vent Clean",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning#TileandGroutClean",
+     "text": "Tile and Grout Clean",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning#HardwoodFloorClean",
+     "text": "Hardwood Floor Clean",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/reviews",
+     "text": "Reviews",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/carpet-cleaning",
+     "text": "Carpet Cleaning",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/house-cleaning",
+     "text": "Floor & Vent Cleaning",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/carpet-cleaning",
+     "text": "A person is cleaning a rug with a machine.",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/carpet-cleaning",
+     "text": "Deep Carpet Cleaning",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/carpet-cleaning",
+     "text": "A person is cleaning a carpet with a sponge and a spray bottle.",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/carpet-cleaning",
+     "text": "Stain Removal",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/carpet-cleaning",
+     "text": "A man is cleaning a carpet with a brush and spray bottle.",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/carpet-cleaning",
+     "text": "Odor Elimination",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/carpet-cleaning",
+     "text": "A person 's hand is touching a white carpet.",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/carpet-cleaning",
+     "text": "Carpet Protection",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/carpet-cleaning",
+     "text": "A blue dryer is sitting on a carpet in a room.",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/carpet-cleaning",
+     "text": "Flood Restoration",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning",
+     "text": "",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning",
+     "text": "Tile & Grout Cleaning",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning",
+     "text": "A person is mopping a wooden floor with a mop.",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning",
+     "text": "Hardwood Floor Clean & Polish",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/carpet-cleaning",
+     "text": "A large empty room with a ceiling fan and lots of windows.",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/carpet-cleaning",
+     "text": "Carpet Stretch & Repair",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/carpet-cleaning",
+     "text": "There is a rug on the floor in front of a wall with a pattern on it.",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/carpet-cleaning",
+     "text": "Carpet Flood Restoration",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning",
+     "text": "A staircase leading up to a pipe in a dark room.",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning",
+     "text": "Vent Cleaning",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/reviews",
+     "text": "View all Reviews",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/",
+     "text": "Button",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/",
+     "text": "Button",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/",
+     "text": "Button",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/",
+     "text": "Button",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/",
+     "text": "Button",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/",
+     "text": "Button",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/",
+     "text": "Button",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/",
+     "text": "Button",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/",
+     "text": "Button",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/",
+     "text": "Button",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/",
+     "text": "Button",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/",
+     "text": "Button",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/",
+     "text": "Button",
+     "rel": ""
+    },
+    {
+     "href": "tel:8016749509",
+     "text": "(801) 674-9509",
+     "rel": ""
+    },
+    {
+     "href": "tel:8016749509",
+     "text": "(801) 674-9509",
+     "rel": ""
+    },
+    {
+     "href": "mailto:extratouchcleaningspecialist@yahoo.com",
+     "text": "extratouchcleaningspecialist@yahoo.com",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/",
+     "text": "Home",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/about-us",
+     "text": "About Us",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/carpet-cleaning",
+     "text": "Carpet Cleaning",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/carpet-cleaning#DeepCarpetCleaning",
+     "text": "Deep Carpet Cleaning",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/carpet-cleaning#StainRemoval",
+     "text": "Stain Removal",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/carpet-cleaning#OdorElimination",
+     "text": "Odor Elimination",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/carpet-cleaning#CarpetProtection",
+     "text": "Carpet Protection",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/carpet-cleaning#WaterDamageCarpetClean",
+     "text": "Water Damage Carpet Clean",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/carpet-cleaning#FloodRestoration",
+     "text": "Flood Restoration",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/carpet-cleaning#CarpetStretchingandRepair",
+     "text": "Carpet Stretching and Repair",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning",
+     "text": "Floor and Vent Cleaning",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning#AirDuctandDryerVentClean",
+     "text": "Air Duct and Dryer Vent Clean",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning#TileandGroutClean",
+     "text": "Tile and Grout Clean",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning#HardwoodFloorClean",
+     "text": "Hardwood Floor Clean",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/reviews",
+     "text": "Reviews",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/",
+     "text": "",
+     "rel": ""
+    },
+    {
+     "href": "https://www.facebook.com/ExtraTouchCleaningSpecialist",
+     "text": "facebook",
+     "rel": ""
+    },
+    {
+     "href": "https://www.google.com/maps/place/Extra+Touch+Cleaning+Specialist/@40.5512554,-111.8786121,15z/data=!4m2!3m1!1s0x0:0xfeb51af5f445174e?sa=X&ved=1t:2428&ictx=111",
+     "text": "google_my_business",
+     "rel": ""
+    },
+    {
+     "href": "mailto:extratouchcleaningspecialist@yahoo.com",
+     "text": "email",
+     "rel": ""
+    },
+    {
+     "href": "tel:801-674-9509",
+     "text": "phone",
+     "rel": ""
+    },
+    {
+     "href": "https://www.yelp.com/biz/extra-touch-cleaning-specialist-sandy",
+     "text": "yelp",
+     "rel": ""
+    },
+    {
+     "href": "https://www.housecallpro.com/",
+     "text": "",
+     "rel": "nofollow"
+    }
+   ],
+   "imgs": [
+    {
+     "src": "https://housecall-attachments-production.s3.us-west-1.amazonaws.com/organizations/logos/000/024/533/original/image_1587088350.png",
+     "alt": "Extra Touch Cleaning Specialist logo",
+     "w": "0.0",
+     "h": "0.0",
+     "loading": "lazy",
+     "nw": 750,
+     "nh": 750
+    },
+    {
+     "src": "https://irp.cdn-website.com/94a876c0/dms3rep/multi/opt/Extra-Touch-Cleaning-Specialist--282-29-264w.png",
+     "alt": "A blue logo for extra touch cleaning specialist",
+     "w": "568",
+     "h": "382",
+     "loading": null,
+     "nw": 260,
+     "nh": 175
+    },
+    {
+     "src": "",
+     "alt": "A person is cleaning a rug with a machine.",
+     "w": null,
+     "h": null,
+     "loading": "lazy",
+     "nw": 0,
+     "nh": 0
+    },
+    {
+     "src": "",
+     "alt": "A person is cleaning a carpet with a sponge and a spray bottle.",
+     "w": null,
+     "h": null,
+     "loading": "lazy",
+     "nw": 0,
+     "nh": 0
+    },
+    {
+     "src": "",
+     "alt": "A man is cleaning a carpet with a brush and spray bottle.",
+     "w": null,
+     "h": null,
+     "loading": "lazy",
+     "nw": 0,
+     "nh": 0
+    },
+    {
+     "src": "",
+     "alt": "A person 's hand is touching a white carpet.",
+     "w": null,
+     "h": null,
+     "loading": "lazy",
+     "nw": 0,
+     "nh": 0
+    },
+    {
+     "src": "",
+     "alt": "A blue dryer is sitting on a carpet in a room.",
+     "w": null,
+     "h": null,
+     "loading": "lazy",
+     "nw": 0,
+     "nh": 0
+    },
+    {
+     "src": "",
+     "alt": "A person wearing yellow gloves is cleaning a white tile wall with a sponge.",
+     "w": null,
+     "h": null,
+     "loading": "lazy",
+     "nw": 0,
+     "nh": 0
+    },
+    {
+     "src": "",
+     "alt": "A person is mopping a wooden floor with a mop.",
+     "w": null,
+     "h": null,
+     "loading": "lazy",
+     "nw": 0,
+     "nh": 0
+    },
+    {
+     "src": "",
+     "alt": "A large empty room with a ceiling fan and lots of windows.",
+     "w": null,
+     "h": null,
+     "loading": "lazy",
+     "nw": 0,
+     "nh": 0
+    },
+    {
+     "src": "",
+     "alt": "There is a rug on the floor in front of a wall with a pattern on it.",
+     "w": null,
+     "h": null,
+     "loading": "lazy",
+     "nw": 0,
+     "nh": 0
+    },
+    {
+     "src": "",
+     "alt": "A staircase leading up to a pipe in a dark room.",
+     "w": null,
+     "h": null,
+     "loading": "lazy",
+     "nw": 0,
+     "nh": 0
+    },
+    {
+     "src": "",
+     "alt": "A person is using a vacuum cleaner to clean a carpet in a hallway.",
+     "w": null,
+     "h": null,
+     "loading": "lazy",
+     "nw": 0,
+     "nh": 0
+    },
+    {
+     "src": "",
+     "alt": "A vacuum cleaner is sitting on a tiled floor next to a fan.",
+     "w": null,
+     "h": null,
+     "loading": "lazy",
+     "nw": 0,
+     "nh": 0
+    },
+    {
+     "src": "",
+     "alt": "A vacuum cleaner is sitting on a dirty carpet in a living room.",
+     "w": null,
+     "h": null,
+     "loading": "lazy",
+     "nw": 0,
+     "nh": 0
+    },
+    {
+     "src": "",
+     "alt": "A vacuum cleaner is cleaning a dirty carpet in a room.",
+     "w": null,
+     "h": null,
+     "loading": "lazy",
+     "nw": 0,
+     "nh": 0
+    },
+    {
+     "src": "",
+     "alt": "A room with a staircase and a broom on the floor",
+     "w": null,
+     "h": null,
+     "loading": "lazy",
+     "nw": 0,
+     "nh": 0
+    },
+    {
+     "src": "",
+     "alt": "A before and after picture of a dirty carpet and a clean carpet.",
+     "w": null,
+     "h": null,
+     "loading": "lazy",
+     "nw": 0,
+     "nh": 0
+    },
+    {
+     "src": "",
+     "alt": "A vacuum cleaner is cleaning a dirty carpet in a room.",
+     "w": null,
+     "h": null,
+     "loading": "lazy",
+     "nw": 0,
+     "nh": 0
+    },
+    {
+     "src": "",
+     "alt": "A before and after picture of a carpet being cleaned",
+     "w": null,
+     "h": null,
+     "loading": "lazy",
+     "nw": 0,
+     "nh": 0
+    },
+    {
+     "src": "",
+     "alt": "A before and after photo of a dirty carpet",
+     "w": null,
+     "h": null,
+     "loading": "lazy",
+     "nw": 0,
+     "nh": 0
+    },
+    {
+     "src": "",
+     "alt": "A couch is being cleaned with a vacuum cleaner",
+     "w": null,
+     "h": null,
+     "loading": "lazy",
+     "nw": 0,
+     "nh": 0
+    },
+    {
+     "src": "",
+     "alt": "A close up of a brown pillow on a couch",
+     "w": null,
+     "h": null,
+     "loading": "lazy",
+     "nw": 0,
+     "nh": 0
+    },
+    {
+     "src": "",
+     "alt": "A vacuum cleaner is sitting on a carpeted floor in a living room.",
+     "w": null,
+     "h": null,
+     "loading": "lazy",
+     "nw": 0,
+     "nh": 0
+    },
+    {
+     "src": "",
+     "alt": "A vacuum cleaner is being used to clean a carpet",
+     "w": null,
+     "h": null,
+     "loading": "lazy",
+     "nw": 0,
+     "nh": 0
+    },
+    {
+     "src": "https://housecall-attachments-production.s3.us-west-1.amazonaws.com/organizations/logos/000/024/533/original/image_1587088350.png",
+     "alt": "Extra Touch Cleaning Specialist logo",
+     "w": "196.953125",
+     "h": "198.0",
+     "loading": "lazy",
+     "nw": 750,
+     "nh": 750
+    }
+   ],
+   "hreflang": [],
+   "console_errors": [
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Legacy Online Booking fetch failed: TypeError: Failed to fetch\n    at loadLegacyOnlineBooking (https://www.extratouchcleaningspecialist.com/:2012:30)\n    at https://www.extratouchcleaningspecialist.com/:2095:13\n    at NodeList.forEach (<anonymous>)\n    at createOnlineBooking (https://www.extratouchc",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Legacy Online Booking fetch failed: TypeError: Failed to fetch\n    at loadLegacyOnlineBooking (https://www.extratouchcleaningspecialist.com/:2012:30)\n    at https://www.extratouchcleaningspecialist.com/:2095:13\n    at NodeList.forEach (<anonymous>)\n    at createOnlineBooking (https://www.extratouchc",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Legacy Online Booking fetch failed: TypeError: Failed to fetch\n    at loadLegacyOnlineBooking (https://www.extratouchcleaningspecialist.com/:2012:30)\n    at https://www.extratouchcleaningspecialist.com/:2095:13\n    at NodeList.forEach (<anonymous>)\n    at createOnlineBooking (https://www.extratouchc",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Legacy Online Booking fetch failed: TypeError: Failed to fetch\n    at loadLegacyOnlineBooking (https://www.extratouchcleaningspecialist.com/:2012:30)\n    at https://www.extratouchcleaningspecialist.com/:2095:13\n    at NodeList.forEach (<anonymous>)\n    at createOnlineBooking (https://www.extratouchc",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Legacy Online Booking fetch failed: TypeError: Failed to fetch\n    at loadLegacyOnlineBooking (https://www.extratouchcleaningspecialist.com/:2012:30)\n    at https://www.extratouchcleaningspecialist.com/:2095:13\n    at NodeList.forEach (<anonymous>)\n    at createOnlineBooking (https://www.extratouchc",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Legacy Online Booking fetch failed: TypeError: Failed to fetch\n    at loadLegacyOnlineBooking (https://www.extratouchcleaningspecialist.com/:2012:30)\n    at https://www.extratouchcleaningspecialist.com/:2095:13\n    at NodeList.forEach (<anonymous>)\n    at createOnlineBooking (https://www.extratouchc",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Legacy Online Booking fetch failed: TypeError: Failed to fetch\n    at loadLegacyOnlineBooking (https://www.extratouchcleaningspecialist.com/:2012:30)\n    at https://www.extratouchcleaningspecialist.com/:2095:13\n    at NodeList.forEach (<anonymous>)\n    at createOnlineBooking (https://www.extratouchc",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Legacy Online Booking fetch failed: TypeError: Failed to fetch\n    at loadLegacyOnlineBooking (https://www.extratouchcleaningspecialist.com/:2012:30)\n    at https://www.extratouchcleaningspecialist.com/:2095:13\n    at NodeList.forEach (<anonymous>)\n    at createOnlineBooking (https://www.extratouchc",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Legacy Online Booking fetch failed: TypeError: Failed to fetch\n    at loadLegacyOnlineBooking (https://www.extratouchcleaningspecialist.com/:2012:30)\n    at https://www.extratouchcleaningspecialist.com/:2095:13\n    at NodeList.forEach (<anonymous>)\n    at createOnlineBooking (https://www.extratouchc"
+   ]
+  },
+  {
+   "url": "https://www.extratouchcleaningspecialist.com/about-us",
+   "depth": 0,
+   "discovered_from": "sitemap",
+   "status": 200,
+   "final_url": "https://www.extratouchcleaningspecialist.com/about-us",
+   "headers": {
+    "cache-control": "no-cache, must-revalidate",
+    "connection": "close",
+    "content-encoding": "br",
+    "content-length": "26339",
+    "content-type": "text/html;charset=utf-8",
+    "d-cache": "from-cache",
+    "d-geo": "US",
+    "date": "Mon, 21 Dec 2026 10:14:47 GMT",
+    "etag": "\"1162779970\"",
+    "expires": "Thu, 01 Jan 1970 00:00:00 GMT",
+    "server": "nginx",
+    "speculation-rules": "\"https://static.cdn-website.com/speculations/rules/prerender-1.0.3.json\"",
+    "strict-transport-security": "max-age=31536000; preload",
+    "vary": "User-Agent\nAccept-Encoding",
+    "x-content-type-options": "nosniff"
+   },
+   "raw_html_bytes": 157123,
+   "render_ms": 2180,
+   "file": "pages/about_us.html",
+   "title": "About Us | Extra Touch Cleaning Specialist",
+   "meta_description": "Learn about Extra Touch Cleaning Specialist, a family-owned business committed to exceptional cleaning services. Discover our dedication to cleanliness.",
+   "canonical": "https://www.extratouchcleaningspecialist.com/about-us",
+   "robots_meta": null,
+   "lang": "en",
+   "viewport": "initial-scale=1, minimum-scale=1, maximum-scale=5, viewport-fit=cover",
+   "h1": [
+    "About Us"
+   ],
+   "h2": [
+    "Where cleanliness meets care.",
+    "We're here when you need us"
+   ],
+   "og": {
+    "og:type": "website",
+    "og:url": "https://www.extratouchcleaningspecialist.com/about-us",
+    "og:image": "https://irp.cdn-website.com/94a876c0/dms3rep/multi/opt/Extra+Touch+Cleaning+Specialist+page-1920w.png",
+    "twitter:card": "summary",
+    "twitter:title": "About Us | Extra Touch Cleaning Specialist",
+    "twitter:description": "Learn about Extra Touch Cleaning Specialist, a family-owned business committed to exceptional cleaning services. Discover our dedication to cleanliness.",
+    "og:description": "Learn about Extra Touch Cleaning Specialist, a family-owned business committed to exceptional cleaning services. Discover our dedication to cleanliness.",
+    "og:title": "About Us | Extra Touch Cleaning Specialist"
+   },
+   "jsonld": [],
+   "word_count": 297,
+   "links": [
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/",
+     "text": "Home",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/about-us",
+     "text": "About Us",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/carpet-cleaning",
+     "text": "Carpet Cleaning",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/carpet-cleaning#DeepCarpetCleaning",
+     "text": "Deep Carpet Cleaning",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/carpet-cleaning#StainRemoval",
+     "text": "Stain Removal",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/carpet-cleaning#OdorElimination",
+     "text": "Odor Elimination",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/carpet-cleaning#CarpetProtection",
+     "text": "Carpet Protection",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/carpet-cleaning#WaterDamageCarpetClean",
+     "text": "Water Damage Carpet Clean",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/carpet-cleaning#FloodRestoration",
+     "text": "Flood Restoration",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/carpet-cleaning#CarpetStretchingandRepair",
+     "text": "Carpet Stretching and Repair",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning",
+     "text": "Floor and Vent Cleaning",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning#AirDuctandDryerVentClean",
+     "text": "Air Duct and Dryer Vent Clean",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning#TileandGroutClean",
+     "text": "Tile and Grout Clean",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning#HardwoodFloorClean",
+     "text": "Hardwood Floor Clean",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/reviews",
+     "text": "Reviews",
+     "rel": ""
+    },
+    {
+     "href": "mailto:extratouchcleaningspecialist@yahoo.com",
+     "text": "",
+     "rel": ""
+    },
+    {
+     "href": "tel:8016749509",
+     "text": "",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/",
+     "text": "",
+     "rel": ""
+    },
+    {
+     "href": "tel:8016749509",
+     "text": "(801) 674-9509",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/",
+     "text": "",
+     "rel": ""
+    },
+    {
+     "href": "tel:8016749509",
+     "text": "(801) 674-9509",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/",
+     "text": "Home",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/about-us",
+     "text": "About Us",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/carpet-cleaning",
+     "text": "Carpet Cleaning",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/carpet-cleaning#DeepCarpetCleaning",
+     "text": "Deep Carpet Cleaning",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/carpet-cleaning#StainRemoval",
+     "text": "Stain Removal",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/carpet-cleaning#OdorElimination",
+     "text": "Odor Elimination",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/carpet-cleaning#CarpetProtection",
+     "text": "Carpet Protection",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/carpet-cleaning#WaterDamageCarpetClean",
+     "text": "Water Damage Carpet Clean",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/carpet-cleaning#FloodRestoration",
+     "text": "Flood Restoration",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/carpet-cleaning#CarpetStretchingandRepair",
+     "text": "Carpet Stretching and Repair",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning",
+     "text": "Floor and Vent Cleaning",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning#AirDuctandDryerVentClean",
+     "text": "Air Duct and Dryer Vent Clean",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning#TileandGroutClean",
+     "text": "Tile and Grout Clean",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning#HardwoodFloorClean",
+     "text": "Hardwood Floor Clean",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/reviews",
+     "text": "Reviews",
+     "rel": ""
+    },
+    {
+     "href": "tel:8016749509",
+     "text": "(801) 674-9509",
+     "rel": ""
+    },
+    {
+     "href": "tel:8016749509",
+     "text": "(801) 674-9509",
+     "rel": ""
+    },
+    {
+     "href": "mailto:extratouchcleaningspecialist@yahoo.com",
+     "text": "extratouchcleaningspecialist@yahoo.com",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/",
+     "text": "Home",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/about-us",
+     "text": "About Us",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/carpet-cleaning",
+     "text": "Carpet Cleaning",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/carpet-cleaning#DeepCarpetCleaning",
+     "text": "Deep Carpet Cleaning",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/carpet-cleaning#StainRemoval",
+     "text": "Stain Removal",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/carpet-cleaning#OdorElimination",
+     "text": "Odor Elimination",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/carpet-cleaning#CarpetProtection",
+     "text": "Carpet Protection",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/carpet-cleaning#WaterDamageCarpetClean",
+     "text": "Water Damage Carpet Clean",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/carpet-cleaning#FloodRestoration",
+     "text": "Flood Restoration",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/carpet-cleaning#CarpetStretchingandRepair",
+     "text": "Carpet Stretching and Repair",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning",
+     "text": "Floor and Vent Cleaning",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning#AirDuctandDryerVentClean",
+     "text": "Air Duct and Dryer Vent Clean",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning#TileandGroutClean",
+     "text": "Tile and Grout Clean",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning#HardwoodFloorClean",
+     "text": "Hardwood Floor Clean",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/reviews",
+     "text": "Reviews",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/",
+     "text": "",
+     "rel": ""
+    },
+    {
+     "href": "https://www.facebook.com/ExtraTouchCleaningSpecialist",
+     "text": "facebook",
+     "rel": ""
+    },
+    {
+     "href": "https://www.google.com/maps/place/Extra+Touch+Cleaning+Specialist/@40.5512554,-111.8786121,15z/data=!4m2!3m1!1s0x0:0xfeb51af5f445174e?sa=X&ved=1t:2428&ictx=111",
+     "text": "google_my_business",
+     "rel": ""
+    },
+    {
+     "href": "mailto:extratouchcleaningspecialist@yahoo.com",
+     "text": "email",
+     "rel": ""
+    },
+    {
+     "href": "tel:801-674-9509",
+     "text": "phone",
+     "rel": ""
+    },
+    {
+     "href": "https://www.yelp.com/biz/extra-touch-cleaning-specialist-sandy",
+     "text": "yelp",
+     "rel": ""
+    },
+    {
+     "href": "https://www.housecallpro.com/",
+     "text": "",
+     "rel": "nofollow"
+    }
+   ],
+   "imgs": [
+    {
+     "src": "https://housecall-attachments-production.s3.us-west-1.amazonaws.com/organizations/logos/000/024/533/original/image_1587088350.png",
+     "alt": "Extra Touch Cleaning Specialist logo",
+     "w": null,
+     "h": null,
+     "loading": null,
+     "nw": 750,
+     "nh": 750
+    },
+    {
+     "src": "https://irp.cdn-website.com/94a876c0/dms3rep/multi/opt/Extra-Touch-Cleaning-Specialist--282-29-1920w.png",
+     "alt": "A blue logo for extra touch cleaning specialist",
+     "w": "568",
+     "h": "382",
+     "loading": null,
+     "nw": 568,
+     "nh": 382
+    },
+    {
+     "src": "https://housecall-attachments-production.s3.us-west-1.amazonaws.com/organizations/logos/000/024/533/original/image_1587088350.png",
+     "alt": "Extra Touch Cleaning Specialist logo",
+     "w": "180",
+     "h": "98",
+     "loading": null,
+     "nw": 750,
+     "nh": 750
+    }
+   ],
+   "hreflang": [],
+   "console_errors": [
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Legacy Online Booking fetch failed: TypeError: Failed to fetch\n    at loadLegacyOnlineBooking (https://www.extratouchcleaningspecialist.com/about-us:3485:30)\n    at https://www.extratouchcleaningspecialist.com/about-us:3568:13\n    at NodeList.forEach (<anonymous>)\n    at createOnlineBooking (https:/",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Legacy Online Booking fetch failed: TypeError: Failed to fetch\n    at loadLegacyOnlineBooking (https://www.extratouchcleaningspecialist.com/about-us:3485:30)\n    at https://www.extratouchcleaningspecialist.com/about-us:3568:13\n    at NodeList.forEach (<anonymous>)\n    at createOnlineBooking (https:/",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Legacy Online Booking fetch failed: TypeError: Failed to fetch\n    at loadLegacyOnlineBooking (https://www.extratouchcleaningspecialist.com/about-us:3485:30)\n    at https://www.extratouchcleaningspecialist.com/about-us:3568:13\n    at NodeList.forEach (<anonymous>)\n    at createOnlineBooking (https:/",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Legacy Online Booking fetch failed: TypeError: Failed to fetch\n    at loadLegacyOnlineBooking (https://www.extratouchcleaningspecialist.com/about-us:3485:30)\n    at https://www.extratouchcleaningspecialist.com/about-us:3568:13\n    at NodeList.forEach (<anonymous>)\n    at createOnlineBooking (https:/"
+   ]
+  },
+  {
+   "url": "https://www.extratouchcleaningspecialist.com/carpet-cleaning",
+   "depth": 0,
+   "discovered_from": "sitemap",
+   "status": 200,
+   "final_url": "https://www.extratouchcleaningspecialist.com/carpet-cleaning",
+   "headers": {
+    "cache-control": "no-cache, must-revalidate",
+    "connection": "close",
+    "content-encoding": "br",
+    "content-length": "28852",
+    "content-type": "text/html;charset=utf-8",
+    "d-cache": "from-cache",
+    "d-geo": "US",
+    "date": "Mon, 21 Dec 2026 10:14:50 GMT",
+    "etag": "\"-1389414332\"",
+    "expires": "Thu, 01 Jan 1970 00:00:00 GMT",
+    "server": "nginx",
+    "speculation-rules": "\"https://static.cdn-website.com/speculations/rules/prerender-1.0.3.json\"",
+    "strict-transport-security": "max-age=31536000; preload",
+    "vary": "User-Agent\nAccept-Encoding",
+    "x-content-type-options": "nosniff"
+   },
+   "raw_html_bytes": 193247,
+   "render_ms": 6649,
+   "file": "pages/carpet_cleaning.html",
+   "title": "Professional Carpet Cleaning Services by Extra Touch",
+   "meta_description": "Experience deep, revitalizing carpet cleaning with Extra Touch Cleaning Specialist. Say goodbye to dirt, stains, and allergens for fresher, vibrant carpets.",
+   "canonical": "https://www.extratouchcleaningspecialist.com/carpet-cleaning",
+   "robots_meta": null,
+   "lang": "en",
+   "viewport": "initial-scale=1, minimum-scale=1, maximum-scale=5, viewport-fit=cover",
+   "h1": [
+    "Comprehensive Carpet Cleaning Services",
+    "Experience the Extra Touch"
+   ],
+   "h2": [
+    "We're here when you need us"
+   ],
+   "og": {
+    "og:type": "website",
+    "og:url": "https://www.extratouchcleaningspecialist.com/carpet-cleaning",
+    "og:image": "https://irp.cdn-website.com/94a876c0/dms3rep/multi/opt/Extra+Touch+Cleaning+Specialist+page-1920w.png",
+    "twitter:card": "summary",
+    "twitter:title": "Professional Carpet Cleaning Services by Extra Touch",
+    "twitter:description": "Experience deep, revitalizing carpet cleaning with Extra Touch Cleaning Specialist. Say goodbye to dirt, stains, and allergens for fresher, vibrant carpets.",
+    "og:description": "Experience deep, revitalizing carpet cleaning with Extra Touch Cleaning Specialist. Say goodbye to dirt, stains, and allergens for fresher, vibrant carpets.",
+    "og:title": "Professional Carpet Cleaning Services by Extra Touch"
+   },
+   "jsonld": [],
+   "word_count": 298,
+   "links": [
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/",
+     "text": "Home",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/about-us",
+     "text": "About Us",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/carpet-cleaning",
+     "text": "Carpet Cleaning",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/carpet-cleaning#DeepCarpetCleaning",
+     "text": "Deep Carpet Cleaning",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/carpet-cleaning#StainRemoval",
+     "text": "Stain Removal",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/carpet-cleaning#OdorElimination",
+     "text": "Odor Elimination",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/carpet-cleaning#CarpetProtection",
+     "text": "Carpet Protection",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/carpet-cleaning#WaterDamageCarpetClean",
+     "text": "Water Damage Carpet Clean",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/carpet-cleaning#FloodRestoration",
+     "text": "Flood Restoration",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/carpet-cleaning#CarpetStretchingandRepair",
+     "text": "Carpet Stretching and Repair",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning",
+     "text": "Floor and Vent Cleaning",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning#AirDuctandDryerVentClean",
+     "text": "Air Duct and Dryer Vent Clean",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning#TileandGroutClean",
+     "text": "Tile and Grout Clean",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning#HardwoodFloorClean",
+     "text": "Hardwood Floor Clean",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/reviews",
+     "text": "Reviews",
+     "rel": ""
+    },
+    {
+     "href": "mailto:extratouchcleaningspecialist@yahoo.com",
+     "text": "",
+     "rel": ""
+    },
+    {
+     "href": "tel:8016749509",
+     "text": "",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/",
+     "text": "",
+     "rel": ""
+    },
+    {
+     "href": "tel:8016749509",
+     "text": "(801) 674-9509",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/",
+     "text": "",
+     "rel": ""
+    },
+    {
+     "href": "tel:8016749509",
+     "text": "(801) 674-9509",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/",
+     "text": "Home",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/about-us",
+     "text": "About Us",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/carpet-cleaning",
+     "text": "Carpet Cleaning",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/carpet-cleaning#DeepCarpetCleaning",
+     "text": "Deep Carpet Cleaning",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/carpet-cleaning#StainRemoval",
+     "text": "Stain Removal",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/carpet-cleaning#OdorElimination",
+     "text": "Odor Elimination",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/carpet-cleaning#CarpetProtection",
+     "text": "Carpet Protection",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/carpet-cleaning#WaterDamageCarpetClean",
+     "text": "Water Damage Carpet Clean",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/carpet-cleaning#FloodRestoration",
+     "text": "Flood Restoration",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/carpet-cleaning#CarpetStretchingandRepair",
+     "text": "Carpet Stretching and Repair",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning",
+     "text": "Floor and Vent Cleaning",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning#AirDuctandDryerVentClean",
+     "text": "Air Duct and Dryer Vent Clean",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning#TileandGroutClean",
+     "text": "Tile and Grout Clean",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning#HardwoodFloorClean",
+     "text": "Hardwood Floor Clean",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/reviews",
+     "text": "Reviews",
+     "rel": ""
+    },
+    {
+     "href": "tel:8016749509",
+     "text": "(801) 674-9509",
+     "rel": ""
+    },
+    {
+     "href": "tel:8016749509",
+     "text": "(801) 674-9509",
+     "rel": ""
+    },
+    {
+     "href": "mailto:extratouchcleaningspecialist@yahoo.com",
+     "text": "extratouchcleaningspecialist@yahoo.com",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/",
+     "text": "Home",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/about-us",
+     "text": "About Us",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/carpet-cleaning",
+     "text": "Carpet Cleaning",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/carpet-cleaning#DeepCarpetCleaning",
+     "text": "Deep Carpet Cleaning",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/carpet-cleaning#StainRemoval",
+     "text": "Stain Removal",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/carpet-cleaning#OdorElimination",
+     "text": "Odor Elimination",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/carpet-cleaning#CarpetProtection",
+     "text": "Carpet Protection",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/carpet-cleaning#WaterDamageCarpetClean",
+     "text": "Water Damage Carpet Clean",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/carpet-cleaning#FloodRestoration",
+     "text": "Flood Restoration",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/carpet-cleaning#CarpetStretchingandRepair",
+     "text": "Carpet Stretching and Repair",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning",
+     "text": "Floor and Vent Cleaning",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning#AirDuctandDryerVentClean",
+     "text": "Air Duct and Dryer Vent Clean",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning#TileandGroutClean",
+     "text": "Tile and Grout Clean",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning#HardwoodFloorClean",
+     "text": "Hardwood Floor Clean",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/reviews",
+     "text": "Reviews",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/",
+     "text": "",
+     "rel": ""
+    },
+    {
+     "href": "https://www.facebook.com/ExtraTouchCleaningSpecialist",
+     "text": "facebook",
+     "rel": ""
+    },
+    {
+     "href": "https://www.google.com/maps/place/Extra+Touch+Cleaning+Specialist/@40.5512554,-111.8786121,15z/data=!4m2!3m1!1s0x0:0xfeb51af5f445174e?sa=X&ved=1t:2428&ictx=111",
+     "text": "google_my_business",
+     "rel": ""
+    },
+    {
+     "href": "mailto:extratouchcleaningspecialist@yahoo.com",
+     "text": "email",
+     "rel": ""
+    },
+    {
+     "href": "tel:801-674-9509",
+     "text": "phone",
+     "rel": ""
+    },
+    {
+     "href": "https://www.yelp.com/biz/extra-touch-cleaning-specialist-sandy",
+     "text": "yelp",
+     "rel": ""
+    },
+    {
+     "href": "https://www.housecallpro.com/",
+     "text": "",
+     "rel": "nofollow"
+    }
+   ],
+   "imgs": [
+    {
+     "src": "https://housecall-attachments-production.s3.us-west-1.amazonaws.com/organizations/logos/000/024/533/original/image_1587088350.png",
+     "alt": "Extra Touch Cleaning Specialist logo",
+     "w": null,
+     "h": null,
+     "loading": null,
+     "nw": 750,
+     "nh": 750
+    },
+    {
+     "src": "https://irp.cdn-website.com/94a876c0/dms3rep/multi/opt/Extra-Touch-Cleaning-Specialist--282-29-1920w.png",
+     "alt": "A blue logo for extra touch cleaning specialist",
+     "w": "568",
+     "h": "382",
+     "loading": null,
+     "nw": 568,
+     "nh": 382
+    },
+    {
+     "src": "https://housecall-attachments-production.s3.us-west-1.amazonaws.com/organizations/logos/000/024/533/original/image_1587088350.png",
+     "alt": "Extra Touch Cleaning Specialist logo",
+     "w": "180",
+     "h": "98",
+     "loading": null,
+     "nw": 750,
+     "nh": 750
+    }
+   ],
+   "hreflang": [],
+   "console_errors": [
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Legacy Online Booking fetch failed: TypeError: Failed to fetch\n    at loadLegacyOnlineBooking (https://www.extratouchcleaningspecialist.com/carpet-cleaning:4496:30)\n    at https://www.extratouchcleaningspecialist.com/carpet-cleaning:4579:13\n    at NodeList.forEach (<anonymous>)\n    at createOnlineBo",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Legacy Online Booking fetch failed: TypeError: Failed to fetch\n    at loadLegacyOnlineBooking (https://www.extratouchcleaningspecialist.com/carpet-cleaning:4496:30)\n    at https://www.extratouchcleaningspecialist.com/carpet-cleaning:4579:13\n    at NodeList.forEach (<anonymous>)\n    at createOnlineBo",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Legacy Online Booking fetch failed: TypeError: Failed to fetch\n    at loadLegacyOnlineBooking (https://www.extratouchcleaningspecialist.com/carpet-cleaning:4496:30)\n    at https://www.extratouchcleaningspecialist.com/carpet-cleaning:4579:13\n    at NodeList.forEach (<anonymous>)\n    at createOnlineBo",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Legacy Online Booking fetch failed: TypeError: Failed to fetch\n    at loadLegacyOnlineBooking (https://www.extratouchcleaningspecialist.com/carpet-cleaning:4496:30)\n    at https://www.extratouchcleaningspecialist.com/carpet-cleaning:4579:13\n    at NodeList.forEach (<anonymous>)\n    at createOnlineBo",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Legacy Online Booking fetch failed: TypeError: Failed to fetch\n    at loadLegacyOnlineBooking (https://www.extratouchcleaningspecialist.com/carpet-cleaning:4496:30)\n    at https://www.extratouchcleaningspecialist.com/carpet-cleaning:4579:13\n    at NodeList.forEach (<anonymous>)\n    at createOnlineBo",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Legacy Online Booking fetch failed: TypeError: Failed to fetch\n    at loadLegacyOnlineBooking (https://www.extratouchcleaningspecialist.com/carpet-cleaning:4496:30)\n    at https://www.extratouchcleaningspecialist.com/carpet-cleaning:4579:13\n    at NodeList.forEach (<anonymous>)\n    at createOnlineBo",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Legacy Online Booking fetch failed: TypeError: Failed to fetch\n    at loadLegacyOnlineBooking (https://www.extratouchcleaningspecialist.com/carpet-cleaning:4496:30)\n    at https://www.extratouchcleaningspecialist.com/carpet-cleaning:4579:13\n    at NodeList.forEach (<anonymous>)\n    at createOnlineBo",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Legacy Online Booking fetch failed: TypeError: Failed to fetch\n    at loadLegacyOnlineBooking (https://www.extratouchcleaningspecialist.com/carpet-cleaning:4496:30)\n    at https://www.extratouchcleaningspecialist.com/carpet-cleaning:4579:13\n    at NodeList.forEach (<anonymous>)\n    at createOnlineBo",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Legacy Online Booking fetch failed: TypeError: Failed to fetch\n    at loadLegacyOnlineBooking (https://www.extratouchcleaningspecialist.com/carpet-cleaning:4496:30)\n    at https://www.extratouchcleaningspecialist.com/carpet-cleaning:4579:13\n    at NodeList.forEach (<anonymous>)\n    at createOnlineBo",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Legacy Online Booking fetch failed: TypeError: Failed to fetch\n    at loadLegacyOnlineBooking (https://www.extratouchcleaningspecialist.com/carpet-cleaning:4496:30)\n    at https://www.extratouchcleaningspecialist.com/carpet-cleaning:4579:13\n    at NodeList.forEach (<anonymous>)\n    at createOnlineBo",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Legacy Online Booking fetch failed: TypeError: Failed to fetch\n    at loadLegacyOnlineBooking (https://www.extratouchcleaningspecialist.com/carpet-cleaning:4496:30)\n    at https://www.extratouchcleaningspecialist.com/carpet-cleaning:4579:13\n    at NodeList.forEach (<anonymous>)\n    at createOnlineBo",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Legacy Online Booking fetch failed: TypeError: Failed to fetch\n    at loadLegacyOnlineBooking (https://www.extratouchcleaningspecialist.com/carpet-cleaning:4496:30)\n    at https://www.extratouchcleaningspecialist.com/carpet-cleaning:4579:13\n    at NodeList.forEach (<anonymous>)\n    at createOnlineBo",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Legacy Online Booking fetch failed: TypeError: Failed to fetch\n    at loadLegacyOnlineBooking (https://www.extratouchcleaningspecialist.com/carpet-cleaning:4496:30)\n    at https://www.extratouchcleaningspecialist.com/carpet-cleaning:4579:13\n    at NodeList.forEach (<anonymous>)\n    at createOnlineBo",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Legacy Online Booking fetch failed: TypeError: Failed to fetch\n    at loadLegacyOnlineBooking (https://www.extratouchcleaningspecialist.com/carpet-cleaning:4496:30)\n    at https://www.extratouchcleaningspecialist.com/carpet-cleaning:4579:13\n    at NodeList.forEach (<anonymous>)\n    at createOnlineBo",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Legacy Online Booking fetch failed: TypeError: Failed to fetch\n    at loadLegacyOnlineBooking (https://www.extratouchcleaningspecialist.com/carpet-cleaning:4496:30)\n    at https://www.extratouchcleaningspecialist.com/carpet-cleaning:4579:13\n    at NodeList.forEach (<anonymous>)\n    at createOnlineBo",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Legacy Online Booking fetch failed: TypeError: Failed to fetch\n    at loadLegacyOnlineBooking (https://www.extratouchcleaningspecialist.com/carpet-cleaning:4496:30)\n    at https://www.extratouchcleaningspecialist.com/carpet-cleaning:4579:13\n    at NodeList.forEach (<anonymous>)\n    at createOnlineBo",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Legacy Online Booking fetch failed: TypeError: Failed to fetch\n    at loadLegacyOnlineBooking (https://www.extratouchcleaningspecialist.com/carpet-cleaning:4496:30)\n    at https://www.extratouchcleaningspecialist.com/carpet-cleaning:4579:13\n    at NodeList.forEach (<anonymous>)\n    at createOnlineBo",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Legacy Online Booking fetch failed: TypeError: Failed to fetch\n    at loadLegacyOnlineBooking (https://www.extratouchcleaningspecialist.com/carpet-cleaning:4496:30)\n    at https://www.extratouchcleaningspecialist.com/carpet-cleaning:4579:13\n    at NodeList.forEach (<anonymous>)\n    at createOnlineBo",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Legacy Online Booking fetch failed: TypeError: Failed to fetch\n    at loadLegacyOnlineBooking (https://www.extratouchcleaningspecialist.com/carpet-cleaning:4496:30)\n    at https://www.extratouchcleaningspecialist.com/carpet-cleaning:4579:13\n    at NodeList.forEach (<anonymous>)\n    at createOnlineBo",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Legacy Online Booking fetch failed: TypeError: Failed to fetch\n    at loadLegacyOnlineBooking (https://www.extratouchcleaningspecialist.com/carpet-cleaning:4496:30)\n    at https://www.extratouchcleaningspecialist.com/carpet-cleaning:4579:13\n    at NodeList.forEach (<anonymous>)\n    at createOnlineBo",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Legacy Online Booking fetch failed: TypeError: Failed to fetch\n    at loadLegacyOnlineBooking (https://www.extratouchcleaningspecialist.com/carpet-cleaning:4496:30)\n    at https://www.extratouchcleaningspecialist.com/carpet-cleaning:4579:13\n    at NodeList.forEach (<anonymous>)\n    at createOnlineBo",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Legacy Online Booking fetch failed: TypeError: Failed to fetch\n    at loadLegacyOnlineBooking (https://www.extratouchcleaningspecialist.com/carpet-cleaning:4496:30)\n    at https://www.extratouchcleaningspecialist.com/carpet-cleaning:4579:13\n    at NodeList.forEach (<anonymous>)\n    at createOnlineBo",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Legacy Online Booking fetch failed: TypeError: Failed to fetch\n    at loadLegacyOnlineBooking (https://www.extratouchcleaningspecialist.com/carpet-cleaning:4496:30)\n    at https://www.extratouchcleaningspecialist.com/carpet-cleaning:4579:13\n    at NodeList.forEach (<anonymous>)\n    at createOnlineBo",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Legacy Online Booking fetch failed: TypeError: Failed to fetch\n    at loadLegacyOnlineBooking (https://www.extratouchcleaningspecialist.com/carpet-cleaning:4496:30)\n    at https://www.extratouchcleaningspecialist.com/carpet-cleaning:4579:13\n    at NodeList.forEach (<anonymous>)\n    at createOnlineBo",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Legacy Online Booking fetch failed: TypeError: Failed to fetch\n    at loadLegacyOnlineBooking (https://www.extratouchcleaningspecialist.com/carpet-cleaning:4496:30)\n    at https://www.extratouchcleaningspecialist.com/carpet-cleaning:4579:13\n    at NodeList.forEach (<anonymous>)\n    at createOnlineBo",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Legacy Online Booking fetch failed: TypeError: Failed to fetch\n    at loadLegacyOnlineBooking (https://www.extratouchcleaningspecialist.com/carpet-cleaning:4496:30)\n    at https://www.extratouchcleaningspecialist.com/carpet-cleaning:4579:13\n    at NodeList.forEach (<anonymous>)\n    at createOnlineBo",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Legacy Online Booking fetch failed: TypeError: Failed to fetch\n    at loadLegacyOnlineBooking (https://www.extratouchcleaningspecialist.com/carpet-cleaning:4496:30)\n    at https://www.extratouchcleaningspecialist.com/carpet-cleaning:4579:13\n    at NodeList.forEach (<anonymous>)\n    at createOnlineBo",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Legacy Online Booking fetch failed: TypeError: Failed to fetch\n    at loadLegacyOnlineBooking (https://www.extratouchcleaningspecialist.com/carpet-cleaning:4496:30)\n    at https://www.extratouchcleaningspecialist.com/carpet-cleaning:4579:13\n    at NodeList.forEach (<anonymous>)\n    at createOnlineBo",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Legacy Online Booking fetch failed: TypeError: Failed to fetch\n    at loadLegacyOnlineBooking (https://www.extratouchcleaningspecialist.com/carpet-cleaning:4496:30)\n    at https://www.extratouchcleaningspecialist.com/carpet-cleaning:4579:13\n    at NodeList.forEach (<anonymous>)\n    at createOnlineBo",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Legacy Online Booking fetch failed: TypeError: Failed to fetch\n    at loadLegacyOnlineBooking (https://www.extratouchcleaningspecialist.com/carpet-cleaning:4496:30)\n    at https://www.extratouchcleaningspecialist.com/carpet-cleaning:4579:13\n    at NodeList.forEach (<anonymous>)\n    at createOnlineBo",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Legacy Online Booking fetch failed: TypeError: Failed to fetch\n    at loadLegacyOnlineBooking (https://www.extratouchcleaningspecialist.com/carpet-cleaning:4496:30)\n    at https://www.extratouchcleaningspecialist.com/carpet-cleaning:4579:13\n    at NodeList.forEach (<anonymous>)\n    at createOnlineBo",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Legacy Online Booking fetch failed: TypeError: Failed to fetch\n    at loadLegacyOnlineBooking (https://www.extratouchcleaningspecialist.com/carpet-cleaning:4496:30)\n    at https://www.extratouchcleaningspecialist.com/carpet-cleaning:4579:13\n    at NodeList.forEach (<anonymous>)\n    at createOnlineBo",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Legacy Online Booking fetch failed: TypeError: Failed to fetch\n    at loadLegacyOnlineBooking (https://www.extratouchcleaningspecialist.com/carpet-cleaning:4496:30)\n    at https://www.extratouchcleaningspecialist.com/carpet-cleaning:4579:13\n    at NodeList.forEach (<anonymous>)\n    at createOnlineBo",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Legacy Online Booking fetch failed: TypeError: Failed to fetch\n    at loadLegacyOnlineBooking (https://www.extratouchcleaningspecialist.com/carpet-cleaning:4496:30)\n    at https://www.extratouchcleaningspecialist.com/carpet-cleaning:4579:13\n    at NodeList.forEach (<anonymous>)\n    at createOnlineBo",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Legacy Online Booking fetch failed: TypeError: Failed to fetch\n    at loadLegacyOnlineBooking (https://www.extratouchcleaningspecialist.com/carpet-cleaning:4496:30)\n    at https://www.extratouchcleaningspecialist.com/carpet-cleaning:4579:13\n    at NodeList.forEach (<anonymous>)\n    at createOnlineBo",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Legacy Online Booking fetch failed: TypeError: Failed to fetch\n    at loadLegacyOnlineBooking (https://www.extratouchcleaningspecialist.com/carpet-cleaning:4496:30)\n    at https://www.extratouchcleaningspecialist.com/carpet-cleaning:4579:13\n    at NodeList.forEach (<anonymous>)\n    at createOnlineBo",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Legacy Online Booking fetch failed: TypeError: Failed to fetch\n    at loadLegacyOnlineBooking (https://www.extratouchcleaningspecialist.com/carpet-cleaning:4496:30)\n    at https://www.extratouchcleaningspecialist.com/carpet-cleaning:4579:13\n    at NodeList.forEach (<anonymous>)\n    at createOnlineBo",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Legacy Online Booking fetch failed: TypeError: Failed to fetch\n    at loadLegacyOnlineBooking (https://www.extratouchcleaningspecialist.com/carpet-cleaning:4496:30)\n    at https://www.extratouchcleaningspecialist.com/carpet-cleaning:4579:13\n    at NodeList.forEach (<anonymous>)\n    at createOnlineBo",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Legacy Online Booking fetch failed: TypeError: Failed to fetch\n    at loadLegacyOnlineBooking (https://www.extratouchcleaningspecialist.com/carpet-cleaning:4496:30)\n    at https://www.extratouchcleaningspecialist.com/carpet-cleaning:4579:13\n    at NodeList.forEach (<anonymous>)\n    at createOnlineBo",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Legacy Online Booking fetch failed: TypeError: Failed to fetch\n    at loadLegacyOnlineBooking (https://www.extratouchcleaningspecialist.com/carpet-cleaning:4496:30)\n    at https://www.extratouchcleaningspecialist.com/carpet-cleaning:4579:13\n    at NodeList.forEach (<anonymous>)\n    at createOnlineBo",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Legacy Online Booking fetch failed: TypeError: Failed to fetch\n    at loadLegacyOnlineBooking (https://www.extratouchcleaningspecialist.com/carpet-cleaning:4496:30)\n    at https://www.extratouchcleaningspecialist.com/carpet-cleaning:4579:13\n    at NodeList.forEach (<anonymous>)\n    at createOnlineBo",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Legacy Online Booking fetch failed: TypeError: Failed to fetch\n    at loadLegacyOnlineBooking (https://www.extratouchcleaningspecialist.com/carpet-cleaning:4496:30)\n    at https://www.extratouchcleaningspecialist.com/carpet-cleaning:4579:13\n    at NodeList.forEach (<anonymous>)\n    at createOnlineBo",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Legacy Online Booking fetch failed: TypeError: Failed to fetch\n    at loadLegacyOnlineBooking (https://www.extratouchcleaningspecialist.com/carpet-cleaning:4496:30)\n    at https://www.extratouchcleaningspecialist.com/carpet-cleaning:4579:13\n    at NodeList.forEach (<anonymous>)\n    at createOnlineBo",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Legacy Online Booking fetch failed: TypeError: Failed to fetch\n    at loadLegacyOnlineBooking (https://www.extratouchcleaningspecialist.com/carpet-cleaning:4496:30)\n    at https://www.extratouchcleaningspecialist.com/carpet-cleaning:4579:13\n    at NodeList.forEach (<anonymous>)\n    at createOnlineBo",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Legacy Online Booking fetch failed: TypeError: Failed to fetch\n    at loadLegacyOnlineBooking (https://www.extratouchcleaningspecialist.com/carpet-cleaning:4496:30)\n    at https://www.extratouchcleaningspecialist.com/carpet-cleaning:4579:13\n    at NodeList.forEach (<anonymous>)\n    at createOnlineBo",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Legacy Online Booking fetch failed: TypeError: Failed to fetch\n    at loadLegacyOnlineBooking (https://www.extratouchcleaningspecialist.com/carpet-cleaning:4496:30)\n    at https://www.extratouchcleaningspecialist.com/carpet-cleaning:4579:13\n    at NodeList.forEach (<anonymous>)\n    at createOnlineBo",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Legacy Online Booking fetch failed: TypeError: Failed to fetch\n    at loadLegacyOnlineBooking (https://www.extratouchcleaningspecialist.com/carpet-cleaning:4496:30)\n    at https://www.extratouchcleaningspecialist.com/carpet-cleaning:4579:13\n    at NodeList.forEach (<anonymous>)\n    at createOnlineBo",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Legacy Online Booking fetch failed: TypeError: Failed to fetch\n    at loadLegacyOnlineBooking (https://www.extratouchcleaningspecialist.com/carpet-cleaning:4496:30)\n    at https://www.extratouchcleaningspecialist.com/carpet-cleaning:4579:13\n    at NodeList.forEach (<anonymous>)\n    at createOnlineBo",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Legacy Online Booking fetch failed: TypeError: Failed to fetch\n    at loadLegacyOnlineBooking (https://www.extratouchcleaningspecialist.com/carpet-cleaning:4496:30)\n    at https://www.extratouchcleaningspecialist.com/carpet-cleaning:4579:13\n    at NodeList.forEach (<anonymous>)\n    at createOnlineBo",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Legacy Online Booking fetch failed: TypeError: Failed to fetch\n    at loadLegacyOnlineBooking (https://www.extratouchcleaningspecialist.com/carpet-cleaning:4496:30)\n    at https://www.extratouchcleaningspecialist.com/carpet-cleaning:4579:13\n    at NodeList.forEach (<anonymous>)\n    at createOnlineBo",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Legacy Online Booking fetch failed: TypeError: Failed to fetch\n    at loadLegacyOnlineBooking (https://www.extratouchcleaningspecialist.com/carpet-cleaning:4496:30)\n    at https://www.extratouchcleaningspecialist.com/carpet-cleaning:4579:13\n    at NodeList.forEach (<anonymous>)\n    at createOnlineBo",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Legacy Online Booking fetch failed: TypeError: Failed to fetch\n    at loadLegacyOnlineBooking (https://www.extratouchcleaningspecialist.com/carpet-cleaning:4496:30)\n    at https://www.extratouchcleaningspecialist.com/carpet-cleaning:4579:13\n    at NodeList.forEach (<anonymous>)\n    at createOnlineBo",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Legacy Online Booking fetch failed: TypeError: Failed to fetch\n    at loadLegacyOnlineBooking (https://www.extratouchcleaningspecialist.com/carpet-cleaning:4496:30)\n    at https://www.extratouchcleaningspecialist.com/carpet-cleaning:4579:13\n    at NodeList.forEach (<anonymous>)\n    at createOnlineBo",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Legacy Online Booking fetch failed: TypeError: Failed to fetch\n    at loadLegacyOnlineBooking (https://www.extratouchcleaningspecialist.com/carpet-cleaning:4496:30)\n    at https://www.extratouchcleaningspecialist.com/carpet-cleaning:4579:13\n    at NodeList.forEach (<anonymous>)\n    at createOnlineBo",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Legacy Online Booking fetch failed: TypeError: Failed to fetch\n    at loadLegacyOnlineBooking (https://www.extratouchcleaningspecialist.com/carpet-cleaning:4496:30)\n    at https://www.extratouchcleaningspecialist.com/carpet-cleaning:4579:13\n    at NodeList.forEach (<anonymous>)\n    at createOnlineBo",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Legacy Online Booking fetch failed: TypeError: Failed to fetch\n    at loadLegacyOnlineBooking (https://www.extratouchcleaningspecialist.com/carpet-cleaning:4496:30)\n    at https://www.extratouchcleaningspecialist.com/carpet-cleaning:4579:13\n    at NodeList.forEach (<anonymous>)\n    at createOnlineBo",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Legacy Online Booking fetch failed: TypeError: Failed to fetch\n    at loadLegacyOnlineBooking (https://www.extratouchcleaningspecialist.com/carpet-cleaning:4496:30)\n    at https://www.extratouchcleaningspecialist.com/carpet-cleaning:4579:13\n    at NodeList.forEach (<anonymous>)\n    at createOnlineBo",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Legacy Online Booking fetch failed: TypeError: Failed to fetch\n    at loadLegacyOnlineBooking (https://www.extratouchcleaningspecialist.com/carpet-cleaning:4496:30)\n    at https://www.extratouchcleaningspecialist.com/carpet-cleaning:4579:13\n    at NodeList.forEach (<anonymous>)\n    at createOnlineBo",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Legacy Online Booking fetch failed: TypeError: Failed to fetch\n    at loadLegacyOnlineBooking (https://www.extratouchcleaningspecialist.com/carpet-cleaning:4496:30)\n    at https://www.extratouchcleaningspecialist.com/carpet-cleaning:4579:13\n    at NodeList.forEach (<anonymous>)\n    at createOnlineBo",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Legacy Online Booking fetch failed: TypeError: Failed to fetch\n    at loadLegacyOnlineBooking (https://www.extratouchcleaningspecialist.com/carpet-cleaning:4496:30)\n    at https://www.extratouchcleaningspecialist.com/carpet-cleaning:4579:13\n    at NodeList.forEach (<anonymous>)\n    at createOnlineBo",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Legacy Online Booking fetch failed: TypeError: Failed to fetch\n    at loadLegacyOnlineBooking (https://www.extratouchcleaningspecialist.com/carpet-cleaning:4496:30)\n    at https://www.extratouchcleaningspecialist.com/carpet-cleaning:4579:13\n    at NodeList.forEach (<anonymous>)\n    at createOnlineBo",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Legacy Online Booking fetch failed: TypeError: Failed to fetch\n    at loadLegacyOnlineBooking (https://www.extratouchcleaningspecialist.com/carpet-cleaning:4496:30)\n    at https://www.extratouchcleaningspecialist.com/carpet-cleaning:4579:13\n    at NodeList.forEach (<anonymous>)\n    at createOnlineBo",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Legacy Online Booking fetch failed: TypeError: Failed to fetch\n    at loadLegacyOnlineBooking (https://www.extratouchcleaningspecialist.com/carpet-cleaning:4496:30)\n    at https://www.extratouchcleaningspecialist.com/carpet-cleaning:4579:13\n    at NodeList.forEach (<anonymous>)\n    at createOnlineBo",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Legacy Online Booking fetch failed: TypeError: Failed to fetch\n    at loadLegacyOnlineBooking (https://www.extratouchcleaningspecialist.com/carpet-cleaning:4496:30)\n    at https://www.extratouchcleaningspecialist.com/carpet-cleaning:4579:13\n    at NodeList.forEach (<anonymous>)\n    at createOnlineBo",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Legacy Online Booking fetch failed: TypeError: Failed to fetch\n    at loadLegacyOnlineBooking (https://www.extratouchcleaningspecialist.com/carpet-cleaning:4496:30)\n    at https://www.extratouchcleaningspecialist.com/carpet-cleaning:4579:13\n    at NodeList.forEach (<anonymous>)\n    at createOnlineBo",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Legacy Online Booking fetch failed: TypeError: Failed to fetch\n    at loadLegacyOnlineBooking (https://www.extratouchcleaningspecialist.com/carpet-cleaning:4496:30)\n    at https://www.extratouchcleaningspecialist.com/carpet-cleaning:4579:13\n    at NodeList.forEach (<anonymous>)\n    at createOnlineBo",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Legacy Online Booking fetch failed: TypeError: Failed to fetch\n    at loadLegacyOnlineBooking (https://www.extratouchcleaningspecialist.com/carpet-cleaning:4496:30)\n    at https://www.extratouchcleaningspecialist.com/carpet-cleaning:4579:13\n    at NodeList.forEach (<anonymous>)\n    at createOnlineBo",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Legacy Online Booking fetch failed: TypeError: Failed to fetch\n    at loadLegacyOnlineBooking (https://www.extratouchcleaningspecialist.com/carpet-cleaning:4496:30)\n    at https://www.extratouchcleaningspecialist.com/carpet-cleaning:4579:13\n    at NodeList.forEach (<anonymous>)\n    at createOnlineBo",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Legacy Online Booking fetch failed: TypeError: Failed to fetch\n    at loadLegacyOnlineBooking (https://www.extratouchcleaningspecialist.com/carpet-cleaning:4496:30)\n    at https://www.extratouchcleaningspecialist.com/carpet-cleaning:4579:13\n    at NodeList.forEach (<anonymous>)\n    at createOnlineBo",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Legacy Online Booking fetch failed: TypeError: Failed to fetch\n    at loadLegacyOnlineBooking (https://www.extratouchcleaningspecialist.com/carpet-cleaning:4496:30)\n    at https://www.extratouchcleaningspecialist.com/carpet-cleaning:4579:13\n    at NodeList.forEach (<anonymous>)\n    at createOnlineBo",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Legacy Online Booking fetch failed: TypeError: Failed to fetch\n    at loadLegacyOnlineBooking (https://www.extratouchcleaningspecialist.com/carpet-cleaning:4496:30)\n    at https://www.extratouchcleaningspecialist.com/carpet-cleaning:4579:13\n    at NodeList.forEach (<anonymous>)\n    at createOnlineBo",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Legacy Online Booking fetch failed: TypeError: Failed to fetch\n    at loadLegacyOnlineBooking (https://www.extratouchcleaningspecialist.com/carpet-cleaning:4496:30)\n    at https://www.extratouchcleaningspecialist.com/carpet-cleaning:4579:13\n    at NodeList.forEach (<anonymous>)\n    at createOnlineBo",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Legacy Online Booking fetch failed: TypeError: Failed to fetch\n    at loadLegacyOnlineBooking (https://www.extratouchcleaningspecialist.com/carpet-cleaning:4496:30)\n    at https://www.extratouchcleaningspecialist.com/carpet-cleaning:4579:13\n    at NodeList.forEach (<anonymous>)\n    at createOnlineBo",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Legacy Online Booking fetch failed: TypeError: Failed to fetch\n    at loadLegacyOnlineBooking (https://www.extratouchcleaningspecialist.com/carpet-cleaning:4496:30)\n    at https://www.extratouchcleaningspecialist.com/carpet-cleaning:4579:13\n    at NodeList.forEach (<anonymous>)\n    at createOnlineBo",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Legacy Online Booking fetch failed: TypeError: Failed to fetch\n    at loadLegacyOnlineBooking (https://www.extratouchcleaningspecialist.com/carpet-cleaning:4496:30)\n    at https://www.extratouchcleaningspecialist.com/carpet-cleaning:4579:13\n    at NodeList.forEach (<anonymous>)\n    at createOnlineBo",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Legacy Online Booking fetch failed: TypeError: Failed to fetch\n    at loadLegacyOnlineBooking (https://www.extratouchcleaningspecialist.com/carpet-cleaning:4496:30)\n    at https://www.extratouchcleaningspecialist.com/carpet-cleaning:4579:13\n    at NodeList.forEach (<anonymous>)\n    at createOnlineBo",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Legacy Online Booking fetch failed: TypeError: Failed to fetch\n    at loadLegacyOnlineBooking (https://www.extratouchcleaningspecialist.com/carpet-cleaning:4496:30)\n    at https://www.extratouchcleaningspecialist.com/carpet-cleaning:4579:13\n    at NodeList.forEach (<anonymous>)\n    at createOnlineBo",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Legacy Online Booking fetch failed: TypeError: Failed to fetch\n    at loadLegacyOnlineBooking (https://www.extratouchcleaningspecialist.com/carpet-cleaning:4496:30)\n    at https://www.extratouchcleaningspecialist.com/carpet-cleaning:4579:13\n    at NodeList.forEach (<anonymous>)\n    at createOnlineBo",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Legacy Online Booking fetch failed: TypeError: Failed to fetch\n    at loadLegacyOnlineBooking (https://www.extratouchcleaningspecialist.com/carpet-cleaning:4496:30)\n    at https://www.extratouchcleaningspecialist.com/carpet-cleaning:4579:13\n    at NodeList.forEach (<anonymous>)\n    at createOnlineBo",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Legacy Online Booking fetch failed: TypeError: Failed to fetch\n    at loadLegacyOnlineBooking (https://www.extratouchcleaningspecialist.com/carpet-cleaning:4496:30)\n    at https://www.extratouchcleaningspecialist.com/carpet-cleaning:4579:13\n    at NodeList.forEach (<anonymous>)\n    at createOnlineBo",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Legacy Online Booking fetch failed: TypeError: Failed to fetch\n    at loadLegacyOnlineBooking (https://www.extratouchcleaningspecialist.com/carpet-cleaning:4496:30)\n    at https://www.extratouchcleaningspecialist.com/carpet-cleaning:4579:13\n    at NodeList.forEach (<anonymous>)\n    at createOnlineBo",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Legacy Online Booking fetch failed: TypeError: Failed to fetch\n    at loadLegacyOnlineBooking (https://www.extratouchcleaningspecialist.com/carpet-cleaning:4496:30)\n    at https://www.extratouchcleaningspecialist.com/carpet-cleaning:4579:13\n    at NodeList.forEach (<anonymous>)\n    at createOnlineBo",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Legacy Online Booking fetch failed: TypeError: Failed to fetch\n    at loadLegacyOnlineBooking (https://www.extratouchcleaningspecialist.com/carpet-cleaning:4496:30)\n    at https://www.extratouchcleaningspecialist.com/carpet-cleaning:4579:13\n    at NodeList.forEach (<anonymous>)\n    at createOnlineBo",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Legacy Online Booking fetch failed: TypeError: Failed to fetch\n    at loadLegacyOnlineBooking (https://www.extratouchcleaningspecialist.com/carpet-cleaning:4496:30)\n    at https://www.extratouchcleaningspecialist.com/carpet-cleaning:4579:13\n    at NodeList.forEach (<anonymous>)\n    at createOnlineBo",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Legacy Online Booking fetch failed: TypeError: Failed to fetch\n    at loadLegacyOnlineBooking (https://www.extratouchcleaningspecialist.com/carpet-cleaning:4496:30)\n    at https://www.extratouchcleaningspecialist.com/carpet-cleaning:4579:13\n    at NodeList.forEach (<anonymous>)\n    at createOnlineBo",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Legacy Online Booking fetch failed: TypeError: Failed to fetch\n    at loadLegacyOnlineBooking (https://www.extratouchcleaningspecialist.com/carpet-cleaning:4496:30)\n    at https://www.extratouchcleaningspecialist.com/carpet-cleaning:4579:13\n    at NodeList.forEach (<anonymous>)\n    at createOnlineBo",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Legacy Online Booking fetch failed: TypeError: Failed to fetch\n    at loadLegacyOnlineBooking (https://www.extratouchcleaningspecialist.com/carpet-cleaning:4496:30)\n    at https://www.extratouchcleaningspecialist.com/carpet-cleaning:4579:13\n    at NodeList.forEach (<anonymous>)\n    at createOnlineBo",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Legacy Online Booking fetch failed: TypeError: Failed to fetch\n    at loadLegacyOnlineBooking (https://www.extratouchcleaningspecialist.com/carpet-cleaning:4496:30)\n    at https://www.extratouchcleaningspecialist.com/carpet-cleaning:4579:13\n    at NodeList.forEach (<anonymous>)\n    at createOnlineBo",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Legacy Online Booking fetch failed: TypeError: Failed to fetch\n    at loadLegacyOnlineBooking (https://www.extratouchcleaningspecialist.com/carpet-cleaning:4496:30)\n    at https://www.extratouchcleaningspecialist.com/carpet-cleaning:4579:13\n    at NodeList.forEach (<anonymous>)\n    at createOnlineBo",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Legacy Online Booking fetch failed: TypeError: Failed to fetch\n    at loadLegacyOnlineBooking (https://www.extratouchcleaningspecialist.com/carpet-cleaning:4496:30)\n    at https://www.extratouchcleaningspecialist.com/carpet-cleaning:4579:13\n    at NodeList.forEach (<anonymous>)\n    at createOnlineBo",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Legacy Online Booking fetch failed: TypeError: Failed to fetch\n    at loadLegacyOnlineBooking (https://www.extratouchcleaningspecialist.com/carpet-cleaning:4496:30)\n    at https://www.extratouchcleaningspecialist.com/carpet-cleaning:4579:13\n    at NodeList.forEach (<anonymous>)\n    at createOnlineBo",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Legacy Online Booking fetch failed: TypeError: Failed to fetch\n    at loadLegacyOnlineBooking (https://www.extratouchcleaningspecialist.com/carpet-cleaning:4496:30)\n    at https://www.extratouchcleaningspecialist.com/carpet-cleaning:4579:13\n    at NodeList.forEach (<anonymous>)\n    at createOnlineBo",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Legacy Online Booking fetch failed: TypeError: Failed to fetch\n    at loadLegacyOnlineBooking (https://www.extratouchcleaningspecialist.com/carpet-cleaning:4496:30)\n    at https://www.extratouchcleaningspecialist.com/carpet-cleaning:4579:13\n    at NodeList.forEach (<anonymous>)\n    at createOnlineBo",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Legacy Online Booking fetch failed: TypeError: Failed to fetch\n    at loadLegacyOnlineBooking (https://www.extratouchcleaningspecialist.com/carpet-cleaning:4496:30)\n    at https://www.extratouchcleaningspecialist.com/carpet-cleaning:4579:13\n    at NodeList.forEach (<anonymous>)\n    at createOnlineBo",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Legacy Online Booking fetch failed: TypeError: Failed to fetch\n    at loadLegacyOnlineBooking (https://www.extratouchcleaningspecialist.com/carpet-cleaning:4496:30)\n    at https://www.extratouchcleaningspecialist.com/carpet-cleaning:4579:13\n    at NodeList.forEach (<anonymous>)\n    at createOnlineBo",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Legacy Online Booking fetch failed: TypeError: Failed to fetch\n    at loadLegacyOnlineBooking (https://www.extratouchcleaningspecialist.com/carpet-cleaning:4496:30)\n    at https://www.extratouchcleaningspecialist.com/carpet-cleaning:4579:13\n    at NodeList.forEach (<anonymous>)\n    at createOnlineBo",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Legacy Online Booking fetch failed: TypeError: Failed to fetch\n    at loadLegacyOnlineBooking (https://www.extratouchcleaningspecialist.com/carpet-cleaning:4496:30)\n    at https://www.extratouchcleaningspecialist.com/carpet-cleaning:4579:13\n    at NodeList.forEach (<anonymous>)\n    at createOnlineBo",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Legacy Online Booking fetch failed: TypeError: Failed to fetch\n    at loadLegacyOnlineBooking (https://www.extratouchcleaningspecialist.com/carpet-cleaning:4496:30)\n    at https://www.extratouchcleaningspecialist.com/carpet-cleaning:4579:13\n    at NodeList.forEach (<anonymous>)\n    at createOnlineBo",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Legacy Online Booking fetch failed: TypeError: Failed to fetch\n    at loadLegacyOnlineBooking (https://www.extratouchcleaningspecialist.com/carpet-cleaning:4496:30)\n    at https://www.extratouchcleaningspecialist.com/carpet-cleaning:4579:13\n    at NodeList.forEach (<anonymous>)\n    at createOnlineBo",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Legacy Online Booking fetch failed: TypeError: Failed to fetch\n    at loadLegacyOnlineBooking (https://www.extratouchcleaningspecialist.com/carpet-cleaning:4496:30)\n    at https://www.extratouchcleaningspecialist.com/carpet-cleaning:4579:13\n    at NodeList.forEach (<anonymous>)\n    at createOnlineBo",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED"
+   ]
+  },
+  {
+   "url": "https://www.extratouchcleaningspecialist.com/reviews",
+   "depth": 0,
+   "discovered_from": "sitemap",
+   "status": 200,
+   "final_url": "https://www.extratouchcleaningspecialist.com/reviews",
+   "headers": {
+    "cache-control": "no-cache, must-revalidate",
+    "connection": "close",
+    "content-encoding": "br",
+    "content-length": "26075",
+    "content-type": "text/html;charset=utf-8",
+    "d-cache": "from-cache",
+    "d-geo": "US",
+    "date": "Mon, 21 Dec 2026 10:14:56 GMT",
+    "etag": "\"-666552355\"",
+    "expires": "Thu, 01 Jan 1970 00:00:00 GMT",
+    "server": "nginx",
+    "speculation-rules": "\"https://static.cdn-website.com/speculations/rules/prerender-1.0.3.json\"",
+    "strict-transport-security": "max-age=31536000; preload",
+    "vary": "User-Agent\nAccept-Encoding",
+    "x-content-type-options": "nosniff"
+   },
+   "raw_html_bytes": 160371,
+   "render_ms": 2267,
+   "file": "pages/reviews.html",
+   "title": "Customer Reviews | Extra Touch Cleaning Specialist",
+   "meta_description": "Read reviews and testimonials about Extra Touch Cleaning Specialist. Discover why our customers trust us for their cleaning needs.",
+   "canonical": "https://www.extratouchcleaningspecialist.com/reviews",
+   "robots_meta": null,
+   "lang": "en",
+   "viewport": "initial-scale=1, minimum-scale=1, maximum-scale=5, viewport-fit=cover",
+   "h1": [
+    "Read Our Customer Reviews"
+   ],
+   "h2": [
+    "We're here when you need us"
+   ],
+   "og": {
+    "og:type": "website",
+    "og:url": "https://www.extratouchcleaningspecialist.com/reviews",
+    "og:image": "https://irp.cdn-website.com/94a876c0/dms3rep/multi/opt/Extra+Touch+Cleaning+Specialist+page-1920w.png",
+    "twitter:card": "summary",
+    "twitter:title": "Customer Reviews  | Extra Touch Cleaning Specialist",
+    "twitter:description": "Read reviews and testimonials about Extra Touch Cleaning Specialist. Discover why our customers trust us for their cleaning needs.",
+    "og:description": "Read reviews and testimonials about Extra Touch Cleaning Specialist. Discover why our customers trust us for their cleaning needs.",
+    "og:title": "Customer Reviews  | Extra Touch Cleaning Specialist"
+   },
+   "jsonld": [],
+   "word_count": 175,
+   "links": [
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/",
+     "text": "Home",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/about-us",
+     "text": "About Us",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/carpet-cleaning",
+     "text": "Carpet Cleaning",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/carpet-cleaning#DeepCarpetCleaning",
+     "text": "Deep Carpet Cleaning",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/carpet-cleaning#StainRemoval",
+     "text": "Stain Removal",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/carpet-cleaning#OdorElimination",
+     "text": "Odor Elimination",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/carpet-cleaning#CarpetProtection",
+     "text": "Carpet Protection",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/carpet-cleaning#WaterDamageCarpetClean",
+     "text": "Water Damage Carpet Clean",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/carpet-cleaning#FloodRestoration",
+     "text": "Flood Restoration",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/carpet-cleaning#CarpetStretchingandRepair",
+     "text": "Carpet Stretching and Repair",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning",
+     "text": "Floor and Vent Cleaning",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning#AirDuctandDryerVentClean",
+     "text": "Air Duct and Dryer Vent Clean",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning#TileandGroutClean",
+     "text": "Tile and Grout Clean",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning#HardwoodFloorClean",
+     "text": "Hardwood Floor Clean",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/reviews",
+     "text": "Reviews",
+     "rel": ""
+    },
+    {
+     "href": "mailto:extratouchcleaningspecialist@yahoo.com",
+     "text": "",
+     "rel": ""
+    },
+    {
+     "href": "tel:8016749509",
+     "text": "",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/",
+     "text": "",
+     "rel": ""
+    },
+    {
+     "href": "tel:8016749509",
+     "text": "(801) 674-9509",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/",
+     "text": "",
+     "rel": ""
+    },
+    {
+     "href": "tel:8016749509",
+     "text": "(801) 674-9509",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/",
+     "text": "Home",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/about-us",
+     "text": "About Us",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/carpet-cleaning",
+     "text": "Carpet Cleaning",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/carpet-cleaning#DeepCarpetCleaning",
+     "text": "Deep Carpet Cleaning",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/carpet-cleaning#StainRemoval",
+     "text": "Stain Removal",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/carpet-cleaning#OdorElimination",
+     "text": "Odor Elimination",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/carpet-cleaning#CarpetProtection",
+     "text": "Carpet Protection",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/carpet-cleaning#WaterDamageCarpetClean",
+     "text": "Water Damage Carpet Clean",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/carpet-cleaning#FloodRestoration",
+     "text": "Flood Restoration",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/carpet-cleaning#CarpetStretchingandRepair",
+     "text": "Carpet Stretching and Repair",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning",
+     "text": "Floor and Vent Cleaning",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning#AirDuctandDryerVentClean",
+     "text": "Air Duct and Dryer Vent Clean",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning#TileandGroutClean",
+     "text": "Tile and Grout Clean",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning#HardwoodFloorClean",
+     "text": "Hardwood Floor Clean",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/reviews",
+     "text": "Reviews",
+     "rel": ""
+    },
+    {
+     "href": "tel:8016749509",
+     "text": "(801) 674-9509",
+     "rel": ""
+    },
+    {
+     "href": "tel:8016749509",
+     "text": "(801) 674-9509",
+     "rel": ""
+    },
+    {
+     "href": "mailto:extratouchcleaningspecialist@yahoo.com",
+     "text": "extratouchcleaningspecialist@yahoo.com",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/",
+     "text": "Home",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/about-us",
+     "text": "About Us",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/carpet-cleaning",
+     "text": "Carpet Cleaning",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/carpet-cleaning#DeepCarpetCleaning",
+     "text": "Deep Carpet Cleaning",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/carpet-cleaning#StainRemoval",
+     "text": "Stain Removal",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/carpet-cleaning#OdorElimination",
+     "text": "Odor Elimination",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/carpet-cleaning#CarpetProtection",
+     "text": "Carpet Protection",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/carpet-cleaning#WaterDamageCarpetClean",
+     "text": "Water Damage Carpet Clean",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/carpet-cleaning#FloodRestoration",
+     "text": "Flood Restoration",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/carpet-cleaning#CarpetStretchingandRepair",
+     "text": "Carpet Stretching and Repair",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning",
+     "text": "Floor and Vent Cleaning",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning#AirDuctandDryerVentClean",
+     "text": "Air Duct and Dryer Vent Clean",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning#TileandGroutClean",
+     "text": "Tile and Grout Clean",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning#HardwoodFloorClean",
+     "text": "Hardwood Floor Clean",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/reviews",
+     "text": "Reviews",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/",
+     "text": "",
+     "rel": ""
+    },
+    {
+     "href": "https://www.facebook.com/ExtraTouchCleaningSpecialist",
+     "text": "facebook",
+     "rel": ""
+    },
+    {
+     "href": "https://www.google.com/maps/place/Extra+Touch+Cleaning+Specialist/@40.5512554,-111.8786121,15z/data=!4m2!3m1!1s0x0:0xfeb51af5f445174e?sa=X&ved=1t:2428&ictx=111",
+     "text": "google_my_business",
+     "rel": ""
+    },
+    {
+     "href": "mailto:extratouchcleaningspecialist@yahoo.com",
+     "text": "email",
+     "rel": ""
+    },
+    {
+     "href": "tel:801-674-9509",
+     "text": "phone",
+     "rel": ""
+    },
+    {
+     "href": "https://www.yelp.com/biz/extra-touch-cleaning-specialist-sandy",
+     "text": "yelp",
+     "rel": ""
+    },
+    {
+     "href": "https://www.housecallpro.com/",
+     "text": "",
+     "rel": "nofollow"
+    }
+   ],
+   "imgs": [
+    {
+     "src": "https://housecall-attachments-production.s3.us-west-1.amazonaws.com/organizations/logos/000/024/533/original/image_1587088350.png",
+     "alt": "Extra Touch Cleaning Specialist logo",
+     "w": null,
+     "h": null,
+     "loading": null,
+     "nw": 750,
+     "nh": 750
+    },
+    {
+     "src": "https://irp.cdn-website.com/94a876c0/dms3rep/multi/opt/Extra-Touch-Cleaning-Specialist--282-29-1920w.png",
+     "alt": "A blue logo for extra touch cleaning specialist",
+     "w": "568",
+     "h": "382",
+     "loading": null,
+     "nw": 568,
+     "nh": 382
+    },
+    {
+     "src": "https://housecall-attachments-production.s3.us-west-1.amazonaws.com/organizations/logos/000/024/533/original/image_1587088350.png",
+     "alt": "Extra Touch Cleaning Specialist logo",
+     "w": "180",
+     "h": "98",
+     "loading": null,
+     "nw": 750,
+     "nh": 750
+    }
+   ],
+   "hreflang": [],
+   "console_errors": [
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Legacy Online Booking fetch failed: TypeError: Failed to fetch\n    at loadLegacyOnlineBooking (https://www.extratouchcleaningspecialist.com/reviews:3629:30)\n    at https://www.extratouchcleaningspecialist.com/reviews:3712:13\n    at NodeList.forEach (<anonymous>)\n    at createOnlineBooking (https://w",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Legacy Online Booking fetch failed: TypeError: Failed to fetch\n    at loadLegacyOnlineBooking (https://www.extratouchcleaningspecialist.com/reviews:3629:30)\n    at https://www.extratouchcleaningspecialist.com/reviews:3712:13\n    at NodeList.forEach (<anonymous>)\n    at createOnlineBooking (https://w",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Legacy Online Booking fetch failed: TypeError: Failed to fetch\n    at loadLegacyOnlineBooking (https://www.extratouchcleaningspecialist.com/reviews:3629:30)\n    at https://www.extratouchcleaningspecialist.com/reviews:3712:13\n    at NodeList.forEach (<anonymous>)\n    at createOnlineBooking (https://w",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Legacy Online Booking fetch failed: TypeError: Failed to fetch\n    at loadLegacyOnlineBooking (https://www.extratouchcleaningspecialist.com/reviews:3629:30)\n    at https://www.extratouchcleaningspecialist.com/reviews:3712:13\n    at NodeList.forEach (<anonymous>)\n    at createOnlineBooking (https://w",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED"
+   ]
+  },
+  {
+   "url": "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning",
+   "depth": 0,
+   "discovered_from": "sitemap",
+   "status": 200,
+   "final_url": "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning",
+   "headers": {
+    "cache-control": "no-cache, must-revalidate",
+    "connection": "close",
+    "content-encoding": "br",
+    "content-length": "27735",
+    "content-type": "text/html;charset=utf-8",
+    "d-cache": "from-cache",
+    "d-geo": "US",
+    "date": "Mon, 21 Dec 2026 10:14:58 GMT",
+    "etag": "\"-2048921738\"",
+    "expires": "Thu, 01 Jan 1970 00:00:00 GMT",
+    "server": "nginx",
+    "speculation-rules": "\"https://static.cdn-website.com/speculations/rules/prerender-1.0.3.json\"",
+    "strict-transport-security": "max-age=31536000; preload",
+    "vary": "User-Agent\nAccept-Encoding",
+    "x-content-type-options": "nosniff"
+   },
+   "raw_html_bytes": 173636,
+   "render_ms": 3596,
+   "file": "pages/floor_and_vent_cleaning.html",
+   "title": "Flloor and Vent Cleaning Services | Extra Touch",
+   "meta_description": "Keep your home spotless and healthy with Extra Touch’s comprehensive floor and vent cleaning services. Meticulous cleaning tailored to your needs.",
+   "canonical": "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning",
+   "robots_meta": null,
+   "lang": "en",
+   "viewport": "initial-scale=1, minimum-scale=1, maximum-scale=5, viewport-fit=cover",
+   "h1": [
+    "Comprehensive Floor & Vent Cleaning",
+    "Experience the Extra Touch"
+   ],
+   "h2": [
+    "We're here when you need us"
+   ],
+   "og": {
+    "og:type": "website",
+    "og:url": "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning",
+    "og:image": "https://lirp.cdn-website.com/94a876c0/dms3rep/multi/opt/Extra+Touch+Cleaning+Specialist+page-1920w.png",
+    "twitter:card": "summary",
+    "twitter:title": "Flloor and Vent Cleaning Services | Extra Touch",
+    "twitter:description": "Keep your home spotless and healthy with Extra Touch’s comprehensive floor and vent cleaning services. Meticulous cleaning tailored to your needs.",
+    "og:description": "Keep your home spotless and healthy with Extra Touch’s comprehensive floor and vent cleaning services. Meticulous cleaning tailored to your needs.",
+    "og:title": "Flloor and Vent Cleaning Services | Extra Touch"
+   },
+   "jsonld": [],
+   "word_count": 338,
+   "links": [
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/",
+     "text": "Home",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/about-us",
+     "text": "About Us",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/carpet-cleaning",
+     "text": "Carpet Cleaning",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/carpet-cleaning#DeepCarpetCleaning",
+     "text": "Deep Carpet Cleaning",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/carpet-cleaning#StainRemoval",
+     "text": "Stain Removal",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/carpet-cleaning#OdorElimination",
+     "text": "Odor Elimination",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/carpet-cleaning#CarpetProtection",
+     "text": "Carpet Protection",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/carpet-cleaning#WaterDamageCarpetClean",
+     "text": "Water Damage Carpet Clean",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/carpet-cleaning#FloodRestoration",
+     "text": "Flood Restoration",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/carpet-cleaning#CarpetStretchingandRepair",
+     "text": "Carpet Stretching and Repair",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning",
+     "text": "Floor and Vent Cleaning",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning#AirDuctandDryerVentClean",
+     "text": "Air Duct and Dryer Vent Clean",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning#TileandGroutClean",
+     "text": "Tile and Grout Clean",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning#HardwoodFloorClean",
+     "text": "Hardwood Floor Clean",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/reviews",
+     "text": "Reviews",
+     "rel": ""
+    },
+    {
+     "href": "mailto:extratouchcleaningspecialist@yahoo.com",
+     "text": "",
+     "rel": ""
+    },
+    {
+     "href": "tel:8016749509",
+     "text": "",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/",
+     "text": "",
+     "rel": ""
+    },
+    {
+     "href": "tel:8016749509",
+     "text": "(801) 674-9509",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/",
+     "text": "",
+     "rel": ""
+    },
+    {
+     "href": "tel:8016749509",
+     "text": "(801) 674-9509",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/",
+     "text": "Home",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/about-us",
+     "text": "About Us",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/carpet-cleaning",
+     "text": "Carpet Cleaning",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/carpet-cleaning#DeepCarpetCleaning",
+     "text": "Deep Carpet Cleaning",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/carpet-cleaning#StainRemoval",
+     "text": "Stain Removal",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/carpet-cleaning#OdorElimination",
+     "text": "Odor Elimination",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/carpet-cleaning#CarpetProtection",
+     "text": "Carpet Protection",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/carpet-cleaning#WaterDamageCarpetClean",
+     "text": "Water Damage Carpet Clean",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/carpet-cleaning#FloodRestoration",
+     "text": "Flood Restoration",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/carpet-cleaning#CarpetStretchingandRepair",
+     "text": "Carpet Stretching and Repair",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning",
+     "text": "Floor and Vent Cleaning",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning#AirDuctandDryerVentClean",
+     "text": "Air Duct and Dryer Vent Clean",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning#TileandGroutClean",
+     "text": "Tile and Grout Clean",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning#HardwoodFloorClean",
+     "text": "Hardwood Floor Clean",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/reviews",
+     "text": "Reviews",
+     "rel": ""
+    },
+    {
+     "href": "tel:8016749509",
+     "text": "(801) 674-9509",
+     "rel": ""
+    },
+    {
+     "href": "tel:8016749509",
+     "text": "(801) 674-9509",
+     "rel": ""
+    },
+    {
+     "href": "mailto:extratouchcleaningspecialist@yahoo.com",
+     "text": "extratouchcleaningspecialist@yahoo.com",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/",
+     "text": "Home",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/about-us",
+     "text": "About Us",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/carpet-cleaning",
+     "text": "Carpet Cleaning",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/carpet-cleaning#DeepCarpetCleaning",
+     "text": "Deep Carpet Cleaning",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/carpet-cleaning#StainRemoval",
+     "text": "Stain Removal",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/carpet-cleaning#OdorElimination",
+     "text": "Odor Elimination",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/carpet-cleaning#CarpetProtection",
+     "text": "Carpet Protection",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/carpet-cleaning#WaterDamageCarpetClean",
+     "text": "Water Damage Carpet Clean",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/carpet-cleaning#FloodRestoration",
+     "text": "Flood Restoration",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/carpet-cleaning#CarpetStretchingandRepair",
+     "text": "Carpet Stretching and Repair",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning",
+     "text": "Floor and Vent Cleaning",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning#AirDuctandDryerVentClean",
+     "text": "Air Duct and Dryer Vent Clean",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning#TileandGroutClean",
+     "text": "Tile and Grout Clean",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning#HardwoodFloorClean",
+     "text": "Hardwood Floor Clean",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/reviews",
+     "text": "Reviews",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/",
+     "text": "",
+     "rel": ""
+    },
+    {
+     "href": "https://www.facebook.com/ExtraTouchCleaningSpecialist",
+     "text": "facebook",
+     "rel": ""
+    },
+    {
+     "href": "https://www.google.com/maps/place/Extra+Touch+Cleaning+Specialist/@40.5512554,-111.8786121,15z/data=!4m2!3m1!1s0x0:0xfeb51af5f445174e?sa=X&ved=1t:2428&ictx=111",
+     "text": "google_my_business",
+     "rel": ""
+    },
+    {
+     "href": "mailto:extratouchcleaningspecialist@yahoo.com",
+     "text": "email",
+     "rel": ""
+    },
+    {
+     "href": "tel:801-674-9509",
+     "text": "phone",
+     "rel": ""
+    },
+    {
+     "href": "https://www.yelp.com/biz/extra-touch-cleaning-specialist-sandy",
+     "text": "yelp",
+     "rel": ""
+    },
+    {
+     "href": "https://www.housecallpro.com/",
+     "text": "",
+     "rel": "nofollow"
+    }
+   ],
+   "imgs": [
+    {
+     "src": "https://housecall-attachments-production.s3.us-west-1.amazonaws.com/organizations/logos/000/024/533/original/image_1587088350.png",
+     "alt": "Extra Touch Cleaning Specialist logo",
+     "w": null,
+     "h": null,
+     "loading": null,
+     "nw": 750,
+     "nh": 750
+    },
+    {
+     "src": "https://irp.cdn-website.com/94a876c0/dms3rep/multi/opt/Extra-Touch-Cleaning-Specialist--282-29-1920w.png",
+     "alt": "A blue logo for extra touch cleaning specialist",
+     "w": "568",
+     "h": "382",
+     "loading": null,
+     "nw": 568,
+     "nh": 382
+    },
+    {
+     "src": "https://housecall-attachments-production.s3.us-west-1.amazonaws.com/organizations/logos/000/024/533/original/image_1587088350.png",
+     "alt": "Extra Touch Cleaning Specialist logo",
+     "w": "180",
+     "h": "98",
+     "loading": null,
+     "nw": 750,
+     "nh": 750
+    }
+   ],
+   "hreflang": [],
+   "console_errors": [
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Legacy Online Booking fetch failed: TypeError: Failed to fetch\n    at loadLegacyOnlineBooking (https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning:3995:30)\n    at https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning:4078:13\n    at NodeList.forEach (<anonymous>)\n    a",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Legacy Online Booking fetch failed: TypeError: Failed to fetch\n    at loadLegacyOnlineBooking (https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning:3995:30)\n    at https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning:4078:13\n    at NodeList.forEach (<anonymous>)\n    a",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Legacy Online Booking fetch failed: TypeError: Failed to fetch\n    at loadLegacyOnlineBooking (https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning:3995:30)\n    at https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning:4078:13\n    at NodeList.forEach (<anonymous>)\n    a",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Legacy Online Booking fetch failed: TypeError: Failed to fetch\n    at loadLegacyOnlineBooking (https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning:3995:30)\n    at https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning:4078:13\n    at NodeList.forEach (<anonymous>)\n    a",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Legacy Online Booking fetch failed: TypeError: Failed to fetch\n    at loadLegacyOnlineBooking (https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning:3995:30)\n    at https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning:4078:13\n    at NodeList.forEach (<anonymous>)\n    a",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Legacy Online Booking fetch failed: TypeError: Failed to fetch\n    at loadLegacyOnlineBooking (https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning:3995:30)\n    at https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning:4078:13\n    at NodeList.forEach (<anonymous>)\n    a",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Legacy Online Booking fetch failed: TypeError: Failed to fetch\n    at loadLegacyOnlineBooking (https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning:3995:30)\n    at https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning:4078:13\n    at NodeList.forEach (<anonymous>)\n    a",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Legacy Online Booking fetch failed: TypeError: Failed to fetch\n    at loadLegacyOnlineBooking (https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning:3995:30)\n    at https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning:4078:13\n    at NodeList.forEach (<anonymous>)\n    a",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Legacy Online Booking fetch failed: TypeError: Failed to fetch\n    at loadLegacyOnlineBooking (https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning:3995:30)\n    at https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning:4078:13\n    at NodeList.forEach (<anonymous>)\n    a",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Legacy Online Booking fetch failed: TypeError: Failed to fetch\n    at loadLegacyOnlineBooking (https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning:3995:30)\n    at https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning:4078:13\n    at NodeList.forEach (<anonymous>)\n    a",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Legacy Online Booking fetch failed: TypeError: Failed to fetch\n    at loadLegacyOnlineBooking (https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning:3995:30)\n    at https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning:4078:13\n    at NodeList.forEach (<anonymous>)\n    a",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Legacy Online Booking fetch failed: TypeError: Failed to fetch\n    at loadLegacyOnlineBooking (https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning:3995:30)\n    at https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning:4078:13\n    at NodeList.forEach (<anonymous>)\n    a",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Legacy Online Booking fetch failed: TypeError: Failed to fetch\n    at loadLegacyOnlineBooking (https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning:3995:30)\n    at https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning:4078:13\n    at NodeList.forEach (<anonymous>)\n    a",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Legacy Online Booking fetch failed: TypeError: Failed to fetch\n    at loadLegacyOnlineBooking (https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning:3995:30)\n    at https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning:4078:13\n    at NodeList.forEach (<anonymous>)\n    a",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Legacy Online Booking fetch failed: TypeError: Failed to fetch\n    at loadLegacyOnlineBooking (https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning:3995:30)\n    at https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning:4078:13\n    at NodeList.forEach (<anonymous>)\n    a",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Legacy Online Booking fetch failed: TypeError: Failed to fetch\n    at loadLegacyOnlineBooking (https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning:3995:30)\n    at https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning:4078:13\n    at NodeList.forEach (<anonymous>)\n    a",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Legacy Online Booking fetch failed: TypeError: Failed to fetch\n    at loadLegacyOnlineBooking (https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning:3995:30)\n    at https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning:4078:13\n    at NodeList.forEach (<anonymous>)\n    a",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Legacy Online Booking fetch failed: TypeError: Failed to fetch\n    at loadLegacyOnlineBooking (https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning:3995:30)\n    at https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning:4078:13\n    at NodeList.forEach (<anonymous>)\n    a",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Legacy Online Booking fetch failed: TypeError: Failed to fetch\n    at loadLegacyOnlineBooking (https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning:3995:30)\n    at https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning:4078:13\n    at NodeList.forEach (<anonymous>)\n    a",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Legacy Online Booking fetch failed: TypeError: Failed to fetch\n    at loadLegacyOnlineBooking (https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning:3995:30)\n    at https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning:4078:13\n    at NodeList.forEach (<anonymous>)\n    a",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Legacy Online Booking fetch failed: TypeError: Failed to fetch\n    at loadLegacyOnlineBooking (https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning:3995:30)\n    at https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning:4078:13\n    at NodeList.forEach (<anonymous>)\n    a",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Legacy Online Booking fetch failed: TypeError: Failed to fetch\n    at loadLegacyOnlineBooking (https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning:3995:30)\n    at https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning:4078:13\n    at NodeList.forEach (<anonymous>)\n    a",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Legacy Online Booking fetch failed: TypeError: Failed to fetch\n    at loadLegacyOnlineBooking (https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning:3995:30)\n    at https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning:4078:13\n    at NodeList.forEach (<anonymous>)\n    a",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Legacy Online Booking fetch failed: TypeError: Failed to fetch\n    at loadLegacyOnlineBooking (https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning:3995:30)\n    at https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning:4078:13\n    at NodeList.forEach (<anonymous>)\n    a",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Legacy Online Booking fetch failed: TypeError: Failed to fetch\n    at loadLegacyOnlineBooking (https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning:3995:30)\n    at https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning:4078:13\n    at NodeList.forEach (<anonymous>)\n    a",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Legacy Online Booking fetch failed: TypeError: Failed to fetch\n    at loadLegacyOnlineBooking (https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning:3995:30)\n    at https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning:4078:13\n    at NodeList.forEach (<anonymous>)\n    a",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Legacy Online Booking fetch failed: TypeError: Failed to fetch\n    at loadLegacyOnlineBooking (https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning:3995:30)\n    at https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning:4078:13\n    at NodeList.forEach (<anonymous>)\n    a",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Legacy Online Booking fetch failed: TypeError: Failed to fetch\n    at loadLegacyOnlineBooking (https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning:3995:30)\n    at https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning:4078:13\n    at NodeList.forEach (<anonymous>)\n    a",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Legacy Online Booking fetch failed: TypeError: Failed to fetch\n    at loadLegacyOnlineBooking (https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning:3995:30)\n    at https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning:4078:13\n    at NodeList.forEach (<anonymous>)\n    a",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Legacy Online Booking fetch failed: TypeError: Failed to fetch\n    at loadLegacyOnlineBooking (https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning:3995:30)\n    at https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning:4078:13\n    at NodeList.forEach (<anonymous>)\n    a",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Legacy Online Booking fetch failed: TypeError: Failed to fetch\n    at loadLegacyOnlineBooking (https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning:3995:30)\n    at https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning:4078:13\n    at NodeList.forEach (<anonymous>)\n    a",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Legacy Online Booking fetch failed: TypeError: Failed to fetch\n    at loadLegacyOnlineBooking (https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning:3995:30)\n    at https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning:4078:13\n    at NodeList.forEach (<anonymous>)\n    a",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Legacy Online Booking fetch failed: TypeError: Failed to fetch\n    at loadLegacyOnlineBooking (https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning:3995:30)\n    at https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning:4078:13\n    at NodeList.forEach (<anonymous>)\n    a",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Legacy Online Booking fetch failed: TypeError: Failed to fetch\n    at loadLegacyOnlineBooking (https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning:3995:30)\n    at https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning:4078:13\n    at NodeList.forEach (<anonymous>)\n    a",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Legacy Online Booking fetch failed: TypeError: Failed to fetch\n    at loadLegacyOnlineBooking (https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning:3995:30)\n    at https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning:4078:13\n    at NodeList.forEach (<anonymous>)\n    a",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Legacy Online Booking fetch failed: TypeError: Failed to fetch\n    at loadLegacyOnlineBooking (https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning:3995:30)\n    at https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning:4078:13\n    at NodeList.forEach (<anonymous>)\n    a"
+   ]
+  },
+  {
+   "url": "https://www.extratouchcleaningspecialist.com/house-cleaning",
+   "depth": 1,
+   "discovered_from": "https://www.extratouchcleaningspecialist.com/",
+   "status": 404,
+   "final_url": "https://www.extratouchcleaningspecialist.com/house-cleaning",
+   "headers": {
+    "cache-control": "no-cache, must-revalidate",
+    "connection": "close",
+    "content-encoding": "br",
+    "content-length": "23623",
+    "content-type": "text/html;charset=utf-8",
+    "d-cache": "from-cache",
+    "d-geo": "US",
+    "date": "Mon, 21 Dec 2026 10:15:02 GMT",
+    "expires": "Thu, 01 Jan 1970 00:00:00 GMT",
+    "server": "nginx",
+    "speculation-rules": "\"https://static.cdn-website.com/speculations/rules/prerender-1.0.3.json\"",
+    "strict-transport-security": "max-age=31536000; preload",
+    "vary": "User-Agent\nAccept-Encoding",
+    "x-content-type-options": "nosniff"
+   },
+   "raw_html_bytes": 135857,
+   "render_ms": 2095,
+   "file": "pages/house_cleaning.html",
+   "title": "Extra Touch Cleaning Specialist | Cleaning Services",
+   "meta_description": "Welcome to the homepage of Extra Touch Cleaning Specialist. Explore our range of professional cleaning services designed to enhance your living space.",
+   "canonical": "https://www.extratouchcleaningspecialist.com/dmPageNotFound",
+   "robots_meta": null,
+   "lang": "en",
+   "viewport": "initial-scale=1, minimum-scale=1, maximum-scale=5, viewport-fit=cover",
+   "h1": [],
+   "h2": [
+    "We're here when you need us"
+   ],
+   "og": {
+    "og:type": "website",
+    "og:url": "https://www.extratouchcleaningspecialist.com/dmPageNotFound",
+    "twitter:card": "summary",
+    "twitter:title": "Extra Touch Cleaning Specialist | Cleaning Services",
+    "twitter:description": "Welcome to the homepage of Extra Touch Cleaning Specialist. Explore our range of professional cleaning services designed to enhance your living space.",
+    "twitter:image": "https://irp.cdn-website.com/94a876c0/dms3rep/multi/opt/Extra+Touch+Cleaning+Specialist+page-1920w.png",
+    "og:description": "Welcome to the homepage of Extra Touch Cleaning Specialist. Explore our range of professional cleaning services designed to enhance your living space.",
+    "og:title": "Extra Touch Cleaning Specialist | Cleaning Services",
+    "og:image": "https://irp.cdn-website.com/94a876c0/dms3rep/multi/opt/Extra+Touch+Cleaning+Specialist+page-1920w.png"
+   },
+   "jsonld": [],
+   "word_count": 186,
+   "links": [
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/",
+     "text": "Home",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/about-us",
+     "text": "About Us",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/carpet-cleaning",
+     "text": "Carpet Cleaning",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/carpet-cleaning#DeepCarpetCleaning",
+     "text": "Deep Carpet Cleaning",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/carpet-cleaning#StainRemoval",
+     "text": "Stain Removal",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/carpet-cleaning#OdorElimination",
+     "text": "Odor Elimination",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/carpet-cleaning#CarpetProtection",
+     "text": "Carpet Protection",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/carpet-cleaning#WaterDamageCarpetClean",
+     "text": "Water Damage Carpet Clean",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/carpet-cleaning#FloodRestoration",
+     "text": "Flood Restoration",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/carpet-cleaning#CarpetStretchingandRepair",
+     "text": "Carpet Stretching and Repair",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning",
+     "text": "Floor and Vent Cleaning",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning#AirDuctandDryerVentClean",
+     "text": "Air Duct and Dryer Vent Clean",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning#TileandGroutClean",
+     "text": "Tile and Grout Clean",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning#HardwoodFloorClean",
+     "text": "Hardwood Floor Clean",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/reviews",
+     "text": "Reviews",
+     "rel": ""
+    },
+    {
+     "href": "mailto:extratouchcleaningspecialist@yahoo.com",
+     "text": "",
+     "rel": ""
+    },
+    {
+     "href": "tel:8016749509",
+     "text": "",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/",
+     "text": "",
+     "rel": ""
+    },
+    {
+     "href": "tel:8016749509",
+     "text": "(801) 674-9509",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/",
+     "text": "",
+     "rel": ""
+    },
+    {
+     "href": "tel:8016749509",
+     "text": "(801) 674-9509",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/",
+     "text": "Home",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/about-us",
+     "text": "About Us",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/carpet-cleaning",
+     "text": "Carpet Cleaning",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/carpet-cleaning#DeepCarpetCleaning",
+     "text": "Deep Carpet Cleaning",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/carpet-cleaning#StainRemoval",
+     "text": "Stain Removal",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/carpet-cleaning#OdorElimination",
+     "text": "Odor Elimination",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/carpet-cleaning#CarpetProtection",
+     "text": "Carpet Protection",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/carpet-cleaning#WaterDamageCarpetClean",
+     "text": "Water Damage Carpet Clean",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/carpet-cleaning#FloodRestoration",
+     "text": "Flood Restoration",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/carpet-cleaning#CarpetStretchingandRepair",
+     "text": "Carpet Stretching and Repair",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning",
+     "text": "Floor and Vent Cleaning",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning#AirDuctandDryerVentClean",
+     "text": "Air Duct and Dryer Vent Clean",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning#TileandGroutClean",
+     "text": "Tile and Grout Clean",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning#HardwoodFloorClean",
+     "text": "Hardwood Floor Clean",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/reviews",
+     "text": "Reviews",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/",
+     "text": "Return to Homepage",
+     "rel": ""
+    },
+    {
+     "href": "tel:8016749509",
+     "text": "(801) 674-9509",
+     "rel": ""
+    },
+    {
+     "href": "tel:8016749509",
+     "text": "(801) 674-9509",
+     "rel": ""
+    },
+    {
+     "href": "mailto:extratouchcleaningspecialist@yahoo.com",
+     "text": "extratouchcleaningspecialist@yahoo.com",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/",
+     "text": "Home",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/about-us",
+     "text": "About Us",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/carpet-cleaning",
+     "text": "Carpet Cleaning",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/carpet-cleaning#DeepCarpetCleaning",
+     "text": "Deep Carpet Cleaning",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/carpet-cleaning#StainRemoval",
+     "text": "Stain Removal",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/carpet-cleaning#OdorElimination",
+     "text": "Odor Elimination",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/carpet-cleaning#CarpetProtection",
+     "text": "Carpet Protection",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/carpet-cleaning#WaterDamageCarpetClean",
+     "text": "Water Damage Carpet Clean",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/carpet-cleaning#FloodRestoration",
+     "text": "Flood Restoration",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/carpet-cleaning#CarpetStretchingandRepair",
+     "text": "Carpet Stretching and Repair",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning",
+     "text": "Floor and Vent Cleaning",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning#AirDuctandDryerVentClean",
+     "text": "Air Duct and Dryer Vent Clean",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning#TileandGroutClean",
+     "text": "Tile and Grout Clean",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning#HardwoodFloorClean",
+     "text": "Hardwood Floor Clean",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/reviews",
+     "text": "Reviews",
+     "rel": ""
+    },
+    {
+     "href": "https://www.extratouchcleaningspecialist.com/",
+     "text": "",
+     "rel": ""
+    },
+    {
+     "href": "https://www.facebook.com/ExtraTouchCleaningSpecialist",
+     "text": "facebook",
+     "rel": ""
+    },
+    {
+     "href": "https://www.google.com/maps/place/Extra+Touch+Cleaning+Specialist/@40.5512554,-111.8786121,15z/data=!4m2!3m1!1s0x0:0xfeb51af5f445174e?sa=X&ved=1t:2428&ictx=111",
+     "text": "google_my_business",
+     "rel": ""
+    },
+    {
+     "href": "mailto:extratouchcleaningspecialist@yahoo.com",
+     "text": "email",
+     "rel": ""
+    },
+    {
+     "href": "tel:801-674-9509",
+     "text": "phone",
+     "rel": ""
+    },
+    {
+     "href": "https://www.yelp.com/biz/extra-touch-cleaning-specialist-sandy",
+     "text": "yelp",
+     "rel": ""
+    },
+    {
+     "href": "https://www.housecallpro.com/",
+     "text": "",
+     "rel": "nofollow"
+    }
+   ],
+   "imgs": [
+    {
+     "src": "https://housecall-attachments-production.s3.us-west-1.amazonaws.com/organizations/logos/000/024/533/original/image_1587088350.png",
+     "alt": "Extra Touch Cleaning Specialist logo",
+     "w": null,
+     "h": null,
+     "loading": null,
+     "nw": 750,
+     "nh": 750
+    },
+    {
+     "src": "https://irp.cdn-website.com/94a876c0/dms3rep/multi/opt/Extra-Touch-Cleaning-Specialist--282-29-1920w.png",
+     "alt": "A blue logo for extra touch cleaning specialist",
+     "w": "568",
+     "h": "382",
+     "loading": null,
+     "nw": 568,
+     "nh": 382
+    },
+    {
+     "src": "https://housecall-attachments-production.s3.us-west-1.amazonaws.com/organizations/logos/000/024/533/original/image_1587088350.png",
+     "alt": "Extra Touch Cleaning Specialist logo",
+     "w": "180",
+     "h": "98",
+     "loading": null,
+     "nw": 750,
+     "nh": 750
+    }
+   ],
+   "hreflang": [],
+   "console_errors": [
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Legacy Online Booking fetch failed: TypeError: Failed to fetch\n    at loadLegacyOnlineBooking (https://www.extratouchcleaningspecialist.com/house-cleaning:2874:30)\n    at https://www.extratouchcleaningspecialist.com/house-cleaning:2957:13\n    at NodeList.forEach (<anonymous>)\n    at createOnlineBook",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Legacy Online Booking fetch failed: TypeError: Failed to fetch\n    at loadLegacyOnlineBooking (https://www.extratouchcleaningspecialist.com/house-cleaning:2874:30)\n    at https://www.extratouchcleaningspecialist.com/house-cleaning:2957:13\n    at NodeList.forEach (<anonymous>)\n    at createOnlineBook",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Legacy Online Booking fetch failed: TypeError: Failed to fetch\n    at loadLegacyOnlineBooking (https://www.extratouchcleaningspecialist.com/house-cleaning:2874:30)\n    at https://www.extratouchcleaningspecialist.com/house-cleaning:2957:13\n    at NodeList.forEach (<anonymous>)\n    at createOnlineBook",
+    "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+    "Legacy Online Booking fetch failed: TypeError: Failed to fetch\n    at loadLegacyOnlineBooking (https://www.extratouchcleaningspecialist.com/house-cleaning:2874:30)\n    at https://www.extratouchcleaningspecialist.com/house-cleaning:2957:13\n    at NodeList.forEach (<anonymous>)\n    at createOnlineBook"
+   ]
+  }
+ ],
+ "external_links": [
+  "https://www.facebook.com/ExtraTouchCleaningSpecialist",
+  "https://www.google.com/maps/place/Extra+Touch+Cleaning+Specialist/@40.5512554,-111.8786121,15z/data=!4m2!3m1!1s0x0:0xfeb51af5f445174e?sa=X&ved=1t:2428&ictx=111",
+  "https://www.housecallpro.com/",
+  "https://www.yelp.com/biz/extra-touch-cleaning-specialist-sandy"
+ ],
+ "internal_link_edges": [
+  [
+   "https://www.extratouchcleaningspecialist.com/",
+   "https://www.extratouchcleaningspecialist.com/"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/",
+   "https://www.extratouchcleaningspecialist.com/about-us"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/",
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/",
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/",
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/",
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/",
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/",
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/",
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/",
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/",
+   "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/",
+   "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/",
+   "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/",
+   "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/",
+   "https://www.extratouchcleaningspecialist.com/reviews"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/",
+   "https://www.extratouchcleaningspecialist.com/"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/",
+   "https://www.extratouchcleaningspecialist.com/"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/",
+   "https://www.extratouchcleaningspecialist.com/"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/",
+   "https://www.extratouchcleaningspecialist.com/about-us"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/",
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/",
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/",
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/",
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/",
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/",
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/",
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/",
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/",
+   "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/",
+   "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/",
+   "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/",
+   "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/",
+   "https://www.extratouchcleaningspecialist.com/reviews"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/",
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/",
+   "https://www.extratouchcleaningspecialist.com/house-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/",
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/",
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/",
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/",
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/",
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/",
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/",
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/",
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/",
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/",
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/",
+   "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/",
+   "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/",
+   "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/",
+   "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/",
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/",
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/",
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/",
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/",
+   "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/",
+   "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/",
+   "https://www.extratouchcleaningspecialist.com/reviews"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/",
+   "https://www.extratouchcleaningspecialist.com/"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/",
+   "https://www.extratouchcleaningspecialist.com/"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/",
+   "https://www.extratouchcleaningspecialist.com/"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/",
+   "https://www.extratouchcleaningspecialist.com/"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/",
+   "https://www.extratouchcleaningspecialist.com/"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/",
+   "https://www.extratouchcleaningspecialist.com/"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/",
+   "https://www.extratouchcleaningspecialist.com/"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/",
+   "https://www.extratouchcleaningspecialist.com/"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/",
+   "https://www.extratouchcleaningspecialist.com/"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/",
+   "https://www.extratouchcleaningspecialist.com/"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/",
+   "https://www.extratouchcleaningspecialist.com/"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/",
+   "https://www.extratouchcleaningspecialist.com/"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/",
+   "https://www.extratouchcleaningspecialist.com/"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/",
+   "https://www.extratouchcleaningspecialist.com/"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/",
+   "https://www.extratouchcleaningspecialist.com/about-us"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/",
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/",
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/",
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/",
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/",
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/",
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/",
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/",
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/",
+   "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/",
+   "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/",
+   "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/",
+   "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/",
+   "https://www.extratouchcleaningspecialist.com/reviews"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/",
+   "https://www.extratouchcleaningspecialist.com/"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/about-us",
+   "https://www.extratouchcleaningspecialist.com/"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/about-us",
+   "https://www.extratouchcleaningspecialist.com/about-us"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/about-us",
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/about-us",
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/about-us",
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/about-us",
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/about-us",
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/about-us",
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/about-us",
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/about-us",
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/about-us",
+   "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/about-us",
+   "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/about-us",
+   "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/about-us",
+   "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/about-us",
+   "https://www.extratouchcleaningspecialist.com/reviews"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/about-us",
+   "https://www.extratouchcleaningspecialist.com/"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/about-us",
+   "https://www.extratouchcleaningspecialist.com/"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/about-us",
+   "https://www.extratouchcleaningspecialist.com/"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/about-us",
+   "https://www.extratouchcleaningspecialist.com/about-us"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/about-us",
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/about-us",
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/about-us",
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/about-us",
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/about-us",
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/about-us",
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/about-us",
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/about-us",
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/about-us",
+   "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/about-us",
+   "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/about-us",
+   "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/about-us",
+   "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/about-us",
+   "https://www.extratouchcleaningspecialist.com/reviews"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/about-us",
+   "https://www.extratouchcleaningspecialist.com/"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/about-us",
+   "https://www.extratouchcleaningspecialist.com/about-us"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/about-us",
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/about-us",
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/about-us",
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/about-us",
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/about-us",
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/about-us",
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/about-us",
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/about-us",
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/about-us",
+   "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/about-us",
+   "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/about-us",
+   "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/about-us",
+   "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/about-us",
+   "https://www.extratouchcleaningspecialist.com/reviews"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/about-us",
+   "https://www.extratouchcleaningspecialist.com/"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning",
+   "https://www.extratouchcleaningspecialist.com/"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning",
+   "https://www.extratouchcleaningspecialist.com/about-us"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning",
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning",
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning",
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning",
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning",
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning",
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning",
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning",
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning",
+   "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning",
+   "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning",
+   "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning",
+   "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning",
+   "https://www.extratouchcleaningspecialist.com/reviews"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning",
+   "https://www.extratouchcleaningspecialist.com/"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning",
+   "https://www.extratouchcleaningspecialist.com/"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning",
+   "https://www.extratouchcleaningspecialist.com/"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning",
+   "https://www.extratouchcleaningspecialist.com/about-us"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning",
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning",
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning",
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning",
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning",
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning",
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning",
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning",
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning",
+   "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning",
+   "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning",
+   "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning",
+   "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning",
+   "https://www.extratouchcleaningspecialist.com/reviews"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning",
+   "https://www.extratouchcleaningspecialist.com/"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning",
+   "https://www.extratouchcleaningspecialist.com/about-us"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning",
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning",
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning",
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning",
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning",
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning",
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning",
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning",
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning",
+   "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning",
+   "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning",
+   "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning",
+   "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning",
+   "https://www.extratouchcleaningspecialist.com/reviews"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning",
+   "https://www.extratouchcleaningspecialist.com/"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/reviews",
+   "https://www.extratouchcleaningspecialist.com/"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/reviews",
+   "https://www.extratouchcleaningspecialist.com/about-us"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/reviews",
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/reviews",
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/reviews",
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/reviews",
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/reviews",
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/reviews",
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/reviews",
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/reviews",
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/reviews",
+   "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/reviews",
+   "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/reviews",
+   "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/reviews",
+   "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/reviews",
+   "https://www.extratouchcleaningspecialist.com/reviews"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/reviews",
+   "https://www.extratouchcleaningspecialist.com/"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/reviews",
+   "https://www.extratouchcleaningspecialist.com/"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/reviews",
+   "https://www.extratouchcleaningspecialist.com/"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/reviews",
+   "https://www.extratouchcleaningspecialist.com/about-us"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/reviews",
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/reviews",
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/reviews",
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/reviews",
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/reviews",
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/reviews",
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/reviews",
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/reviews",
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/reviews",
+   "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/reviews",
+   "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/reviews",
+   "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/reviews",
+   "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/reviews",
+   "https://www.extratouchcleaningspecialist.com/reviews"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/reviews",
+   "https://www.extratouchcleaningspecialist.com/"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/reviews",
+   "https://www.extratouchcleaningspecialist.com/about-us"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/reviews",
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/reviews",
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/reviews",
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/reviews",
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/reviews",
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/reviews",
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/reviews",
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/reviews",
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/reviews",
+   "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/reviews",
+   "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/reviews",
+   "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/reviews",
+   "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/reviews",
+   "https://www.extratouchcleaningspecialist.com/reviews"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/reviews",
+   "https://www.extratouchcleaningspecialist.com/"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning",
+   "https://www.extratouchcleaningspecialist.com/"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning",
+   "https://www.extratouchcleaningspecialist.com/about-us"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning",
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning",
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning",
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning",
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning",
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning",
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning",
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning",
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning",
+   "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning",
+   "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning",
+   "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning",
+   "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning",
+   "https://www.extratouchcleaningspecialist.com/reviews"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning",
+   "https://www.extratouchcleaningspecialist.com/"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning",
+   "https://www.extratouchcleaningspecialist.com/"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning",
+   "https://www.extratouchcleaningspecialist.com/"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning",
+   "https://www.extratouchcleaningspecialist.com/about-us"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning",
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning",
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning",
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning",
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning",
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning",
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning",
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning",
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning",
+   "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning",
+   "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning",
+   "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning",
+   "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning",
+   "https://www.extratouchcleaningspecialist.com/reviews"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning",
+   "https://www.extratouchcleaningspecialist.com/"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning",
+   "https://www.extratouchcleaningspecialist.com/about-us"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning",
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning",
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning",
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning",
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning",
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning",
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning",
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning",
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning",
+   "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning",
+   "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning",
+   "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning",
+   "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning",
+   "https://www.extratouchcleaningspecialist.com/reviews"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning",
+   "https://www.extratouchcleaningspecialist.com/"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/house-cleaning",
+   "https://www.extratouchcleaningspecialist.com/"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/house-cleaning",
+   "https://www.extratouchcleaningspecialist.com/about-us"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/house-cleaning",
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/house-cleaning",
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/house-cleaning",
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/house-cleaning",
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/house-cleaning",
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/house-cleaning",
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/house-cleaning",
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/house-cleaning",
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/house-cleaning",
+   "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/house-cleaning",
+   "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/house-cleaning",
+   "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/house-cleaning",
+   "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/house-cleaning",
+   "https://www.extratouchcleaningspecialist.com/reviews"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/house-cleaning",
+   "https://www.extratouchcleaningspecialist.com/"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/house-cleaning",
+   "https://www.extratouchcleaningspecialist.com/"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/house-cleaning",
+   "https://www.extratouchcleaningspecialist.com/"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/house-cleaning",
+   "https://www.extratouchcleaningspecialist.com/about-us"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/house-cleaning",
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/house-cleaning",
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/house-cleaning",
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/house-cleaning",
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/house-cleaning",
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/house-cleaning",
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/house-cleaning",
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/house-cleaning",
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/house-cleaning",
+   "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/house-cleaning",
+   "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/house-cleaning",
+   "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/house-cleaning",
+   "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/house-cleaning",
+   "https://www.extratouchcleaningspecialist.com/reviews"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/house-cleaning",
+   "https://www.extratouchcleaningspecialist.com/"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/house-cleaning",
+   "https://www.extratouchcleaningspecialist.com/"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/house-cleaning",
+   "https://www.extratouchcleaningspecialist.com/about-us"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/house-cleaning",
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/house-cleaning",
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/house-cleaning",
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/house-cleaning",
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/house-cleaning",
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/house-cleaning",
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/house-cleaning",
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/house-cleaning",
+   "https://www.extratouchcleaningspecialist.com/carpet-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/house-cleaning",
+   "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/house-cleaning",
+   "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/house-cleaning",
+   "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/house-cleaning",
+   "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/house-cleaning",
+   "https://www.extratouchcleaningspecialist.com/reviews"
+  ],
+  [
+   "https://www.extratouchcleaningspecialist.com/house-cleaning",
+   "https://www.extratouchcleaningspecialist.com/"
+  ]
+ ]
+}

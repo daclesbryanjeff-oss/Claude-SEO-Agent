@@ -1,0 +1,4037 @@
+{
+ "label": "LAB APPROXIMATION via Playwright through proxy; not field data; not Lighthouse; proxy/sandbox adds variable latency",
+ "mobile_profile": "360x640 DPR3, 4x CPU, 150ms RTT, 1.6Mbps down",
+ "runs": [
+  {
+   "profile": "mobile",
+   "path": "/",
+   "run": 0,
+   "lcp_ms": 5584,
+   "lcp_el": {
+    "t": 5584,
+    "size": 162360,
+    "url": "https://irp.cdn-website.com/94a876c0/dms3rep/multi/opt/Extra+Touch+Cleaning+Specialist+%281%29-543h.png",
+    "tag": "DIV",
+    "cls": "flex-element grid",
+    "id": "641c9f8cdba6e577e79a5eca"
+   },
+   "fcp_ms": 484,
+   "ttfb_ms": 217,
+   "cls": 0.0193,
+   "long_tasks": 5,
+   "long_task_total_ms": 497,
+   "long_tasks_list": [
+    [
+     323,
+     150
+    ],
+    [
+     6247,
+     58
+    ],
+    [
+     6408,
+     68
+    ],
+    [
+     8768,
+     121
+    ],
+    [
+     13604,
+     100
+    ]
+   ],
+   "dom_elements": 944,
+   "load_ms": 10587,
+   "requests": 64,
+   "failed": [
+    "https://static-cdn.dwhitelabel.com/fonts/fontawesome-webfont.woff2?v=6",
+    "https://www.googletagmanager.com/gtag/js?id=G-WJ6NFSVTLC",
+    "https://static-cdn.dwhitelabel.com/fonts/fontawesome-webfont.woff?v=6",
+    "https://static-cdn.dwhitelabel.com/fonts/fontawesome-webfont.ttf?v=6",
+    "https://static-cdn.dwhitelabel.com/fonts/fontawesome-webfont.woff2?v=6",
+    "https://static-cdn.dwhitelabel.com/fonts/fontawesome-webfont.woff?v=6",
+    "https://static-cdn.dwhitelabel.com/fonts/fontawesome-webfont.ttf?v=6",
+    "https://d32hwlnfiv2gyn.cloudfront.net/sp-2.0.0-dm-0.1.min.js",
+    "https://static-cdn.dwhitelabel.com/fonts/dm-common-icons.ttf?5f0fg",
+    "https://static-cdn.dwhitelabel.com/fonts/dm-common-icons.woff?5f0fg",
+    "https://rtc.multiscreensite.com/performance/metrics",
+    "https://api.housecallpro.com/website_builder/api/configurations/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://rtc.multiscreensite.com/performance/metrics",
+    "https://rtc.multiscreensite.com/feature/metrics",
+    "https://rtc.multiscreensite.com/feature/metrics",
+    "https://api.housecallpro.com/website_builder/api/configurations/94a876c0"
+   ],
+   "bytes_by_type": {
+    "document": 37416,
+    "other": 38416,
+    "image": 1697845,
+    "stylesheet": 0,
+    "script": 269,
+    "font": 216924,
+    "fetch": 7650
+   },
+   "resources": [
+    {
+     "u": "https://www.extratouchcleaningspecialist.com/",
+     "t": "document",
+     "s": 200,
+     "len": 37416,
+     "enc": "br",
+     "cc": "no-cache, must-revalidate"
+    },
+    {
+     "u": "https://static.cdn-website.com/speculations/rules/prerender-1.0.3.json",
+     "t": "other",
+     "s": 200,
+     "len": 1000,
+     "enc": "",
+     "cc": "max-age=31536000"
+    },
+    {
+     "u": "https://irp.cdn-website.com/94a876c0/dms3rep/multi/opt/Extra+Touch+Cleaning+Specialist+%281%29-543h.png",
+     "t": "image",
+     "s": 200,
+     "len": 139705,
+     "enc": "",
+     "cc": "604800"
+    },
+    {
+     "u": "https://irp.cdn-website.com/94a876c0/dms3rep/multi/opt/Extra+Touch+Cleaning+Specialist+%283%29-2452h.png",
+     "t": "image",
+     "s": 200,
+     "len": 540965,
+     "enc": "",
+     "cc": "604800"
+    },
+    {
+     "u": "https://irp.cdn-website.com/94a876c0/dms3rep/multi/opt/60169_158186660876151_5499756_n-640w.jpg",
+     "t": "image",
+     "s": 200,
+     "len": 22012,
+     "enc": "",
+     "cc": "604800"
+    },
+    {
+     "u": "https://housecall-attachments-production.s3.us-west-1.amazonaws.com/organizations/logos/000/024/533/original/image_1587088350.png",
+     "t": "image",
+     "s": 200,
+     "len": 180442,
+     "enc": "",
+     "cc": ""
+    },
+    {
+     "u": "https://irp.cdn-website.com/fonts/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&famil",
+     "t": "stylesheet",
+     "s": 200,
+     "len": 0,
+     "enc": "br",
+     "cc": "max-age=2592000"
+    },
+    {
+     "u": "https://irp.cdn-website.com/WIDGET_CSS/c1d7905c3241c55299174ee03d67ebd8.css",
+     "t": "stylesheet",
+     "s": 200,
+     "len": 0,
+     "enc": "br",
+     "cc": "max-age=31536000"
+    },
+    {
+     "u": "https://static.cdn-website.com/mnlt/production/7019/_dm/s/rt/dist/css/d-css-runtime-mobile-one-package-structured-global.min.css",
+     "t": "stylesheet",
+     "s": 200,
+     "len": 0,
+     "enc": "br",
+     "cc": "max-age=31536000"
+    },
+    {
+     "u": "https://irp.cdn-website.com/94a876c0/dms3rep/multi/opt/164505_186736894687794_1813958_n-640w.jpg",
+     "t": "image",
+     "s": 200,
+     "len": 36906,
+     "enc": "",
+     "cc": "604800"
+    },
+    {
+     "u": "https://static.cdn-website.com/mnlt/production/7019/_dm/s/rt/dist/scripts/d-js-jquery-migrate.min.js",
+     "t": "script",
+     "s": 200,
+     "len": 0,
+     "enc": "br",
+     "cc": "max-age=31536000"
+    },
+    {
+     "u": "https://irp.cdn-website.com/94a876c0/files/94a876c0_withFlex_0.min.css?v=29",
+     "t": "stylesheet",
+     "s": 200,
+     "len": 0,
+     "enc": "br",
+     "cc": "max-age=31536000"
+    },
+    {
+     "u": "https://irp.cdn-website.com/94a876c0/files/94a876c0_home_withFlex_0.min.css?v=29",
+     "t": "stylesheet",
+     "s": 200,
+     "len": 0,
+     "enc": "br",
+     "cc": "max-age=31536000"
+    },
+    {
+     "u": "https://irp.cdn-website.com/94a876c0/dms3rep/multi/opt/162751_186736838021133_5816295_n-640w.jpg",
+     "t": "image",
+     "s": 200,
+     "len": 38948,
+     "enc": "",
+     "cc": "604800"
+    },
+    {
+     "u": "https://irp.cdn-website.com/fonts/s/opensans/v44/memvYaGs126MiZpBA-UvWbX2vVnXBbObj2OVTS-muw.woff2",
+     "t": "font",
+     "s": 200,
+     "len": 48320,
+     "enc": "",
+     "cc": "max-age=2592000"
+    },
+    {
+     "u": "https://irp.cdn-website.com/fonts/s/heebo/v28/NGS6v5_NC0k9P9H2TbE.woff2",
+     "t": "font",
+     "s": 200,
+     "len": 30116,
+     "enc": "",
+     "cc": "max-age=2592000"
+    },
+    {
+     "u": "https://static.cdn-website.com/libs/jquery/jquery-3.7.0.min.js",
+     "t": "script",
+     "s": 200,
+     "len": 0,
+     "enc": "br",
+     "cc": "max-age=31536000"
+    },
+    {
+     "u": "https://irp.cdn-website.com/94a876c0/dms3rep/multi/opt/163145_186736944687789_6500287_n-640w.jpg",
+     "t": "image",
+     "s": 200,
+     "len": 36035,
+     "enc": "",
+     "cc": "604800"
+    },
+    {
+     "u": "https://irp.cdn-website.com/fonts/s/worksans/v24/QGYsz_wNahGAdqQ43Rh_fKDp.woff2",
+     "t": "font",
+     "s": 200,
+     "len": 50316,
+     "enc": "",
+     "cc": "max-age=2592000"
+    },
+    {
+     "u": "https://irp.cdn-website.com/fonts/s/opensans/v44/memtYaGs126MiZpBA-UFUIcVXSCEkx2cmqvXlWqWuU6F.woff2",
+     "t": "font",
+     "s": 200,
+     "len": 50216,
+     "enc": "",
+     "cc": "max-age=2592000"
+    },
+    {
+     "u": "https://irp.cdn-website.com/fonts/s/montserrat/v31/JTUSjIg1_i6t8kCHKm459Wlhyw.woff2",
+     "t": "font",
+     "s": 200,
+     "len": 37956,
+     "enc": "",
+     "cc": "max-age=2592000"
+    },
+    {
+     "u": "https://irp.cdn-website.com/94a876c0/dms3rep/multi/opt/168960_186737038021113_3716960_n-640w.jpg",
+     "t": "image",
+     "s": 200,
+     "len": 38804,
+     "enc": "",
+     "cc": "604800"
+    },
+    {
+     "u": "https://irp.cdn-website.com/94a876c0/dms3rep/multi/opt/1596693_850831804944963_8279070500555616040_o-640w.jpg",
+     "t": "image",
+     "s": 200,
+     "len": 19939,
+     "enc": "",
+     "cc": "604800"
+    },
+    {
+     "u": "https://irp.cdn-website.com/94a876c0/dms3rep/multi/opt/18231_535835649777915_635616037_n-640w.jpg",
+     "t": "image",
+     "s": 200,
+     "len": 36035,
+     "enc": "",
+     "cc": "604800"
+    },
+    {
+     "u": "https://irp.cdn-website.com/94a876c0/dms3rep/multi/opt/11703425_1094053363956138_2230211345257177848_o-640w.jpg",
+     "t": "image",
+     "s": 200,
+     "len": 50315,
+     "enc": "",
+     "cc": "604800"
+    },
+    {
+     "u": "https://irp.cdn-website.com/94a876c0/dms3rep/multi/opt/11013017_1094053460622795_613646052105814369_o-640w.jpg",
+     "t": "image",
+     "s": 200,
+     "len": 28069,
+     "enc": "",
+     "cc": "604800"
+    },
+    {
+     "u": "https://irp.cdn-website.com/94a876c0/dms3rep/multi/opt/73155717_3021031097925012_1027203912022622208_n-640w.jpg",
+     "t": "image",
+     "s": 200,
+     "len": 90576,
+     "enc": "",
+     "cc": "604800"
+    },
+    {
+     "u": "https://irp.cdn-website.com/94a876c0/dms3rep/multi/opt/73291296_3018522264842562_4870438547967967232_n-640w.jpg",
+     "t": "image",
+     "s": 200,
+     "len": 27389,
+     "enc": "",
+     "cc": "604800"
+    },
+    {
+     "u": "https://static.cdn-website.com/mnlt/production/7019/_dm/s/rt/dist/scripts/d-js-one-runtime-unified-mobile.min.js",
+     "t": "script",
+     "s": 200,
+     "len": 0,
+     "enc": "br",
+     "cc": "max-age=31536000"
+    },
+    {
+     "u": "https://irp.cdn-website.com/94a876c0/dms3rep/multi/opt/339457970_549166327396409_289077832033790617_n-640w.jpg",
+     "t": "image",
+     "s": 200,
+     "len": 43787,
+     "enc": "",
+     "cc": "604800"
+    },
+    {
+     "u": "https://static.cdn-website.com/mnlt/production/7019/editor/apps/modules/runtime/604.d7516ea1a7a1bcc4ca14.js",
+     "t": "script",
+     "s": 200,
+     "len": 0,
+     "enc": "br",
+     "cc": "max-age=31536000"
+    },
+    {
+     "u": "https://static.cdn-website.com/mnlt/production/7019/editor/apps/modules/runtime/679.31cb1c27e0097fac794f.js",
+     "t": "script",
+     "s": 200,
+     "len": 0,
+     "enc": "br",
+     "cc": "max-age=31536000"
+    },
+    {
+     "u": "https://static.cdn-website.com/mnlt/production/7019/editor/apps/modules/runtime/531.b67fde98794229e75566.js",
+     "t": "script",
+     "s": 200,
+     "len": 0,
+     "enc": "br",
+     "cc": "max-age=31536000"
+    },
+    {
+     "u": "https://irp.cdn-website.com/94a876c0/dms3rep/multi/opt/76187673_3025681340793321_3666881887202181120_n-640w.jpg",
+     "t": "image",
+     "s": 200,
+     "len": 19399,
+     "enc": "",
+     "cc": "604800"
+    },
+    {
+     "u": "https://static.cdn-website.com/mnlt/production/7019/editor/apps/modules/runtime/runtime-module-anchors.f70eac441c95d3725af2.js",
+     "t": "script",
+     "s": 200,
+     "len": 0,
+     "enc": "br",
+     "cc": "max-age=31536000"
+    },
+    {
+     "u": "https://static.cdn-website.com/mnlt/production/7019/editor/apps/modules/runtime/runtime-module-layout.920e62f3a343e5edd8ce.js",
+     "t": "script",
+     "s": 200,
+     "len": 0,
+     "enc": "br",
+     "cc": "max-age=31536000"
+    },
+    {
+     "u": "https://static.cdn-website.com/mnlt/production/7019/editor/apps/modules/runtime/rt-widgets.6486dd54c9868f860f07.js",
+     "t": "script",
+     "s": 200,
+     "len": 269,
+     "enc": "",
+     "cc": "max-age=31536000"
+    },
+    {
+     "u": "https://static.cdn-website.com/mnlt/production/7019/editor/apps/modules/runtime/463.cc9c6068cb4e49400940.js",
+     "t": "script",
+     "s": 200,
+     "len": 0,
+     "enc": "br",
+     "cc": "max-age=31536000"
+    },
+    {
+     "u": "https://static.cdn-website.com/mnlt/production/7019/editor/apps/modules/runtime/533.6f6ee8d6dfe9f07d7637.js",
+     "t": "script",
+     "s": 200,
+     "len": 0,
+     "enc": "br",
+     "cc": "max-age=31536000"
+    },
+    {
+     "u": "https://static.cdn-website.com/mnlt/production/7019/editor/apps/modules/runtime/690.3b32f3948870babb6073.js",
+     "t": "script",
+     "s": 200,
+     "len": 0,
+     "enc": "br",
+     "cc": "max-age=31536000"
+    },
+    {
+     "u": "https://static.cdn-website.com/mnlt/production/7019/editor/apps/modules/runtime/292.32b1c6b1a80048888583.js",
+     "t": "script",
+     "s": 200,
+     "len": 0,
+     "enc": "br",
+     "cc": "max-age=31536000"
+    },
+    {
+     "u": "https://static.cdn-website.com/mnlt/production/7019/editor/apps/modules/runtime/537.57eeadcf885276ad51b1.js",
+     "t": "script",
+     "s": 200,
+     "len": 0,
+     "enc": "br",
+     "cc": "max-age=31536000"
+    },
+    {
+     "u": "https://static.cdn-website.com/mnlt/production/7019/editor/apps/modules/runtime/931.df122aaac3b5e420d40f.js",
+     "t": "script",
+     "s": 200,
+     "len": 0,
+     "enc": "br",
+     "cc": "max-age=31536000"
+    },
+    {
+     "u": "https://static.cdn-website.com/mnlt/production/7019/editor/apps/modules/runtime/764.73b0e9d264c58506ec0a.js",
+     "t": "script",
+     "s": 200,
+     "len": 0,
+     "enc": "br",
+     "cc": "max-age=31536000"
+    },
+    {
+     "u": "https://static.cdn-website.com/mnlt/production/7019/editor/apps/modules/runtime/211.b41ffbe7c81e94b14025.js",
+     "t": "script",
+     "s": 200,
+     "len": 0,
+     "enc": "br",
+     "cc": "max-age=31536000"
+    },
+    {
+     "u": "https://static.cdn-website.com/mnlt/production/7019/editor/apps/modules/runtime/439.a35ef1cb9eaf10d60cf1.js",
+     "t": "script",
+     "s": 200,
+     "len": 0,
+     "enc": "br",
+     "cc": "max-age=31536000"
+    },
+    {
+     "u": "https://static.cdn-website.com/mnlt/production/7019/editor/apps/modules/runtime/349.3babf055cb360507f47d.js",
+     "t": "script",
+     "s": 200,
+     "len": 0,
+     "enc": "br",
+     "cc": "max-age=31536000"
+    },
+    {
+     "u": "https://static.cdn-website.com/mnlt/production/7019/editor/apps/modules/runtime/389.08c3f004bc3ca0f1d492.js",
+     "t": "script",
+     "s": 200,
+     "len": 0,
+     "enc": "br",
+     "cc": "max-age=31536000"
+    },
+    {
+     "u": "https://www.extratouchcleaningspecialist.com/_dm/s/rt/actions/sites/94a876c0/contentLibrary",
+     "t": "fetch",
+     "s": 200,
+     "len": 1530,
+     "enc": "br",
+     "cc": "no-cache, must-revalidate"
+    },
+    {
+     "u": "https://www.extratouchcleaningspecialist.com/_dm/s/rt/actions/sites/94a876c0/contentLibrary",
+     "t": "fetch",
+     "s": 200,
+     "len": 1530,
+     "enc": "br",
+     "cc": "no-cache, must-revalidate"
+    },
+    {
+     "u": "https://www.extratouchcleaningspecialist.com/_dm/s/rt/actions/sites/94a876c0/contentLibrary",
+     "t": "fetch",
+     "s": 200,
+     "len": 1530,
+     "enc": "br",
+     "cc": "no-cache, must-revalidate"
+    },
+    {
+     "u": "https://www.extratouchcleaningspecialist.com/_dm/s/rt/actions/sites/94a876c0/contentLibrary",
+     "t": "fetch",
+     "s": 200,
+     "len": 1530,
+     "enc": "br",
+     "cc": "no-cache, must-revalidate"
+    },
+    {
+     "u": "https://irp.cdn-website.com/94a876c0/dms3rep/multi/opt/164505_186736894687794_1813958_n-600h.jpg",
+     "t": "image",
+     "s": 200,
+     "len": 49366,
+     "enc": "",
+     "cc": "604800"
+    },
+    {
+     "u": "https://irp.cdn-website.com/94a876c0/dms3rep/multi/opt/60169_158186660876151_5499756_n-400h.jpg",
+     "t": "image",
+     "s": 200,
+     "len": 20065,
+     "enc": "",
+     "cc": "public, max-age=31536000"
+    },
+    {
+     "u": "https://irp.cdn-website.com/94a876c0/dms3rep/multi/opt/163145_186736944687789_6500287_n-400h.jpg",
+     "t": "image",
+     "s": 200,
+     "len": 33896,
+     "enc": "",
+     "cc": "public, max-age=31536000"
+    },
+    {
+     "u": "https://irp.cdn-website.com/94a876c0/dms3rep/multi/opt/162751_186736838021133_5816295_n-600h.jpg",
+     "t": "image",
+     "s": 200,
+     "len": 52775,
+     "enc": "",
+     "cc": "604800"
+    },
+    {
+     "u": "https://irp.cdn-website.com/94a876c0/dms3rep/multi/opt/168960_186737038021113_3716960_n-400h.jpg",
+     "t": "image",
+     "s": 200,
+     "len": 13787,
+     "enc": "",
+     "cc": "public, max-age=31536000"
+    },
+    {
+     "u": "https://irp.cdn-website.com/94a876c0/dms3rep/multi/opt/1596693_850831804944963_8279070500555616040_o-600h.jpg",
+     "t": "image",
+     "s": 200,
+     "len": 17734,
+     "enc": "",
+     "cc": "604800"
+    },
+    {
+     "u": "https://www.extratouchcleaningspecialist.com/_dm/s/rt/actions/sites/94a876c0/contentLibrary",
+     "t": "fetch",
+     "s": 200,
+     "len": 1530,
+     "enc": "br",
+     "cc": "no-cache, must-revalidate"
+    },
+    {
+     "u": "https://www.extratouchcleaningspecialist.com/",
+     "t": "other",
+     "s": 200,
+     "len": 37416,
+     "enc": "br",
+     "cc": "no-cache, must-revalidate"
+    },
+    {
+     "u": "https://irp.cdn-website.com/94a876c0/dms3rep/multi/opt/18231_535835649777915_635616037_n-600h.jpg",
+     "t": "image",
+     "s": 200,
+     "len": 47569,
+     "enc": "",
+     "cc": "604800"
+    },
+    {
+     "u": "https://irp.cdn-website.com/94a876c0/dms3rep/multi/opt/11703425_1094053363956138_2230211345257177848_o-400h.jpg",
+     "t": "image",
+     "s": 200,
+     "len": 21275,
+     "enc": "",
+     "cc": "public, max-age=31536000"
+    },
+    {
+     "u": "https://irp.cdn-website.com/94a876c0/dms3rep/multi/opt/11013017_1094053460622795_613646052105814369_o-400h.jpg",
+     "t": "image",
+     "s": 200,
+     "len": 12020,
+     "enc": "",
+     "cc": "public, max-age=31536000"
+    },
+    {
+     "u": "https://irp.cdn-website.com/94a876c0/dms3rep/multi/opt/73155717_3021031097925012_1027203912022622208_n-600h.jpg",
+     "t": "image",
+     "s": 200,
+     "len": 80032,
+     "enc": "",
+     "cc": "604800"
+    }
+   ]
+  },
+  {
+   "profile": "mobile",
+   "path": "/",
+   "run": 1,
+   "lcp_ms": 6556,
+   "lcp_el": {
+    "t": 6556,
+    "size": 162360,
+    "url": "https://irp.cdn-website.com/94a876c0/dms3rep/multi/opt/Extra+Touch+Cleaning+Specialist+%281%29-543h.png",
+    "tag": "DIV",
+    "cls": "flex-element grid",
+    "id": "641c9f8cdba6e577e79a5eca"
+   },
+   "fcp_ms": 464,
+   "ttfb_ms": 251,
+   "cls": 0.0193,
+   "long_tasks": 3,
+   "long_task_total_ms": 282,
+   "long_tasks_list": [
+    [
+     6254,
+     80
+    ],
+    [
+     8750,
+     93
+    ],
+    [
+     13624,
+     109
+    ]
+   ],
+   "dom_elements": 944,
+   "load_ms": 10598,
+   "requests": 64,
+   "failed": [
+    "https://static-cdn.dwhitelabel.com/fonts/fontawesome-webfont.woff2?v=6",
+    "https://www.googletagmanager.com/gtag/js?id=G-WJ6NFSVTLC",
+    "https://static-cdn.dwhitelabel.com/fonts/fontawesome-webfont.woff?v=6",
+    "https://static-cdn.dwhitelabel.com/fonts/fontawesome-webfont.ttf?v=6",
+    "https://static-cdn.dwhitelabel.com/fonts/fontawesome-webfont.woff2?v=6",
+    "https://static-cdn.dwhitelabel.com/fonts/fontawesome-webfont.woff?v=6",
+    "https://static-cdn.dwhitelabel.com/fonts/fontawesome-webfont.ttf?v=6",
+    "https://static-cdn.dwhitelabel.com/fonts/dm-common-icons.ttf?5f0fg",
+    "https://d32hwlnfiv2gyn.cloudfront.net/sp-2.0.0-dm-0.1.min.js",
+    "https://static-cdn.dwhitelabel.com/fonts/dm-common-icons.woff?5f0fg",
+    "https://rtc.multiscreensite.com/performance/metrics",
+    "https://api.housecallpro.com/website_builder/api/configurations/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://rtc.multiscreensite.com/performance/metrics",
+    "https://rtc.multiscreensite.com/feature/metrics",
+    "https://rtc.multiscreensite.com/feature/metrics",
+    "https://api.housecallpro.com/website_builder/api/configurations/94a876c0"
+   ],
+   "bytes_by_type": {
+    "document": 37416,
+    "image": 1697845,
+    "other": 38416,
+    "stylesheet": 0,
+    "script": 269,
+    "font": 216924,
+    "fetch": 7650
+   }
+  },
+  {
+   "profile": "mobile",
+   "path": "/",
+   "run": 2,
+   "lcp_ms": 6452,
+   "lcp_el": {
+    "t": 6452,
+    "size": 162360,
+    "url": "https://irp.cdn-website.com/94a876c0/dms3rep/multi/opt/Extra+Touch+Cleaning+Specialist+%281%29-543h.png",
+    "tag": "DIV",
+    "cls": "flex-element grid",
+    "id": "641c9f8cdba6e577e79a5eca"
+   },
+   "fcp_ms": 496,
+   "ttfb_ms": 240,
+   "cls": 0.0193,
+   "long_tasks": 4,
+   "long_task_total_ms": 283,
+   "long_tasks_list": [
+    [
+     6159,
+     60
+    ],
+    [
+     6323,
+     69
+    ],
+    [
+     8713,
+     71
+    ],
+    [
+     13612,
+     83
+    ]
+   ],
+   "dom_elements": 944,
+   "load_ms": 10593,
+   "requests": 64,
+   "failed": [
+    "https://static-cdn.dwhitelabel.com/fonts/fontawesome-webfont.woff2?v=6",
+    "https://www.googletagmanager.com/gtag/js?id=G-WJ6NFSVTLC",
+    "https://static-cdn.dwhitelabel.com/fonts/fontawesome-webfont.woff?v=6",
+    "https://static-cdn.dwhitelabel.com/fonts/fontawesome-webfont.ttf?v=6",
+    "https://static-cdn.dwhitelabel.com/fonts/fontawesome-webfont.woff2?v=6",
+    "https://static-cdn.dwhitelabel.com/fonts/fontawesome-webfont.woff?v=6",
+    "https://static-cdn.dwhitelabel.com/fonts/fontawesome-webfont.ttf?v=6",
+    "https://static-cdn.dwhitelabel.com/fonts/dm-common-icons.ttf?5f0fg",
+    "https://static-cdn.dwhitelabel.com/fonts/dm-common-icons.woff?5f0fg",
+    "https://d32hwlnfiv2gyn.cloudfront.net/sp-2.0.0-dm-0.1.min.js",
+    "https://rtc.multiscreensite.com/performance/metrics",
+    "https://api.housecallpro.com/website_builder/api/configurations/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://rtc.multiscreensite.com/performance/metrics",
+    "https://rtc.multiscreensite.com/feature/metrics",
+    "https://rtc.multiscreensite.com/feature/metrics",
+    "https://api.housecallpro.com/website_builder/api/configurations/94a876c0"
+   ],
+   "bytes_by_type": {
+    "document": 37416,
+    "image": 1697845,
+    "other": 38416,
+    "stylesheet": 0,
+    "script": 269,
+    "font": 216924,
+    "fetch": 7650
+   }
+  },
+  {
+   "profile": "mobile",
+   "path": "/carpet-cleaning",
+   "run": 0,
+   "lcp_ms": 5304,
+   "lcp_el": {
+    "t": 5304,
+    "size": 86760,
+    "url": "https://irp.cdn-website.com/94a876c0/dms3rep/multi/opt/Extra+Touch+Cleaning+Specialist+%281%29-640w.png",
+    "tag": "DIV",
+    "cls": "flex-element grid",
+    "id": "2c06f2cd"
+   },
+   "fcp_ms": 1604,
+   "ttfb_ms": 253,
+   "cls": 0.0489,
+   "long_tasks": 3,
+   "long_task_total_ms": 270,
+   "long_tasks_list": [
+    [
+     1447,
+     139
+    ],
+    [
+     4285,
+     74
+    ],
+    [
+     4506,
+     57
+    ]
+   ],
+   "dom_elements": 694,
+   "load_ms": 6605,
+   "requests": 52,
+   "failed": [
+    "https://www.googletagmanager.com/gtag/js?id=G-WJ6NFSVTLC",
+    "https://static-cdn.dwhitelabel.com/fonts/fontawesome-webfont.woff2?v=6",
+    "https://static-cdn.dwhitelabel.com/fonts/fontawesome-webfont.woff?v=6",
+    "https://static-cdn.dwhitelabel.com/fonts/fontawesome-webfont.ttf?v=6",
+    "https://static-cdn.dwhitelabel.com/fonts/dm-common-icons.ttf?5f0fg",
+    "https://d32hwlnfiv2gyn.cloudfront.net/sp-2.0.0-dm-0.1.min.js",
+    "https://static-cdn.dwhitelabel.com/fonts/dm-common-icons.woff?5f0fg",
+    "https://rtc.multiscreensite.com/performance/metrics",
+    "https://rtc.multiscreensite.com/performance/metrics",
+    "https://api.housecallpro.com/website_builder/api/configurations/94a876c0",
+    "https://rtc.multiscreensite.com/feature/metrics",
+    "https://rtc.multiscreensite.com/feature/metrics",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0"
+   ],
+   "bytes_by_type": {
+    "document": 28410,
+    "other": 38416,
+    "stylesheet": 0,
+    "image": 619684,
+    "script": 269,
+    "font": 178968,
+    "fetch": 16830
+   },
+   "resources": [
+    {
+     "u": "https://www.extratouchcleaningspecialist.com/carpet-cleaning",
+     "t": "document",
+     "s": 200,
+     "len": 28410,
+     "enc": "br",
+     "cc": "no-cache, must-revalidate"
+    },
+    {
+     "u": "https://static.cdn-website.com/speculations/rules/prerender-1.0.3.json",
+     "t": "other",
+     "s": 200,
+     "len": 1000,
+     "enc": "",
+     "cc": "max-age=31536000"
+    },
+    {
+     "u": "https://static.cdn-website.com/mnlt/production/7008/_dm/s/rt/dist/css/d-css-runtime-mobile-one-package-structured-global.min.css",
+     "t": "stylesheet",
+     "s": 200,
+     "len": 0,
+     "enc": "br",
+     "cc": "max-age=31536000"
+    },
+    {
+     "u": "https://irp.cdn-website.com/fonts/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&famil",
+     "t": "stylesheet",
+     "s": 200,
+     "len": 0,
+     "enc": "br",
+     "cc": "max-age=2592000"
+    },
+    {
+     "u": "https://irp.cdn-website.com/WIDGET_CSS/7d8c1498dfa7340404e781c989f66e09.css",
+     "t": "stylesheet",
+     "s": 200,
+     "len": 0,
+     "enc": "br",
+     "cc": "max-age=31536000"
+    },
+    {
+     "u": "https://irp.cdn-website.com/94a876c0/files/94a876c0_0.min.css?v=29",
+     "t": "stylesheet",
+     "s": 200,
+     "len": 0,
+     "enc": "br",
+     "cc": "max-age=31536000"
+    },
+    {
+     "u": "https://housecall-attachments-production.s3.us-west-1.amazonaws.com/organizations/logos/000/024/533/original/image_1587088350.png",
+     "t": "image",
+     "s": 200,
+     "len": 180442,
+     "enc": "",
+     "cc": ""
+    },
+    {
+     "u": "https://static.cdn-website.com/mnlt/production/7008/_dm/s/rt/dist/scripts/d-js-jquery-migrate.min.js",
+     "t": "script",
+     "s": 200,
+     "len": 0,
+     "enc": "br",
+     "cc": "max-age=31536000"
+    },
+    {
+     "u": "https://static.cdn-website.com/libs/jquery/jquery-3.7.0.min.js",
+     "t": "script",
+     "s": 200,
+     "len": 0,
+     "enc": "br",
+     "cc": "max-age=31536000"
+    },
+    {
+     "u": "https://irp.cdn-website.com/94a876c0/dms3rep/multi/opt/Stain+Removal-640w.png",
+     "t": "image",
+     "s": 200,
+     "len": 39141,
+     "enc": "",
+     "cc": "604800"
+    },
+    {
+     "u": "https://irp.cdn-website.com/94a876c0/dms3rep/multi/opt/Extra+Touch+Cleaning+Specialist+%281%29-640w.png",
+     "t": "image",
+     "s": 200,
+     "len": 69193,
+     "enc": "",
+     "cc": "604800"
+    },
+    {
+     "u": "https://irp.cdn-website.com/94a876c0/dms3rep/multi/opt/Deep+Carpet+Cleaning-640w.png",
+     "t": "image",
+     "s": 200,
+     "len": 28159,
+     "enc": "",
+     "cc": "604800"
+    },
+    {
+     "u": "https://irp.cdn-website.com/94a876c0/dms3rep/multi/opt/Odor+Elimination-640w.png",
+     "t": "image",
+     "s": 200,
+     "len": 24581,
+     "enc": "",
+     "cc": "604800"
+    },
+    {
+     "u": "https://irp.cdn-website.com/94a876c0/dms3rep/multi/opt/Carpet+Protection-640w.png",
+     "t": "image",
+     "s": 200,
+     "len": 47136,
+     "enc": "",
+     "cc": "604800"
+    },
+    {
+     "u": "https://irp.cdn-website.com/94a876c0/dms3rep/multi/opt/pexels-photo-9423051-640w.jpeg",
+     "t": "image",
+     "s": 200,
+     "len": 95211,
+     "enc": "",
+     "cc": "604800"
+    },
+    {
+     "u": "https://irp.cdn-website.com/94a876c0/dms3rep/multi/opt/Flood+Restoration-640w.png",
+     "t": "image",
+     "s": 200,
+     "len": 15872,
+     "enc": "",
+     "cc": "604800"
+    },
+    {
+     "u": "https://irp.cdn-website.com/fonts/s/heebo/v28/NGS6v5_NC0k9P9H2TbE.woff2",
+     "t": "font",
+     "s": 200,
+     "len": 30116,
+     "enc": "",
+     "cc": "max-age=2592000"
+    },
+    {
+     "u": "https://irp.cdn-website.com/94a876c0/dms3rep/multi/opt/pexels-photo-2580426-640w.jpeg",
+     "t": "image",
+     "s": 200,
+     "len": 78850,
+     "enc": "",
+     "cc": "604800"
+    },
+    {
+     "u": "https://static.cdn-website.com/mnlt/production/7008/_dm/s/rt/dist/scripts/d-js-one-runtime-unified-mobile.min.js",
+     "t": "script",
+     "s": 200,
+     "len": 0,
+     "enc": "br",
+     "cc": "max-age=31536000"
+    },
+    {
+     "u": "https://irp.cdn-website.com/94a876c0/dms3rep/multi/opt/Extra+Touch+Cleaning+Specialist+%283%29-640w.png",
+     "t": "image",
+     "s": 200,
+     "len": 41099,
+     "enc": "",
+     "cc": "604800"
+    },
+    {
+     "u": "https://irp.cdn-website.com/fonts/s/opensans/v44/memvYaGs126MiZpBA-UvWbX2vVnXBbObj2OVTS-muw.woff2",
+     "t": "font",
+     "s": 200,
+     "len": 48320,
+     "enc": "",
+     "cc": "max-age=2592000"
+    },
+    {
+     "u": "https://irp.cdn-website.com/fonts/s/worksans/v24/QGYsz_wNahGAdqQ43Rh_fKDp.woff2",
+     "t": "font",
+     "s": 200,
+     "len": 50316,
+     "enc": "",
+     "cc": "max-age=2592000"
+    },
+    {
+     "u": "https://irp.cdn-website.com/fonts/s/opensans/v44/memtYaGs126MiZpBA-UFUIcVXSCEkx2cmqvXlWqWuU6F.woff2",
+     "t": "font",
+     "s": 200,
+     "len": 50216,
+     "enc": "",
+     "cc": "max-age=2592000"
+    },
+    {
+     "u": "https://static.cdn-website.com/mnlt/production/7008/editor/apps/modules/runtime/604.d7516ea1a7a1bcc4ca14.js",
+     "t": "script",
+     "s": 200,
+     "len": 0,
+     "enc": "br",
+     "cc": "max-age=31536000"
+    },
+    {
+     "u": "https://static.cdn-website.com/mnlt/production/7008/editor/apps/modules/runtime/679.31cb1c27e0097fac794f.js",
+     "t": "script",
+     "s": 200,
+     "len": 0,
+     "enc": "br",
+     "cc": "max-age=31536000"
+    },
+    {
+     "u": "https://static.cdn-website.com/mnlt/production/7008/editor/apps/modules/runtime/531.8a15c5f602e276544356.js",
+     "t": "script",
+     "s": 200,
+     "len": 0,
+     "enc": "br",
+     "cc": "max-age=31536000"
+    },
+    {
+     "u": "https://static.cdn-website.com/mnlt/production/7008/editor/apps/modules/runtime/runtime-module-anchors.f70eac441c95d3725af2.js",
+     "t": "script",
+     "s": 200,
+     "len": 0,
+     "enc": "br",
+     "cc": "max-age=31536000"
+    },
+    {
+     "u": "https://static.cdn-website.com/mnlt/production/7008/editor/apps/modules/runtime/runtime-module-layout.920e62f3a343e5edd8ce.js",
+     "t": "script",
+     "s": 200,
+     "len": 0,
+     "enc": "br",
+     "cc": "max-age=31536000"
+    },
+    {
+     "u": "https://static.cdn-website.com/mnlt/production/7008/editor/apps/modules/runtime/rt-widgets.6486dd54c9868f860f07.js",
+     "t": "script",
+     "s": 200,
+     "len": 269,
+     "enc": "",
+     "cc": "max-age=31536000"
+    },
+    {
+     "u": "https://static.cdn-website.com/mnlt/production/7008/editor/apps/modules/runtime/463.cc9c6068cb4e49400940.js",
+     "t": "script",
+     "s": 200,
+     "len": 0,
+     "enc": "br",
+     "cc": "max-age=31536000"
+    },
+    {
+     "u": "https://static.cdn-website.com/mnlt/production/7008/editor/apps/modules/runtime/533.6f6ee8d6dfe9f07d7637.js",
+     "t": "script",
+     "s": 200,
+     "len": 0,
+     "enc": "br",
+     "cc": "max-age=31536000"
+    },
+    {
+     "u": "https://static.cdn-website.com/mnlt/production/7008/editor/apps/modules/runtime/690.f795fc6c7da789b82760.js",
+     "t": "script",
+     "s": 200,
+     "len": 0,
+     "enc": "br",
+     "cc": "max-age=31536000"
+    },
+    {
+     "u": "https://static.cdn-website.com/mnlt/production/7008/editor/apps/modules/runtime/292.32b1c6b1a80048888583.js",
+     "t": "script",
+     "s": 200,
+     "len": 0,
+     "enc": "br",
+     "cc": "max-age=31536000"
+    },
+    {
+     "u": "https://static.cdn-website.com/mnlt/production/7008/editor/apps/modules/runtime/537.57eeadcf885276ad51b1.js",
+     "t": "script",
+     "s": 200,
+     "len": 0,
+     "enc": "br",
+     "cc": "max-age=31536000"
+    },
+    {
+     "u": "https://static.cdn-website.com/mnlt/production/7008/editor/apps/modules/runtime/928.8c4fbb9d8572aedcb489.js",
+     "t": "script",
+     "s": 200,
+     "len": 0,
+     "enc": "br",
+     "cc": "max-age=31536000"
+    },
+    {
+     "u": "https://static.cdn-website.com/mnlt/production/7008/editor/apps/modules/runtime/764.73b0e9d264c58506ec0a.js",
+     "t": "script",
+     "s": 200,
+     "len": 0,
+     "enc": "br",
+     "cc": "max-age=31536000"
+    },
+    {
+     "u": "https://static.cdn-website.com/mnlt/production/7008/editor/apps/modules/runtime/211.4ee2e5f26c3afe8e2208.js",
+     "t": "script",
+     "s": 200,
+     "len": 0,
+     "enc": "br",
+     "cc": "max-age=31536000"
+    },
+    {
+     "u": "https://static.cdn-website.com/mnlt/production/7008/editor/apps/modules/runtime/439.a35ef1cb9eaf10d60cf1.js",
+     "t": "script",
+     "s": 200,
+     "len": 0,
+     "enc": "br",
+     "cc": "max-age=31536000"
+    },
+    {
+     "u": "https://static.cdn-website.com/mnlt/production/7008/editor/apps/modules/runtime/349.8de56ad66e07db332fb8.js",
+     "t": "script",
+     "s": 200,
+     "len": 0,
+     "enc": "br",
+     "cc": "max-age=31536000"
+    },
+    {
+     "u": "https://static.cdn-website.com/mnlt/production/7008/editor/apps/modules/runtime/389.08c3f004bc3ca0f1d492.js",
+     "t": "script",
+     "s": 200,
+     "len": 0,
+     "enc": "br",
+     "cc": "max-age=31536000"
+    },
+    {
+     "u": "https://www.extratouchcleaningspecialist.com/_dm/s/rt/actions/sites/94a876c0/contentLibrary",
+     "t": "fetch",
+     "s": 200,
+     "len": 1530,
+     "enc": "br",
+     "cc": "no-cache, must-revalidate"
+    },
+    {
+     "u": "https://www.extratouchcleaningspecialist.com/_dm/s/rt/actions/sites/94a876c0/contentLibrary",
+     "t": "fetch",
+     "s": 200,
+     "len": 1530,
+     "enc": "br",
+     "cc": "no-cache, must-revalidate"
+    },
+    {
+     "u": "https://www.extratouchcleaningspecialist.com/_dm/s/rt/actions/sites/94a876c0/contentLibrary",
+     "t": "fetch",
+     "s": 200,
+     "len": 1530,
+     "enc": "br",
+     "cc": "no-cache, must-revalidate"
+    },
+    {
+     "u": "https://www.extratouchcleaningspecialist.com/_dm/s/rt/actions/sites/94a876c0/contentLibrary",
+     "t": "fetch",
+     "s": 200,
+     "len": 1530,
+     "enc": "br",
+     "cc": "no-cache, must-revalidate"
+    },
+    {
+     "u": "https://www.extratouchcleaningspecialist.com/_dm/s/rt/actions/sites/94a876c0/contentLibrary",
+     "t": "fetch",
+     "s": 200,
+     "len": 1530,
+     "enc": "br",
+     "cc": "no-cache, must-revalidate"
+    },
+    {
+     "u": "https://www.extratouchcleaningspecialist.com/_dm/s/rt/actions/sites/94a876c0/contentLibrary",
+     "t": "fetch",
+     "s": 200,
+     "len": 1530,
+     "enc": "br",
+     "cc": "no-cache, must-revalidate"
+    },
+    {
+     "u": "https://www.extratouchcleaningspecialist.com/_dm/s/rt/actions/sites/94a876c0/contentLibrary",
+     "t": "fetch",
+     "s": 200,
+     "len": 1530,
+     "enc": "br",
+     "cc": "no-cache, must-revalidate"
+    },
+    {
+     "u": "https://www.extratouchcleaningspecialist.com/_dm/s/rt/actions/sites/94a876c0/contentLibrary",
+     "t": "fetch",
+     "s": 200,
+     "len": 1530,
+     "enc": "br",
+     "cc": "no-cache, must-revalidate"
+    },
+    {
+     "u": "https://www.extratouchcleaningspecialist.com/_dm/s/rt/actions/sites/94a876c0/contentLibrary",
+     "t": "fetch",
+     "s": 200,
+     "len": 1530,
+     "enc": "br",
+     "cc": "no-cache, must-revalidate"
+    },
+    {
+     "u": "https://www.extratouchcleaningspecialist.com/_dm/s/rt/actions/sites/94a876c0/contentLibrary",
+     "t": "fetch",
+     "s": 200,
+     "len": 1530,
+     "enc": "br",
+     "cc": "no-cache, must-revalidate"
+    },
+    {
+     "u": "https://www.extratouchcleaningspecialist.com/_dm/s/rt/actions/sites/94a876c0/contentLibrary",
+     "t": "fetch",
+     "s": 200,
+     "len": 1530,
+     "enc": "br",
+     "cc": "no-cache, must-revalidate"
+    },
+    {
+     "u": "https://www.extratouchcleaningspecialist.com/",
+     "t": "other",
+     "s": 200,
+     "len": 37416,
+     "enc": "br",
+     "cc": "no-cache, must-revalidate"
+    }
+   ]
+  },
+  {
+   "profile": "mobile",
+   "path": "/carpet-cleaning",
+   "run": 1,
+   "lcp_ms": 5540,
+   "lcp_el": {
+    "t": 5540,
+    "size": 86760,
+    "url": "https://irp.cdn-website.com/94a876c0/dms3rep/multi/opt/Extra+Touch+Cleaning+Specialist+%281%29-640w.png",
+    "tag": "DIV",
+    "cls": "flex-element grid",
+    "id": "2c06f2cd"
+   },
+   "fcp_ms": 1632,
+   "ttfb_ms": 207,
+   "cls": 0.0489,
+   "long_tasks": 2,
+   "long_task_total_ms": 232,
+   "long_tasks_list": [
+    [
+     1456,
+     162
+    ],
+    [
+     3896,
+     70
+    ]
+   ],
+   "dom_elements": 694,
+   "load_ms": 6604,
+   "requests": 52,
+   "failed": [
+    "https://www.googletagmanager.com/gtag/js?id=G-WJ6NFSVTLC",
+    "https://static-cdn.dwhitelabel.com/fonts/fontawesome-webfont.woff2?v=6",
+    "https://static-cdn.dwhitelabel.com/fonts/fontawesome-webfont.woff?v=6",
+    "https://static-cdn.dwhitelabel.com/fonts/fontawesome-webfont.ttf?v=6",
+    "https://static-cdn.dwhitelabel.com/fonts/dm-common-icons.ttf?5f0fg",
+    "https://d32hwlnfiv2gyn.cloudfront.net/sp-2.0.0-dm-0.1.min.js",
+    "https://static-cdn.dwhitelabel.com/fonts/dm-common-icons.woff?5f0fg",
+    "https://rtc.multiscreensite.com/performance/metrics",
+    "https://api.housecallpro.com/website_builder/api/configurations/94a876c0",
+    "https://rtc.multiscreensite.com/performance/metrics",
+    "https://rtc.multiscreensite.com/feature/metrics",
+    "https://rtc.multiscreensite.com/feature/metrics",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0"
+   ],
+   "bytes_by_type": {
+    "document": 28410,
+    "other": 38416,
+    "stylesheet": 0,
+    "script": 269,
+    "image": 619684,
+    "font": 178968,
+    "fetch": 16830
+   }
+  },
+  {
+   "profile": "mobile",
+   "path": "/carpet-cleaning",
+   "run": 2,
+   "lcp_ms": 5332,
+   "lcp_el": {
+    "t": 5332,
+    "size": 86760,
+    "url": "https://irp.cdn-website.com/94a876c0/dms3rep/multi/opt/Extra+Touch+Cleaning+Specialist+%281%29-640w.png",
+    "tag": "DIV",
+    "cls": "flex-element grid",
+    "id": "2c06f2cd"
+   },
+   "fcp_ms": 1576,
+   "ttfb_ms": 202,
+   "cls": 0.0489,
+   "long_tasks": 3,
+   "long_task_total_ms": 246,
+   "long_tasks_list": [
+    [
+     1425,
+     126
+    ],
+    [
+     4196,
+     58
+    ],
+    [
+     9606,
+     62
+    ]
+   ],
+   "dom_elements": 694,
+   "load_ms": 6580,
+   "requests": 52,
+   "failed": [
+    "https://www.googletagmanager.com/gtag/js?id=G-WJ6NFSVTLC",
+    "https://static-cdn.dwhitelabel.com/fonts/fontawesome-webfont.woff2?v=6",
+    "https://static-cdn.dwhitelabel.com/fonts/fontawesome-webfont.woff?v=6",
+    "https://static-cdn.dwhitelabel.com/fonts/fontawesome-webfont.ttf?v=6",
+    "https://static-cdn.dwhitelabel.com/fonts/dm-common-icons.ttf?5f0fg",
+    "https://d32hwlnfiv2gyn.cloudfront.net/sp-2.0.0-dm-0.1.min.js",
+    "https://static-cdn.dwhitelabel.com/fonts/dm-common-icons.woff?5f0fg",
+    "https://rtc.multiscreensite.com/performance/metrics",
+    "https://rtc.multiscreensite.com/performance/metrics",
+    "https://api.housecallpro.com/website_builder/api/configurations/94a876c0",
+    "https://rtc.multiscreensite.com/feature/metrics",
+    "https://rtc.multiscreensite.com/feature/metrics",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0"
+   ],
+   "bytes_by_type": {
+    "document": 28410,
+    "stylesheet": 0,
+    "other": 38416,
+    "script": 269,
+    "image": 619684,
+    "font": 178968,
+    "fetch": 16830
+   }
+  },
+  {
+   "profile": "mobile",
+   "path": "/reviews",
+   "run": 0,
+   "lcp_ms": 3968,
+   "lcp_el": {
+    "t": 3968,
+    "size": 61200,
+    "url": "https://irp.cdn-website.com/94a876c0/dms3rep/multi/opt/Extra+Touch+Cleaning+Specialist+%281%29-640w.png",
+    "tag": "DIV",
+    "cls": "flex-element grid",
+    "id": "b7589b59"
+   },
+   "fcp_ms": 1624,
+   "ttfb_ms": 215,
+   "cls": 0.0051,
+   "long_tasks": 2,
+   "long_task_total_ms": 165,
+   "long_tasks_list": [
+    [
+     1493,
+     114
+    ],
+    [
+     3354,
+     51
+    ]
+   ],
+   "dom_elements": 569,
+   "load_ms": 5059,
+   "requests": 36,
+   "failed": [
+    "https://www.googletagmanager.com/gtag/js?id=G-WJ6NFSVTLC",
+    "https://static-cdn.dwhitelabel.com/fonts/fontawesome-webfont.woff2?v=6",
+    "https://static-cdn.dwhitelabel.com/fonts/fontawesome-webfont.woff?v=6",
+    "https://static-cdn.dwhitelabel.com/fonts/fontawesome-webfont.ttf?v=6",
+    "https://d32hwlnfiv2gyn.cloudfront.net/sp-2.0.0-dm-0.1.min.js",
+    "https://static-cdn.dwhitelabel.com/fonts/dm-common-icons.ttf?5f0fg",
+    "https://static-cdn.dwhitelabel.com/fonts/dm-common-icons.woff?5f0fg",
+    "https://rtc.multiscreensite.com/performance/metrics",
+    "https://rtc.multiscreensite.com/performance/metrics",
+    "https://api.housecallpro.com/website_builder/api/configurations/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/94a876c0",
+    "https://rtc.multiscreensite.com/feature/metrics",
+    "https://rtc.multiscreensite.com/feature/metrics"
+   ],
+   "bytes_by_type": {
+    "document": 25627,
+    "stylesheet": 0,
+    "other": 1000,
+    "image": 290734,
+    "script": 269,
+    "font": 178968,
+    "fetch": 3060
+   },
+   "resources": [
+    {
+     "u": "https://www.extratouchcleaningspecialist.com/reviews",
+     "t": "document",
+     "s": 200,
+     "len": 25627,
+     "enc": "br",
+     "cc": "no-cache, must-revalidate"
+    },
+    {
+     "u": "https://irp.cdn-website.com/fonts/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&famil",
+     "t": "stylesheet",
+     "s": 200,
+     "len": 0,
+     "enc": "br",
+     "cc": "max-age=2592000"
+    },
+    {
+     "u": "https://static.cdn-website.com/speculations/rules/prerender-1.0.3.json",
+     "t": "other",
+     "s": 200,
+     "len": 1000,
+     "enc": "",
+     "cc": "max-age=31536000"
+    },
+    {
+     "u": "https://irp.cdn-website.com/WIDGET_CSS/0cfbab825b1dcde406f3881e87038018.css",
+     "t": "stylesheet",
+     "s": 200,
+     "len": 0,
+     "enc": "br",
+     "cc": "max-age=31536000"
+    },
+    {
+     "u": "https://static.cdn-website.com/mnlt/production/7021/_dm/s/rt/dist/css/d-css-runtime-mobile-one-package-structured-global.min.css",
+     "t": "stylesheet",
+     "s": 200,
+     "len": 0,
+     "enc": "br",
+     "cc": "max-age=31536000"
+    },
+    {
+     "u": "https://irp.cdn-website.com/94a876c0/files/94a876c0_0.min.css?v=29",
+     "t": "stylesheet",
+     "s": 200,
+     "len": 0,
+     "enc": "br",
+     "cc": "max-age=31536000"
+    },
+    {
+     "u": "https://housecall-attachments-production.s3.us-west-1.amazonaws.com/organizations/logos/000/024/533/original/image_1587088350.png",
+     "t": "image",
+     "s": 200,
+     "len": 180442,
+     "enc": "",
+     "cc": ""
+    },
+    {
+     "u": "https://static.cdn-website.com/mnlt/production/7021/_dm/s/rt/dist/scripts/d-js-jquery-migrate.min.js",
+     "t": "script",
+     "s": 200,
+     "len": 0,
+     "enc": "br",
+     "cc": "max-age=31536000"
+    },
+    {
+     "u": "https://static.cdn-website.com/libs/jquery/jquery-3.7.0.min.js",
+     "t": "script",
+     "s": 200,
+     "len": 0,
+     "enc": "br",
+     "cc": "max-age=31536000"
+    },
+    {
+     "u": "https://irp.cdn-website.com/94a876c0/dms3rep/multi/opt/Extra+Touch+Cleaning+Specialist+%281%29-640w.png",
+     "t": "image",
+     "s": 200,
+     "len": 69193,
+     "enc": "",
+     "cc": "604800"
+    },
+    {
+     "u": "https://irp.cdn-website.com/94a876c0/dms3rep/multi/opt/Extra+Touch+Cleaning+Specialist+%283%29-640w.png",
+     "t": "image",
+     "s": 200,
+     "len": 41099,
+     "enc": "",
+     "cc": "604800"
+    },
+    {
+     "u": "https://irp.cdn-website.com/fonts/s/heebo/v28/NGS6v5_NC0k9P9H2TbE.woff2",
+     "t": "font",
+     "s": 200,
+     "len": 30116,
+     "enc": "",
+     "cc": "max-age=2592000"
+    },
+    {
+     "u": "https://static.cdn-website.com/mnlt/production/7021/_dm/s/rt/dist/scripts/d-js-one-runtime-unified-mobile.min.js",
+     "t": "script",
+     "s": 200,
+     "len": 0,
+     "enc": "br",
+     "cc": "max-age=31536000"
+    },
+    {
+     "u": "https://irp.cdn-website.com/fonts/s/opensans/v44/memvYaGs126MiZpBA-UvWbX2vVnXBbObj2OVTS-muw.woff2",
+     "t": "font",
+     "s": 200,
+     "len": 48320,
+     "enc": "",
+     "cc": "max-age=2592000"
+    },
+    {
+     "u": "https://irp.cdn-website.com/fonts/s/worksans/v24/QGYsz_wNahGAdqQ43Rh_fKDp.woff2",
+     "t": "font",
+     "s": 200,
+     "len": 50316,
+     "enc": "",
+     "cc": "max-age=2592000"
+    },
+    {
+     "u": "https://irp.cdn-website.com/fonts/s/opensans/v44/memtYaGs126MiZpBA-UFUIcVXSCEkx2cmqvXlWqWuU6F.woff2",
+     "t": "font",
+     "s": 200,
+     "len": 50216,
+     "enc": "",
+     "cc": "max-age=2592000"
+    },
+    {
+     "u": "https://static.cdn-website.com/mnlt/production/7021/editor/apps/modules/runtime/604.d7516ea1a7a1bcc4ca14.js",
+     "t": "script",
+     "s": 200,
+     "len": 0,
+     "enc": "br",
+     "cc": "max-age=31536000"
+    },
+    {
+     "u": "https://static.cdn-website.com/mnlt/production/7021/editor/apps/modules/runtime/679.31cb1c27e0097fac794f.js",
+     "t": "script",
+     "s": 200,
+     "len": 0,
+     "enc": "br",
+     "cc": "max-age=31536000"
+    },
+    {
+     "u": "https://static.cdn-website.com/mnlt/production/7021/editor/apps/modules/runtime/531.b67fde98794229e75566.js",
+     "t": "script",
+     "s": 200,
+     "len": 0,
+     "enc": "br",
+     "cc": "max-age=31536000"
+    },
+    {
+     "u": "https://static.cdn-website.com/mnlt/production/7021/editor/apps/modules/runtime/runtime-module-anchors.f70eac441c95d3725af2.js",
+     "t": "script",
+     "s": 200,
+     "len": 0,
+     "enc": "br",
+     "cc": "max-age=31536000"
+    },
+    {
+     "u": "https://static.cdn-website.com/mnlt/production/7021/editor/apps/modules/runtime/runtime-module-layout.920e62f3a343e5edd8ce.js",
+     "t": "script",
+     "s": 200,
+     "len": 0,
+     "enc": "br",
+     "cc": "max-age=31536000"
+    },
+    {
+     "u": "https://static.cdn-website.com/mnlt/production/7021/editor/apps/modules/runtime/rt-widgets.6486dd54c9868f860f07.js",
+     "t": "script",
+     "s": 200,
+     "len": 269,
+     "enc": "",
+     "cc": "max-age=31536000"
+    },
+    {
+     "u": "https://static.cdn-website.com/mnlt/production/7021/editor/apps/modules/runtime/533.6f6ee8d6dfe9f07d7637.js",
+     "t": "script",
+     "s": 200,
+     "len": 0,
+     "enc": "br",
+     "cc": "max-age=31536000"
+    },
+    {
+     "u": "https://static.cdn-website.com/mnlt/production/7021/editor/apps/modules/runtime/463.cc9c6068cb4e49400940.js",
+     "t": "script",
+     "s": 200,
+     "len": 0,
+     "enc": "br",
+     "cc": "max-age=31536000"
+    },
+    {
+     "u": "https://static.cdn-website.com/mnlt/production/7021/editor/apps/modules/runtime/690.3b32f3948870babb6073.js",
+     "t": "script",
+     "s": 200,
+     "len": 0,
+     "enc": "br",
+     "cc": "max-age=31536000"
+    },
+    {
+     "u": "https://static.cdn-website.com/mnlt/production/7021/editor/apps/modules/runtime/537.57eeadcf885276ad51b1.js",
+     "t": "script",
+     "s": 200,
+     "len": 0,
+     "enc": "br",
+     "cc": "max-age=31536000"
+    },
+    {
+     "u": "https://static.cdn-website.com/mnlt/production/7021/editor/apps/modules/runtime/931.df122aaac3b5e420d40f.js",
+     "t": "script",
+     "s": 200,
+     "len": 0,
+     "enc": "br",
+     "cc": "max-age=31536000"
+    },
+    {
+     "u": "https://static.cdn-website.com/mnlt/production/7021/editor/apps/modules/runtime/292.32b1c6b1a80048888583.js",
+     "t": "script",
+     "s": 200,
+     "len": 0,
+     "enc": "br",
+     "cc": "max-age=31536000"
+    },
+    {
+     "u": "https://static.cdn-website.com/mnlt/production/7021/editor/apps/modules/runtime/764.73b0e9d264c58506ec0a.js",
+     "t": "script",
+     "s": 200,
+     "len": 0,
+     "enc": "br",
+     "cc": "max-age=31536000"
+    },
+    {
+     "u": "https://static.cdn-website.com/mnlt/production/7021/editor/apps/modules/runtime/439.a35ef1cb9eaf10d60cf1.js",
+     "t": "script",
+     "s": 200,
+     "len": 0,
+     "enc": "br",
+     "cc": "max-age=31536000"
+    },
+    {
+     "u": "https://static.cdn-website.com/mnlt/production/7021/editor/apps/modules/runtime/349.3babf055cb360507f47d.js",
+     "t": "script",
+     "s": 200,
+     "len": 0,
+     "enc": "br",
+     "cc": "max-age=31536000"
+    },
+    {
+     "u": "https://static.cdn-website.com/mnlt/production/7021/editor/apps/modules/runtime/389.08c3f004bc3ca0f1d492.js",
+     "t": "script",
+     "s": 200,
+     "len": 0,
+     "enc": "br",
+     "cc": "max-age=31536000"
+    },
+    {
+     "u": "https://static.cdn-website.com/mnlt/production/7021/editor/apps/modules/runtime/211.b41ffbe7c81e94b14025.js",
+     "t": "script",
+     "s": 200,
+     "len": 0,
+     "enc": "br",
+     "cc": "max-age=31536000"
+    },
+    {
+     "u": "https://www.extratouchcleaningspecialist.com/_dm/s/rt/actions/sites/94a876c0/contentLibrary",
+     "t": "fetch",
+     "s": 200,
+     "len": 1530,
+     "enc": "br",
+     "cc": "no-cache, must-revalidate"
+    },
+    {
+     "u": "https://www.extratouchcleaningspecialist.com/_dm/s/rt/actions/sites/94a876c0/contentLibrary",
+     "t": "fetch",
+     "s": 200,
+     "len": 1530,
+     "enc": "br",
+     "cc": "no-cache, must-revalidate"
+    },
+    {
+     "u": "https://static.cdn-website.com/mnlt/production/7021/editor/apps/modules/runtime/869.553477edcfd576bbef40.js",
+     "t": "script",
+     "s": 200,
+     "len": 0,
+     "enc": "br",
+     "cc": "max-age=31536000"
+    }
+   ]
+  },
+  {
+   "profile": "mobile",
+   "path": "/reviews",
+   "run": 1,
+   "lcp_ms": 3824,
+   "lcp_el": {
+    "t": 3824,
+    "size": 61200,
+    "url": "https://irp.cdn-website.com/94a876c0/dms3rep/multi/opt/Extra+Touch+Cleaning+Specialist+%281%29-640w.png",
+    "tag": "DIV",
+    "cls": "flex-element grid",
+    "id": "b7589b59"
+   },
+   "fcp_ms": 1524,
+   "ttfb_ms": 208,
+   "cls": 0.0051,
+   "long_tasks": 3,
+   "long_task_total_ms": 281,
+   "long_tasks_list": [
+    [
+     1346,
+     160
+    ],
+    [
+     1516,
+     58
+    ],
+    [
+     3285,
+     63
+    ]
+   ],
+   "dom_elements": 569,
+   "load_ms": 4991,
+   "requests": 36,
+   "failed": [
+    "https://www.googletagmanager.com/gtag/js?id=G-WJ6NFSVTLC",
+    "https://static-cdn.dwhitelabel.com/fonts/fontawesome-webfont.woff2?v=6",
+    "https://static-cdn.dwhitelabel.com/fonts/fontawesome-webfont.woff?v=6",
+    "https://static-cdn.dwhitelabel.com/fonts/fontawesome-webfont.ttf?v=6",
+    "https://static-cdn.dwhitelabel.com/fonts/dm-common-icons.ttf?5f0fg",
+    "https://d32hwlnfiv2gyn.cloudfront.net/sp-2.0.0-dm-0.1.min.js",
+    "https://static-cdn.dwhitelabel.com/fonts/dm-common-icons.woff?5f0fg",
+    "https://rtc.multiscreensite.com/performance/metrics",
+    "https://rtc.multiscreensite.com/performance/metrics",
+    "https://api.housecallpro.com/website_builder/api/configurations/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/94a876c0",
+    "https://rtc.multiscreensite.com/feature/metrics",
+    "https://rtc.multiscreensite.com/feature/metrics"
+   ],
+   "bytes_by_type": {
+    "document": 25627,
+    "other": 1000,
+    "stylesheet": 0,
+    "image": 290734,
+    "script": 269,
+    "font": 178968,
+    "fetch": 3060
+   }
+  },
+  {
+   "profile": "mobile",
+   "path": "/reviews",
+   "run": 2,
+   "lcp_ms": 3888,
+   "lcp_el": {
+    "t": 3888,
+    "size": 61200,
+    "url": "https://irp.cdn-website.com/94a876c0/dms3rep/multi/opt/Extra+Touch+Cleaning+Specialist+%281%29-640w.png",
+    "tag": "DIV",
+    "cls": "flex-element grid",
+    "id": "b7589b59"
+   },
+   "fcp_ms": 1532,
+   "ttfb_ms": 226,
+   "cls": 0.0051,
+   "long_tasks": 4,
+   "long_task_total_ms": 284,
+   "long_tasks_list": [
+    [
+     1407,
+     111
+    ],
+    [
+     3281,
+     68
+    ],
+    [
+     3438,
+     50
+    ],
+    [
+     3493,
+     55
+    ]
+   ],
+   "dom_elements": 569,
+   "load_ms": 5005,
+   "requests": 36,
+   "failed": [
+    "https://www.googletagmanager.com/gtag/js?id=G-WJ6NFSVTLC",
+    "https://static-cdn.dwhitelabel.com/fonts/fontawesome-webfont.woff2?v=6",
+    "https://static-cdn.dwhitelabel.com/fonts/fontawesome-webfont.woff?v=6",
+    "https://static-cdn.dwhitelabel.com/fonts/fontawesome-webfont.ttf?v=6",
+    "https://d32hwlnfiv2gyn.cloudfront.net/sp-2.0.0-dm-0.1.min.js",
+    "https://static-cdn.dwhitelabel.com/fonts/dm-common-icons.ttf?5f0fg",
+    "https://static-cdn.dwhitelabel.com/fonts/dm-common-icons.woff?5f0fg",
+    "https://rtc.multiscreensite.com/performance/metrics",
+    "https://rtc.multiscreensite.com/performance/metrics",
+    "https://api.housecallpro.com/website_builder/api/configurations/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/94a876c0",
+    "https://rtc.multiscreensite.com/feature/metrics",
+    "https://rtc.multiscreensite.com/feature/metrics"
+   ],
+   "bytes_by_type": {
+    "document": 25627,
+    "other": 1000,
+    "stylesheet": 0,
+    "script": 269,
+    "image": 290734,
+    "font": 178968,
+    "fetch": 3060
+   }
+  },
+  {
+   "profile": "desktop",
+   "path": "/",
+   "run": 0,
+   "lcp_ms": 512,
+   "lcp_el": {
+    "t": 512,
+    "size": 1150200,
+    "url": "https://irp.cdn-website.com/94a876c0/dms3rep/multi/opt/Extra+Touch+Cleaning+Specialist+%281%29-1920w.png",
+    "tag": "DIV",
+    "cls": "flex-element grid",
+    "id": "641c9f8cdba6e577e79a5eca"
+   },
+   "fcp_ms": 256,
+   "ttfb_ms": 119,
+   "cls": 0.0149,
+   "long_tasks": 0,
+   "long_task_total_ms": 0,
+   "long_tasks_list": [],
+   "dom_elements": 1016,
+   "load_ms": 1176,
+   "requests": 68,
+   "failed": [
+    "https://static-cdn.dwhitelabel.com/fonts/fontawesome-webfont.woff2?v=6",
+    "https://static-cdn.dwhitelabel.com/fonts/fontawesome-webfont.woff?v=6",
+    "https://www.googletagmanager.com/gtag/js?id=G-WJ6NFSVTLC",
+    "https://static-cdn.dwhitelabel.com/fonts/fontawesome-webfont.ttf?v=6",
+    "https://rtc.multiscreensite.com/performance/metrics",
+    "https://d32hwlnfiv2gyn.cloudfront.net/sp-2.0.0-dm-0.1.min.js",
+    "https://static-cdn.dwhitelabel.com/fonts/dm-common-icons.ttf?5f0fg",
+    "https://static-cdn.dwhitelabel.com/fonts/dm-common-icons.woff?5f0fg",
+    "https://rtc.multiscreensite.com/performance/metrics",
+    "https://api.housecallpro.com/website_builder/api/configurations/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0"
+   ],
+   "bytes_by_type": {
+    "document": 40783,
+    "image": 2404752,
+    "stylesheet": 0,
+    "other": 1000,
+    "font": 216924,
+    "script": 269,
+    "fetch": 6120
+   },
+   "resources": [
+    {
+     "u": "https://www.extratouchcleaningspecialist.com/",
+     "t": "document",
+     "s": 200,
+     "len": 40783,
+     "enc": "br",
+     "cc": "no-cache, must-revalidate"
+    },
+    {
+     "u": "https://irp.cdn-website.com/94a876c0/dms3rep/multi/opt/Extra+Touch+Cleaning+Specialist+%281%29-1920w.png",
+     "t": "image",
+     "s": 200,
+     "len": 426803,
+     "enc": "",
+     "cc": "604800"
+    },
+    {
+     "u": "https://irp.cdn-website.com/94a876c0/files/94a876c0_home_withFlex_1.min.css?v=29",
+     "t": "stylesheet",
+     "s": 200,
+     "len": 0,
+     "enc": "br",
+     "cc": "max-age=31536000"
+    },
+    {
+     "u": "https://irp.cdn-website.com/fonts/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&famil",
+     "t": "stylesheet",
+     "s": 200,
+     "len": 0,
+     "enc": "br",
+     "cc": "max-age=2592000"
+    },
+    {
+     "u": "https://static.cdn-website.com/mnlt/production/7017/_dm/s/rt/dist/css/d-css-runtime-desktop-one-package-structured-global.min.css",
+     "t": "stylesheet",
+     "s": 200,
+     "len": 0,
+     "enc": "br",
+     "cc": "max-age=31536000"
+    },
+    {
+     "u": "https://irp.cdn-website.com/WIDGET_CSS/c1d7905c3241c55299174ee03d67ebd8.css",
+     "t": "stylesheet",
+     "s": 200,
+     "len": 0,
+     "enc": "br",
+     "cc": "max-age=31536000"
+    },
+    {
+     "u": "https://irp.cdn-website.com/94a876c0/files/94a876c0_withFlex_1.min.css?v=29",
+     "t": "stylesheet",
+     "s": 200,
+     "len": 0,
+     "enc": "br",
+     "cc": "max-age=31536000"
+    },
+    {
+     "u": "https://static.cdn-website.com/speculations/rules/prerender-1.0.3.json",
+     "t": "other",
+     "s": 200,
+     "len": 1000,
+     "enc": "",
+     "cc": "max-age=31536000"
+    },
+    {
+     "u": "https://irp.cdn-website.com/94a876c0/dms3rep/multi/opt/Extra+Touch+Cleaning+Specialist+%283%29-1920w.png",
+     "t": "image",
+     "s": 200,
+     "len": 540965,
+     "enc": "",
+     "cc": "604800"
+    },
+    {
+     "u": "https://irp.cdn-website.com/fonts/s/opensans/v44/memvYaGs126MiZpBA-UvWbX2vVnXBbObj2OVTS-muw.woff2",
+     "t": "font",
+     "s": 200,
+     "len": 48320,
+     "enc": "",
+     "cc": "max-age=2592000"
+    },
+    {
+     "u": "https://irp.cdn-website.com/fonts/s/opensans/v44/memtYaGs126MiZpBA-UFUIcVXSCEkx2cmqvXlWqWuU6F.woff2",
+     "t": "font",
+     "s": 200,
+     "len": 50216,
+     "enc": "",
+     "cc": "max-age=2592000"
+    },
+    {
+     "u": "https://irp.cdn-website.com/94a876c0/dms3rep/multi/opt/Extra-Touch-Cleaning-Specialist--282-29-264w.png",
+     "t": "image",
+     "s": 200,
+     "len": 17937,
+     "enc": "",
+     "cc": "604800"
+    },
+    {
+     "u": "https://static.cdn-website.com/mnlt/production/7017/_dm/s/rt/dist/scripts/d-js-jquery-migrate.min.js",
+     "t": "script",
+     "s": 200,
+     "len": 0,
+     "enc": "br",
+     "cc": "max-age=31536000"
+    },
+    {
+     "u": "https://static.cdn-website.com/libs/jquery/jquery-3.7.0.min.js",
+     "t": "script",
+     "s": 200,
+     "len": 0,
+     "enc": "br",
+     "cc": "max-age=31536000"
+    },
+    {
+     "u": "https://irp.cdn-website.com/fonts/s/worksans/v24/QGYsz_wNahGAdqQ43Rh_fKDp.woff2",
+     "t": "font",
+     "s": 200,
+     "len": 50316,
+     "enc": "",
+     "cc": "max-age=2592000"
+    },
+    {
+     "u": "https://static.cdn-website.com/mnlt/production/7017/_dm/s/rt/dist/scripts/d-js-one-runtime-unified-desktop.min.js",
+     "t": "script",
+     "s": 200,
+     "len": 0,
+     "enc": "br",
+     "cc": "max-age=31536000"
+    },
+    {
+     "u": "https://irp.cdn-website.com/fonts/s/heebo/v28/NGS6v5_NC0k9P9H2TbE.woff2",
+     "t": "font",
+     "s": 200,
+     "len": 30116,
+     "enc": "",
+     "cc": "max-age=2592000"
+    },
+    {
+     "u": "https://housecall-attachments-production.s3.us-west-1.amazonaws.com/organizations/logos/000/024/533/original/image_1587088350.png",
+     "t": "image",
+     "s": 200,
+     "len": 180442,
+     "enc": "",
+     "cc": ""
+    },
+    {
+     "u": "https://irp.cdn-website.com/fonts/s/montserrat/v31/JTUSjIg1_i6t8kCHKm459Wlhyw.woff2",
+     "t": "font",
+     "s": 200,
+     "len": 37956,
+     "enc": "",
+     "cc": "max-age=2592000"
+    },
+    {
+     "u": "https://static.cdn-website.com/mnlt/production/7017/editor/apps/modules/runtime/531.b67fde98794229e75566.js",
+     "t": "script",
+     "s": 200,
+     "len": 0,
+     "enc": "br",
+     "cc": "max-age=31536000"
+    },
+    {
+     "u": "https://static.cdn-website.com/mnlt/production/7017/editor/apps/modules/runtime/679.31cb1c27e0097fac794f.js",
+     "t": "script",
+     "s": 200,
+     "len": 0,
+     "enc": "br",
+     "cc": "max-age=31536000"
+    },
+    {
+     "u": "https://static.cdn-website.com/mnlt/production/7017/editor/apps/modules/runtime/533.6f6ee8d6dfe9f07d7637.js",
+     "t": "script",
+     "s": 200,
+     "len": 0,
+     "enc": "br",
+     "cc": "max-age=31536000"
+    },
+    {
+     "u": "https://static.cdn-website.com/mnlt/production/7017/editor/apps/modules/runtime/604.d7516ea1a7a1bcc4ca14.js",
+     "t": "script",
+     "s": 200,
+     "len": 0,
+     "enc": "br",
+     "cc": "max-age=31536000"
+    },
+    {
+     "u": "https://static.cdn-website.com/mnlt/production/7017/editor/apps/modules/runtime/runtime-module-layout.920e62f3a343e5edd8ce.js",
+     "t": "script",
+     "s": 200,
+     "len": 0,
+     "enc": "br",
+     "cc": "max-age=31536000"
+    },
+    {
+     "u": "https://static.cdn-website.com/libs/bower-skrollr/skrollr.min.js",
+     "t": "script",
+     "s": 200,
+     "len": 0,
+     "enc": "gzip",
+     "cc": "max-age=31536000"
+    },
+    {
+     "u": "https://static.cdn-website.com/mnlt/production/7017/editor/apps/modules/runtime/runtime-module-anchors.f70eac441c95d3725af2.js",
+     "t": "script",
+     "s": 200,
+     "len": 0,
+     "enc": "br",
+     "cc": "max-age=31536000"
+    },
+    {
+     "u": "https://static.cdn-website.com/mnlt/production/7017/editor/apps/modules/runtime/537.57eeadcf885276ad51b1.js",
+     "t": "script",
+     "s": 200,
+     "len": 0,
+     "enc": "br",
+     "cc": "max-age=31536000"
+    },
+    {
+     "u": "https://static.cdn-website.com/mnlt/production/7017/editor/apps/modules/runtime/931.df122aaac3b5e420d40f.js",
+     "t": "script",
+     "s": 200,
+     "len": 0,
+     "enc": "br",
+     "cc": "max-age=31536000"
+    },
+    {
+     "u": "https://static.cdn-website.com/mnlt/production/7017/editor/apps/modules/runtime/690.3b32f3948870babb6073.js",
+     "t": "script",
+     "s": 200,
+     "len": 0,
+     "enc": "br",
+     "cc": "max-age=31536000"
+    },
+    {
+     "u": "https://static.cdn-website.com/mnlt/production/7017/editor/apps/modules/runtime/rt-widgets.6486dd54c9868f860f07.js",
+     "t": "script",
+     "s": 200,
+     "len": 269,
+     "enc": "",
+     "cc": "max-age=31536000"
+    },
+    {
+     "u": "https://static.cdn-website.com/mnlt/production/7017/editor/apps/modules/runtime/292.32b1c6b1a80048888583.js",
+     "t": "script",
+     "s": 200,
+     "len": 0,
+     "enc": "br",
+     "cc": "max-age=31536000"
+    },
+    {
+     "u": "https://static.cdn-website.com/mnlt/production/7017/editor/apps/modules/runtime/463.cc9c6068cb4e49400940.js",
+     "t": "script",
+     "s": 200,
+     "len": 0,
+     "enc": "br",
+     "cc": "max-age=31536000"
+    },
+    {
+     "u": "https://static.cdn-website.com/mnlt/production/7017/editor/apps/modules/runtime/439.a35ef1cb9eaf10d60cf1.js",
+     "t": "script",
+     "s": 200,
+     "len": 0,
+     "enc": "br",
+     "cc": "max-age=31536000"
+    },
+    {
+     "u": "https://static.cdn-website.com/mnlt/production/7017/editor/apps/modules/runtime/764.73b0e9d264c58506ec0a.js",
+     "t": "script",
+     "s": 200,
+     "len": 0,
+     "enc": "br",
+     "cc": "max-age=31536000"
+    },
+    {
+     "u": "https://static.cdn-website.com/mnlt/production/7017/editor/apps/modules/runtime/349.3babf055cb360507f47d.js",
+     "t": "script",
+     "s": 200,
+     "len": 0,
+     "enc": "br",
+     "cc": "max-age=31536000"
+    },
+    {
+     "u": "https://static.cdn-website.com/mnlt/production/7017/editor/apps/modules/runtime/211.b41ffbe7c81e94b14025.js",
+     "t": "script",
+     "s": 200,
+     "len": 0,
+     "enc": "br",
+     "cc": "max-age=31536000"
+    },
+    {
+     "u": "https://static.cdn-website.com/mnlt/production/7017/editor/apps/modules/runtime/869.553477edcfd576bbef40.js",
+     "t": "script",
+     "s": 200,
+     "len": 0,
+     "enc": "br",
+     "cc": "max-age=31536000"
+    },
+    {
+     "u": "https://static.cdn-website.com/mnlt/production/7017/editor/apps/modules/runtime/389.08c3f004bc3ca0f1d492.js",
+     "t": "script",
+     "s": 200,
+     "len": 0,
+     "enc": "br",
+     "cc": "max-age=31536000"
+    },
+    {
+     "u": "https://www.extratouchcleaningspecialist.com/_dm/s/rt/actions/sites/94a876c0/contentLibrary",
+     "t": "fetch",
+     "s": 200,
+     "len": 1530,
+     "enc": "br",
+     "cc": "no-cache, must-revalidate"
+    },
+    {
+     "u": "https://www.extratouchcleaningspecialist.com/_dm/s/rt/actions/sites/94a876c0/contentLibrary",
+     "t": "fetch",
+     "s": 200,
+     "len": 1530,
+     "enc": "br",
+     "cc": "no-cache, must-revalidate"
+    },
+    {
+     "u": "https://www.extratouchcleaningspecialist.com/_dm/s/rt/actions/sites/94a876c0/contentLibrary",
+     "t": "fetch",
+     "s": 200,
+     "len": 1530,
+     "enc": "br",
+     "cc": "no-cache, must-revalidate"
+    },
+    {
+     "u": "https://www.extratouchcleaningspecialist.com/_dm/s/rt/actions/sites/94a876c0/contentLibrary",
+     "t": "fetch",
+     "s": 200,
+     "len": 1530,
+     "enc": "br",
+     "cc": "no-cache, must-revalidate"
+    },
+    {
+     "u": "https://irp.cdn-website.com/94a876c0/dms3rep/multi/opt/60169_158186660876151_5499756_n-600h.jpg",
+     "t": "image",
+     "s": 200,
+     "len": 29579,
+     "enc": "",
+     "cc": "public, max-age=31536000"
+    },
+    {
+     "u": "https://irp.cdn-website.com/94a876c0/dms3rep/multi/opt/18231_535835649777915_635616037_n-600h.jpg",
+     "t": "image",
+     "s": 200,
+     "len": 47569,
+     "enc": "",
+     "cc": "604800"
+    },
+    {
+     "u": "https://irp.cdn-website.com/94a876c0/dms3rep/multi/opt/162751_186736838021133_5816295_n-800h.jpg",
+     "t": "image",
+     "s": 200,
+     "len": 52775,
+     "enc": "",
+     "cc": "public, max-age=31536000"
+    },
+    {
+     "u": "https://irp.cdn-website.com/94a876c0/dms3rep/multi/opt/168960_186737038021113_3716960_n-800h.jpg",
+     "t": "image",
+     "s": 200,
+     "len": 38804,
+     "enc": "",
+     "cc": "public, max-age=31536000"
+    },
+    {
+     "u": "https://irp.cdn-website.com/94a876c0/dms3rep/multi/opt/164505_186736894687794_1813958_n-600h.jpg",
+     "t": "image",
+     "s": 200,
+     "len": 49366,
+     "enc": "",
+     "cc": "604800"
+    },
+    {
+     "u": "https://irp.cdn-website.com/94a876c0/dms3rep/multi/opt/1596693_850831804944963_8279070500555616040_o-800h.jpg",
+     "t": "image",
+     "s": 200,
+     "len": 26885,
+     "enc": "",
+     "cc": "public, max-age=31536000"
+    },
+    {
+     "u": "https://irp.cdn-website.com/94a876c0/dms3rep/multi/opt/11013017_1094053460622795_613646052105814369_o-600h.jpg",
+     "t": "image",
+     "s": 200,
+     "len": 25190,
+     "enc": "",
+     "cc": "public, max-age=31536000"
+    },
+    {
+     "u": "https://irp.cdn-website.com/94a876c0/dms3rep/multi/opt/11703425_1094053363956138_2230211345257177848_o-600h.jpg",
+     "t": "image",
+     "s": 200,
+     "len": 45416,
+     "enc": "",
+     "cc": "public, max-age=31536000"
+    },
+    {
+     "u": "https://irp.cdn-website.com/94a876c0/dms3rep/multi/opt/76187673_3025681340793321_3666881887202181120_n-800h.jpg",
+     "t": "image",
+     "s": 200,
+     "len": 25930,
+     "enc": "",
+     "cc": "public, max-age=31536000"
+    },
+    {
+     "u": "https://irp.cdn-website.com/94a876c0/dms3rep/multi/opt/163145_186736944687789_6500287_n-800h.jpg",
+     "t": "image",
+     "s": 200,
+     "len": 47569,
+     "enc": "",
+     "cc": "public, max-age=31536000"
+    },
+    {
+     "u": "https://irp.cdn-website.com/94a876c0/dms3rep/multi/opt/73155717_3021031097925012_1027203912022622208_n-600h.jpg",
+     "t": "image",
+     "s": 200,
+     "len": 80032,
+     "enc": "",
+     "cc": "604800"
+    },
+    {
+     "u": "https://irp.cdn-website.com/94a876c0/dms3rep/multi/opt/73291296_3018522264842562_4870438547967967232_n-800h.jpg",
+     "t": "image",
+     "s": 200,
+     "len": 45022,
+     "enc": "",
+     "cc": "public, max-age=31536000"
+    },
+    {
+     "u": "https://irp.cdn-website.com/94a876c0/dms3rep/multi/opt/339457970_549166327396409_289077832033790617_n-800h.jpg",
+     "t": "image",
+     "s": 200,
+     "len": 73317,
+     "enc": "",
+     "cc": "public, max-age=31536000"
+    },
+    {
+     "u": "https://irp.cdn-website.com/94a876c0/dms3rep/multi/opt/Odor+Elimination+%281%29-1920w.png",
+     "t": "image",
+     "s": 200,
+     "len": 182336,
+     "enc": "",
+     "cc": "public, max-age=31536000"
+    },
+    {
+     "u": "https://irp.cdn-website.com/94a876c0/dms3rep/multi/opt/60169_158186660876151_5499756_n-640w.jpg",
+     "t": "image",
+     "s": 200,
+     "len": 22012,
+     "enc": "",
+     "cc": "604800"
+    },
+    {
+     "u": "https://irp.cdn-website.com/94a876c0/dms3rep/multi/opt/168960_186737038021113_3716960_n-640w.jpg",
+     "t": "image",
+     "s": 200,
+     "len": 38804,
+     "enc": "",
+     "cc": "604800"
+    },
+    {
+     "u": "https://irp.cdn-website.com/94a876c0/dms3rep/multi/opt/162751_186736838021133_5816295_n-640w.jpg",
+     "t": "image",
+     "s": 200,
+     "len": 38948,
+     "enc": "",
+     "cc": "604800"
+    },
+    {
+     "u": "https://irp.cdn-website.com/94a876c0/dms3rep/multi/opt/18231_535835649777915_635616037_n-640w.jpg",
+     "t": "image",
+     "s": 200,
+     "len": 36035,
+     "enc": "",
+     "cc": "604800"
+    },
+    {
+     "u": "https://irp.cdn-website.com/94a876c0/dms3rep/multi/opt/164505_186736894687794_1813958_n-640w.jpg",
+     "t": "image",
+     "s": 200,
+     "len": 36906,
+     "enc": "",
+     "cc": "604800"
+    },
+    {
+     "u": "https://irp.cdn-website.com/94a876c0/dms3rep/multi/opt/1596693_850831804944963_8279070500555616040_o-640w.jpg",
+     "t": "image",
+     "s": 200,
+     "len": 19939,
+     "enc": "",
+     "cc": "604800"
+    },
+    {
+     "u": "https://irp.cdn-website.com/94a876c0/dms3rep/multi/opt/163145_186736944687789_6500287_n-640w.jpg",
+     "t": "image",
+     "s": 200,
+     "len": 36035,
+     "enc": "",
+     "cc": "604800"
+    },
+    {
+     "u": "https://irp.cdn-website.com/94a876c0/dms3rep/multi/opt/11703425_1094053363956138_2230211345257177848_o-640w.jpg",
+     "t": "image",
+     "s": 200,
+     "len": 50315,
+     "enc": "",
+     "cc": "604800"
+    },
+    {
+     "u": "https://irp.cdn-website.com/94a876c0/dms3rep/multi/opt/73291296_3018522264842562_4870438547967967232_n-640w.jpg",
+     "t": "image",
+     "s": 200,
+     "len": 27389,
+     "enc": "",
+     "cc": "604800"
+    },
+    {
+     "u": "https://irp.cdn-website.com/94a876c0/dms3rep/multi/opt/11013017_1094053460622795_613646052105814369_o-640w.jpg",
+     "t": "image",
+     "s": 200,
+     "len": 28069,
+     "enc": "",
+     "cc": "604800"
+    },
+    {
+     "u": "https://irp.cdn-website.com/94a876c0/dms3rep/multi/opt/339457970_549166327396409_289077832033790617_n-640w.jpg",
+     "t": "image",
+     "s": 200,
+     "len": 43787,
+     "enc": "",
+     "cc": "604800"
+    },
+    {
+     "u": "https://irp.cdn-website.com/94a876c0/dms3rep/multi/opt/73155717_3021031097925012_1027203912022622208_n-640w.jpg",
+     "t": "image",
+     "s": 200,
+     "len": 90576,
+     "enc": "",
+     "cc": "604800"
+    }
+   ]
+  },
+  {
+   "profile": "desktop",
+   "path": "/",
+   "run": 1,
+   "lcp_ms": 464,
+   "lcp_el": {
+    "t": 464,
+    "size": 1150200,
+    "url": "https://irp.cdn-website.com/94a876c0/dms3rep/multi/opt/Extra+Touch+Cleaning+Specialist+%281%29-1920w.png",
+    "tag": "DIV",
+    "cls": "flex-element grid",
+    "id": "641c9f8cdba6e577e79a5eca"
+   },
+   "fcp_ms": 232,
+   "ttfb_ms": 125,
+   "cls": 0.0149,
+   "long_tasks": 0,
+   "long_task_total_ms": 0,
+   "long_tasks_list": [],
+   "dom_elements": 1016,
+   "load_ms": 1104,
+   "requests": 68,
+   "failed": [
+    "https://www.googletagmanager.com/gtag/js?id=G-WJ6NFSVTLC",
+    "https://static-cdn.dwhitelabel.com/fonts/fontawesome-webfont.woff2?v=6",
+    "https://static-cdn.dwhitelabel.com/fonts/fontawesome-webfont.woff?v=6",
+    "https://static-cdn.dwhitelabel.com/fonts/fontawesome-webfont.woff2?v=6",
+    "https://static-cdn.dwhitelabel.com/fonts/fontawesome-webfont.ttf?v=6",
+    "https://static-cdn.dwhitelabel.com/fonts/dm-common-icons.ttf?5f0fg",
+    "https://d32hwlnfiv2gyn.cloudfront.net/sp-2.0.0-dm-0.1.min.js",
+    "https://static-cdn.dwhitelabel.com/fonts/dm-common-icons.woff?5f0fg",
+    "https://rtc.multiscreensite.com/performance/metrics",
+    "https://api.housecallpro.com/website_builder/api/configurations/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://rtc.multiscreensite.com/performance/metrics",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0"
+   ],
+   "bytes_by_type": {
+    "document": 40783,
+    "stylesheet": 0,
+    "image": 2404752,
+    "other": 1000,
+    "font": 216924,
+    "script": 269,
+    "fetch": 6120
+   }
+  },
+  {
+   "profile": "desktop",
+   "path": "/",
+   "run": 2,
+   "lcp_ms": 444,
+   "lcp_el": {
+    "t": 444,
+    "size": 1150200,
+    "url": "https://irp.cdn-website.com/94a876c0/dms3rep/multi/opt/Extra+Touch+Cleaning+Specialist+%281%29-1920w.png",
+    "tag": "DIV",
+    "cls": "flex-element grid",
+    "id": "641c9f8cdba6e577e79a5eca"
+   },
+   "fcp_ms": 212,
+   "ttfb_ms": 93,
+   "cls": 0.0153,
+   "long_tasks": 0,
+   "long_task_total_ms": 0,
+   "long_tasks_list": [],
+   "dom_elements": 1016,
+   "load_ms": 1071,
+   "requests": 68,
+   "failed": [
+    "https://static-cdn.dwhitelabel.com/fonts/fontawesome-webfont.woff2?v=6",
+    "https://www.googletagmanager.com/gtag/js?id=G-WJ6NFSVTLC",
+    "https://static-cdn.dwhitelabel.com/fonts/fontawesome-webfont.woff?v=6",
+    "https://static-cdn.dwhitelabel.com/fonts/fontawesome-webfont.woff2?v=6",
+    "https://d32hwlnfiv2gyn.cloudfront.net/sp-2.0.0-dm-0.1.min.js",
+    "https://static-cdn.dwhitelabel.com/fonts/dm-common-icons.ttf?5f0fg",
+    "https://rtc.multiscreensite.com/performance/metrics",
+    "https://static-cdn.dwhitelabel.com/fonts/fontawesome-webfont.ttf?v=6",
+    "https://static-cdn.dwhitelabel.com/fonts/dm-common-icons.woff?5f0fg",
+    "https://rtc.multiscreensite.com/performance/metrics",
+    "https://api.housecallpro.com/website_builder/api/configurations/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0"
+   ],
+   "bytes_by_type": {
+    "document": 40783,
+    "other": 1000,
+    "image": 2404752,
+    "stylesheet": 0,
+    "script": 269,
+    "font": 216924,
+    "fetch": 6120
+   }
+  },
+  {
+   "profile": "desktop",
+   "path": "/carpet-cleaning",
+   "run": 0,
+   "lcp_ms": 728,
+   "lcp_el": {
+    "t": 728,
+    "size": 931500,
+    "url": "https://irp.cdn-website.com/94a876c0/dms3rep/multi/opt/Extra+Touch+Cleaning+Specialist+%281%29-2880w.png",
+    "tag": "DIV",
+    "cls": "flex-element grid",
+    "id": "2c06f2cd"
+   },
+   "fcp_ms": 420,
+   "ttfb_ms": 138,
+   "cls": 0.0473,
+   "long_tasks": 1,
+   "long_task_total_ms": 56,
+   "long_tasks_list": [
+    [
+     314,
+     56
+    ]
+   ],
+   "dom_elements": 778,
+   "load_ms": 1193,
+   "requests": 54,
+   "failed": [
+    "https://www.googletagmanager.com/gtag/js?id=G-WJ6NFSVTLC",
+    "https://static-cdn.dwhitelabel.com/fonts/fontawesome-webfont.woff2?v=6",
+    "https://static-cdn.dwhitelabel.com/fonts/fontawesome-webfont.woff?v=6",
+    "https://static-cdn.dwhitelabel.com/fonts/dm-common-icons.ttf?5f0fg",
+    "https://d32hwlnfiv2gyn.cloudfront.net/sp-2.0.0-dm-0.1.min.js",
+    "https://static-cdn.dwhitelabel.com/fonts/fontawesome-webfont.ttf?v=6",
+    "https://rtc.multiscreensite.com/performance/metrics",
+    "https://static-cdn.dwhitelabel.com/fonts/dm-common-icons.woff?5f0fg",
+    "https://api.housecallpro.com/website_builder/api/configurations/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://rtc.multiscreensite.com/performance/metrics",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0"
+   ],
+   "bytes_by_type": {
+    "document": 28852,
+    "stylesheet": 0,
+    "other": 1000,
+    "image": 3262568,
+    "script": 269,
+    "font": 178968,
+    "fetch": 16830
+   },
+   "resources": [
+    {
+     "u": "https://www.extratouchcleaningspecialist.com/carpet-cleaning",
+     "t": "document",
+     "s": 200,
+     "len": 28852,
+     "enc": "br",
+     "cc": "no-cache, must-revalidate"
+    },
+    {
+     "u": "https://irp.cdn-website.com/fonts/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&famil",
+     "t": "stylesheet",
+     "s": 200,
+     "len": 0,
+     "enc": "br",
+     "cc": "max-age=2592000"
+    },
+    {
+     "u": "https://static.cdn-website.com/mnlt/production/7002/_dm/s/rt/dist/css/d-css-runtime-desktop-one-package-structured-global.min.css",
+     "t": "stylesheet",
+     "s": 200,
+     "len": 0,
+     "enc": "br",
+     "cc": "max-age=31536000"
+    },
+    {
+     "u": "https://irp.cdn-website.com/WIDGET_CSS/7d8c1498dfa7340404e781c989f66e09.css",
+     "t": "stylesheet",
+     "s": 200,
+     "len": 0,
+     "enc": "br",
+     "cc": "max-age=31536000"
+    },
+    {
+     "u": "https://irp.cdn-website.com/94a876c0/files/94a876c0_1.min.css?v=29",
+     "t": "stylesheet",
+     "s": 200,
+     "len": 0,
+     "enc": "gzip",
+     "cc": "max-age=31536000"
+    },
+    {
+     "u": "https://static.cdn-website.com/speculations/rules/prerender-1.0.3.json",
+     "t": "other",
+     "s": 200,
+     "len": 1000,
+     "enc": "",
+     "cc": "max-age=31536000"
+    },
+    {
+     "u": "https://irp.cdn-website.com/94a876c0/dms3rep/multi/opt/Extra-Touch-Cleaning-Specialist--282-29-1920w.png",
+     "t": "image",
+     "s": 200,
+     "len": 36215,
+     "enc": "",
+     "cc": "604800"
+    },
+    {
+     "u": "https://irp.cdn-website.com/94a876c0/dms3rep/multi/opt/Extra+Touch+Cleaning+Specialist+%281%29-2880w.png",
+     "t": "image",
+     "s": 200,
+     "len": 426803,
+     "enc": "",
+     "cc": "604800"
+    },
+    {
+     "u": "https://irp.cdn-website.com/94a876c0/dms3rep/multi/opt/Deep+Carpet+Cleaning-2880w.png",
+     "t": "image",
+     "s": 200,
+     "len": 151926,
+     "enc": "",
+     "cc": "604800"
+    },
+    {
+     "u": "https://irp.cdn-website.com/94a876c0/dms3rep/multi/opt/Odor+Elimination-2880w.png",
+     "t": "image",
+     "s": 200,
+     "len": 140984,
+     "enc": "",
+     "cc": "604800"
+    },
+    {
+     "u": "https://irp.cdn-website.com/94a876c0/dms3rep/multi/opt/Stain+Removal-2880w.png",
+     "t": "image",
+     "s": 200,
+     "len": 207459,
+     "enc": "",
+     "cc": "604800"
+    },
+    {
+     "u": "https://irp.cdn-website.com/94a876c0/dms3rep/multi/opt/Carpet+Protection-2880w.png",
+     "t": "image",
+     "s": 200,
+     "len": 256174,
+     "enc": "",
+     "cc": "604800"
+    },
+    {
+     "u": "https://housecall-attachments-production.s3.us-west-1.amazonaws.com/organizations/logos/000/024/533/original/image_1587088350.png",
+     "t": "image",
+     "s": 200,
+     "len": 180442,
+     "enc": "",
+     "cc": ""
+    },
+    {
+     "u": "https://static.cdn-website.com/libs/jquery/jquery-3.7.0.min.js",
+     "t": "script",
+     "s": 200,
+     "len": 0,
+     "enc": "br",
+     "cc": "max-age=31536000"
+    },
+    {
+     "u": "https://irp.cdn-website.com/94a876c0/dms3rep/multi/opt/pexels-photo-9423051-2880w.jpeg",
+     "t": "image",
+     "s": 200,
+     "len": 708547,
+     "enc": "",
+     "cc": "604800"
+    },
+    {
+     "u": "https://static.cdn-website.com/mnlt/production/7002/_dm/s/rt/dist/scripts/d-js-jquery-migrate.min.js",
+     "t": "script",
+     "s": 200,
+     "len": 0,
+     "enc": "br",
+     "cc": "max-age=31536000"
+    },
+    {
+     "u": "https://static.cdn-website.com/mnlt/production/7002/_dm/s/rt/dist/scripts/d-js-one-runtime-unified-desktop.min.js",
+     "t": "script",
+     "s": 200,
+     "len": 0,
+     "enc": "br",
+     "cc": "max-age=31536000"
+    },
+    {
+     "u": "https://irp.cdn-website.com/94a876c0/dms3rep/multi/opt/Flood+Restoration-2880w.png",
+     "t": "image",
+     "s": 200,
+     "len": 106813,
+     "enc": "",
+     "cc": "604800"
+    },
+    {
+     "u": "https://irp.cdn-website.com/94a876c0/dms3rep/multi/opt/pexels-photo-2580426-2880w.jpeg",
+     "t": "image",
+     "s": 200,
+     "len": 506240,
+     "enc": "",
+     "cc": "604800"
+    },
+    {
+     "u": "https://irp.cdn-website.com/94a876c0/dms3rep/multi/opt/Extra+Touch+Cleaning+Specialist+%283%29-2880w.png",
+     "t": "image",
+     "s": 200,
+     "len": 540965,
+     "enc": "",
+     "cc": "604800"
+    },
+    {
+     "u": "https://irp.cdn-website.com/fonts/s/opensans/v44/memvYaGs126MiZpBA-UvWbX2vVnXBbObj2OVTS-muw.woff2",
+     "t": "font",
+     "s": 200,
+     "len": 48320,
+     "enc": "",
+     "cc": "max-age=2592000"
+    },
+    {
+     "u": "https://irp.cdn-website.com/fonts/s/opensans/v44/memtYaGs126MiZpBA-UFUIcVXSCEkx2cmqvXlWqWuU6F.woff2",
+     "t": "font",
+     "s": 200,
+     "len": 50216,
+     "enc": "",
+     "cc": "max-age=2592000"
+    },
+    {
+     "u": "https://irp.cdn-website.com/fonts/s/worksans/v24/QGYsz_wNahGAdqQ43Rh_fKDp.woff2",
+     "t": "font",
+     "s": 200,
+     "len": 50316,
+     "enc": "",
+     "cc": "max-age=2592000"
+    },
+    {
+     "u": "https://static.cdn-website.com/mnlt/production/7002/editor/apps/modules/runtime/679.31cb1c27e0097fac794f.js",
+     "t": "script",
+     "s": 200,
+     "len": 0,
+     "enc": "br",
+     "cc": "max-age=31536000"
+    },
+    {
+     "u": "https://static.cdn-website.com/mnlt/production/7002/editor/apps/modules/runtime/531.8a15c5f602e276544356.js",
+     "t": "script",
+     "s": 200,
+     "len": 0,
+     "enc": "br",
+     "cc": "max-age=31536000"
+    },
+    {
+     "u": "https://static.cdn-website.com/mnlt/production/7002/editor/apps/modules/runtime/533.6f6ee8d6dfe9f07d7637.js",
+     "t": "script",
+     "s": 200,
+     "len": 0,
+     "enc": "br",
+     "cc": "max-age=31536000"
+    },
+    {
+     "u": "https://static.cdn-website.com/mnlt/production/7002/editor/apps/modules/runtime/604.d7516ea1a7a1bcc4ca14.js",
+     "t": "script",
+     "s": 200,
+     "len": 0,
+     "enc": "br",
+     "cc": "max-age=31536000"
+    },
+    {
+     "u": "https://static.cdn-website.com/libs/bower-skrollr/skrollr.min.js",
+     "t": "script",
+     "s": 200,
+     "len": 0,
+     "enc": "gzip",
+     "cc": "max-age=31536000"
+    },
+    {
+     "u": "https://irp.cdn-website.com/fonts/s/heebo/v28/NGS6v5_NC0k9P9H2TbE.woff2",
+     "t": "font",
+     "s": 200,
+     "len": 30116,
+     "enc": "",
+     "cc": "max-age=2592000"
+    },
+    {
+     "u": "https://static.cdn-website.com/mnlt/production/7002/editor/apps/modules/runtime/runtime-module-layout.920e62f3a343e5edd8ce.js",
+     "t": "script",
+     "s": 200,
+     "len": 0,
+     "enc": "br",
+     "cc": "max-age=31536000"
+    },
+    {
+     "u": "https://static.cdn-website.com/mnlt/production/7002/editor/apps/modules/runtime/runtime-module-anchors.f70eac441c95d3725af2.js",
+     "t": "script",
+     "s": 200,
+     "len": 0,
+     "enc": "br",
+     "cc": "max-age=31536000"
+    },
+    {
+     "u": "https://static.cdn-website.com/mnlt/production/7002/editor/apps/modules/runtime/537.57eeadcf885276ad51b1.js",
+     "t": "script",
+     "s": 200,
+     "len": 0,
+     "enc": "br",
+     "cc": "max-age=31536000"
+    },
+    {
+     "u": "https://static.cdn-website.com/mnlt/production/7002/editor/apps/modules/runtime/928.8c4fbb9d8572aedcb489.js",
+     "t": "script",
+     "s": 200,
+     "len": 0,
+     "enc": "br",
+     "cc": "max-age=31536000"
+    },
+    {
+     "u": "https://static.cdn-website.com/mnlt/production/7002/editor/apps/modules/runtime/rt-widgets.6486dd54c9868f860f07.js",
+     "t": "script",
+     "s": 200,
+     "len": 269,
+     "enc": "",
+     "cc": "max-age=31536000"
+    },
+    {
+     "u": "https://static.cdn-website.com/mnlt/production/7002/editor/apps/modules/runtime/690.f795fc6c7da789b82760.js",
+     "t": "script",
+     "s": 200,
+     "len": 0,
+     "enc": "br",
+     "cc": "max-age=31536000"
+    },
+    {
+     "u": "https://static.cdn-website.com/mnlt/production/7002/editor/apps/modules/runtime/292.32b1c6b1a80048888583.js",
+     "t": "script",
+     "s": 200,
+     "len": 0,
+     "enc": "br",
+     "cc": "max-age=31536000"
+    },
+    {
+     "u": "https://static.cdn-website.com/mnlt/production/7002/editor/apps/modules/runtime/463.cc9c6068cb4e49400940.js",
+     "t": "script",
+     "s": 200,
+     "len": 0,
+     "enc": "br",
+     "cc": "max-age=31536000"
+    },
+    {
+     "u": "https://static.cdn-website.com/mnlt/production/7002/editor/apps/modules/runtime/389.08c3f004bc3ca0f1d492.js",
+     "t": "script",
+     "s": 200,
+     "len": 0,
+     "enc": "br",
+     "cc": "max-age=31536000"
+    },
+    {
+     "u": "https://static.cdn-website.com/mnlt/production/7002/editor/apps/modules/runtime/764.73b0e9d264c58506ec0a.js",
+     "t": "script",
+     "s": 200,
+     "len": 0,
+     "enc": "br",
+     "cc": "max-age=31536000"
+    },
+    {
+     "u": "https://static.cdn-website.com/mnlt/production/7002/editor/apps/modules/runtime/439.a35ef1cb9eaf10d60cf1.js",
+     "t": "script",
+     "s": 200,
+     "len": 0,
+     "enc": "br",
+     "cc": "max-age=31536000"
+    },
+    {
+     "u": "https://static.cdn-website.com/mnlt/production/7002/editor/apps/modules/runtime/349.8de56ad66e07db332fb8.js",
+     "t": "script",
+     "s": 200,
+     "len": 0,
+     "enc": "br",
+     "cc": "max-age=31536000"
+    },
+    {
+     "u": "https://static.cdn-website.com/mnlt/production/7002/editor/apps/modules/runtime/211.4ee2e5f26c3afe8e2208.js",
+     "t": "script",
+     "s": 200,
+     "len": 0,
+     "enc": "br",
+     "cc": "max-age=31536000"
+    },
+    {
+     "u": "https://static.cdn-website.com/mnlt/production/7002/editor/apps/modules/runtime/869.553477edcfd576bbef40.js",
+     "t": "script",
+     "s": 200,
+     "len": 0,
+     "enc": "gzip",
+     "cc": "max-age=31536000"
+    },
+    {
+     "u": "https://www.extratouchcleaningspecialist.com/_dm/s/rt/actions/sites/94a876c0/contentLibrary",
+     "t": "fetch",
+     "s": 200,
+     "len": 1530,
+     "enc": "br",
+     "cc": "no-cache, must-revalidate"
+    },
+    {
+     "u": "https://www.extratouchcleaningspecialist.com/_dm/s/rt/actions/sites/94a876c0/contentLibrary",
+     "t": "fetch",
+     "s": 200,
+     "len": 1530,
+     "enc": "br",
+     "cc": "no-cache, must-revalidate"
+    },
+    {
+     "u": "https://www.extratouchcleaningspecialist.com/_dm/s/rt/actions/sites/94a876c0/contentLibrary",
+     "t": "fetch",
+     "s": 200,
+     "len": 1530,
+     "enc": "br",
+     "cc": "no-cache, must-revalidate"
+    },
+    {
+     "u": "https://www.extratouchcleaningspecialist.com/_dm/s/rt/actions/sites/94a876c0/contentLibrary",
+     "t": "fetch",
+     "s": 200,
+     "len": 1530,
+     "enc": "br",
+     "cc": "no-cache, must-revalidate"
+    },
+    {
+     "u": "https://www.extratouchcleaningspecialist.com/_dm/s/rt/actions/sites/94a876c0/contentLibrary",
+     "t": "fetch",
+     "s": 200,
+     "len": 1530,
+     "enc": "br",
+     "cc": "no-cache, must-revalidate"
+    },
+    {
+     "u": "https://www.extratouchcleaningspecialist.com/_dm/s/rt/actions/sites/94a876c0/contentLibrary",
+     "t": "fetch",
+     "s": 200,
+     "len": 1530,
+     "enc": "br",
+     "cc": "no-cache, must-revalidate"
+    },
+    {
+     "u": "https://www.extratouchcleaningspecialist.com/_dm/s/rt/actions/sites/94a876c0/contentLibrary",
+     "t": "fetch",
+     "s": 200,
+     "len": 1530,
+     "enc": "br",
+     "cc": "no-cache, must-revalidate"
+    },
+    {
+     "u": "https://www.extratouchcleaningspecialist.com/_dm/s/rt/actions/sites/94a876c0/contentLibrary",
+     "t": "fetch",
+     "s": 200,
+     "len": 1530,
+     "enc": "br",
+     "cc": "no-cache, must-revalidate"
+    },
+    {
+     "u": "https://www.extratouchcleaningspecialist.com/_dm/s/rt/actions/sites/94a876c0/contentLibrary",
+     "t": "fetch",
+     "s": 200,
+     "len": 1530,
+     "enc": "br",
+     "cc": "no-cache, must-revalidate"
+    },
+    {
+     "u": "https://www.extratouchcleaningspecialist.com/_dm/s/rt/actions/sites/94a876c0/contentLibrary",
+     "t": "fetch",
+     "s": 200,
+     "len": 1530,
+     "enc": "br",
+     "cc": "no-cache, must-revalidate"
+    },
+    {
+     "u": "https://www.extratouchcleaningspecialist.com/_dm/s/rt/actions/sites/94a876c0/contentLibrary",
+     "t": "fetch",
+     "s": 200,
+     "len": 1530,
+     "enc": "br",
+     "cc": "no-cache, must-revalidate"
+    }
+   ]
+  },
+  {
+   "profile": "desktop",
+   "path": "/carpet-cleaning",
+   "run": 1,
+   "lcp_ms": 720,
+   "lcp_el": {
+    "t": 720,
+    "size": 931500,
+    "url": "https://irp.cdn-website.com/94a876c0/dms3rep/multi/opt/Extra+Touch+Cleaning+Specialist+%281%29-2880w.png",
+    "tag": "DIV",
+    "cls": "flex-element grid",
+    "id": "2c06f2cd"
+   },
+   "fcp_ms": 376,
+   "ttfb_ms": 95,
+   "cls": 0.0478,
+   "long_tasks": 1,
+   "long_task_total_ms": 54,
+   "long_tasks_list": [
+    [
+     552,
+     54
+    ]
+   ],
+   "dom_elements": 778,
+   "load_ms": 1246,
+   "requests": 54,
+   "failed": [
+    "https://www.googletagmanager.com/gtag/js?id=G-WJ6NFSVTLC",
+    "https://static-cdn.dwhitelabel.com/fonts/fontawesome-webfont.woff2?v=6",
+    "https://static-cdn.dwhitelabel.com/fonts/dm-common-icons.ttf?5f0fg",
+    "https://static-cdn.dwhitelabel.com/fonts/fontawesome-webfont.woff?v=6",
+    "https://static-cdn.dwhitelabel.com/fonts/dm-common-icons.woff?5f0fg",
+    "https://static-cdn.dwhitelabel.com/fonts/fontawesome-webfont.ttf?v=6",
+    "https://d32hwlnfiv2gyn.cloudfront.net/sp-2.0.0-dm-0.1.min.js",
+    "https://rtc.multiscreensite.com/performance/metrics",
+    "https://api.housecallpro.com/website_builder/api/configurations/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://rtc.multiscreensite.com/performance/metrics",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0"
+   ],
+   "bytes_by_type": {
+    "document": 28852,
+    "other": 1000,
+    "stylesheet": 0,
+    "image": 3262568,
+    "font": 178968,
+    "script": 269,
+    "fetch": 16830
+   }
+  },
+  {
+   "profile": "desktop",
+   "path": "/carpet-cleaning",
+   "run": 2,
+   "lcp_ms": 580,
+   "lcp_el": {
+    "t": 580,
+    "size": 931500,
+    "url": "https://irp.cdn-website.com/94a876c0/dms3rep/multi/opt/Extra+Touch+Cleaning+Specialist+%281%29-2880w.png",
+    "tag": "DIV",
+    "cls": "flex-element grid",
+    "id": "2c06f2cd"
+   },
+   "fcp_ms": 340,
+   "ttfb_ms": 95,
+   "cls": 0.0473,
+   "long_tasks": 0,
+   "long_task_total_ms": 0,
+   "long_tasks_list": [],
+   "dom_elements": 778,
+   "load_ms": 1088,
+   "requests": 54,
+   "failed": [
+    "https://www.googletagmanager.com/gtag/js?id=G-WJ6NFSVTLC",
+    "https://static-cdn.dwhitelabel.com/fonts/fontawesome-webfont.woff2?v=6",
+    "https://static-cdn.dwhitelabel.com/fonts/fontawesome-webfont.woff?v=6",
+    "https://static-cdn.dwhitelabel.com/fonts/dm-common-icons.ttf?5f0fg",
+    "https://d32hwlnfiv2gyn.cloudfront.net/sp-2.0.0-dm-0.1.min.js",
+    "https://static-cdn.dwhitelabel.com/fonts/fontawesome-webfont.ttf?v=6",
+    "https://rtc.multiscreensite.com/performance/metrics",
+    "https://static-cdn.dwhitelabel.com/fonts/dm-common-icons.woff?5f0fg",
+    "https://api.housecallpro.com/website_builder/api/configurations/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://rtc.multiscreensite.com/performance/metrics",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0"
+   ],
+   "bytes_by_type": {
+    "document": 28852,
+    "stylesheet": 0,
+    "other": 1000,
+    "image": 3262568,
+    "script": 269,
+    "font": 178968,
+    "fetch": 16830
+   }
+  },
+  {
+   "profile": "desktop",
+   "path": "/reviews",
+   "run": 0,
+   "lcp_ms": 640,
+   "lcp_el": {
+    "t": 640,
+    "size": 488700,
+    "url": "https://irp.cdn-website.com/94a876c0/dms3rep/multi/opt/Extra+Touch+Cleaning+Specialist+%281%29-2880w.png",
+    "tag": "DIV",
+    "cls": "flex-element grid",
+    "id": "b7589b59"
+   },
+   "fcp_ms": 452,
+   "ttfb_ms": 153,
+   "cls": 0.0104,
+   "long_tasks": 0,
+   "long_task_total_ms": 0,
+   "long_tasks_list": [],
+   "dom_elements": 680,
+   "load_ms": 1291,
+   "requests": 51,
+   "failed": [
+    "https://www.googletagmanager.com/gtag/js?id=G-WJ6NFSVTLC",
+    "https://d32hwlnfiv2gyn.cloudfront.net/sp-2.0.0-dm-0.1.min.js",
+    "https://static-cdn.dwhitelabel.com/fonts/fontawesome-webfont.woff2?v=6",
+    "https://static-cdn.dwhitelabel.com/fonts/dm-common-icons.ttf?5f0fg",
+    "https://rtc.multiscreensite.com/performance/metrics",
+    "https://static-cdn.dwhitelabel.com/fonts/fontawesome-webfont.woff?v=6",
+    "https://static-cdn.dwhitelabel.com/fonts/dm-common-icons.woff?5f0fg",
+    "https://static-cdn.dwhitelabel.com/fonts/fontawesome-webfont.ttf?v=6",
+    "https://api.housecallpro.com/website_builder/api/configurations/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://rtc.multiscreensite.com/performance/metrics",
+    "https://api.housecallpro.com/website_builder/api/configurations/94a876c0",
+    "https://api.mapbox.com/styles/v1/dannyb123/cj1nokhth002h2ro98mhwrfje?access_token=pk.eyJ1IjoiZGFubnl",
+    "https://rtc.multiscreensite.com/feature/metrics"
+   ],
+   "bytes_by_type": {
+    "document": 26075,
+    "stylesheet": 0,
+    "other": 1000,
+    "image": 1227209,
+    "script": 694355,
+    "font": 178968,
+    "fetch": 9180
+   },
+   "resources": [
+    {
+     "u": "https://www.extratouchcleaningspecialist.com/reviews",
+     "t": "document",
+     "s": 200,
+     "len": 26075,
+     "enc": "br",
+     "cc": "no-cache, must-revalidate"
+    },
+    {
+     "u": "https://irp.cdn-website.com/WIDGET_CSS/0cfbab825b1dcde406f3881e87038018.css",
+     "t": "stylesheet",
+     "s": 200,
+     "len": 0,
+     "enc": "br",
+     "cc": "max-age=31536000"
+    },
+    {
+     "u": "https://irp.cdn-website.com/fonts/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&famil",
+     "t": "stylesheet",
+     "s": 200,
+     "len": 0,
+     "enc": "br",
+     "cc": "max-age=2592000"
+    },
+    {
+     "u": "https://static.cdn-website.com/speculations/rules/prerender-1.0.3.json",
+     "t": "other",
+     "s": 200,
+     "len": 1000,
+     "enc": "",
+     "cc": "max-age=31536000"
+    },
+    {
+     "u": "https://irp.cdn-website.com/94a876c0/files/94a876c0_1.min.css?v=29",
+     "t": "stylesheet",
+     "s": 200,
+     "len": 0,
+     "enc": "gzip",
+     "cc": "max-age=31536000"
+    },
+    {
+     "u": "https://static.cdn-website.com/mnlt/production/7006/_dm/s/rt/dist/css/d-css-runtime-desktop-one-package-structured-global.min.css",
+     "t": "stylesheet",
+     "s": 200,
+     "len": 0,
+     "enc": "br",
+     "cc": "max-age=31536000"
+    },
+    {
+     "u": "https://irp.cdn-website.com/94a876c0/dms3rep/multi/opt/Extra-Touch-Cleaning-Specialist--282-29-1920w.png",
+     "t": "image",
+     "s": 200,
+     "len": 36215,
+     "enc": "",
+     "cc": "604800"
+    },
+    {
+     "u": "https://static.cdn-website.com/libs/jquery/jquery-3.7.0.min.js",
+     "t": "script",
+     "s": 200,
+     "len": 0,
+     "enc": "br",
+     "cc": "max-age=31536000"
+    },
+    {
+     "u": "https://irp.cdn-website.com/94a876c0/dms3rep/multi/opt/Extra+Touch+Cleaning+Specialist+%281%29-2880w.png",
+     "t": "image",
+     "s": 200,
+     "len": 426803,
+     "enc": "",
+     "cc": "604800"
+    },
+    {
+     "u": "https://irp.cdn-website.com/94a876c0/dms3rep/multi/opt/Extra+Touch+Cleaning+Specialist+%283%29-2880w.png",
+     "t": "image",
+     "s": 200,
+     "len": 540965,
+     "enc": "",
+     "cc": "604800"
+    },
+    {
+     "u": "https://irp.cdn-website.com/fonts/s/opensans/v44/memvYaGs126MiZpBA-UvWbX2vVnXBbObj2OVTS-muw.woff2",
+     "t": "font",
+     "s": 200,
+     "len": 48320,
+     "enc": "",
+     "cc": "max-age=2592000"
+    },
+    {
+     "u": "https://static.cdn-website.com/mnlt/production/7006/_dm/s/rt/dist/scripts/d-js-jquery-migrate.min.js",
+     "t": "script",
+     "s": 200,
+     "len": 0,
+     "enc": "br",
+     "cc": "max-age=31536000"
+    },
+    {
+     "u": "https://irp.cdn-website.com/fonts/s/opensans/v44/memtYaGs126MiZpBA-UFUIcVXSCEkx2cmqvXlWqWuU6F.woff2",
+     "t": "font",
+     "s": 200,
+     "len": 50216,
+     "enc": "",
+     "cc": "max-age=2592000"
+    },
+    {
+     "u": "https://irp.cdn-website.com/fonts/s/worksans/v24/QGYsz_wNahGAdqQ43Rh_fKDp.woff2",
+     "t": "font",
+     "s": 200,
+     "len": 50316,
+     "enc": "",
+     "cc": "max-age=2592000"
+    },
+    {
+     "u": "https://static.cdn-website.com/mnlt/production/7006/_dm/s/rt/dist/scripts/d-js-one-runtime-unified-desktop.min.js",
+     "t": "script",
+     "s": 200,
+     "len": 0,
+     "enc": "br",
+     "cc": "max-age=31536000"
+    },
+    {
+     "u": "https://housecall-attachments-production.s3.us-west-1.amazonaws.com/organizations/logos/000/024/533/original/image_1587088350.png",
+     "t": "image",
+     "s": 200,
+     "len": 180442,
+     "enc": "",
+     "cc": ""
+    },
+    {
+     "u": "https://irp.cdn-website.com/fonts/s/heebo/v28/NGS6v5_NC0k9P9H2TbE.woff2",
+     "t": "font",
+     "s": 200,
+     "len": 30116,
+     "enc": "",
+     "cc": "max-age=2592000"
+    },
+    {
+     "u": "https://static.cdn-website.com/mnlt/production/7006/editor/apps/modules/runtime/533.6f6ee8d6dfe9f07d7637.js",
+     "t": "script",
+     "s": 200,
+     "len": 0,
+     "enc": "br",
+     "cc": "max-age=31536000"
+    },
+    {
+     "u": "https://static.cdn-website.com/mnlt/production/7006/editor/apps/modules/runtime/679.31cb1c27e0097fac794f.js",
+     "t": "script",
+     "s": 200,
+     "len": 0,
+     "enc": "br",
+     "cc": "max-age=31536000"
+    },
+    {
+     "u": "https://static.cdn-website.com/mnlt/production/7006/editor/apps/modules/runtime/531.8a15c5f602e276544356.js",
+     "t": "script",
+     "s": 200,
+     "len": 0,
+     "enc": "br",
+     "cc": "max-age=31536000"
+    },
+    {
+     "u": "https://static.cdn-website.com/mnlt/production/7006/editor/apps/modules/runtime/604.d7516ea1a7a1bcc4ca14.js",
+     "t": "script",
+     "s": 200,
+     "len": 0,
+     "enc": "br",
+     "cc": "max-age=31536000"
+    },
+    {
+     "u": "https://static.cdn-website.com/libs/bower-skrollr/skrollr.min.js",
+     "t": "script",
+     "s": 200,
+     "len": 0,
+     "enc": "gzip",
+     "cc": "max-age=31536000"
+    },
+    {
+     "u": "https://static.cdn-website.com/mnlt/production/7006/editor/apps/modules/runtime/runtime-module-layout.920e62f3a343e5edd8ce.js",
+     "t": "script",
+     "s": 200,
+     "len": 0,
+     "enc": "br",
+     "cc": "max-age=31536000"
+    },
+    {
+     "u": "https://static.cdn-website.com/mnlt/production/7006/editor/apps/modules/runtime/runtime-module-anchors.f70eac441c95d3725af2.js",
+     "t": "script",
+     "s": 200,
+     "len": 0,
+     "enc": "br",
+     "cc": "max-age=31536000"
+    },
+    {
+     "u": "https://static.cdn-website.com/mnlt/production/7006/editor/apps/modules/runtime/537.57eeadcf885276ad51b1.js",
+     "t": "script",
+     "s": 200,
+     "len": 0,
+     "enc": "br",
+     "cc": "max-age=31536000"
+    },
+    {
+     "u": "https://static.cdn-website.com/mnlt/production/7006/editor/apps/modules/runtime/928.8c4fbb9d8572aedcb489.js",
+     "t": "script",
+     "s": 200,
+     "len": 0,
+     "enc": "br",
+     "cc": "max-age=31536000"
+    },
+    {
+     "u": "https://static.cdn-website.com/mnlt/production/7006/editor/apps/modules/runtime/rt-widgets.6486dd54c9868f860f07.js",
+     "t": "script",
+     "s": 200,
+     "len": 269,
+     "enc": "",
+     "cc": "max-age=31536000"
+    },
+    {
+     "u": "https://static.cdn-website.com/mnlt/production/7006/editor/apps/modules/runtime/690.f795fc6c7da789b82760.js",
+     "t": "script",
+     "s": 200,
+     "len": 0,
+     "enc": "br",
+     "cc": "max-age=31536000"
+    },
+    {
+     "u": "https://static.cdn-website.com/mnlt/production/7006/editor/apps/modules/runtime/292.32b1c6b1a80048888583.js",
+     "t": "script",
+     "s": 200,
+     "len": 0,
+     "enc": "br",
+     "cc": "max-age=31536000"
+    },
+    {
+     "u": "https://static.cdn-website.com/mnlt/production/7006/editor/apps/modules/runtime/463.cc9c6068cb4e49400940.js",
+     "t": "script",
+     "s": 200,
+     "len": 0,
+     "enc": "br",
+     "cc": "max-age=31536000"
+    },
+    {
+     "u": "https://static.cdn-website.com/mnlt/production/7006/editor/apps/modules/runtime/764.73b0e9d264c58506ec0a.js",
+     "t": "script",
+     "s": 200,
+     "len": 0,
+     "enc": "br",
+     "cc": "max-age=31536000"
+    },
+    {
+     "u": "https://static.cdn-website.com/mnlt/production/7006/editor/apps/modules/runtime/439.a35ef1cb9eaf10d60cf1.js",
+     "t": "script",
+     "s": 200,
+     "len": 0,
+     "enc": "br",
+     "cc": "max-age=31536000"
+    },
+    {
+     "u": "https://static.cdn-website.com/mnlt/production/7006/editor/apps/modules/runtime/389.08c3f004bc3ca0f1d492.js",
+     "t": "script",
+     "s": 200,
+     "len": 0,
+     "enc": "br",
+     "cc": "max-age=31536000"
+    },
+    {
+     "u": "https://static.cdn-website.com/mnlt/production/7006/editor/apps/modules/runtime/211.4ee2e5f26c3afe8e2208.js",
+     "t": "script",
+     "s": 200,
+     "len": 0,
+     "enc": "br",
+     "cc": "max-age=31536000"
+    },
+    {
+     "u": "https://static.cdn-website.com/mnlt/production/7006/editor/apps/modules/runtime/349.8de56ad66e07db332fb8.js",
+     "t": "script",
+     "s": 200,
+     "len": 0,
+     "enc": "br",
+     "cc": "max-age=31536000"
+    },
+    {
+     "u": "https://static.cdn-website.com/mnlt/production/7006/editor/apps/modules/runtime/869.553477edcfd576bbef40.js",
+     "t": "script",
+     "s": 200,
+     "len": 0,
+     "enc": "br",
+     "cc": "max-age=31536000"
+    },
+    {
+     "u": "https://www.extratouchcleaningspecialist.com/_dm/s/rt/actions/sites/94a876c0/contentLibrary",
+     "t": "fetch",
+     "s": 200,
+     "len": 1530,
+     "enc": "br",
+     "cc": "no-cache, must-revalidate"
+    },
+    {
+     "u": "https://www.extratouchcleaningspecialist.com/_dm/s/rt/actions/sites/94a876c0/contentLibrary",
+     "t": "fetch",
+     "s": 200,
+     "len": 1530,
+     "enc": "br",
+     "cc": "no-cache, must-revalidate"
+    },
+    {
+     "u": "https://www.extratouchcleaningspecialist.com/_dm/s/rt/actions/sites/94a876c0/contentLibrary",
+     "t": "fetch",
+     "s": 200,
+     "len": 1530,
+     "enc": "br",
+     "cc": "no-cache, must-revalidate"
+    },
+    {
+     "u": "https://www.extratouchcleaningspecialist.com/_dm/s/rt/actions/sites/94a876c0/contentLibrary",
+     "t": "fetch",
+     "s": 200,
+     "len": 1530,
+     "enc": "br",
+     "cc": "no-cache, must-revalidate"
+    },
+    {
+     "u": "https://www.extratouchcleaningspecialist.com/_dm/s/rt/actions/sites/94a876c0/contentLibrary",
+     "t": "fetch",
+     "s": 200,
+     "len": 1530,
+     "enc": "br",
+     "cc": "no-cache, must-revalidate"
+    },
+    {
+     "u": "https://static.cdn-website.com/mnlt/production/7006/_dm/s/crossPlatform/mapProvider.mapbox.js",
+     "t": "script",
+     "s": 200,
+     "len": 0,
+     "enc": "br",
+     "cc": "max-age=31536000"
+    },
+    {
+     "u": "https://static.cdn-website.com/mnlt/production/7006/editor/apps/modules/runtime/462.285d2fb0cbb4c693d567.js",
+     "t": "script",
+     "s": 200,
+     "len": 0,
+     "enc": "br",
+     "cc": "max-age=31536000"
+    },
+    {
+     "u": "https://www.extratouchcleaningspecialist.com/_dm/s/rt/actions/sites/94a876c0/contentLibrary",
+     "t": "fetch",
+     "s": 200,
+     "len": 1530,
+     "enc": "br",
+     "cc": "no-cache, must-revalidate"
+    },
+    {
+     "u": "https://static.cdn-website.com/mnlt/production/7006/_dm/s/crossPlatform/mapProvider.mapboxgl.js",
+     "t": "script",
+     "s": 200,
+     "len": 0,
+     "enc": "br",
+     "cc": "max-age=31536000"
+    },
+    {
+     "u": "https://static.cdn-website.com/editor/ed/vendor/mapbox/v0.52.0/mapbox-gl.css?version=2026-12-15T07_48_37",
+     "t": "stylesheet",
+     "s": 200,
+     "len": 0,
+     "enc": "gzip",
+     "cc": "max-age=31536000"
+    },
+    {
+     "u": "https://static.cdn-website.com/editor/ed/vendor/mapbox/v0.52.0/mapbox-gl.js?version=2026-12-15T07_48_37",
+     "t": "script",
+     "s": 200,
+     "len": 0,
+     "enc": "gzip",
+     "cc": "max-age=31536000"
+    },
+    {
+     "u": "blob:https://www.extratouchcleaningspecialist.com/ecd4401c-759a-45d1-bf88-08c207b35da2",
+     "t": "script",
+     "s": 200,
+     "len": 347043,
+     "enc": "",
+     "cc": ""
+    },
+    {
+     "u": "blob:https://www.extratouchcleaningspecialist.com/ecd4401c-759a-45d1-bf88-08c207b35da2",
+     "t": "script",
+     "s": 200,
+     "len": 347043,
+     "enc": "",
+     "cc": ""
+    },
+    {
+     "u": "https://static.cdn-website.com/editor/ed/vendor/mapbox/images/earth_thumb.png",
+     "t": "image",
+     "s": 200,
+     "len": 41318,
+     "enc": "",
+     "cc": "max-age=31536000"
+    },
+    {
+     "u": "https://www.extratouchcleaningspecialist.com/editor/ed/vendor/leaflet/images/marker-icon.png",
+     "t": "image",
+     "s": 200,
+     "len": 1466,
+     "enc": "",
+     "cc": "max-age=864000"
+    }
+   ]
+  },
+  {
+   "profile": "desktop",
+   "path": "/reviews",
+   "run": 1,
+   "lcp_ms": 712,
+   "lcp_el": {
+    "t": 712,
+    "size": 488700,
+    "url": "https://irp.cdn-website.com/94a876c0/dms3rep/multi/opt/Extra+Touch+Cleaning+Specialist+%281%29-2880w.png",
+    "tag": "DIV",
+    "cls": "flex-element grid",
+    "id": "b7589b59"
+   },
+   "fcp_ms": 380,
+   "ttfb_ms": 97,
+   "cls": 0.0095,
+   "long_tasks": 0,
+   "long_task_total_ms": 0,
+   "long_tasks_list": [],
+   "dom_elements": 680,
+   "load_ms": 1131,
+   "requests": 51,
+   "failed": [
+    "https://www.googletagmanager.com/gtag/js?id=G-WJ6NFSVTLC",
+    "https://static-cdn.dwhitelabel.com/fonts/fontawesome-webfont.woff2?v=6",
+    "https://static-cdn.dwhitelabel.com/fonts/dm-common-icons.ttf?5f0fg",
+    "https://d32hwlnfiv2gyn.cloudfront.net/sp-2.0.0-dm-0.1.min.js",
+    "https://rtc.multiscreensite.com/performance/metrics",
+    "https://static-cdn.dwhitelabel.com/fonts/fontawesome-webfont.woff?v=6",
+    "https://static-cdn.dwhitelabel.com/fonts/dm-common-icons.woff?5f0fg",
+    "https://static-cdn.dwhitelabel.com/fonts/fontawesome-webfont.ttf?v=6",
+    "https://api.housecallpro.com/website_builder/api/configurations/94a876c0",
+    "https://rtc.multiscreensite.com/performance/metrics",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/94a876c0",
+    "https://api.mapbox.com/styles/v1/dannyb123/cj1nokhth002h2ro98mhwrfje?access_token=pk.eyJ1IjoiZGFubnl",
+    "https://rtc.multiscreensite.com/feature/metrics"
+   ],
+   "bytes_by_type": {
+    "document": 26075,
+    "other": 1000,
+    "stylesheet": 0,
+    "font": 178968,
+    "image": 1227209,
+    "script": 694355,
+    "fetch": 9180
+   }
+  },
+  {
+   "profile": "desktop",
+   "path": "/reviews",
+   "run": 2,
+   "lcp_ms": 572,
+   "lcp_el": {
+    "t": 572,
+    "size": 488700,
+    "url": "https://irp.cdn-website.com/94a876c0/dms3rep/multi/opt/Extra+Touch+Cleaning+Specialist+%281%29-2880w.png",
+    "tag": "DIV",
+    "cls": "flex-element grid",
+    "id": "b7589b59"
+   },
+   "fcp_ms": 372,
+   "ttfb_ms": 96,
+   "cls": 0.0099,
+   "long_tasks": 0,
+   "long_task_total_ms": 0,
+   "long_tasks_list": [],
+   "dom_elements": 680,
+   "load_ms": 1125,
+   "requests": 51,
+   "failed": [
+    "https://www.googletagmanager.com/gtag/js?id=G-WJ6NFSVTLC",
+    "https://static-cdn.dwhitelabel.com/fonts/fontawesome-webfont.woff2?v=6",
+    "https://d32hwlnfiv2gyn.cloudfront.net/sp-2.0.0-dm-0.1.min.js",
+    "https://static-cdn.dwhitelabel.com/fonts/fontawesome-webfont.woff?v=6",
+    "https://static-cdn.dwhitelabel.com/fonts/dm-common-icons.ttf?5f0fg",
+    "https://rtc.multiscreensite.com/performance/metrics",
+    "https://static-cdn.dwhitelabel.com/fonts/fontawesome-webfont.ttf?v=6",
+    "https://static-cdn.dwhitelabel.com/fonts/dm-common-icons.woff?5f0fg",
+    "https://api.housecallpro.com/website_builder/api/configurations/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://rtc.multiscreensite.com/performance/metrics",
+    "https://api.housecallpro.com/website_builder/api/configurations/online_booking/94a876c0",
+    "https://api.mapbox.com/styles/v1/dannyb123/cj1nokhth002h2ro98mhwrfje?access_token=pk.eyJ1IjoiZGFubnl",
+    "https://rtc.multiscreensite.com/feature/metrics"
+   ],
+   "bytes_by_type": {
+    "document": 26075,
+    "stylesheet": 0,
+    "other": 1000,
+    "image": 1227209,
+    "script": 694355,
+    "font": 178968,
+    "fetch": 9180
+   }
+  }
+ ]
+}

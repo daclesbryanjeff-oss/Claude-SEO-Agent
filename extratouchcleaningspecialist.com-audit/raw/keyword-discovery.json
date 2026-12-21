@@ -1,0 +1,1031 @@
+{
+  "data_source": "unmeasured_discovery",
+  "note": "Free discovery (on-site n-grams + optional autocomplete). Search volume and difficulty are unmeasured; connect GSC, DataForSEO, or Ahrefs for measured metrics.",
+  "autocomplete_status": "disabled",
+  "keywords": [
+    {
+      "keyword": "extra touch",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 13,
+      "doc_frequency": 5,
+      "relevance_score": 67.5,
+      "cluster": "touch",
+      "urls": [
+        "https://www.extratouchcleaningspecialist.com/",
+        "https://www.extratouchcleaningspecialist.com/about-us",
+        "https://www.extratouchcleaningspecialist.com/carpet-cleaning",
+        "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning",
+        "https://www.extratouchcleaningspecialist.com/reviews"
+      ]
+    },
+    {
+      "keyword": "extra touch cleaning",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 7,
+      "doc_frequency": 4,
+      "relevance_score": 34.5,
+      "cluster": "touch",
+      "urls": [
+        "https://www.extratouchcleaningspecialist.com/",
+        "https://www.extratouchcleaningspecialist.com/about-us",
+        "https://www.extratouchcleaningspecialist.com/carpet-cleaning",
+        "https://www.extratouchcleaningspecialist.com/reviews"
+      ]
+    },
+    {
+      "keyword": "touch cleaning",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 7,
+      "doc_frequency": 4,
+      "relevance_score": 30.0,
+      "cluster": "touch",
+      "urls": [
+        "https://www.extratouchcleaningspecialist.com/",
+        "https://www.extratouchcleaningspecialist.com/about-us",
+        "https://www.extratouchcleaningspecialist.com/carpet-cleaning",
+        "https://www.extratouchcleaningspecialist.com/reviews"
+      ]
+    },
+    {
+      "keyword": "touch cleaning specialist",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 6,
+      "doc_frequency": 4,
+      "relevance_score": 27.6,
+      "cluster": "touch",
+      "urls": [
+        "https://www.extratouchcleaningspecialist.com/",
+        "https://www.extratouchcleaningspecialist.com/about-us",
+        "https://www.extratouchcleaningspecialist.com/carpet-cleaning",
+        "https://www.extratouchcleaningspecialist.com/reviews"
+      ]
+    },
+    {
+      "keyword": "cleaning services",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 6,
+      "doc_frequency": 4,
+      "relevance_score": 26.0,
+      "cluster": "cleaning",
+      "urls": [
+        "https://www.extratouchcleaningspecialist.com/",
+        "https://www.extratouchcleaningspecialist.com/about-us",
+        "https://www.extratouchcleaningspecialist.com/carpet-cleaning",
+        "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning"
+      ]
+    },
+    {
+      "keyword": "cleaning specialist",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 6,
+      "doc_frequency": 4,
+      "relevance_score": 24.0,
+      "cluster": "cleaning",
+      "urls": [
+        "https://www.extratouchcleaningspecialist.com/",
+        "https://www.extratouchcleaningspecialist.com/about-us",
+        "https://www.extratouchcleaningspecialist.com/carpet-cleaning",
+        "https://www.extratouchcleaningspecialist.com/reviews"
+      ]
+    },
+    {
+      "keyword": "carpet cleaning",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 4,
+      "doc_frequency": 1,
+      "relevance_score": 11.25,
+      "cluster": "cleaning",
+      "urls": [
+        "https://www.extratouchcleaningspecialist.com/carpet-cleaning"
+      ]
+    },
+    {
+      "keyword": "vent cleaning",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 4,
+      "doc_frequency": 1,
+      "relevance_score": 11.25,
+      "cluster": "cleaning",
+      "urls": [
+        "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning"
+      ]
+    },
+    {
+      "keyword": "experience the extra",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 2,
+      "doc_frequency": 2,
+      "relevance_score": 8.62,
+      "cluster": "extra",
+      "urls": [
+        "https://www.extratouchcleaningspecialist.com/carpet-cleaning",
+        "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning"
+      ]
+    },
+    {
+      "keyword": "carpet cleaning services",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 2,
+      "doc_frequency": 1,
+      "relevance_score": 7.91,
+      "cluster": "cleaning",
+      "urls": [
+        "https://www.extratouchcleaningspecialist.com/carpet-cleaning"
+      ]
+    },
+    {
+      "keyword": "customer reviews",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 2,
+      "doc_frequency": 1,
+      "relevance_score": 6.88,
+      "cluster": "reviews",
+      "urls": [
+        "https://www.extratouchcleaningspecialist.com/reviews"
+      ]
+    },
+    {
+      "keyword": "vent cleaning services",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 2,
+      "doc_frequency": 1,
+      "relevance_score": 6.47,
+      "cluster": "cleaning",
+      "urls": [
+        "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning"
+      ]
+    },
+    {
+      "keyword": "floor and vent",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 2,
+      "doc_frequency": 1,
+      "relevance_score": 5.03,
+      "cluster": "vent",
+      "urls": [
+        "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning"
+      ]
+    },
+    {
+      "keyword": "comprehensive floor",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 2,
+      "doc_frequency": 1,
+      "relevance_score": 5.0,
+      "cluster": "comprehensive",
+      "urls": [
+        "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning"
+      ]
+    },
+    {
+      "keyword": "flloor and vent",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 1,
+      "doc_frequency": 1,
+      "relevance_score": 4.31,
+      "cluster": "vent",
+      "urls": [
+        "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning"
+      ]
+    },
+    {
+      "keyword": "partner for clean",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 1,
+      "doc_frequency": 1,
+      "relevance_score": 4.31,
+      "cluster": "partner",
+      "urls": [
+        "https://www.extratouchcleaningspecialist.com/"
+      ]
+    },
+    {
+      "keyword": "professional carpet cleaning",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 1,
+      "doc_frequency": 1,
+      "relevance_score": 4.31,
+      "cluster": "cleaning",
+      "urls": [
+        "https://www.extratouchcleaningspecialist.com/carpet-cleaning"
+      ]
+    },
+    {
+      "keyword": "services by extra",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 1,
+      "doc_frequency": 1,
+      "relevance_score": 4.31,
+      "cluster": "extra",
+      "urls": [
+        "https://www.extratouchcleaningspecialist.com/carpet-cleaning"
+      ]
+    },
+    {
+      "keyword": "professional carpet",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 1,
+      "doc_frequency": 1,
+      "relevance_score": 3.75,
+      "cluster": "professional",
+      "urls": [
+        "https://www.extratouchcleaningspecialist.com/carpet-cleaning"
+      ]
+    },
+    {
+      "keyword": "comprehensive carpet cleaning",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 1,
+      "doc_frequency": 1,
+      "relevance_score": 3.59,
+      "cluster": "cleaning",
+      "urls": [
+        "https://www.extratouchcleaningspecialist.com/carpet-cleaning"
+      ]
+    },
+    {
+      "keyword": "comprehensive floor vent",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 1,
+      "doc_frequency": 1,
+      "relevance_score": 3.59,
+      "cluster": "comprehensive",
+      "urls": [
+        "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning"
+      ]
+    },
+    {
+      "keyword": "discover the extra",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 1,
+      "doc_frequency": 1,
+      "relevance_score": 3.59,
+      "cluster": "extra",
+      "urls": [
+        "https://www.extratouchcleaningspecialist.com/"
+      ]
+    },
+    {
+      "keyword": "extra touch difference",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 1,
+      "doc_frequency": 1,
+      "relevance_score": 3.59,
+      "cluster": "touch",
+      "urls": [
+        "https://www.extratouchcleaningspecialist.com/"
+      ]
+    },
+    {
+      "keyword": "floor vent cleaning",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 1,
+      "doc_frequency": 1,
+      "relevance_score": 3.59,
+      "cluster": "cleaning",
+      "urls": [
+        "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning"
+      ]
+    },
+    {
+      "keyword": "read our customer",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 1,
+      "doc_frequency": 1,
+      "relevance_score": 3.59,
+      "cluster": "read",
+      "urls": [
+        "https://www.extratouchcleaningspecialist.com/reviews"
+      ]
+    },
+    {
+      "keyword": "comprehensive carpet",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 1,
+      "doc_frequency": 1,
+      "relevance_score": 3.12,
+      "cluster": "comprehensive",
+      "urls": [
+        "https://www.extratouchcleaningspecialist.com/carpet-cleaning"
+      ]
+    },
+    {
+      "keyword": "floor vent",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 1,
+      "doc_frequency": 1,
+      "relevance_score": 3.12,
+      "cluster": "vent",
+      "urls": [
+        "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning"
+      ]
+    },
+    {
+      "keyword": "touch difference",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 1,
+      "doc_frequency": 1,
+      "relevance_score": 3.12,
+      "cluster": "touch",
+      "urls": [
+        "https://www.extratouchcleaningspecialist.com/"
+      ]
+    },
+    {
+      "keyword": "allergens for fresher",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 1,
+      "doc_frequency": 1,
+      "relevance_score": 2.16,
+      "cluster": "fresher",
+      "urls": [
+        "https://www.extratouchcleaningspecialist.com/carpet-cleaning"
+      ]
+    },
+    {
+      "keyword": "care in every",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 1,
+      "doc_frequency": 1,
+      "relevance_score": 2.16,
+      "cluster": "every",
+      "urls": [
+        "https://www.extratouchcleaningspecialist.com/"
+      ]
+    },
+    {
+      "keyword": "cleaning with extra",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 1,
+      "doc_frequency": 1,
+      "relevance_score": 2.16,
+      "cluster": "extra",
+      "urls": [
+        "https://www.extratouchcleaningspecialist.com/carpet-cleaning"
+      ]
+    },
+    {
+      "keyword": "cleanliness and care",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 1,
+      "doc_frequency": 1,
+      "relevance_score": 2.16,
+      "cluster": "cleanliness",
+      "urls": [
+        "https://www.extratouchcleaningspecialist.com/"
+      ]
+    },
+    {
+      "keyword": "committed to exceptional",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 1,
+      "doc_frequency": 1,
+      "relevance_score": 2.16,
+      "cluster": "exceptional",
+      "urls": [
+        "https://www.extratouchcleaningspecialist.com/about-us"
+      ]
+    },
+    {
+      "keyword": "comprehensive cleaning services",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 1,
+      "doc_frequency": 1,
+      "relevance_score": 2.16,
+      "cluster": "cleaning",
+      "urls": [
+        "https://www.extratouchcleaningspecialist.com/"
+      ]
+    },
+    {
+      "keyword": "dedication to cleanliness",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 1,
+      "doc_frequency": 1,
+      "relevance_score": 2.16,
+      "cluster": "cleanliness",
+      "urls": [
+        "https://www.extratouchcleaningspecialist.com/about-us"
+      ]
+    },
+    {
+      "keyword": "discover extra touch",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 1,
+      "doc_frequency": 1,
+      "relevance_score": 2.16,
+      "cluster": "touch",
+      "urls": [
+        "https://www.extratouchcleaningspecialist.com/"
+      ]
+    },
+    {
+      "keyword": "discover our dedication",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 1,
+      "doc_frequency": 1,
+      "relevance_score": 2.16,
+      "cluster": "discover",
+      "urls": [
+        "https://www.extratouchcleaningspecialist.com/about-us"
+      ]
+    },
+    {
+      "keyword": "exceptional cleaning services",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 1,
+      "doc_frequency": 1,
+      "relevance_score": 2.16,
+      "cluster": "cleaning",
+      "urls": [
+        "https://www.extratouchcleaningspecialist.com/about-us"
+      ]
+    },
+    {
+      "keyword": "extra touch comprehensive",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 1,
+      "doc_frequency": 1,
+      "relevance_score": 2.16,
+      "cluster": "touch",
+      "urls": [
+        "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning"
+      ]
+    },
+    {
+      "keyword": "family owned business",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 1,
+      "doc_frequency": 1,
+      "relevance_score": 2.16,
+      "cluster": "owned",
+      "urls": [
+        "https://www.extratouchcleaningspecialist.com/about-us"
+      ]
+    },
+    {
+      "keyword": "goodbye to dirt",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 1,
+      "doc_frequency": 1,
+      "relevance_score": 2.16,
+      "cluster": "goodbye",
+      "urls": [
+        "https://www.extratouchcleaningspecialist.com/carpet-cleaning"
+      ]
+    },
+    {
+      "keyword": "healthy with extra",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 1,
+      "doc_frequency": 1,
+      "relevance_score": 2.16,
+      "cluster": "extra",
+      "urls": [
+        "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning"
+      ]
+    },
+    {
+      "keyword": "learn about extra",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 1,
+      "doc_frequency": 1,
+      "relevance_score": 2.16,
+      "cluster": "extra",
+      "urls": [
+        "https://www.extratouchcleaningspecialist.com/about-us"
+      ]
+    },
+    {
+      "keyword": "meticulous cleaning tailored",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 1,
+      "doc_frequency": 1,
+      "relevance_score": 2.16,
+      "cluster": "cleaning",
+      "urls": [
+        "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning"
+      ]
+    },
+    {
+      "keyword": "owned business committed",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 1,
+      "doc_frequency": 1,
+      "relevance_score": 2.16,
+      "cluster": "owned",
+      "urls": [
+        "https://www.extratouchcleaningspecialist.com/about-us"
+      ]
+    },
+    {
+      "keyword": "partner for comprehensive",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 1,
+      "doc_frequency": 1,
+      "relevance_score": 2.16,
+      "cluster": "comprehensive",
+      "urls": [
+        "https://www.extratouchcleaningspecialist.com/"
+      ]
+    },
+    {
+      "keyword": "reviews and testimonials",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 1,
+      "doc_frequency": 1,
+      "relevance_score": 2.16,
+      "cluster": "testimonials",
+      "urls": [
+        "https://www.extratouchcleaningspecialist.com/reviews"
+      ]
+    },
+    {
+      "keyword": "revitalizing carpet cleaning",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 1,
+      "doc_frequency": 1,
+      "relevance_score": 2.16,
+      "cluster": "cleaning",
+      "urls": [
+        "https://www.extratouchcleaningspecialist.com/carpet-cleaning"
+      ]
+    },
+    {
+      "keyword": "spotless and healthy",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 1,
+      "doc_frequency": 1,
+      "relevance_score": 2.16,
+      "cluster": "spotless",
+      "urls": [
+        "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning"
+      ]
+    },
+    {
+      "keyword": "testimonials about extra",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 1,
+      "doc_frequency": 1,
+      "relevance_score": 2.16,
+      "cluster": "extra",
+      "urls": [
+        "https://www.extratouchcleaningspecialist.com/reviews"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "question": "How does extra touch work?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://www.extratouchcleaningspecialist.com/",
+        "https://www.extratouchcleaningspecialist.com/about-us",
+        "https://www.extratouchcleaningspecialist.com/carpet-cleaning",
+        "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning",
+        "https://www.extratouchcleaningspecialist.com/reviews"
+      ]
+    },
+    {
+      "question": "What is extra touch?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://www.extratouchcleaningspecialist.com/",
+        "https://www.extratouchcleaningspecialist.com/about-us",
+        "https://www.extratouchcleaningspecialist.com/carpet-cleaning",
+        "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning",
+        "https://www.extratouchcleaningspecialist.com/reviews"
+      ]
+    },
+    {
+      "question": "How does cleaning services work?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://www.extratouchcleaningspecialist.com/",
+        "https://www.extratouchcleaningspecialist.com/about-us",
+        "https://www.extratouchcleaningspecialist.com/carpet-cleaning",
+        "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning"
+      ]
+    },
+    {
+      "question": "How does cleaning specialist work?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://www.extratouchcleaningspecialist.com/",
+        "https://www.extratouchcleaningspecialist.com/about-us",
+        "https://www.extratouchcleaningspecialist.com/carpet-cleaning",
+        "https://www.extratouchcleaningspecialist.com/reviews"
+      ]
+    },
+    {
+      "question": "How does extra touch cleaning work?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://www.extratouchcleaningspecialist.com/",
+        "https://www.extratouchcleaningspecialist.com/about-us",
+        "https://www.extratouchcleaningspecialist.com/carpet-cleaning",
+        "https://www.extratouchcleaningspecialist.com/reviews"
+      ]
+    },
+    {
+      "question": "How does touch cleaning specialist work?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://www.extratouchcleaningspecialist.com/",
+        "https://www.extratouchcleaningspecialist.com/about-us",
+        "https://www.extratouchcleaningspecialist.com/carpet-cleaning",
+        "https://www.extratouchcleaningspecialist.com/reviews"
+      ]
+    },
+    {
+      "question": "How does touch cleaning work?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://www.extratouchcleaningspecialist.com/",
+        "https://www.extratouchcleaningspecialist.com/about-us",
+        "https://www.extratouchcleaningspecialist.com/carpet-cleaning",
+        "https://www.extratouchcleaningspecialist.com/reviews"
+      ]
+    },
+    {
+      "question": "What is cleaning services?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://www.extratouchcleaningspecialist.com/",
+        "https://www.extratouchcleaningspecialist.com/about-us",
+        "https://www.extratouchcleaningspecialist.com/carpet-cleaning",
+        "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning"
+      ]
+    },
+    {
+      "question": "What is cleaning specialist?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://www.extratouchcleaningspecialist.com/",
+        "https://www.extratouchcleaningspecialist.com/about-us",
+        "https://www.extratouchcleaningspecialist.com/carpet-cleaning",
+        "https://www.extratouchcleaningspecialist.com/reviews"
+      ]
+    },
+    {
+      "question": "What is extra touch cleaning?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://www.extratouchcleaningspecialist.com/",
+        "https://www.extratouchcleaningspecialist.com/about-us",
+        "https://www.extratouchcleaningspecialist.com/carpet-cleaning",
+        "https://www.extratouchcleaningspecialist.com/reviews"
+      ]
+    },
+    {
+      "question": "What is touch cleaning specialist?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://www.extratouchcleaningspecialist.com/",
+        "https://www.extratouchcleaningspecialist.com/about-us",
+        "https://www.extratouchcleaningspecialist.com/carpet-cleaning",
+        "https://www.extratouchcleaningspecialist.com/reviews"
+      ]
+    },
+    {
+      "question": "What is touch cleaning?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://www.extratouchcleaningspecialist.com/",
+        "https://www.extratouchcleaningspecialist.com/about-us",
+        "https://www.extratouchcleaningspecialist.com/carpet-cleaning",
+        "https://www.extratouchcleaningspecialist.com/reviews"
+      ]
+    },
+    {
+      "question": "How does carpet cleaning work?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://www.extratouchcleaningspecialist.com/carpet-cleaning"
+      ]
+    },
+    {
+      "question": "How does vent cleaning work?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning"
+      ]
+    },
+    {
+      "question": "What is carpet cleaning?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://www.extratouchcleaningspecialist.com/carpet-cleaning"
+      ]
+    },
+    {
+      "question": "What is vent cleaning?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning"
+      ]
+    }
+  ],
+  "cannibalization_candidates": [
+    {
+      "phrase": "extra touch",
+      "page_count": 5,
+      "urls": [
+        "https://www.extratouchcleaningspecialist.com/",
+        "https://www.extratouchcleaningspecialist.com/about-us",
+        "https://www.extratouchcleaningspecialist.com/carpet-cleaning",
+        "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning",
+        "https://www.extratouchcleaningspecialist.com/reviews"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "extra touch cleaning",
+      "page_count": 3,
+      "urls": [
+        "https://www.extratouchcleaningspecialist.com/",
+        "https://www.extratouchcleaningspecialist.com/about-us",
+        "https://www.extratouchcleaningspecialist.com/reviews"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "touch cleaning",
+      "page_count": 3,
+      "urls": [
+        "https://www.extratouchcleaningspecialist.com/",
+        "https://www.extratouchcleaningspecialist.com/about-us",
+        "https://www.extratouchcleaningspecialist.com/reviews"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "cleaning services",
+      "page_count": 2,
+      "urls": [
+        "https://www.extratouchcleaningspecialist.com/carpet-cleaning",
+        "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "cleaning specialist",
+      "page_count": 2,
+      "urls": [
+        "https://www.extratouchcleaningspecialist.com/about-us",
+        "https://www.extratouchcleaningspecialist.com/reviews"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "experience the extra",
+      "page_count": 2,
+      "urls": [
+        "https://www.extratouchcleaningspecialist.com/carpet-cleaning",
+        "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning"
+      ],
+      "matched_in": [
+        "h1"
+      ]
+    },
+    {
+      "phrase": "touch cleaning specialist",
+      "page_count": 2,
+      "urls": [
+        "https://www.extratouchcleaningspecialist.com/about-us",
+        "https://www.extratouchcleaningspecialist.com/reviews"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    }
+  ]
+}

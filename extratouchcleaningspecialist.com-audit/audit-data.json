@@ -1,0 +1,2123 @@
+{
+ "meta": {
+  "domain": "extratouchcleaningspecialist.com",
+  "url": "https://www.extratouchcleaningspecialist.com/",
+  "audit_date": "2026-12-21",
+  "pages_crawled": 6,
+  "html_pages": 5,
+  "sitemap_urls": 5,
+  "data_sources": [
+   "Playwright render (system, via proxy)",
+   "curl header checks",
+   "page_checks.py --file",
+   "content_quality.py",
+   "metadata_template.py",
+   "keyword_discover.py",
+   "Playwright lab CWV approximation",
+   "WebSearch"
+  ],
+  "unavailable": [
+   "GSC",
+   "GA4",
+   "CrUX",
+   "PageSpeed Insights (keyless quota 429)",
+   "DataForSEO",
+   "Moz/Bing backlinks",
+   "Common Crawl",
+   "Lighthouse",
+   "transport_check.py (no local DNS)",
+   "HTTP->HTTPS and apex redirect tests",
+   "Housecall Pro booking/review widgets (blocked hosts)"
+  ]
+ },
+ "summary": {
+  "health_score": 57,
+  "business_type": "Local service-area business: carpet, floor, tile and vent cleaning, Sandy, UT and the south Salt Lake Valley",
+  "verdict": "The website is technically sound, secure and quick to load on computers, with clear contact details and online booking. Its main weakness is size: five short pages can't compete with competitors that have a page for every service and town. The quickest gains are fixing the broken menu link, the typos and the mismatched hours claim, and rewriting titles to say what the business does and where. After that, the biggest growth comes from dedicated service and town pages, a complete Google Business Profile and more reviews.",
+  "top_findings": [
+   "Very thin site: only 5 pages of 175-359 words; services are short paragraphs on two pages and the 12 service areas are a plain list, so there is nothing for most 'service + town' searches to rank (content, on-page, sxo, cluster)",
+   "The business did not appear in any of 6 test searches; Angi, HomeAdvisor, Oxi Fresh, Stanley Steemer and SERVPRO dominate (geo, cluster)",
+   "Broken homepage link: 'Floor & Vent Cleaning' goes to /house-cleaning, a 404 page (technical, agentic, content)",
+   "Mixed signals: '24HR water damage' and 'around the clock' claims vs posted hours Mon-Fri 10-4; four name variants; empty 'License #' in the footer (content, local)",
+   "Weak trust signals: no owner name, no founding year, no licence/insurance/certifications, Yahoo email (content, local, sxo)",
+   "Titles and H1s don't mention the service or Sandy, UT; 'Flloor' typo; two pages have duplicate H1s (on-page)",
+   "Slow on phones: throttled lab mobile LCP 6.5s on the homepage because of a large PNG hero image (performance, images)"
+  ],
+  "quick_wins": [
+   "Fix the homepage 'Floor & Vent Cleaning' link: it points to /house-cleaning (404); change it to /floor-and-vent-cleaning",
+   "Make hours and emergency claims match: either show real 24-hour water-damage availability (with an after-hours number) or remove '24HR' / 'around the clock' wording",
+   "Fix copy defects: 'Flloor' in the /floor-and-vent-cleaning title, 'n  eeds' in a homepage heading, 'house cleaning' wording on the floor page, duplicate Tile & Grout tile, empty 'License #' in the footer, empty 'Our Mission' heading",
+   "Apply title/description rewrites (fixes/04-titles-and-descriptions.csv) and make each page have exactly one H1 that names the service and Sandy, UT",
+   "Check the apex domain https://extratouchcleaningspecialist.com/ (no www) from a normal browser; if it shows a certificate error, add the apex to the Duda SSL certificate and 301 it to https://www.",
+   "Confirm the /reviews page shows reviews in a normal browser (widget was blocked in the audit sandbox)"
+  ]
+ },
+ "categories": [
+  {
+   "name": "Technical SEO",
+   "score": 70,
+   "weight": 22,
+   "what_works": [
+    "All 5 sitemap URLs return 200 with self-referencing canonicals and no robots meta noindex (crawl-summary.json).",
+    "Server-rendered: raw vs rendered HTML near-identical (e.g. home raw 240,850B vs rendered 231,340B; same H1 counts; JSON-LD in raw HTML).",
+    "HTTPS with HSTS (max-age=31536000; preload) and X-Content-Type-Options nosniff on www (curl -I).",
+    "viewport 'initial-scale=1, minimum-scale=1, maximum-scale=5, viewport-fit=cover' (zoom allowed) and lang=en on all pages.",
+    "robots.txt allows all crawling and declares sitemap; 404 returns a true HTTP 404.",
+    "Hero image preloaded with fetchpriority=high; prerender speculation rules present.",
+    "Valid urlset XML at /sitemap.xml returns 200, declared in robots.txt.",
+    "5 URLs, all on https://www host, all returned 200 and canonical-match in crawl; no noindex/redirected/404 URLs listed."
+   ],
+   "findings": [
+    {
+     "title": "Broken internal link: homepage 'Floor & Vent Cleaning' card links to /house-cleaning (404)",
+     "severity": "High",
+     "description": "home.html contains <a href=/house-cleaning> text 'Floor & Vent Cleaning'; curl -I returns HTTP/2 404 (Duda dmPageNotFound, canonical /dmPageNotFound). The real page is /floor-and-vent-cleaning. Users and crawlers hit a dead end from a primary service card.",
+     "recommendation": "In Duda editor, re-point that button/image link to /floor-and-vent-cleaning. Optionally add a 301 /house-cleaning -> /floor-and-vent-cleaning in Duda redirects.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "curl -sI https://www.extratouchcleaningspecialist.com/house-cleaning returns 404 now; after fix, no href=/house-cleaning in home HTML."
+    },
+    {
+     "title": "Apex domain extratouchcleaningspecialist.com fails TLS handshake (TO VERIFY)",
+     "severity": "High",
+     "description": "curl through the proxy to https://extratouchcleaningspecialist.com/ ends with 'TLS alert, unrecognized name (624)' - the alert is returned by the remote edge during SNI (the proxy only tunnels CONNECT), which suggests no certificate/vhost for the apex name. Not confirmed from a normal network; plain http:// untestable here. If real, anyone typing or linking the bare domain gets a security error and loses link equity.",
+     "recommendation": "From a normal browser/network test https://extratouchcleaningspecialist.com and http://extratouchcleaningspecialist.com. If it fails, in Duda > Domain settings add the apex, enable SSL for it, and set 301 apex -> https://www. Also fix DNS (A/ALIAS for apex) at the registrar.",
+     "effort": "Low",
+     "surface": "Hosting/DNS",
+     "verify_check": "Run: curl -sIL https://extratouchcleaningspecialist.com/ and expect 301 to https://www.extratouchcleaningspecialist.com/ with valid cert."
+    },
+    {
+     "title": "Only HSTS and nosniff security headers present",
+     "severity": "Low",
+     "description": "home.headers shows no Content-Security-Policy, X-Frame-Options/frame-ancestors, Referrer-Policy or Permissions-Policy. Platform-managed (Duda), so limited control; not a ranking factor.",
+     "recommendation": "Request via Duda support if available; otherwise accept. Low priority.",
+     "effort": "Medium",
+     "surface": "Hosting/DNS",
+     "verify_check": "curl -sI homepage and look for referrer-policy / x-frame-options."
+    },
+    {
+     "title": "Structured data only on homepage; thin LocalBusiness markup",
+     "severity": "Medium",
+     "description": "Only home has JSON-LD (WebSite + HomeAndConstructionBusiness); other 4 pages none. No areaServed, sameAs (Facebook/Yelp/Google Maps links exist), no Service nodes, telephone unformatted '8016749509'. Delegated detail to schema audit.",
+     "recommendation": "Add LocalBusiness subtype with areaServed (Sandy, Draper, Midvale, Cottonwood Heights...), sameAs, E.164 telephone, and Service JSON-LD on service pages via Duda custom code.",
+     "effort": "Medium",
+     "surface": "Codebase/CMS",
+     "verify_check": "Rich Results Test / grep ld+json on each page."
+    },
+    {
+     "title": "og:image host typo on /floor-and-vent-cleaning",
+     "severity": "Medium",
+     "description": "og:image is https://lirp.cdn-website.com/... (extra 'l') vs irp.cdn-website.com on other pages; social previews for that page likely have no image. Seen in pages/floor_and_vent_cleaning.raw.html.",
+     "recommendation": "Re-set the page's social image in Duda SEO settings so it uses irp.cdn-website.com.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "Open og:image URL for the page; expect 200 image."
+    },
+    {
+     "title": "404 page returns descriptive homepage-like title/description and og tags",
+     "severity": "Low",
+     "description": "/house-cleaning 404 body serves title 'Extra Touch Cleaning Specialist | Cleaning Services' and a 'Welcome to the homepage' description; status code is correct (404) and canonical /dmPageNotFound.",
+     "recommendation": "Acceptable (true 404). Optionally customise the Duda 404 with links to services and phone.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "curl -I a random path returns 404."
+    },
+    {
+     "title": "Images lack width/height; first content image lazy-loaded; links without accessible text",
+     "severity": "Medium",
+     "description": "page_checks.py --file on each raw page: images-missing-dimensions (all 5), first-image-lazy-loaded (home), links-without-text (all 5), wide-dom-node (4 pages). 24 gallery images on home have no w/h attributes; the page is ~230KB HTML. CWV not measured (PSI not available).",
+     "recommendation": "Set width/height on gallery images, eager-load the first above-the-fold content image, give icon/logo/phone/mail links aria-labels. Re-test with PSI from a normal network.",
+     "effort": "Medium",
+     "surface": "Codebase/CMS",
+     "verify_check": "Run PSI/Lighthouse mobile on home; check CLS and LCP."
+    },
+    {
+     "title": "Sitemap/robots OK but robots.txt has stray content-signal and no AI-bot policy decision",
+     "severity": "Info",
+     "description": "robots.txt: 'Content-Signal: search=yes, ai-input=yes, ai-train=yes' under User-agent: *, no Disallow. Permits AI training; confirm this is intentional. llms.txt auto-generated lists 5 pages.",
+     "recommendation": "Decide on ai-train preference with the owner; no SEO impact either way.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "Review robots.txt in Duda."
+    },
+    {
+     "title": "Cache-Control no-cache, must-revalidate on HTML",
+     "severity": "Info",
+     "description": "home.headers; platform default (d-cache: from-cache indicates edge cache). Not a ranking issue.",
+     "recommendation": "None required.",
+     "effort": "Low",
+     "surface": "Hosting/DNS",
+     "verify_check": "n/a"
+    },
+    {
+     "title": "lastmod stale (2024-09-11 / 2024-12-11)",
+     "severity": "Medium",
+     "description": "lastmod values are over 2 years old as of 2026-12-21 (about-us, reviews: 2024-09-11; home, carpet, floor: 2024-12-11). Suggests no content updates; weak freshness signal.",
+     "recommendation": "Update content and let Duda refresh lastmod; do not fake dates.",
+     "effort": "Medium",
+     "surface": "Codebase/CMS",
+     "verify_check": "Re-read sitemap.xml after edits."
+    },
+    {
+     "title": "priority 1.0 on every URL and changefreq=monthly",
+     "severity": "Low",
+     "description": "All five <priority> 1.0; Google ignores priority/changefreq, so no impact but no differentiation.",
+     "recommendation": "Ignore or let Duda defaults stand.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "n/a"
+    },
+    {
+     "title": "Homepage <loc> lacks trailing slash",
+     "severity": "Low",
+     "description": "Sitemap lists https://www.extratouchcleaningspecialist.com while canonical/links use .../ ; equivalent for root path, harmless.",
+     "recommendation": "None.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "n/a"
+    },
+    {
+     "title": "Coverage gap: no service/location pages to list",
+     "severity": "High",
+     "description": "Business serves 12 areas and 12+ service types but sitemap/site has only 5 URLs; missing: individual service pages (stain removal, flood restoration, tile & grout, air duct/dryer vent, hardwood, carpet stretching/repair), city pages (Sandy, Draper, Midvale, Cottonwood Heights), FAQ, contact page, privacy/terms.",
+     "recommendation": "Create the pages and add to sitemap (Duda auto-adds).",
+     "effort": "High",
+     "surface": "Codebase/CMS",
+     "verify_check": "sitemap URL count."
+    },
+    {
+     "title": "sitemap_index.xml in raw/ and llms.txt are platform-generated",
+     "severity": "Info",
+     "description": "llms.txt lists same 5 pages with descriptions (Duda auto). No image sitemap; not needed.",
+     "recommendation": "None.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "n/a"
+    }
+   ]
+  },
+  {
+   "name": "Content Quality",
+   "score": 48,
+   "weight": 23,
+   "what_works": [
+    "Consistent phone (801) 674-9509, email and hours across all 5 pages and footer",
+    "Clear 'family-owned and operated' positioning and Sandy, UT focus",
+    "Unique titles and descriptions per page; no templated metadata (metadata_template.py site_risk none/low)",
+    "content_quality.py: 0 filler, 0 AI-pattern hits on all 5 pages (advisory only)",
+    "Clear service taxonomy in nav and obvious Call / Chat / Book Online CTAs"
+   ],
+   "findings": [
+    {
+     "title": "Claimed 24-hour service contradicts posted hours",
+     "severity": "High",
+     "description": "/carpet-cleaning says '24HR Water Damage Carpet Cleanup' and 'available around the clock'; footer and schema state Mon-Fri 10:00-4:00, Sat-Sun Closed. No emergency phone/after-hours instructions.",
+     "recommendation": "State how emergency calls are handled (TO CONFIRM with owner) or remove '24HR/around the clock'. Add after-hours line to footer/service section.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "Owner confirms real after-hours availability"
+    },
+    {
+     "title": "TO VERIFY: Reviews page has no review text in the rendered corpus",
+     "severity": "Medium",
+     "description": "/reviews = 175 words: H1 'Read Our Customer Reviews' plus footer; no testimonial text, ratings or names. Reviews likely load via a Housecall Pro widget (host api.housecallpro.com was blocked during render), so absence may be a sandbox artefact. Page source also contains the widget error string 'Reviews widget cannot find linked organization'. TO VERIFY: the /reviews page HTML contains two lazy-loaded Duda custom widgets (data-widget-id 7a6f5153... and b2f668c4..., config rows=4) and Housecall Pro/Yelp/Google references, but no review text. The widget script host was blocked in the audit sandbox, so reviews probably do display for real visitors. Check in a normal browser; if reviews show, the remaining issue is only that they are injected by JavaScript and are not crawlable text.",
+     "recommendation": "Check the live page in a browser. If widget fails, add static quotes (with permission) plus links to Google/Yelp/Facebook profiles; add Review/AggregateRating markup only if ratings are real and visible.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "Open /reviews in Chrome/Safari on a normal network; confirm review cards render. Then View Source / Google's URL Inspection rendered HTML to see whether review text is in the indexed HTML."
+    },
+    {
+     "title": "Thin, anchor-only service coverage",
+     "severity": "High",
+     "description": "Each sub-service is one 40-90 word paragraph on /carpet-cleaning (298 words, 7 services) and /floor-and-vent-cleaning (338 words, 3 services). Header menu items (Stain Removal, Odor Elimination, etc.) appear to be in-page anchors, not their own pages. No process steps, what is included, equipment, drying time, pet/kid safety, or before/after proof. Copy is generic ('advanced techniques', 'professional-grade products') with no named methods.",
+     "recommendation": "Expand each sub-service to 300-500 words of specific content (see fixes/05-copy-and-offsite.md outlines); consider dedicated pages for water damage/flood, air duct and dryer vent, tile and grout, hardwood. Sub-pages need unique titles/H1s.",
+     "effort": "High",
+     "surface": "Codebase/CMS",
+     "verify_check": ""
+    },
+    {
+     "title": "No pricing approach, estimate process, or FAQs",
+     "severity": "High",
+     "description": "No page mentions price, estimate, minimum, free quote, payment methods, or booking steps beyond 'Book Online'. No FAQ content on any page.",
+     "recommendation": "Add 'How pricing works' block and FAQ per service (questions in fixes file; answers TO CONFIRM).",
+     "effort": "Medium",
+     "surface": "Codebase/CMS",
+     "verify_check": ""
+    },
+    {
+     "title": "Weak E-E-A-T: no named owner, no credentials, empty License field",
+     "severity": "High",
+     "description": "About page (297 words) says 'family-owned and operated' and 'for nearly a decade' (undated, no founding year) but names no owner, no photo, no bio. Footer shows 'License #' with no number on all pages. Terms IICRC, licensed, insured, certified, bonded appear nowhere in the corpus. Only contact email is yahoo.com. 'Our Mission' heading on About is empty.",
+     "recommendation": "Add owner name/photo/bio, years in business (specific year), license number if one applies (else remove the empty 'License #' label), certifications and insurance only if true (TO CONFIRM). Consider a domain-based email.",
+     "effort": "Medium",
+     "surface": "Codebase/CMS",
+     "verify_check": "Owner supplies licences/certs/insurance proof"
+    },
+    {
+     "title": "Broken Floor & Vent link and empty gallery anchors",
+     "severity": "Medium",
+     "description": "Homepage 'Floor & Vent Cleaning' links to /house-cleaning (404). 'See our work' gallery has 13 links with text 'Button' and no captions, so photos have no context (job type, location, before/after).",
+     "recommendation": "Repoint link to /floor-and-vent-cleaning; caption gallery images with service and neighborhood.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": ""
+    },
+    {
+     "title": "Typos and copy defects",
+     "severity": "Medium",
+     "description": "Title 'Flloor and Vent Cleaning Services | Extra Touch'; homepage H2 'All your Carpet Cleaning n  eeds' (stray space, split word); duplicated 'Tile & Grout Cleaning' tile in homepage service grid; homepage hero says 'Extra Touch Carpet Cleaning sets a new standard' (superlative, no proof); floor page closing says 'professional house cleaning service' (service not offered, matches stale /house-cleaning URL); 'addressing the aftermath of this year's holiday party' is date-bound seasonal copy; 'Flood Restoration' and 'Water Damage Carpet Clean' overlap in nav.",
+     "recommendation": "Fix typos, remove duplicate tile, replace 'house cleaning' wording, de-season copy.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": ""
+    },
+    {
+     "title": "Business name and positioning inconsistent",
+     "severity": "Medium",
+     "description": "Name appears as 'Extra Touch Cleaning Specialist' (footer, schema, H2), 'Extra Touch Cleaning' (home title), 'Extra Touch Carpet Cleaning' (home and carpet body), 'Extra Touch Carpet Cleaning Specialist' (carpet CTA), and 'Extra Touch'. Home title says 'Clean Home' / 'house cleaning' framing while services are carpet/floor/vent. H1 differs from H2 focus ('Discover the Extra Touch Difference' vs Carpet Cleaning in Sandy, UT).",
+     "recommendation": "Choose one legal/brand name (TO CONFIRM) and use it for title, H1 supporting text, schema name, footer, and off-site profiles; reserve 'Extra Touch' as short form only.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": ""
+    },
+    {
+     "title": "Service-area content is a bare list",
+     "severity": "Medium",
+     "description": "Homepage lists 12 areas (Sandy, Draper, Midvale, Cottonwood Heights, White City, Union, Alta, Willow Creek, Granite, Bell Canyon, Little Cottonwood, Eastridge) as plain items; no per-area copy, no link, no travel/limits statement. About says homes 'in Sandy, UT'. The list includes Alta, a ski-town area, and Little Cottonwood which is a canyon; confirm these are real service areas.",
+     "recommendation": "Confirm area list; add a service-area page or section for the main cities with specific services and local detail; keep the list consistent on About and in schema areaServed.",
+     "effort": "Medium",
+     "surface": "Codebase/CMS",
+     "verify_check": "Owner confirms areas"
+    },
+    {
+     "title": "Duplicate H1 and thin CTA variety",
+     "severity": "Low",
+     "description": "/carpet-cleaning and /floor-and-vent-cleaning each have 2 H1s (page H1 + 'Experience the Extra Touch'). Every section ends in an identical 'Book Online' button; no inline phone CTA beside services.",
+     "recommendation": "Demote second H1 to H2; vary CTAs ('Get a carpet cleaning quote', 'Call (801) 674-9509').",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": ""
+    },
+    {
+     "title": "Freshness signals absent",
+     "severity": "Low",
+     "description": "No dates, no blog/news, no seasonal content; sitemap lastmod 2024-09-11 / 2024-12-11, over a year old at audit date 2026-12-21. 'Nearly a decade' has no anchor year.",
+     "recommendation": "Add occasional updates (seasonal tips, project posts) and a dated, specific tenure statement.",
+     "effort": "Medium",
+     "surface": "Codebase/CMS",
+     "verify_check": ""
+    },
+    {
+     "title": "Metadata: low-key issues, no bulk templating",
+     "severity": "Low",
+     "description": "metadata_template.py: no templated metadata, no shared CTA; only /floor-and-vent-cleaning flagged brand-suffix-in-description (low). Home title and description have no service or city; home description lacks closing punctuation.",
+     "recommendation": "Rewrite per fixes file; candidate titles below.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": ""
+    }
+   ]
+  },
+  {
+   "name": "On-Page SEO",
+   "score": 58,
+   "weight": 20,
+   "what_works": [
+    "Every page has unique title (42-52 chars) and meta description (130-160 chars); OG/Twitter tags present.",
+    "One H1 on home/about/reviews; all 38 images checked have alt text (home 26, others 3 each).",
+    "Nav anchors are descriptive ('Deep Carpet Cleaning', 'Tile and Grout Clean') with deep anchors to service sections.",
+    "Home H2 includes 'Carpet Cleaning needs in Sandy, UT' and an 'Areas we Serve' section naming 12 areas."
+   ],
+   "findings": [
+    {
+     "title": "Titles lack service + city keywords",
+     "severity": "High",
+     "description": "Home title 'Extra Touch Cleaning | Your Partner for a Clean Home' (52) has no service or city; reviews/about are brand-only. Only /carpet-cleaning has a service keyword and none have 'Sandy, UT'.",
+     "recommendation": "Apply fixes/04-titles-and-descriptions.csv (keyword+city led, <=60 chars).",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "Check <title> in each page's source."
+    },
+    {
+     "title": "Typo in /floor-and-vent-cleaning title: 'Flloor'",
+     "severity": "High",
+     "description": "Title 'Flloor and Vent Cleaning Services | Extra Touch' (and og/twitter title).",
+     "recommendation": "Correct title; see CSV proposal.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "View source title."
+    },
+    {
+     "title": "Home meta description is 160 chars and generic; 404 reuses homepage-like description",
+     "severity": "Medium",
+     "description": "Home description is 160 chars (may truncate), no city/service. Reviews description 130 chars (short).",
+     "recommendation": "Replace with CSV descriptions (148-155 chars).",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "len(meta description)."
+    },
+    {
+     "title": "Duplicate H1 'Experience the Extra Touch' on /carpet-cleaning and /floor-and-vent-cleaning",
+     "severity": "Medium",
+     "description": "Both pages have two H1s (crawl-summary h1 arrays; page_checks multiple-h1 Low); the second is a brand tagline in a footer/CTA block. Also heading-level-skip flagged.",
+     "recommendation": "Change second H1 to a styled div or H2; keep one keyword H1 per page. Consider H1 with city: 'Carpet Cleaning in Sandy, UT'.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "grep -c '<h1' per page = 1."
+    },
+    {
+     "title": "Home H1 'Discover the Extra Touch Difference' has no keyword",
+     "severity": "Medium",
+     "description": "Keyword/city phrase appears only in an H2.",
+     "recommendation": "Make H1 'Carpet, Tile & Vent Cleaning in Sandy, UT' or similar.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "View H1."
+    },
+    {
+     "title": "13 gallery links with anchor text 'Button' all pointing to home",
+     "severity": "Medium",
+     "description": "crawl-summary home links: 13 anchors text 'Button' href=/ ('See our work'); meaningless anchors and self-links, wasted link equity. page_checks links-without-text flags additional icon links (phone/mail/logo).",
+     "recommendation": "Remove links from gallery images or point to /carpet-cleaning; set aria-labels on icon links.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "Count anchors with text 'Button' = 0."
+    },
+    {
+     "title": "Mis-targeted/ambiguous internal anchors",
+     "severity": "Medium",
+     "description": "Home links 'Floor & Vent Cleaning' to /house-cleaning (404); 'Tile & Grout Cleaning', 'Vent Cleaning' cards link to generic page without anchor; image captions used as anchor text ('A person is cleaning a rug with a machine.').",
+     "recommendation": "Link cards to the specific service sections or dedicated pages with descriptive anchors; give linked images short alt.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "Review home anchor list."
+    },
+    {
+     "title": "Thin content and no service/location pages",
+     "severity": "High",
+     "description": "Rendered word counts: home 359, floor 338, carpet 298, about 297, reviews 175 (<200 flagged thin-content). Every service (e.g. stain removal, flood restoration, tile & grout, air duct) is only a sub-section; no city pages despite 12 areas listed.",
+     "recommendation": "Expand each service to 500+ words with process, FAQs, what's included; build dedicated pages for top services and Sandy/Draper/Midvale/Cottonwood Heights. Add facts only the owner can confirm (TO CONFIRM).",
+     "effort": "High",
+     "surface": "Codebase/CMS",
+     "verify_check": "Word count per page."
+    },
+    {
+     "title": "Image alt text is auto-captioned, generic, and not keyword-aware",
+     "severity": "Low",
+     "description": "Alt examples: 'A vacuum cleaner is sitting on a dirty carpet in a living room.'; 'A blue dryer is sitting on a carpet in a room.' (flood restoration image). All present, but no service/location relevance; logo alt fine.",
+     "recommendation": "Rewrite alt for key images, e.g. 'Carpet stain removal in a Sandy, UT home' only if accurate (TO CONFIRM work location).",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "Review alt attributes."
+    },
+    {
+     "title": "TO VERIFY: Reviews page only 175 words with no review content crawled/structured",
+     "severity": "Medium",
+     "description": "reviews page is a thin shell, likely a widget (blocked hosts in render). No Review/AggregateRating markup (do not add unless real). TO VERIFY: the /reviews page HTML contains two lazy-loaded Duda custom widgets (data-widget-id 7a6f5153... and b2f668c4..., config rows=4) and Housecall Pro/Yelp/Google references, but no review text. The widget script host was blocked in the audit sandbox, so reviews probably do display for real visitors. Check in a normal browser; if reviews show, the remaining issue is only that they are injected by JavaScript and are not crawlable text.",
+     "recommendation": "Display several real testimonials as HTML text with names/dates and link to Google/Yelp profiles.",
+     "effort": "Medium",
+     "surface": "Codebase/CMS",
+     "verify_check": "Open /reviews in Chrome/Safari on a normal network; confirm review cards render. Then View Source / Google's URL Inspection rendered HTML to see whether review text is in the indexed HTML."
+    },
+    {
+     "title": "Weak sharing metadata",
+     "severity": "Low",
+     "description": "twitter:card=summary on all pages; same og:image for every page.",
+     "recommendation": "Use summary_large_image and unique images on service pages.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "Social debugger."
+    }
+   ]
+  },
+  {
+   "name": "Schema / Structured Data",
+   "score": 48,
+   "weight": 10,
+   "what_works": [
+    "JSON-LD present on homepage (WebSite + business) with address, geo, email, hours",
+    "Valid JSON, absolute URLs, 24h times, name matches site",
+    "No deprecated types (no FAQPage/HowTo), no self-serving review markup"
+   ],
+   "findings": [
+    {
+     "title": "Homepage business node uses non-standard @context and weak @id",
+     "severity": "Medium",
+     "description": "Business JSON-LD uses @context {\"@vocab\":\"http://schema.org/\"} (http, not https://schema.org) and @id equals bare URL https://www.extratouchcleaningspecialist.com (no fragment, collides with the WebSite/page URL). The WebSite and business nodes are separate unlinked blocks.",
+     "recommendation": "Replace with the @graph in fixes/01-organization-schema.jsonld (https context, #business/#website ids, publisher link).",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "View source of / and confirm one @graph with https://schema.org context."
+    },
+    {
+     "title": "Telephone not E.164",
+     "severity": "Medium",
+     "description": "telephone is \"8016749509\" (home.raw.html JSON-LD).",
+     "recommendation": "Use \"+18016749509\".",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "Rich Results/Schema validator shows +1 format."
+    },
+    {
+     "title": "Type choice: HomeAndConstructionBusiness",
+     "severity": "Low",
+     "description": "schema.org has no cleaning-specific LocalBusiness subtype; HomeAndConstructionBusiness is valid but generic.",
+     "recommendation": "Use LocalBusiness (as in fix 01) and describe services via Service nodes.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "Validate type in validator.schema.org."
+    },
+    {
+     "title": "Logo hosted on third-party S3 (housecall-attachments)",
+     "severity": "Medium",
+     "description": "logo URL is on housecall-attachments-production.s3.us-west-1.amazonaws.com, a host the business does not control; may change/break, 2020-era file (image_1587088350).",
+     "recommendation": "Upload logo to the Duda site (irp.cdn-website.com or own domain) and update logo URL. Fix file keeps the existing URL until then.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "HEAD request on new logo URL returns 200 image."
+    },
+    {
+     "title": "Missing areaServed, sameAs, image, priceRange",
+     "severity": "Medium",
+     "description": "None present in homepage JSON-LD although homepage lists 12 served areas and links Facebook, Yelp, Google Maps.",
+     "recommendation": "areaServed and sameAs added in fix 01. image and priceRange omitted: no verified value (TO CONFIRM).",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "Validator shows areaServed and sameAs on the business node."
+    },
+    {
+     "title": "No Service or BreadcrumbList on service pages",
+     "severity": "Medium",
+     "description": "jsonld arrays empty for /carpet-cleaning, /floor-and-vent-cleaning, /about-us, /reviews (crawl-summary.json; 0 ld+json in raw HTML).",
+     "recommendation": "Add Service + BreadcrumbList from fixes/02-page-schema.jsonld (split per page; each page should carry its own breadcrumb/service).",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "Each page source contains its JSON-LD; Rich Results Test passes breadcrumbs."
+    },
+    {
+     "title": "Review/AggregateRating: correctly absent, do not add",
+     "severity": "Info",
+     "description": "/reviews page has no review markup. Self-serving LocalBusiness/Organization review markup is not eligible for Google review stars.",
+     "recommendation": "Do not mark up on-site testimonials as Review/AggregateRating on the business entity. Rating figures are not verified and are not included.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "No AggregateRating on business node."
+    },
+    {
+     "title": "Missing Duda-generated hours check / sparse description",
+     "severity": "Low",
+     "description": "Hours Mon-Fri 10:00-16:00 only; no description/image on business node.",
+     "recommendation": "Description added in fix 01 (derived from site copy). Add image URL once a business photo URL on own CDN is confirmed (TO CONFIRM).",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "Confirm hours with owner."
+    }
+   ]
+  },
+  {
+   "name": "Performance (CWV)",
+   "score": 62,
+   "weight": 10,
+   "what_works": [
+    "Desktop lab LCP 0.46-0.72s, CLS <=0.05 on all pages (lab approximation)",
+    "TTFB ~0.1-0.25s in lab; HTTP/2, brotli, HSTS, speculation-rules prerender",
+    "Hero preloaded with fetchpriority=high; gallery images lazy-loaded",
+    "Long-cache CDN assets; DOM 569-1016 elements; font-display:swap on most fonts"
+   ],
+   "findings": [
+    {
+     "title": "Mobile LCP exceeds 2.5s in throttled lab (home 6.5s, carpet 5.3s, reviews 3.9s)",
+     "severity": "High",
+     "description": "Lab approximation (4x CPU, 150ms RTT, 1.6Mbps), not field data. LCP element is the hero PNG background in a Duda flex DIV on every page.",
+     "recommendation": "Replace hero with a compressed WebP/AVIF/JPEG (<100KB mobile), make it a real <img> or smaller preload; reduce above-fold weight. Confirm with PSI/CrUX when available.",
+     "effort": "Medium",
+     "surface": "Codebase/CMS",
+     "verify_check": "Run PSI mobile on /, /carpet-cleaning, /reviews and compare LCP; check CrUX once traffic suffices"
+    },
+    {
+     "title": "Hero preload points at 1920w PNG, 6.45MB source",
+     "severity": "High",
+     "description": "link header preloads Extra+Touch+Cleaning+Specialist+(1)-1920w.png; curl -I content-length 6450011. Mobile lab LCP used the 543h variant (~140KB), so the preload is likely wasted bandwidth competing with the real LCP resource.",
+     "recommendation": "Re-upload the hero as an optimised image (<=300KB desktop); remove or correct the oversized preload in Duda settings.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "curl -sI the hero URL; DevTools Network on mobile emulation shows which hero file loads and whether preload is unused warning appears"
+    },
+    {
+     "title": "Images are PNG/JPEG with no modern formats; large PNGs and off-CDN logo",
+     "severity": "Medium",
+     "description": "Hero/service graphics are PNG; '(3)-2452h.png' 541KB; Housecall S3 logo PNG 180KB shown at ~180x98; gallery JPGs 40-90KB each at 640w.",
+     "recommendation": "Export service graphics as WebP/JPEG, resize the logo to its display size, host on the Duda CDN.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "Re-check image weights in Network panel; target homepage <1MB mobile"
+    },
+    {
+     "title": "Render-blocking CSS and ~27 scripts incl. jQuery and Duda modules",
+     "severity": "Medium",
+     "description": "Server HTML has 27 script tags and multiple head stylesheets plus font CSS; 2-5 long tasks (165-497ms total) on mobile 4x CPU.",
+     "recommendation": "Remove unused widgets/sections, limit font families (5 loaded), avoid extra font weights. Platform limits deeper fixes.",
+     "effort": "Medium",
+     "surface": "Codebase/CMS",
+     "verify_check": "Lighthouse 'Reduce unused JS/CSS' and TBT after changes"
+    },
+    {
+     "title": "Third-party Housecall Pro widget and Duda/GTM scripts unmeasured",
+     "severity": "Info",
+     "description": "api.housecallpro.com, rtc.multiscreensite.com, static-cdn.dwhitelabel.com, GTM, cloudfront, Mapbox were blocked in the sandbox (limitation, not a site defect). Real mobile INP/LCP may be worse.",
+     "recommendation": "Test in PSI/WebPageTest from an unrestricted network; load booking widget on interaction if possible.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "Run PSI and look at third-party summary"
+    },
+    {
+     "title": "No field data obtained",
+     "severity": "Info",
+     "description": "PSI returned 429 (daily quota). No CrUX.",
+     "recommendation": "Retry PSI with an API key; check Search Console Core Web Vitals report.",
+     "effort": "Low",
+     "surface": "Off-Site Accounts",
+     "verify_check": "Search Console > Core Web Vitals"
+    },
+    {
+     "title": "HTML served no-cache",
+     "severity": "Low",
+     "description": "cache-control: no-cache, must-revalidate on documents (Duda default); d-cache from-cache and lab TTFB 0.1-0.25s so impact is small.",
+     "recommendation": "No action needed beyond monitoring TTFB.",
+     "effort": "Low",
+     "surface": "Hosting/DNS",
+     "verify_check": "curl -sI page; TTFB <0.8s"
+    }
+   ]
+  },
+  {
+   "name": "AI Search Readiness",
+   "score": 42,
+   "weight": 10,
+   "what_works": [
+    "robots.txt has no Disallow and Content-Signal search=yes, ai-input=yes, ai-train=yes; all AI search bots (OAI-SearchBot, Claude-SearchBot, PerplexityBot) are implicitly allowed",
+    "llms.txt present and well-formed (Duda auto-generated, 5 valid page links, accurate)",
+    "Server-rendered Duda HTML; NAP and hours in footer and homepage JSON-LD",
+    "Consistent NAP: phone (801) 674-9509 identical across all pages",
+    "Service sub-sections on /carpet-cleaning and /floor-and-vent-cleaning are readable, self-contained blocks",
+    "Server-rendered HTML contains tel:/mailto: links (6/3 in home.raw.html)",
+    "role=main and navigation landmarks present",
+    "robots.txt has Content-Signal search/ai-input/ai-train=yes, no Disallow"
+   ],
+   "findings": [
+    {
+     "title": "Brand not surfaced by search/AI-proxy queries",
+     "severity": "High",
+     "description": "In 6 WebSearch queries (brand, category, use-case) the domain and the brand name never appeared; results were dominated by Angi, HomeAdvisor, BBB, Thumbtack, Oxi Fresh, Stanley Steemer, Expertise.com. Brand query returned a different business (That Extra Touch Cleaning Services, Cheyenne WY, BBB) and HomeAdvisor 'Extra Touch Carpet Care' (unverified relation).",
+     "recommendation": "Build off-site entity: claim/complete GBP, Yelp, Facebook, Angi, HomeAdvisor, BBB, Nextdoor with identical NAP and link to canonical www domain; collect reviews. Add sameAs to JSON-LD.",
+     "effort": "Medium",
+     "surface": "Off-Site Accounts",
+     "verify_check": "Re-run the same queries after 30 days; check recheck_date"
+    },
+    {
+     "title": "No sameAs, areaServed, Service schema; entity thin",
+     "severity": "High",
+     "description": "Homepage JSON-LD (WebSite + HomeAndConstructionBusiness) lacks sameAs, areaServed, hasOfferCatalog, aggregateRating-free review data; inner pages have no JSON-LD. Telephone is unformatted '8016749509'.",
+     "recommendation": "Add sameAs (Google Maps, Facebook, Yelp), areaServed (12 listed areas), Service nodes per page, E.164 telephone, and a stable @id.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "Rich Results Test / schema validator on live HTML"
+    },
+    {
+     "title": "Low-depth, non-citable passages and no Q&A/FAQ",
+     "severity": "Medium",
+     "description": "Pages are 175-359 words; copy is generic marketing ('Say goodbye to dirt...'), with no process, drying time, pricing basis, equipment, or FAQ. Headings are not question-based; H1s duplicated on service pages; /floor-and-vent-cleaning title typo 'Flloor'.",
+     "recommendation": "Add 40-60 word direct answers per service and a FAQ (how long to dry, what areas, how to book, dryer vent frequency), with confirmed facts only. Fix duplicate H1 and typo.",
+     "effort": "Medium",
+     "surface": "Codebase/CMS",
+     "verify_check": "Re-check extracted text for answer blocks"
+    },
+    {
+     "title": "Authority and trust signals missing",
+     "severity": "Medium",
+     "description": "No named owner/author, no founding year ('nearly a decade' only), blank 'License #' in footer, yahoo.com email, reviews page has only about 175 words in the rendered text, no dates, no linked review sources.",
+     "recommendation": "Name owner, state year founded, licence/insurance (TO CONFIRM), link to Google/Yelp reviews, add dates.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "Footer shows licence number or removes label"
+    },
+    {
+     "title": "llms.txt generic and lacks business facts",
+     "severity": "Low",
+     "description": "Auto-generated llms.txt lists 5 pages with generic descriptions; no address, phone, hours, service areas or services. No Google ranking weight; low expected impact.",
+     "recommendation": "Replace with fixes/03-robots-or-llms.txt draft after TO CONFIRM items are resolved (Duda may regenerate; check if editable).",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "curl /llms.txt"
+    },
+    {
+     "title": "Off-site facts could not be verified; possible name collisions",
+     "severity": "Medium",
+     "description": "Facebook, Google Maps and Yelp URLs are linked from the site but did not appear in search snippets, so name/phone/hours there are unverified. HomeAdvisor 'Extra Touch Carpet Care' and BBB 'That Extra Touch Cleaning Services' (Cheyenne WY) are similar names of uncertain relation.",
+     "recommendation": "Owner to confirm which listings are theirs, claim them, and align naming; consider dispute/merge for wrong ones.",
+     "effort": "Medium",
+     "surface": "Off-Site Accounts",
+     "verify_check": "Manually open each profile and compare NAP"
+    },
+    {
+     "title": "13 gallery links named only 'Button' with empty href",
+     "severity": "Medium",
+     "description": "Homepage 'See our work' caption-button anchors have href=\"\" and no usable text; agents and screen readers see 13 identical nameless links.",
+     "recommendation": "Remove the caption buttons or give each a descriptive label and real destination in the Duda gallery widget.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "grep caption-button pages/home.html"
+    },
+    {
+     "title": "Booking depends on third-party Housecall Pro widget",
+     "severity": "Medium",
+     "description": "'Book Online' relies on BookingWidget.js/api.housecallpro.com (blocked in render); an agent without JS or that blocks the host has no confirmed booking path other than phone/email.",
+     "recommendation": "Add a plain link to the Housecall Pro online booking URL (TO CONFIRM) plus visible phone and hours next to the button.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "Open home page with api.housecallpro.com blocked and confirm a usable booking link exists"
+    },
+    {
+     "title": "Missing header/footer landmarks and duplicate H1s",
+     "severity": "Low",
+     "description": "No <header>/<footer> or banner/contentinfo roles on home; /carpet-cleaning and /floor-and-vent-cleaning have 2 H1s.",
+     "recommendation": "Use one H1 per page; add banner/contentinfo landmarks if the Duda theme allows.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "Inspect accessibility tree"
+    },
+    {
+     "title": "Icon links have generic labels; tel formats inconsistent",
+     "severity": "Low",
+     "description": "aria-labels are 'phone','email'; tel: appears as 8016749509 and 801-674-9509.",
+     "recommendation": "Use 'Call Extra Touch Cleaning (801) 674-9509' style labels and one tel:+18016749509 format.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "grep 'href=\"tel:' pages/home.raw.html"
+    },
+    {
+     "title": "AI training permitted by default",
+     "severity": "Info",
+     "description": "Content-Signal ai-train=yes with no per-bot rules; likely Duda default. Content-Signal is a draft proposal.",
+     "recommendation": "Confirm owner intent; set ai-train=no if training use is not wanted.",
+     "effort": "Low",
+     "surface": "Hosting/DNS",
+     "verify_check": "curl robots.txt"
+    },
+    {
+     "title": "No Markdown delivery, ai-catalog.json or WebMCP",
+     "severity": "Info",
+     "description": "All 404 or absent; llms.txt is generic and lacks phone, service areas, hours. These are opportunities and drafts, with no ranking or citation promise.",
+     "recommendation": "Optional: hand-edit llms.txt (if Duda allows) with services, service areas, phone, hours (TO CONFIRM).",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "curl -I /ai-catalog.json"
+    },
+    {
+     "title": "Lighthouse Agentic Browsing and Agent-UX not measured",
+     "severity": "Info",
+     "description": "Sandbox DNS blocks the scripts; PSI not attempted via script.",
+     "recommendation": "Run lighthouse_agentic.py and agent_ux_check.py from a networked machine.",
+     "effort": "Low",
+     "surface": "Hosting/DNS",
+     "verify_check": "run scripts live"
+    }
+   ]
+  },
+  {
+   "name": "Images",
+   "score": 72,
+   "weight": 5,
+   "what_works": [
+    "Every <img> in the corpus has an alt attribute (home 26/26, other pages 3/3). No missing alts.",
+    "Duda CDN delivers responsive variants: in a live mobile render the 1920w originals were replaced with 600w-1600w (e.g. Deep+Carpet+Cleaning-640w.png 28KB, 1600w 116KB) and content negotiation returned image/jxl; total image transfer after a full scroll was 5.4MB on mobile (62 image responses) and 3.6MB on desktop (64 responses). Large originals (4-6MB PNG) are not what a modern browser downloads.",
+    "Below-fold gallery and service images use lazy loading (loading=lazy plus JS data-src), so only 4 images load above the fold. The hero image is preloaded with fetchpriority=high (Link header) and was 427KB (jxl) at 1920w.",
+    "Gallery JPEGs are modest: 55-362KB at 1920w; 640w variants 36-131KB.",
+    "Header logo uses a 264w variant (18-37KB) with explicit width=568/height=382."
+   ],
+   "findings": [
+    {
+     "title": "13 gallery/CTA links have the anchor text 'Button' and all point to the homepage",
+     "severity": "Medium",
+     "description": "crawl-summary.json homepage links: 13 links with text 'Button' and href https://www.extratouchcleaningspecialist.com/ . They provide no information to users of screen readers or to crawlers (generic anchor text) and are duplicate links to /. These are the Duda flex buttons around the 'See our work' gallery/section.",
+     "recommendation": "In the Duda editor give each button real text/aria-label (e.g. 'Book carpet cleaning in Sandy') and point to the proper target (/carpet-cleaning, booking link) or delete the empty button widgets. If gallery tiles are meant to open a lightbox, ensure they are keyboard accessible with an accessible name.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "Crawl: zero links with anchor text 'Button'; screen-reader name for each is meaningful."
+    },
+    {
+     "title": "Alt text is machine-generated, generic and partly repetitive; no service or location context",
+     "severity": "Medium",
+     "description": "Gallery alts read like auto-captions: 'A person is cleaning a rug with a machine.', 'A vacuum cleaner is cleaning a dirty carpet in a room.' (used twice, for two different photos), 'A staircase leading up to a pipe in a dark room.', 'A blue dryer is sitting on a carpet in a room.' (the file is Flood+Restoration, so the real subject is likely an air mover used in water damage restoration: TO CONFIRM). Before/after photos are described as 'A before and after picture of a dirty carpet' without saying what was cleaned. Logo alt 'A blue logo for extra touch cleaning specialist' is correct but wordy. Each alt is duplicated in aria-label (harmless, redundant). Two-thirds of the images are stock (pexels-photo-*) and the rest are Facebook photo downloads (numbered _n.jpg/_o.jpg filenames, probably real job photos: TO CONFIRM).",
+     "recommendation": "Rewrite alts to be specific and honest, e.g. 'Hot water extraction deep cleaning a living room carpet, Sandy UT' for real job photos; unique per image; mark decorative stock/background images alt=\"\". Do not keyword stuff. Rename uploads (e.g. carpet-stain-removal-sandy-ut.jpg) when re-uploading.",
+     "effort": "Medium",
+     "surface": "Codebase/CMS",
+     "verify_check": "No two images share identical alt; each real job photo alt names service and context."
+    },
+    {
+     "title": "Gallery images have no src in the server HTML and no width/height (JS-lazy data-src)",
+     "severity": "Medium",
+     "description": "home.raw.html: the 22 gallery/service <img> tags carry data-src only (src empty), loading=lazy, no width/height and no srcset (0 of 26 imgs have srcset; Duda swaps variants through JS). Rendered DOM shows them as 0x0 until scrolled. Consequences: (a) crawlers/AI fetchers that do not run JS see no image URLs for the gallery; (b) no intrinsic size attributes, so layout shift risk when each loads (CLS not measured here, no lab data); (c) native responsive srcset and sizes are not used.",
+     "recommendation": "Duda limits control here; confirm CLS in PageSpeed/CrUX before acting. Where the editor allows, use fixed-height gallery tiles/aspect ratio containers; consider fewer images (see next finding) and mark the first visible one eager.",
+     "effort": "Medium",
+     "surface": "Codebase/CMS",
+     "verify_check": "PageSpeed Insights CLS under 0.1 on mobile; gallery images appear in rendered HTML."
+    },
+    {
+     "title": "Original PNG uploads are very large (3.7-6.5MB); the hero preload points at the 1920w variant",
+     "severity": "Medium",
+     "description": "curl -I on irp.cdn-website.com (no Accept negotiation): service photos Stain+Removal-1920w.png 5,649,831 B; Carpet+Protection 5,382,995 B; Deep+Carpet+Cleaning 4,430,665 B; Odor+Elimination 4,316,912 B; Flood+Restoration 3,655,377 B (about 23.4MB combined); preloaded hero 'Extra Touch Cleaning Specialist (1)-1920w.png' 6,450,011 B and a second '(3)' 6,155,531 B; 'Extra Touch Cleaning Specialist-1920w.png' 5,055,252 B. In a Chromium render the CDN served JPEG XL (hero 426,803 B, '(3)' 540,965 B), so real-world impact depends on browser support; browsers without jxl or AVIF/WebP negotiation may fall back to the PNG bytes. Mobile ATF cost in the render: 4 images, ~1.17MB (427K + 541K + 18K + 180K).",
+     "recommendation": "Re-upload photos as optimized JPEG/WebP at max ~1920px wide (target <250KB hero, <150KB others); avoid PNG for photos. Verify the hero on Safari/Firefox via DevTools network panel.",
+     "effort": "Medium",
+     "surface": "Codebase/CMS",
+     "verify_check": "Network panel on Safari/Firefox mobile emulation: hero image transfer <300KB."
+    },
+    {
+     "title": "Logo served from a third-party S3 bucket as a 750x750 PNG and reused three times, first instance lazy-loaded",
+     "severity": "Low",
+     "description": "housecall-attachments-production.s3.us-west-1.amazonaws.com/.../image_1587088350.png (750x750, 180,442 B transferred) is the schema logo and the header/footer/mobile logo. Displayed at 136-321 CSS px. On the homepage the first instance carries loading=lazy and zero size attributes, with fractional width=\"196.953125\" on the footer copy. Logo is also a separate Duda copy (264w, 18KB). On inner pages sizes are absent on the header logo.",
+     "recommendation": "Use the Duda-hosted logo (already optimized) everywhere including JSON-LD, so it does not depend on a third-party bucket; set explicit integer width/height; do not lazy-load the above-the-fold logo.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "Header logo loads from irp.cdn-website.com at <=40KB, not lazy."
+    },
+    {
+     "title": "Inner pages carry only 3 images (all logo); service imagery is CSS background so it has no alt text",
+     "severity": "Low",
+     "description": "/carpet-cleaning, /floor-and-vent-cleaning, /reviews, /about-us contain just the logo twice plus a logo variant; the visible photo (e.g. the floor polisher on /carpet-cleaning) is a CSS background, giving no image-search signal. No real before/after or team/vehicle photos on service pages.",
+     "recommendation": "Add real job photos as <img> with descriptive alt on service pages; keep decorative hero backgrounds as CSS.",
+     "effort": "Medium",
+     "surface": "Codebase/CMS",
+     "verify_check": "Each service page has >=2 content images with specific alt."
+    },
+    {
+     "title": "Gallery lacks captions and context",
+     "severity": "Info",
+     "description": "The 'See our work' gallery uses caption-title items on some tiles (e.g. 'Tile & Grout Cleaning' via aria-labelledby on one image) but most tiles have no visible caption. Before/after photos are the strongest trust assets on the site and are not labelled with service or location.",
+     "recommendation": "Add short captions (service, neighborhood) to before/after photos; TO CONFIRM customer permission/job details.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "Before/after tiles have captions."
+    }
+   ]
+  }
+ ],
+ "keyword_opportunities": {
+  "data_source": "WebSearch",
+  "note": "Qualitative only; WebSearch SERP review of local carpet/duct/tile/hardwood queries. No measured volume, difficulty, CPC or position (no GSC/DataForSEO). Autocomplete not used.",
+  "items": [
+   {
+    "keyword": "carpet cleaning Sandy UT",
+    "intent": "Transactional/local",
+    "target_page": "https://www.extratouchcleaningspecialist.com/carpet-cleaning",
+    "coverage": "Partial: city only in homepage H2; /carpet-cleaning lacks city in title/H1 (verify)",
+    "priority": "High",
+    "volume": null,
+    "difficulty": null,
+    "cpc": null,
+    "position": null,
+    "data_source": "WebSearch"
+   },
+   {
+    "keyword": "carpet cleaning Draper UT",
+    "intent": "Transactional/local",
+    "target_page": "NEW /carpet-cleaning-draper-ut",
+    "coverage": "None (city name listed on homepage only)",
+    "priority": "High",
+    "volume": null,
+    "difficulty": null,
+    "cpc": null,
+    "position": null,
+    "data_source": "WebSearch"
+   },
+   {
+    "keyword": "carpet cleaning Midvale UT",
+    "intent": "Transactional/local",
+    "target_page": "NEW /carpet-cleaning-midvale-ut",
+    "coverage": "None",
+    "priority": "High",
+    "volume": null,
+    "difficulty": null,
+    "cpc": null,
+    "position": null,
+    "data_source": "WebSearch"
+   },
+   {
+    "keyword": "carpet cleaning Cottonwood Heights UT",
+    "intent": "Transactional/local",
+    "target_page": "NEW /carpet-cleaning-cottonwood-heights-ut",
+    "coverage": "None",
+    "priority": "High",
+    "volume": null,
+    "difficulty": null,
+    "cpc": null,
+    "position": null,
+    "data_source": "WebSearch"
+   },
+   {
+    "keyword": "carpet cleaning South Jordan UT",
+    "intent": "Transactional/local",
+    "target_page": "NEW /carpet-cleaning-south-jordan-ut",
+    "coverage": "None (not in listed service areas; TO CONFIRM service)",
+    "priority": "Medium",
+    "volume": null,
+    "difficulty": null,
+    "cpc": null,
+    "position": null,
+    "data_source": "WebSearch"
+   },
+   {
+    "keyword": "carpet cleaning near me",
+    "intent": "Transactional/local",
+    "target_page": "https://www.extratouchcleaningspecialist.com/",
+    "coverage": "Weak: no LocalBusiness areaServed or city-bearing title",
+    "priority": "Medium",
+    "volume": null,
+    "difficulty": null,
+    "cpc": null,
+    "position": null,
+    "data_source": "WebSearch"
+   },
+   {
+    "keyword": "air duct cleaning Sandy UT",
+    "intent": "Transactional/local",
+    "target_page": "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning",
+    "coverage": "Partial: combined page, not a dedicated air duct page",
+    "priority": "High",
+    "volume": null,
+    "difficulty": null,
+    "cpc": null,
+    "position": null,
+    "data_source": "WebSearch"
+   },
+   {
+    "keyword": "dryer vent cleaning Sandy UT",
+    "intent": "Transactional/local",
+    "target_page": "NEW /dryer-vent-cleaning",
+    "coverage": "Partial: mentioned on combined page",
+    "priority": "High",
+    "volume": null,
+    "difficulty": null,
+    "cpc": null,
+    "position": null,
+    "data_source": "WebSearch"
+   },
+   {
+    "keyword": "tile and grout cleaning Draper UT",
+    "intent": "Transactional/local",
+    "target_page": "NEW /tile-and-grout-cleaning",
+    "coverage": "Partial: combined page; no city",
+    "priority": "High",
+    "volume": null,
+    "difficulty": null,
+    "cpc": null,
+    "position": null,
+    "data_source": "WebSearch"
+   },
+   {
+    "keyword": "hardwood floor cleaning Sandy UT",
+    "intent": "Transactional/local",
+    "target_page": "NEW /hardwood-floor-cleaning",
+    "coverage": "Partial: combined page",
+    "priority": "Medium",
+    "volume": null,
+    "difficulty": null,
+    "cpc": null,
+    "position": null,
+    "data_source": "WebSearch"
+   },
+   {
+    "keyword": "water damage carpet drying Sandy UT",
+    "intent": "Transactional/emergency",
+    "target_page": "NEW /water-damage-carpet-drying",
+    "coverage": "Partial: one service line on /carpet-cleaning",
+    "priority": "High",
+    "volume": null,
+    "difficulty": null,
+    "cpc": null,
+    "position": null,
+    "data_source": "WebSearch"
+   },
+   {
+    "keyword": "flood carpet extraction Salt Lake County",
+    "intent": "Transactional/emergency",
+    "target_page": "NEW /water-damage-carpet-drying",
+    "coverage": "Partial",
+    "priority": "Medium",
+    "volume": null,
+    "difficulty": null,
+    "cpc": null,
+    "position": null,
+    "data_source": "WebSearch"
+   },
+   {
+    "keyword": "carpet stretching and repair Sandy UT",
+    "intent": "Transactional/local",
+    "target_page": "NEW /carpet-stretching-repair",
+    "coverage": "Partial: one service line",
+    "priority": "Medium",
+    "volume": null,
+    "difficulty": null,
+    "cpc": null,
+    "position": null,
+    "data_source": "WebSearch"
+   },
+   {
+    "keyword": "pet odor carpet cleaning Midvale UT",
+    "intent": "Transactional/problem",
+    "target_page": "NEW /pet-odor-stain-removal",
+    "coverage": "Partial: odor/stain on /carpet-cleaning, thin",
+    "priority": "Medium",
+    "volume": null,
+    "difficulty": null,
+    "cpc": null,
+    "position": null,
+    "data_source": "WebSearch"
+   },
+   {
+    "keyword": "carpet stain removal Utah",
+    "intent": "Commercial/problem",
+    "target_page": "NEW /pet-odor-stain-removal",
+    "coverage": "Partial",
+    "priority": "Low",
+    "volume": null,
+    "difficulty": null,
+    "cpc": null,
+    "position": null,
+    "data_source": "WebSearch"
+   },
+   {
+    "keyword": "carpet protection Scotchgard Utah",
+    "intent": "Commercial",
+    "target_page": "https://www.extratouchcleaningspecialist.com/carpet-cleaning",
+    "coverage": "Partial: service listed, no detail",
+    "priority": "Low",
+    "volume": null,
+    "difficulty": null,
+    "cpc": null,
+    "position": null,
+    "data_source": "WebSearch"
+   },
+   {
+    "keyword": "how much does carpet cleaning cost Utah",
+    "intent": "Informational/commercial",
+    "target_page": "NEW /carpet-cleaning-cost-utah (TO CONFIRM pricing)",
+    "coverage": "None: no pricing guidance on site",
+    "priority": "High",
+    "volume": null,
+    "difficulty": null,
+    "cpc": null,
+    "position": null,
+    "data_source": "WebSearch"
+   },
+   {
+    "keyword": "is air duct cleaning worth it",
+    "intent": "Informational",
+    "target_page": "NEW blog/guide /air-duct-cleaning-worth-it",
+    "coverage": "None",
+    "priority": "Medium",
+    "volume": null,
+    "difficulty": null,
+    "cpc": null,
+    "position": null,
+    "data_source": "WebSearch"
+   },
+   {
+    "keyword": "how often clean dryer vent",
+    "intent": "Informational",
+    "target_page": "NEW guide /dryer-vent-cleaning#faq",
+    "coverage": "None",
+    "priority": "Medium",
+    "volume": null,
+    "difficulty": null,
+    "cpc": null,
+    "position": null,
+    "data_source": "WebSearch"
+   },
+   {
+    "keyword": "carpet cleaning reviews Sandy UT",
+    "intent": "Commercial",
+    "target_page": "/reviews",
+    "coverage": "Partial: /reviews 175 words; no Review schema",
+    "priority": "Medium",
+    "volume": null,
+    "difficulty": null,
+    "cpc": null,
+    "position": null,
+    "data_source": "WebSearch"
+   },
+   {
+    "keyword": "Extra Touch Cleaning Specialist",
+    "intent": "Navigational/brand",
+    "target_page": "https://www.extratouchcleaningspecialist.com/",
+    "coverage": "Strong brand n-gram coverage; home title lacks service/city",
+    "priority": "Low",
+    "volume": null,
+    "difficulty": null,
+    "cpc": null,
+    "position": null,
+    "data_source": "WebSearch"
+   },
+   {
+    "keyword": "carpet cleaning vs steam cleaning Utah",
+    "intent": "Informational/commercial",
+    "target_page": "NEW guide /carpet-cleaning-methods",
+    "coverage": "None",
+    "priority": "Low",
+    "volume": null,
+    "difficulty": null,
+    "cpc": null,
+    "position": null,
+    "data_source": "WebSearch"
+   },
+   {
+    "keyword": "Sandy UT cleaning service areas (Alta, Bell Canyon, White City)",
+    "intent": "Local",
+    "target_page": "NEW /service-areas",
+    "coverage": "None: areas in homepage text only",
+    "priority": "Medium",
+    "volume": null,
+    "difficulty": null,
+    "cpc": null,
+    "position": null,
+    "data_source": "WebSearch"
+   }
+  ]
+ },
+ "paa_and_questions": {
+  "data_source": "WebSearch question-mining fallback (live Google PAA boxes not exposed; derived from SERP titles, directory cost pages, advice articles)",
+  "items": [
+   {
+    "question": "How much does carpet cleaning cost in Sandy/Utah?",
+    "source": "SERP: Angi/HomeAdvisor/Thumbtack cost pages (inferred_question)",
+    "target_page": "NEW /carpet-cleaning-cost-utah"
+   },
+   {
+    "question": "How much does air duct cleaning cost in Sandy UT?",
+    "source": "SERP: Angi/HomeYou cost pages",
+    "target_page": "NEW /air-duct-cleaning"
+   },
+   {
+    "question": "Is air duct cleaning worth it?",
+    "source": "SERP: Angi, NerdWallet, CBS (inferred_question)",
+    "target_page": "NEW guide"
+   },
+   {
+    "question": "How often should you clean your dryer vent?",
+    "source": "SERP: Angi, Thumbtack, AOL",
+    "target_page": "NEW /dryer-vent-cleaning"
+   },
+   {
+    "question": "How long does carpet take to dry after cleaning?",
+    "source": "Competitor claim (Oxi Fresh one-hour dry claim); inferred",
+    "target_page": "/carpet-cleaning"
+   },
+   {
+    "question": "How long does it take to dry carpet after water damage?",
+    "source": "SERP: SLC carpet drying pages (2-5 days claim)",
+    "target_page": "NEW /water-damage-carpet-drying"
+   },
+   {
+    "question": "Does homeowners insurance cover flooded carpet?",
+    "source": "SERP: restoration pages (coverage depends on policy)",
+    "target_page": "NEW /water-damage-carpet-drying"
+   },
+   {
+    "question": "How do you remove pet urine odor from carpet?",
+    "source": "SERP: COIT, Chem-Dry, My Shiny Rhino",
+    "target_page": "NEW /pet-odor-stain-removal"
+   },
+   {
+    "question": "Can carpet be re-stretched and how much does it cost?",
+    "source": "SERP: HomeAdvisor Sandy carpet repair",
+    "target_page": "NEW /carpet-stretching-repair"
+   },
+   {
+    "question": "How do you clean grout and does it need sealing?",
+    "source": "SERP: Oxi Fresh Draper, tile quotes",
+    "target_page": "NEW /tile-and-grout-cleaning"
+   },
+   {
+    "question": "Do you clean hardwood floors in Cottonwood Heights?",
+    "source": "SERP: hardwood Cottonwood Heights results",
+    "target_page": "NEW /hardwood-floor-cleaning"
+   },
+   {
+    "question": "Is the cleaner licensed, insured and NADCA certified?",
+    "source": "SERP: SERVPRO/Sanitair/Crystal Clean Vents",
+    "target_page": "/about-us (TO CONFIRM credentials)"
+   }
+  ]
+ },
+ "competitor_comparison": {
+  "selection_method": "Organic local-pack/organic results seen in WebSearch for 'carpet cleaning Sandy UT', 'air duct cleaning Sandy Utah', 'tile and grout cleaning Draper UT'. Detail based on search snippets only; competitor pages not deeply crawled.",
+  "competitors": [
+   {
+    "name": "Oxi Fresh Carpet Cleaning (Sandy)",
+    "url": "https://www.oxifresh.com/locations/ut/sandy-carpet-cleaning/reviews/?pageid=1",
+    "notes": "Separate pages for Sandy carpet, commercial, steam, hardwood, tile/grout (also Draper, Cottonwood Heights); shows 4.7 stars/86 reviews and zip codes served; own review page. Franchise brand."
+   },
+   {
+    "name": "Crystal Clean Vents",
+    "url": "https://randy-gilbert-3s8p.squarespace.com/air-duct-cleaning-sandy-utah",
+    "notes": "Dedicated 'air duct cleaning in Sandy, Utah' page; claims since 1999, free inspection, vacuum truck (self-reported)."
+   },
+   {
+    "name": "SERVPRO of Sandy",
+    "url": "https://www.servpro.com/locations/ut/servpro-of-sandy/services/cleaning/specialty/hvac-air-duct-cleaning",
+    "notes": "Per-service pages (air duct, water damage); cites NADCA standards; 24/7 emergency positioning. Franchise brand."
+   }
+  ],
+  "dimensions": [
+   {
+    "dimension": "Service-specific landing pages",
+    "site": "2 service pages (/carpet-cleaning, /floor-and-vent-cleaning)",
+    "Oxi Fresh": "Separate page per service and city",
+    "Crystal Clean Vents": "Dedicated duct page with city",
+    "SERVPRO of Sandy": "Separate pages per service"
+   },
+   {
+    "dimension": "City/service-area pages",
+    "site": "None; areas listed on homepage",
+    "Oxi Fresh": "City pages (Sandy, Draper, Cottonwood Heights) with zip codes",
+    "Crystal Clean Vents": "City-named page",
+    "SERVPRO of Sandy": "Location-based pages"
+   },
+   {
+    "dimension": "Reviews shown",
+    "site": "/reviews page, 175 words; no review schema",
+    "Oxi Fresh": "Star average and count, review page",
+    "Crystal Clean Vents": "Not confirmed",
+    "SERVPRO of Sandy": "Not confirmed"
+   },
+   {
+    "dimension": "Credentials/trust",
+    "site": "None stated; yahoo.com email",
+    "Oxi Fresh": "Brand + ratings",
+    "Crystal Clean Vents": "Since 1999, free inspection (claimed)",
+    "SERVPRO of Sandy": "NADCA standards, 24/7"
+   },
+   {
+    "dimension": "Content depth/FAQs/pricing",
+    "site": "175-359 words/page; no pricing or FAQ",
+    "Oxi Fresh": "Per-service pages, protectant detail, dry-time claim",
+    "Crystal Clean Vents": "Process explanation",
+    "SERVPRO of Sandy": "Process explanation"
+   },
+   {
+    "dimension": "Schema",
+    "site": "Homepage JSON-LD only, no areaServed/sameAs",
+    "Oxi Fresh": "Not verified",
+    "Crystal Clean Vents": "Not verified",
+    "SERVPRO of Sandy": "Not verified"
+   }
+  ]
+ },
+ "content_gaps": [
+  {
+   "topic": "Dedicated air duct cleaning page (Sandy)",
+   "competitors": "Crystal Clean Vents, SERVPRO of Sandy, Sanitair",
+   "site_coverage": "Combined page only",
+   "recommendation": "Split /air-duct-cleaning with process, cost range (TO CONFIRM), FAQs, Service schema"
+  },
+  {
+   "topic": "Dryer vent cleaning",
+   "competitors": "Angi/Thumbtack guides; local duct firms",
+   "site_coverage": "Mention only",
+   "recommendation": "/dryer-vent-cleaning with annual-cleaning FAQ"
+  },
+  {
+   "topic": "City/service-area pages (Draper, Midvale, Cottonwood Heights, South Jordan)",
+   "competitors": "Oxi Fresh",
+   "site_coverage": "None",
+   "recommendation": "Unique city pages with local detail, avoid doorway duplicates; add /service-areas hub"
+  },
+  {
+   "topic": "Water damage carpet drying / flood",
+   "competitors": "SERVPRO, PuroClean, ServiceMaster",
+   "site_coverage": "One line",
+   "recommendation": "/water-damage-carpet-drying with process, timelines, insurance FAQ"
+  },
+  {
+   "topic": "Tile and grout cleaning",
+   "competitors": "Oxi Fresh (Draper, Cottonwood Heights)",
+   "site_coverage": "Combined page",
+   "recommendation": "/tile-and-grout-cleaning"
+  },
+  {
+   "topic": "Hardwood floor cleaning",
+   "competitors": "Oxi Fresh, ServiceMaster",
+   "site_coverage": "Combined page",
+   "recommendation": "/hardwood-floor-cleaning"
+  },
+  {
+   "topic": "Pet odor and stain removal",
+   "competitors": "Chem-Dry, COIT, My Shiny Rhino",
+   "site_coverage": "Thin",
+   "recommendation": "/pet-odor-stain-removal"
+  },
+  {
+   "topic": "Carpet stretching and repair",
+   "competitors": "Local flooring pros, A Spotless Carpet Cleaning",
+   "site_coverage": "One line",
+   "recommendation": "/carpet-stretching-repair"
+  },
+  {
+   "topic": "Pricing/cost guidance",
+   "competitors": "Angi, HomeAdvisor, Thumbtack, My Shiny Rhino",
+   "site_coverage": "None",
+   "recommendation": "Cost guide or 'starting at' info (TO CONFIRM prices)"
+  },
+  {
+   "topic": "Review proof and credentials",
+   "competitors": "Oxi Fresh, SERVPRO",
+   "site_coverage": "Thin /reviews, no schema",
+   "recommendation": "Expand /reviews, add aggregate rating from real reviews, license/insurance details (TO CONFIRM)"
+  }
+ ],
+ "ai_readiness": {
+  "summary": "AI crawlers are fully allowed (robots.txt Content-Signal search/ai-input/ai-train = yes) and pages are server-rendered. A Duda-generated llms.txt exists but has no business facts. The brand did not surface in 6 search-proxy queries; there is no sameAs/off-site entity linking and little citable, question-answering content.",
+  "score": 42,
+  "citability_score": null,
+  "agentic_fraction": "Not measured (Lighthouse unavailable); 6/9 offline agent-readiness checks pass",
+  "llms_txt": "Present, Duda auto-generated, 5 links, no phone/address/areas",
+  "crawlers": {}
+ },
+ "assistant_visibility": {
+  "tested_date": "2026-12-21",
+  "recheck_date": "2027-01-20",
+  "method": "Search & Entity Grounding Check (WebSearch Proxy)",
+  "disclaimer": "Point-in-time; search and LLM answers vary by model, session and location. WebSearch results are a proxy, not real assistant outputs.",
+  "queries": [
+   {
+    "query": "Extra Touch Cleaning Specialist Sandy UT",
+    "brand_mentioned": false,
+    "site_cited": false,
+    "top_sources": [
+     "thumbtack.com",
+     "bbb.org",
+     "maidpro.com",
+     "angi.com",
+     "homeadvisor.com",
+     "servpro.com"
+    ],
+    "notes": "Reported no listing found; other Sandy cleaners shown."
+   },
+   {
+    "query": "\"Extra Touch Cleaning\" Sandy Utah 801-674-9509 OR yelp OR facebook",
+    "brand_mentioned": false,
+    "site_cited": false,
+    "top_sources": [
+     "bbb.org (That Extra Touch Cleaning Services, Cheyenne WY)",
+     "homeadvisor.com (Extra Touch Carpet Care)",
+     "angi.com"
+    ],
+    "notes": "Phone not confirmed anywhere; name collisions; no Yelp/Facebook snippet."
+   },
+   {
+    "query": "carpet cleaning Sandy UT",
+    "brand_mentioned": false,
+    "site_cited": false,
+    "top_sources": [
+     "angi.com",
+     "thumbtack.com",
+     "homeadvisor.com",
+     "oxifresh.com",
+     "stanleysteemer.com",
+     "bbb.org"
+    ],
+    "notes": "Directory and franchise dominated."
+   },
+   {
+    "query": "dryer vent cleaning Sandy Utah",
+    "brand_mentioned": false,
+    "site_cited": false,
+    "top_sources": [
+     "angi.com",
+     "bbb.org",
+     "dryerventwizard.com",
+     "homeadvisor.com",
+     "sanitairllc.com"
+    ],
+    "notes": "Site offers this service but is absent."
+   },
+   {
+    "query": "tile and grout cleaning Draper UT",
+    "brand_mentioned": false,
+    "site_cited": false,
+    "top_sources": [
+     "bbb.org",
+     "oxifresh.com",
+     "homeadvisor.com",
+     "angi.com",
+     "thumbtack.com"
+    ],
+    "notes": "Draper is listed on the site but not as a dedicated page."
+   },
+   {
+    "query": "best carpet cleaner Sandy Utah reviews",
+    "brand_mentioned": false,
+    "site_cited": false,
+    "top_sources": [
+     "oxifresh.com",
+     "angi.com",
+     "homeadvisor.com",
+     "expertise.com",
+     "thumbtack.com",
+     "homeguide.com"
+    ],
+    "notes": "Review aggregators dominate."
+   }
+  ]
+ },
+ "offsite_entity": {
+  "canonical_name": "Extra Touch Cleaning Specialist",
+  "alternate_names": [
+   "Extra Touch Cleaning (homepage title)",
+   "Extra Touch (page titles)",
+   "Extra Touch Carpet Care (HomeAdvisor listing, relation unverified)"
+  ],
+  "profiles": [
+   {
+    "platform": "Website",
+    "url": "https://www.extratouchcleaningspecialist.com/",
+    "name": "Extra Touch Cleaning Specialist",
+    "phone": "(801) 674-9509",
+    "address": "440 E 11000 S, Sandy, UT 84070 (JSON-LD)",
+    "notes": "Hours Mon-Fri 10-4. No sameAs."
+   },
+   {
+    "platform": "Google Maps",
+    "url": "https://www.google.com/maps/place/Extra+Touch+Cleaning+Specialist/@40.5512554,-111.8786121,15z/data=!4m2!3m1!1s0x0:0xfeb51af5f445174e",
+    "name": "Extra Touch Cleaning Specialist (from URL)",
+    "phone": "not seen",
+    "address": "not seen",
+    "notes": "Linked from site; not retrievable in search snippets; unverified."
+   },
+   {
+    "platform": "Facebook",
+    "url": "https://www.facebook.com/ExtraTouchCleaningSpecialist",
+    "name": "not seen",
+    "phone": "not seen",
+    "address": "not seen",
+    "notes": "Linked from site; not in snippets; unverified."
+   },
+   {
+    "platform": "Yelp",
+    "url": "https://www.yelp.com/biz/extra-touch-cleaning-specialist-sandy",
+    "name": "not seen",
+    "phone": "not seen",
+    "address": "not seen",
+    "notes": "Linked from site; not in snippets; unverified."
+   },
+   {
+    "platform": "HomeAdvisor",
+    "url": "https://www.homeadvisor.com/rated.extratouchcarpetcare.14531743.html",
+    "name": "Extra Touch Carpet Care",
+    "phone": "not seen",
+    "address": "not seen",
+    "notes": "Snippet: carpet and duct/vent cleaning; mixed reviews; location and relation to this business unverified."
+   },
+   {
+    "platform": "BBB",
+    "url": "https://www.bbb.org/us/wy/cheyenne/profile/cleaning-services/that-extra-touch-cleaning-services-0805-46017121",
+    "name": "That Extra Touch Cleaning Services",
+    "phone": "not seen",
+    "address": "Cheyenne, WY",
+    "notes": "Likely unrelated business; no Sandy UT BBB profile seen."
+   },
+   {
+    "platform": "Angi / Nextdoor / Thumbtack",
+    "url": "",
+    "name": "not found",
+    "phone": "",
+    "address": "",
+    "notes": "No listing found in search."
+   }
+  ],
+  "fact_contradictions": [
+   "No hard contradictions confirmed (profiles not readable). Risks: name variants (Extra Touch Cleaning / Extra Touch / Extra Touch Carpet Care); JSON-LD phone unformatted; About page says 'nearly a decade' with no year; footer licence blank."
+  ]
+ },
+ "fix_kit": {
+  "fixes_dir": "fixes/",
+  "unconfirmed_facts": [
+   "TO CONFIRM: Google Business Profile, Yelp and Facebook URLs for sameAs",
+   "TO CONFIRM: Licence number (footer shows 'License #' with no value)",
+   "TO CONFIRM: Official business name to use everywhere",
+   "TO CONFIRM: Owner name, founding year, insurance and certifications (IICRC/NADCA)",
+   "TO CONFIRM: Price ranges / minimum charge",
+   "TO CONFIRM: Real hours and whether 24-hour water-damage service is offered",
+   "TO CONFIRM: Whether the apex domain (no www) loads over HTTPS",
+   "TO CONFIRM: Which towns are actually served (incl. South Jordan)",
+   "TO CONFIRM: aggregateRating",
+   "TO CONFIRM: foundingDate",
+   "TO CONFIRM: image",
+   "TO CONFIRM: priceRange",
+   "TO CONFIRM: sameAs ownership"
+  ],
+  "files": [
+   {
+    "filename": "01-organization-schema.jsonld",
+    "type": "jsonld",
+    "title": "LocalBusiness (HomeAndConstructionBusiness) + WebSite JSON-LD",
+    "target": "Site-wide head (Duda Site Settings > Head HTML)",
+    "impact": "High",
+    "effort": "Low",
+    "ready_to_paste": false,
+    "has_placeholders": true
+   },
+   {
+    "filename": "02-page-schema.jsonld",
+    "type": "jsonld",
+    "title": "Service + BreadcrumbList for service pages",
+    "target": "Service page head",
+    "impact": "Medium",
+    "effort": "Low",
+    "ready_to_paste": false,
+    "has_placeholders": true
+   },
+   {
+    "filename": "03-robots-or-llms.txt",
+    "type": "txt",
+    "title": "llms.txt with business facts",
+    "target": "/llms.txt (Duda SEO settings)",
+    "impact": "Low",
+    "effort": "Low",
+    "ready_to_paste": false,
+    "has_placeholders": true
+   },
+   {
+    "filename": "04-titles-and-descriptions.csv",
+    "type": "csv",
+    "title": "Title & meta description rewrites",
+    "target": "Duda page SEO settings",
+    "impact": "High",
+    "effort": "Low",
+    "ready_to_paste": false,
+    "has_placeholders": true
+   },
+   {
+    "filename": "05-copy-and-offsite.md",
+    "type": "md",
+    "title": "Copy fixes, trust block, FAQ list, off-site profile tasks",
+    "target": "Site copy + GBP/directories",
+    "impact": "High",
+    "effort": "Medium",
+    "ready_to_paste": false,
+    "has_placeholders": true
+   },
+   {
+    "filename": "README.md",
+    "type": "md",
+    "title": "Deployment checklist and TO CONFIRM list",
+    "target": "-",
+    "impact": "-",
+    "effort": "Low",
+    "ready_to_paste": false,
+    "has_placeholders": true
+   }
+  ]
+ },
+ "supplementary": {
+  "local": {
+   "score": null,
+   "what_works": [
+    "Name, address and phone are consistent across visible text and JSON-LD on every page",
+    "JSON-LD includes address, geo to 5 decimals, telephone, email and openingHoursSpecification",
+    "Links to Google Maps place, Yelp and Facebook; geo matches the Maps place coordinates",
+    "Click-to-call phone and booking CTA on every page; hours Mon-Fri 10:00-16:00 in schema",
+    "Homepage H2 mentions Sandy, UT; 12 service areas listed",
+    "About page says family-owned and nearly a decade serving Sandy"
+   ],
+   "findings": [
+    {
+     "title": "TO VERIFY: No review content or aggregateRating on-site",
+     "severity": "Medium",
+     "description": "/reviews renders 175 words that are only nav, CTAs and footer; no review text or star rating visible in the rendered DOM. The review widget may be blocked in the sandbox (TO VERIFY in a real browser). Homepage JSON-LD has no aggregateRating/review. TO VERIFY: the /reviews page HTML contains two lazy-loaded Duda custom widgets (data-widget-id 7a6f5153... and b2f668c4..., config rows=4) and Housecall Pro/Yelp/Google references, but no review text. The widget script host was blocked in the audit sandbox, so reviews probably do display for real visitors. Check in a normal browser; if reviews show, the remaining issue is only that they are injected by JavaScript and are not crawlable text.",
+     "recommendation": "Embed real Google/Yelp reviews as crawlable text (named, dated excerpts, with service and city), add a review-request flow after each job, respond to every review. Add aggregateRating schema only if it matches visible reviews.",
+     "effort": "Medium",
+     "surface": "Codebase/CMS",
+     "verify_check": "Open /reviews in Chrome/Safari on a normal network; confirm review cards render. Then View Source / Google's URL Inspection rendered HTML to see whether review text is in the indexed HTML."
+    },
+    {
+     "title": "Homepage-only schema; no areaServed, sameAs, or service nodes",
+     "severity": "High",
+     "description": "JSON-LD exists only on the homepage (WebSite + HomeAndConstructionBusiness). It has no areaServed, sameAs (Google, Yelp, Facebook), priceRange, image or aggregateRating. Inner pages have none. Telephone is '8016749509' with no +1 or formatting. Geo is 5 decimals (40.55124,-111.87864), which is good.",
+     "recommendation": "Add areaServed (the 12 areas), sameAs for the three profiles, telephone '+1-801-674-9509', image, and Service nodes on service pages. Consider a LocalBusiness subtype that fits cleaning (HomeAndConstructionBusiness is acceptable but generic).",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "Rich Results Test / Schema validator on home and /carpet-cleaning"
+    },
+    {
+     "title": "Service areas exist only as homepage text; no location or dedicated service pages",
+     "severity": "High",
+     "description": "The 12 areas (Sandy, Draper, Midvale, Cottonwood Heights, White City, Union, Alta, Willow Creek, Granite, Bell Canyon, Little Cottonwood, Eastridge) are listed only on the homepage. Only 5 indexable pages exist. Dedicated service pages are the top local organic factor (Whitespark 2026). Services such as air duct, dryer vent, tile and grout, stain removal, and water damage are subsections of 2 pages.",
+     "recommendation": "Build one page per core service (carpet, air duct and dryer vent, tile and grout, water damage) and unique city pages for the top 4-6 areas (Sandy, Draper, Midvale, Cottonwood Heights). Include local detail, FAQs and real job photos; avoid swapping only the city name (doorway risk). Drop or merge sub-areas that are not real cities, such as Alta, Granite and Eastridge, unless they are actually served (TO CONFIRM).",
+     "effort": "High",
+     "surface": "Codebase/CMS",
+     "verify_check": "Count indexable service and location URLs in the sitemap"
+    },
+    {
+     "title": "Street address shown on a service-area business",
+     "severity": "Medium",
+     "description": "The address 440 E 11000 S, Sandy, UT 84070 appears in schema and in the page markup on every page, and the site links a Google Maps place. The business serves customers at their homes (the area list indicates this). Whether the address is a home or shop is unknown (TO CONFIRM). Google's guidelines say service-area businesses without a customer-facing location should hide the address in the GBP.",
+     "recommendation": "If the address is a home or non-public premises, hide it in the GBP (set service areas) and remove it from visible text and schema streetAddress, keeping locality and region. If it is a real shop, keep it and say so (hours, directions).",
+     "effort": "Low",
+     "surface": "Off-Site Accounts",
+     "verify_check": "Check GBP: address hidden and service areas listed; compare with the site"
+    },
+    {
+     "title": "No IICRC, insurance, guarantee or licence trust signals",
+     "severity": "High",
+     "description": "Searching the rendered pages found no mention of IICRC, insured, licensed or guarantee. The footer shows an empty 'License #' label. The only trust terms are 'family-owned' and 'nearly a decade' (about-us). For carpet, vent and water-damage work these are key conversion and E-E-A-T signals.",
+     "recommendation": "Add IICRC certification only if held (TO CONFIRM), plus insurance/bonding, any guarantee, and the licence number (or remove the empty 'License #' label). Add before/after photos with captions and technician bios.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "Confirm credentials with the owner; check the IICRC Certified Firm locator (TO CONFIRM)"
+    },
+    {
+     "title": "Broken internal link /house-cleaning (404) affects crawl and local relevance",
+     "severity": "Medium",
+     "description": "The homepage link labelled 'Floor & Vent Cleaning' points to /house-cleaning, which returns a Duda not-found page. The correct URL is /floor-and-vent-cleaning.",
+     "recommendation": "Repoint the link to /floor-and-vent-cleaning.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "Crawl homepage links; expect no 404"
+    },
+    {
+     "title": "Weak local keywords in titles and headings",
+     "severity": "Medium",
+     "description": "The homepage title is 'Extra Touch Cleaning | Your Partner for a Clean Home', with no service or city. The /floor-and-vent-cleaning title has the typo 'Flloor'. Two H1s appear on the carpet and floor pages. The homepage H2 does mention 'Carpet Cleaning needs in Sandy, UT'.",
+     "recommendation": "Rewrite titles as 'Carpet and Air Duct Cleaning in Sandy, UT | Extra Touch', fix the typo, and use one unique H1 per page.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "Re-crawl titles and H1s"
+    },
+    {
+     "title": "NAP consistent on site; off-site citations not verified",
+     "severity": "Medium",
+     "description": "Phone (801) 674-9509 and the address 440 E 11000 S, Sandy, UT 84070 match between visible text, schema and the page markup. The GBP place link has coordinates 40.5512554,-111.8786121, which match the schema geo (40.55124,-111.87864). Yelp and Google profiles could not be fetched (WebSearch unavailable; yelp.com not resolvable from this sandbox), so the NAP, rating and review count there are unverified. The email is a yahoo.com address.",
+     "recommendation": "Verify the NAP on GBP, Yelp (extra-touch-cleaning-specialist-sandy), Facebook, BBB, Angi, Thumbtack, Nextdoor, Apple Maps and Bing Places. Use a domain email.",
+     "effort": "Medium",
+     "surface": "Off-Site Accounts",
+     "verify_check": "Manually compare each profile's name, address and phone with the site"
+    },
+    {
+     "title": "No embedded map or location-page signals on site",
+     "severity": "Low",
+     "description": "The page markup has no Google Maps iframe embed, only a link to the maps place. A map would help only if the business has a public location. For a service-area business a service-area map or list suits better.",
+     "recommendation": "If a public shop, embed the map on the contact/about page; otherwise skip it and show the area list with real job photos.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "Search the DOM for a maps iframe"
+    },
+    {
+     "title": "GBP details not verifiable from this audit",
+     "severity": "Info",
+     "description": "Primary category, secondary categories, services, photos, posts, Q&A, review count and rating, and review velocity could not be checked. No ratings or counts are quoted.",
+     "recommendation": "Audit the GBP manually: primary category such as 'Carpet cleaning service' (TO CONFIRM best fit), secondary categories (air duct cleaning, water damage restoration, upholstery cleaning), services and photos, weekly posts, review replies.",
+     "effort": "Medium",
+     "surface": "Off-Site Accounts",
+     "verify_check": "Open the GBP link and review the categories and reviews"
+    }
+   ],
+   "note": "seo-maps not run (no DataForSEO); GBP rating, review count and directory citations unverified."
+  },
+  "sxo": {
+   "score": null,
+   "what_works": [
+    "Clear primary CTA: Book Online (Housecall Pro) plus tel: link repeated on every page and after every service block (home.html, carpet_cleaning.html)",
+    "Service-per-section structure with anchor deep links (/carpet-cleaning#StainRemoval, /floor-and-vent-cleaning#AirDuctandDryerVentClean)",
+    "Service area list (12 areas) on homepage; 24HR water damage service stated on /carpet-cleaning",
+    "Hours, phone and email visible in footer on every page"
+   ],
+   "findings": [
+    {
+     "title": "Page-type mismatch: SERP rewards dedicated service/location pages and directories; site has 5 pages, 2 are mega-pages",
+     "severity": "High",
+     "description": "WebSearch for 'carpet cleaning Sandy UT', 'dryer vent cleaning Sandy UT', 'tile and grout cleaning Sandy UT' returned mostly directories/lead-gen (Angi, HomeAdvisor, Thumbtack, BBB) plus franchise per-service/per-city pages (Oxi Fresh has separate Sandy pages for carpet, tile and grout, commercial; Stanley Steemer Sandy location page; Dryer Vent Wizard geo page for Sandy). The target packs 7 carpet services into /carpet-cleaning and air duct/dryer vent, tile/grout, hardwood into /floor-and-vent-cleaning, each a few sentences under an anchor. No standalone page can match dryer vent, tile and grout, or water damage intent. Live Google local pack not observable via WebSearch (limitation); local pack is expected for these queries.",
+     "recommendation": "Create dedicated pages: dryer vent cleaning, air duct cleaning, tile and grout, water damage/flood restoration, pet stain/odor, hardwood. Give each its own title, H1, FAQ, process, schema and Book Online CTA. Keep hub pages.",
+     "effort": "Medium",
+     "surface": "Codebase/CMS",
+     "verify_check": "sitemap lists a URL per service; each ranks for its own '<service> Sandy UT' query"
+    },
+    {
+     "title": "No location pages; areas are a plain list",
+     "severity": "High",
+     "description": "Home lists Sandy, Draper, Midvale, Cottonwood Heights, White City, Union, Alta, Willow Creek, Granite, Bell Canyon, Little Cottonwood, Eastridge as unlinked text. Competitors (Oxi Fresh, Dryer Vent Wizard) use geo pages and name ZIPs (84070/84092/84093/84094). Mismatch for 'near me' and city+service queries.",
+     "recommendation": "Build city pages for Sandy, Draper, Midvale, Cottonwood Heights with real local content (neighborhoods, job photos, reviews from that area); link from homepage list; add areaServed to schema.",
+     "effort": "Medium",
+     "surface": "Codebase/CMS",
+     "verify_check": "each listed area name links to its own indexable page"
+    },
+    {
+     "title": "TO VERIFY: Reviews page contains no reviews in the saved DOM",
+     "severity": "Medium",
+     "description": "pages/reviews.html text is only heading 'Read Our Customer Reviews' plus the nav/CTA/footer; 175 words and no review text, names or ratings. Likely a blocked third-party widget (hosts blocked in render, so TO VERIFY live). Homepage says 'Read our Reviews'. Footer shows an empty 'License #' label. SERP competitors show star averages and counts (e.g. Oxi Fresh 4.7 from 86 reviews on its page, per WebSearch snippet). TO VERIFY: the /reviews page HTML contains two lazy-loaded Duda custom widgets (data-widget-id 7a6f5153... and b2f668c4..., config rows=4) and Housecall Pro/Yelp/Google references, but no review text. The widget script host was blocked in the audit sandbox, so reviews probably do display for real visitors. Check in a normal browser; if reviews show, the remaining issue is only that they are injected by JavaScript and are not crawlable text.",
+     "recommendation": "Render reviews as static HTML (name, date, service, quote) with Review/AggregateRating only if real; surface 2-3 reviews on home and service pages; link Google/Yelp profiles; fill or remove empty 'License #' (TO CONFIRM licence number).",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "Open /reviews in Chrome/Safari on a normal network; confirm review cards render. Then View Source / Google's URL Inspection rendered HTML to see whether review text is in the indexed HTML."
+    },
+    {
+     "title": "No price signals or process description",
+     "severity": "High",
+     "description": "No dollar amounts, 'free estimate', per-room/sq ft model, dry time or steps found on any page (grep for $ digits = 0 in all five pages). SERP aggregators lead with price ranges (HomeAdvisor Sandy avg about $228 carpet, Angi $307 duct/vent per snippets; third-party, unverified). Service copy is generic ('advanced techniques').",
+     "recommendation": "Add 'how it works' (quote, arrive, clean, dry time), what is included, starting prices or a pricing basis (TO CONFIRM actual prices), and an FAQ.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "each service page has pricing basis + 4-step process + FAQ"
+    },
+    {
+     "title": "Dryer vent fire-safety and water-damage intents are under-served",
+     "severity": "Medium",
+     "description": "Dryer vent is one paragraph under a mixed H2 'Air Duct & Dryer Vent Cleaning' (mentions 'fire risks' only generally). 24HR water damage is two sentences with no response time, equipment, insurance or drying-verification detail. Both are high-urgency intents where trust and speed decide.",
+     "recommendation": "Dedicated dryer vent page (warning signs, frequency, before/after) and an emergency page with call-first CTA and tel: link above fold; confirm 24/7 claim vs. posted Mon-Fri 10-4 hours (TO CONFIRM).",
+     "effort": "Medium",
+     "surface": "Codebase/CMS",
+     "verify_check": "emergency page ranks/answers 'flood carpet cleanup Sandy UT'; hours consistent"
+    },
+    {
+     "title": "Conflicting availability signals and broken nav link",
+     "severity": "Medium",
+     "description": "/carpet-cleaning says team is 'available around the clock' while footer/schema hours are Mon-Fri 10:00-4:00, Sat-Sun closed. Homepage links 'Floor & Vent Cleaning' to /house-cleaning (404) (pages/house_cleaning.html is the Duda not-found page); floor page also says 'professional house cleaning service', a service not offered.",
+     "recommendation": "Reconcile hours vs 24HR wording (add emergency line hours); fix the link to /floor-and-vent-cleaning; remove house cleaning wording.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "no /house-cleaning links; hours text consistent"
+    },
+    {
+     "title": "Trust signals weak: yahoo email, no license, no named owner or guarantee",
+     "severity": "Medium",
+     "description": "Contact is a yahoo.com address, License # blank, no insurance/guarantee/certifications text found; About page not scored for credentials here (see content/local findings). 'See our work' gallery has 13 'Button' links with no captions or before/after labels.",
+     "recommendation": "Add domain email, license/insured statement (TO CONFIRM), satisfaction guarantee wording (TO CONFIRM), captioned before/after gallery.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "footer shows real license; gallery items have captions"
+    }
+   ]
+  },
+  "visual_mobile": {
+   "score": null,
+   "what_works": [
+    "Desktop (1366x900) above the fold shows logo, tap-to-call (801) 674-9509, yellow 'Book Online' button, nav, H1 'Discover the Extra Touch Difference', subhead 'Professional Carpet Cleaning for a Healthier, More Vibrant Home' and a second 'Book Online' CTA, all without scrolling (screenshots/homepage-desktop.png).",
+    "Mobile (390x844) shows a full-width blue bar with a large tap-to-call number (tel:8016749509) at the very top of every page tested, plus a hamburger menu (40x40 CSS px) and, on the homepage, the 'Book Online' hero button within the first viewport (screenshots/homepage-mobile.png).",
+    "No horizontal scroll: scrollWidth = 390 = viewport on /, /carpet-cleaning, /reviews. Base font 16px, H1 30px on mobile.",
+    "No cookie banner appeared on any tested page.",
+    "White text on darkened carpet hero is high contrast; the yellow CTA with black text is clearly legible."
+   ],
+   "findings": [
+    {
+     "title": "TO VERIFY: Reviews page shows a blank white area below the hero in this render",
+     "severity": "Medium",
+     "description": "screenshots/reviews-mobile.png: below the H1 'Read Our Customer Reviews' the first viewport is empty white. The reviews are most likely a third-party widget; render-blocked hosts (api.housecallpro.com, static-cdn.dwhitelabel.com, rtc.multiscreensite.com) are not reachable from this sandbox, so this may be a test limitation, not a site defect. Note that reviews page has only 175 rendered words. TO VERIFY: the /reviews page HTML contains two lazy-loaded Duda custom widgets (data-widget-id 7a6f5153... and b2f668c4..., config rows=4) and Housecall Pro/Yelp/Google references, but no review text. The widget script host was blocked in the audit sandbox, so reviews probably do display for real visitors. Check in a normal browser; if reviews show, the remaining issue is only that they are injected by JavaScript and are not crawlable text.",
+     "recommendation": "Verify in a real browser that the reviews widget renders. Also consider static, crawlable review text (with attribution to the source platform) so the page has indexable content if the widget fails.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "Open /reviews in Chrome/Safari on a normal network; confirm review cards render. Then View Source / Google's URL Inspection rendered HTML to see whether review text is in the indexed HTML."
+    },
+    {
+     "title": "Mobile 'Book Online' and some secondary text links are under the 24px height measured on the element",
+     "severity": "Low",
+     "description": "Measured interactive element boxes at 390px: Book Online link spans 22px high inside a visually ~44px yellow pill on the homepage hero (the pill itself meets 24px; inner link box is 22px). In the mobile menu/footer, links 'View all Reviews' (120x22), 'Chat with us' (280x22), 'call icon' (272x22) and the logo link (189x22) are 22px tall; footer 'housecallpro.com' link is 135x16 (13px on /carpet-cleaning). Counts below 24px height: 17 elements on /carpet-cleaning. WCAG 2.2 SC 2.5.8 (24x24 min) has spacing/inline exceptions, so most are likely compliant but the 16px/13px housecallpro link and stacked 22px links are at risk.",
+     "recommendation": "Add padding to footer/utility links so the tap area is at least 24px (ideally 44-48px) high; verify the hero Book Online hit area covers the whole yellow pill.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "Re-run the touch-target measurement after the change; all links in footer and header >=24px."
+    },
+    {
+     "title": "Top bar phone number is the only tap-to-call above the fold on mobile; no sticky call/book bar",
+     "severity": "Low",
+     "description": "The (801) 674-9509 bar at the top is a real tel: link (140x27 CSS px, large type), good. On inner pages (/carpet-cleaning, /reviews) there is NO Book Online button in the first mobile viewport (only the call bar and hamburger); the first viewport is logo plus hero H1. On /carpet-cleaning the 7 Book Online buttons appear only further down. The logo block (~136px logo plus 160px of header) consumes about 345px of the 844px viewport before hero content.",
+     "recommendation": "Add a Book Online button in the mobile header or a sticky bottom call/book bar on inner pages; reduce mobile header height.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "On a 390x844 viewport of /carpet-cleaning, 'Book Online' is visible without scrolling."
+    },
+    {
+     "title": "Above-the-fold copy does not state the service area or business type in the H1",
+     "severity": "Low",
+     "description": "Hero H1 is 'Discover the Extra Touch Difference' (brand slogan, black text in DOM but white-rendered). Sandy, UT only appears in the band below the hero (desktop: at y~880, just under the fold; mobile: at y~1250/2=625 CSS px, inside the first viewport). The service-page hero uses 'Comprehensive Carpet Cleaning Services' without a location. The /carpet-cleaning page has a second H1 ('Experience the Extra Touch') at y=4663.",
+     "recommendation": "Put 'Carpet Cleaning in Sandy, UT' in the H1 or first hero line; make the second H1 an H2.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "H1 on / contains service and city; one H1 per page."
+    },
+    {
+     "title": "Mobile navigation is collapsed behind a hamburger; no visible service links",
+     "severity": "Info",
+     "description": "Hamburger is 40x40 CSS px (meets 24px minimum, below the 44-48px guideline). Expanded menu items are 48-76px high, which is good.",
+     "recommendation": "Enlarge hamburger to >=44px.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "Hamburger hit area >=44x44."
+    }
+   ]
+  },
+  "sitemap": {
+   "score": 75
+  },
+  "agentic": {
+   "agentic_fraction": "not measured",
+   "findings": [
+    {
+     "title": "13 gallery links named only 'Button' with empty href",
+     "severity": "Medium",
+     "description": "Homepage 'See our work' caption-button anchors have href=\"\" and no usable text; agents and screen readers see 13 identical nameless links.",
+     "recommendation": "Remove the caption buttons or give each a descriptive label and real destination in the Duda gallery widget.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "grep caption-button pages/home.html"
+    },
+    {
+     "title": "Booking depends on third-party Housecall Pro widget",
+     "severity": "Medium",
+     "description": "'Book Online' relies on BookingWidget.js/api.housecallpro.com (blocked in render); an agent without JS or that blocks the host has no confirmed booking path other than phone/email.",
+     "recommendation": "Add a plain link to the Housecall Pro online booking URL (TO CONFIRM) plus visible phone and hours next to the button.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "Open home page with api.housecallpro.com blocked and confirm a usable booking link exists"
+    },
+    {
+     "title": "Missing header/footer landmarks and duplicate H1s",
+     "severity": "Low",
+     "description": "No <header>/<footer> or banner/contentinfo roles on home; /carpet-cleaning and /floor-and-vent-cleaning have 2 H1s.",
+     "recommendation": "Use one H1 per page; add banner/contentinfo landmarks if the Duda theme allows.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "Inspect accessibility tree"
+    },
+    {
+     "title": "Icon links have generic labels; tel formats inconsistent",
+     "severity": "Low",
+     "description": "aria-labels are 'phone','email'; tel: appears as 8016749509 and 801-674-9509.",
+     "recommendation": "Use 'Call Extra Touch Cleaning (801) 674-9509' style labels and one tel:+18016749509 format.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "grep 'href=\"tel:' pages/home.raw.html"
+    },
+    {
+     "title": "AI training permitted by default",
+     "severity": "Info",
+     "description": "Content-Signal ai-train=yes with no per-bot rules; likely Duda default. Content-Signal is a draft proposal.",
+     "recommendation": "Confirm owner intent; set ai-train=no if training use is not wanted.",
+     "effort": "Low",
+     "surface": "Hosting/DNS",
+     "verify_check": "curl robots.txt"
+    },
+    {
+     "title": "No Markdown delivery, ai-catalog.json or WebMCP",
+     "severity": "Info",
+     "description": "All 404 or absent; llms.txt is generic and lacks phone, service areas, hours. These are opportunities and drafts, with no ranking or citation promise.",
+     "recommendation": "Optional: hand-edit llms.txt (if Duda allows) with services, service areas, phone, hours (TO CONFIRM).",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "curl -I /ai-catalog.json"
+    },
+    {
+     "title": "Lighthouse Agentic Browsing and Agent-UX not measured",
+     "severity": "Info",
+     "description": "Sandbox DNS blocks the scripts; PSI not attempted via script.",
+     "recommendation": "Run lighthouse_agentic.py and agent_ux_check.py from a networked machine.",
+     "effort": "Low",
+     "surface": "Hosting/DNS",
+     "verify_check": "run scripts live"
+    }
+   ]
+  },
+  "lab_cwv": {
+   "method": "LAB APPROXIMATION via Playwright through proxy; not field data; not Lighthouse; proxy/sandbox adds variable latency",
+   "profile": "360x640 DPR3, 4x CPU, 150ms RTT, 1.6Mbps down",
+   "medians_ms": {
+    "/": {
+     "mobile": {
+      "lcp": 6452,
+      "fcp": 484,
+      "ttfb": 240,
+      "cls": 0.0193,
+      "longTasks": 4
+     },
+     "desktop": {
+      "lcp": 464,
+      "fcp": 232,
+      "ttfb": 119,
+      "cls": 0.0149,
+      "longTasks": 0
+     }
+    },
+    "/carpet-cleaning": {
+     "mobile": {
+      "lcp": 5332,
+      "fcp": 1604,
+      "ttfb": 207,
+      "cls": 0.0489,
+      "longTasks": 3
+     },
+     "desktop": {
+      "lcp": 720,
+      "fcp": 376,
+      "ttfb": 95,
+      "cls": 0.0473,
+      "longTasks": 1
+     }
+    },
+    "/reviews": {
+     "mobile": {
+      "lcp": 3888,
+      "fcp": 1532,
+      "ttfb": 215,
+      "cls": 0.0051,
+      "longTasks": 3
+     },
+     "desktop": {
+      "lcp": 640,
+      "fcp": 380,
+      "ttfb": 97,
+      "cls": 0.0099,
+      "longTasks": 0
+     }
+    }
+   }
+  },
+  "backlinks": {
+   "status": "Not run: no Moz/Bing credentials and Common Crawl hosts blocked by sandbox network policy."
+  }
+ },
+ "limitations": [
+  "Audit ran in a cloud sandbox without local DNS: bundled claude-seo fetch/render/crawl/transport scripts could not run; the corpus was built with system Playwright and curl through the session HTTPS proxy.",
+  "Pages were rendered with system Playwright, whose default launch runs Chromium without its sandbox on this container.",
+  "Housecall Pro (booking and likely reviews widget), Duda runtime, Google Tag Manager, CloudFront and Mapbox hosts were blocked: the /reviews widget content could not be seen and real-world script cost is likely higher than measured.",
+  "No Core Web Vitals field data (no CrUX/GSC; PSI keyless quota 429). Performance figures are a Playwright lab approximation.",
+  "No GSC/GA4 data: visibility is inferred from WebSearch; keyword volumes and difficulty are null by design.",
+  "The apex domain (no www) TLS failure could not be confirmed from a normal network.",
+  "Off-site facts (GBP, Yelp, Facebook, licence) could not be verified; possible look-alike businesses exist.",
+  "Backlink profile not assessed.",
+  "Local SEO, SXO, Visual/Mobile, Agentic and Sitemap results are supplementary and not part of the weighted health score."
+ ],
+ "recheck": {
+  "target_date": "2027-01-20",
+  "checks": [
+   "Homepage links all return 200 (no /house-cleaning)",
+   "Titles/H1s include service + Sandy, UT; no 'Flloor'",
+   "Re-run the 6 grounding queries from assistant_visibility",
+   "PageSpeed Insights mobile for /, /carpet-cleaning",
+   "Apex domain loads over HTTPS and 301s to www",
+   "Rich Results Test on home and one service page",
+   "GBP profile complete; review count noted"
+  ]
+ },
+ "action_plan": {
+  "phases": [
+   {
+    "name": "Phase 1: Critical Fixes",
+    "timeframe": "Week 1",
+    "items": [
+     {
+      "title": "Fix the homepage 'Floor & Vent Cleaning' link: it points to /house-cleaning (404); change it to /floor-and-vent-cleaning",
+      "priority": "High",
+      "surface": "Codebase/CMS",
+      "effort": "Low",
+      "unblocks_or_depends_on": "-",
+      "verify_check": "curl -I on every homepage link returns 200",
+      "leading_indicator": "No 404s in GSC Pages report"
+     },
+     {
+      "title": "Make hours and emergency claims match: either show real 24-hour water-damage availability (with an after-hours number) or remove '24HR' / 'around the clock' wording",
+      "priority": "High",
+      "surface": "Codebase/CMS",
+      "effort": "Low",
+      "unblocks_or_depends_on": "Owner confirms real hours",
+      "verify_check": "Hours in footer, schema, GBP and copy all agree",
+      "leading_indicator": "-"
+     },
+     {
+      "title": "Fix copy defects: 'Flloor' in the /floor-and-vent-cleaning title, 'n  eeds' in a homepage heading, 'house cleaning' wording on the floor page, duplicate Tile & Grout tile, empty 'License #' in the footer, empty 'Our Mission' heading",
+      "priority": "High",
+      "surface": "Codebase/CMS",
+      "effort": "Low",
+      "unblocks_or_depends_on": "Licence number TO CONFIRM",
+      "verify_check": "Spell-check pass; footer shows a real licence number or the label is removed",
+      "leading_indicator": "-"
+     },
+     {
+      "title": "Apply title/description rewrites (fixes/04-titles-and-descriptions.csv) and make each page have exactly one H1 that names the service and Sandy, UT",
+      "priority": "High",
+      "surface": "Codebase/CMS",
+      "effort": "Low",
+      "unblocks_or_depends_on": "-",
+      "verify_check": "Titles contain service + city; one H1 per page",
+      "leading_indicator": "CTR and impressions in GSC"
+     },
+     {
+      "title": "Check the apex domain https://extratouchcleaningspecialist.com/ (no www) from a normal browser; if it shows a certificate error, add the apex to the Duda SSL certificate and 301 it to https://www.",
+      "priority": "High",
+      "surface": "Hosting/DNS",
+      "effort": "Low",
+      "unblocks_or_depends_on": "-",
+      "verify_check": "Apex loads over HTTPS and redirects to www with one 301",
+      "leading_indicator": "-"
+     },
+     {
+      "title": "Confirm the /reviews page shows reviews in a normal browser (widget was blocked in the audit sandbox)",
+      "priority": "Medium",
+      "surface": "Codebase/CMS",
+      "effort": "Low",
+      "unblocks_or_depends_on": "-",
+      "verify_check": "Review cards visible; ideally some review text also in page HTML",
+      "leading_indicator": "-"
+     },
+     {
+      "title": "Verify Google Search Console and Bing Webmaster Tools; submit the sitemap",
+      "priority": "High",
+      "surface": "Off-Site Accounts",
+      "effort": "Low",
+      "unblocks_or_depends_on": "-",
+      "verify_check": "Sitemap status Success",
+      "leading_indicator": "Indexed pages and impressions"
+     }
+    ]
+   },
+   {
+    "name": "Phase 2: High-Impact Improvements",
+    "timeframe": "Weeks 2-3",
+    "items": [
+     {
+      "title": "Deploy improved schema: fixes/01-organization-schema.jsonld (site-wide) and fixes/02-page-schema.jsonld (Service + BreadcrumbList) after filling TO CONFIRM fields",
+      "priority": "High",
+      "surface": "Codebase/CMS",
+      "effort": "Low",
+      "unblocks_or_depends_on": "Depends on confirmed facts",
+      "verify_check": "Rich Results Test: 0 errors",
+      "leading_indicator": "-"
+     },
+     {
+      "title": "Shrink the hero image: re-upload as WebP/AVIF under 200KB and fix the 6.45MB 1920w PNG preload",
+      "priority": "High",
+      "surface": "Codebase/CMS",
+      "effort": "Low",
+      "unblocks_or_depends_on": "-",
+      "verify_check": "PageSpeed mobile LCP < 2.5s on /",
+      "leading_indicator": "CrUX LCP once eligible"
+     },
+     {
+      "title": "Rename the 13 'Button' gallery links (or remove the links) and rewrite image alt text with service and location",
+      "priority": "Medium",
+      "surface": "Codebase/CMS",
+      "effort": "Low",
+      "unblocks_or_depends_on": "-",
+      "verify_check": "No links with text 'Button'",
+      "leading_indicator": "-"
+     },
+     {
+      "title": "Claim and complete Google Business Profile, Yelp, Facebook, Angi, Nextdoor and BBB with identical name, phone and service area; add sameAs to schema",
+      "priority": "High",
+      "surface": "Off-Site Accounts",
+      "effort": "Medium",
+      "unblocks_or_depends_on": "Decide on one business name",
+      "verify_check": "Profiles live with matching NAP",
+      "leading_indicator": "GBP calls and direction requests"
+     },
+     {
+      "title": "Add a sticky Call / Book bar on mobile so 'Book Online' is visible on every page",
+      "priority": "Medium",
+      "surface": "Codebase/CMS",
+      "effort": "Low",
+      "unblocks_or_depends_on": "-",
+      "verify_check": "Book button visible in first mobile screen on all pages",
+      "leading_indicator": "Online bookings"
+     },
+     {
+      "title": "Add trust block on About and service pages: owner name and photo, founding year, licence, insurance, IICRC/NADCA certifications, guarantee (TO CONFIRM)",
+      "priority": "High",
+      "surface": "Codebase/CMS",
+      "effort": "Low",
+      "unblocks_or_depends_on": "Owner supplies facts",
+      "verify_check": "Facts visible and consistent with GBP",
+      "leading_indicator": "-"
+     }
+    ]
+   },
+   {
+    "name": "Phase 3: Content & Authority",
+    "timeframe": "Month 2",
+    "items": [
+     {
+      "title": "Create dedicated service pages: carpet cleaning, air duct cleaning, dryer vent cleaning, tile & grout, hardwood, water damage / flood, pet odor, carpet stretching & repair",
+      "priority": "High",
+      "surface": "Codebase/CMS",
+      "effort": "High",
+      "unblocks_or_depends_on": "-",
+      "verify_check": "Each page 600+ useful words with process, what's included, FAQ",
+      "leading_indicator": "Long-tail service impressions"
+     },
+     {
+      "title": "Create a /service-areas hub and location pages for the main towns (Sandy, Draper, Midvale, Cottonwood Heights, South Jordan...), each with real local detail, not a template",
+      "priority": "High",
+      "surface": "Codebase/CMS",
+      "effort": "High",
+      "unblocks_or_depends_on": "Confirm which towns are served",
+      "verify_check": "Pages indexed; low overlap between pages",
+      "leading_indicator": "City + service impressions"
+     },
+     {
+      "title": "Add pricing approach and an FAQ section (fixes/05-copy-and-offsite.md lists 17 questions); add FAQ content to service pages",
+      "priority": "Medium",
+      "surface": "Codebase/CMS",
+      "effort": "Medium",
+      "unblocks_or_depends_on": "Owner confirms price ranges",
+      "verify_check": "FAQ visible on page",
+      "leading_indicator": "Question-query impressions"
+     },
+     {
+      "title": "Ask happy customers for Google reviews after every job; show recent reviews as text on /reviews",
+      "priority": "High",
+      "surface": "Off-Site Accounts",
+      "effort": "Medium",
+      "unblocks_or_depends_on": "Depends on GBP",
+      "verify_check": "GBP review count rising",
+      "leading_indicator": "Map-pack visibility"
+     },
+     {
+      "title": "Replace the generic llms.txt with fixes/03-robots-or-llms.txt (facts filled in)",
+      "priority": "Low",
+      "surface": "Codebase/CMS",
+      "effort": "Low",
+      "unblocks_or_depends_on": "-",
+      "verify_check": "/llms.txt shows phone, areas and services",
+      "leading_indicator": "-"
+     }
+    ]
+   },
+   {
+    "name": "Phase 4: Monitoring & Iteration",
+    "timeframe": "Ongoing",
+    "items": [
+     {
+      "title": "Re-run the 6 grounding queries, site: check and PageSpeed on 2027-01-20",
+      "priority": "Medium",
+      "surface": "Codebase/CMS",
+      "effort": "Low",
+      "unblocks_or_depends_on": "-",
+      "verify_check": "See recheck protocol",
+      "leading_indicator": "Brand/site appears in >= 2 of 6 queries"
+     },
+     {
+      "title": "Monthly GSC review: indexed pages, queries per service and city page, 404s",
+      "priority": "Medium",
+      "surface": "Off-Site Accounts",
+      "effort": "Low",
+      "unblocks_or_depends_on": "Depends on GSC",
+      "verify_check": "No new 404s",
+      "leading_indicator": "Impressions trend"
+     }
+    ]
+   }
+  ]
+ },
+ "artifacts": {
+  "findings_dir": "findings/",
+  "screenshots_dir": "screenshots/",
+  "fixes_dir": "fixes/"
+ }
+}

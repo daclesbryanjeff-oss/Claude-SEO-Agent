@@ -1,0 +1,475 @@
+{
+ "keyword_opportunities": {
+  "data_source": "WebSearch",
+  "note": "Qualitative only; WebSearch SERP review of local carpet/duct/tile/hardwood queries. No measured volume, difficulty, CPC or position (no GSC/DataForSEO). Autocomplete not used.",
+  "items": [
+   {
+    "keyword": "carpet cleaning Sandy UT",
+    "intent": "Transactional/local",
+    "target_page": "https://www.extratouchcleaningspecialist.com/carpet-cleaning",
+    "coverage": "Partial: city only in homepage H2; /carpet-cleaning lacks city in title/H1 (verify)",
+    "priority": "High",
+    "volume": null,
+    "difficulty": null,
+    "cpc": null,
+    "position": null,
+    "data_source": "WebSearch"
+   },
+   {
+    "keyword": "carpet cleaning Draper UT",
+    "intent": "Transactional/local",
+    "target_page": "NEW /carpet-cleaning-draper-ut",
+    "coverage": "None (city name listed on homepage only)",
+    "priority": "High",
+    "volume": null,
+    "difficulty": null,
+    "cpc": null,
+    "position": null,
+    "data_source": "WebSearch"
+   },
+   {
+    "keyword": "carpet cleaning Midvale UT",
+    "intent": "Transactional/local",
+    "target_page": "NEW /carpet-cleaning-midvale-ut",
+    "coverage": "None",
+    "priority": "High",
+    "volume": null,
+    "difficulty": null,
+    "cpc": null,
+    "position": null,
+    "data_source": "WebSearch"
+   },
+   {
+    "keyword": "carpet cleaning Cottonwood Heights UT",
+    "intent": "Transactional/local",
+    "target_page": "NEW /carpet-cleaning-cottonwood-heights-ut",
+    "coverage": "None",
+    "priority": "High",
+    "volume": null,
+    "difficulty": null,
+    "cpc": null,
+    "position": null,
+    "data_source": "WebSearch"
+   },
+   {
+    "keyword": "carpet cleaning South Jordan UT",
+    "intent": "Transactional/local",
+    "target_page": "NEW /carpet-cleaning-south-jordan-ut",
+    "coverage": "None (not in listed service areas; TO CONFIRM service)",
+    "priority": "Medium",
+    "volume": null,
+    "difficulty": null,
+    "cpc": null,
+    "position": null,
+    "data_source": "WebSearch"
+   },
+   {
+    "keyword": "carpet cleaning near me",
+    "intent": "Transactional/local",
+    "target_page": "https://www.extratouchcleaningspecialist.com/",
+    "coverage": "Weak: no LocalBusiness areaServed or city-bearing title",
+    "priority": "Medium",
+    "volume": null,
+    "difficulty": null,
+    "cpc": null,
+    "position": null,
+    "data_source": "WebSearch"
+   },
+   {
+    "keyword": "air duct cleaning Sandy UT",
+    "intent": "Transactional/local",
+    "target_page": "https://www.extratouchcleaningspecialist.com/floor-and-vent-cleaning",
+    "coverage": "Partial: combined page, not a dedicated air duct page",
+    "priority": "High",
+    "volume": null,
+    "difficulty": null,
+    "cpc": null,
+    "position": null,
+    "data_source": "WebSearch"
+   },
+   {
+    "keyword": "dryer vent cleaning Sandy UT",
+    "intent": "Transactional/local",
+    "target_page": "NEW /dryer-vent-cleaning",
+    "coverage": "Partial: mentioned on combined page",
+    "priority": "High",
+    "volume": null,
+    "difficulty": null,
+    "cpc": null,
+    "position": null,
+    "data_source": "WebSearch"
+   },
+   {
+    "keyword": "tile and grout cleaning Draper UT",
+    "intent": "Transactional/local",
+    "target_page": "NEW /tile-and-grout-cleaning",
+    "coverage": "Partial: combined page; no city",
+    "priority": "High",
+    "volume": null,
+    "difficulty": null,
+    "cpc": null,
+    "position": null,
+    "data_source": "WebSearch"
+   },
+   {
+    "keyword": "hardwood floor cleaning Sandy UT",
+    "intent": "Transactional/local",
+    "target_page": "NEW /hardwood-floor-cleaning",
+    "coverage": "Partial: combined page",
+    "priority": "Medium",
+    "volume": null,
+    "difficulty": null,
+    "cpc": null,
+    "position": null,
+    "data_source": "WebSearch"
+   },
+   {
+    "keyword": "water damage carpet drying Sandy UT",
+    "intent": "Transactional/emergency",
+    "target_page": "NEW /water-damage-carpet-drying",
+    "coverage": "Partial: one service line on /carpet-cleaning",
+    "priority": "High",
+    "volume": null,
+    "difficulty": null,
+    "cpc": null,
+    "position": null,
+    "data_source": "WebSearch"
+   },
+   {
+    "keyword": "flood carpet extraction Salt Lake County",
+    "intent": "Transactional/emergency",
+    "target_page": "NEW /water-damage-carpet-drying",
+    "coverage": "Partial",
+    "priority": "Medium",
+    "volume": null,
+    "difficulty": null,
+    "cpc": null,
+    "position": null,
+    "data_source": "WebSearch"
+   },
+   {
+    "keyword": "carpet stretching and repair Sandy UT",
+    "intent": "Transactional/local",
+    "target_page": "NEW /carpet-stretching-repair",
+    "coverage": "Partial: one service line",
+    "priority": "Medium",
+    "volume": null,
+    "difficulty": null,
+    "cpc": null,
+    "position": null,
+    "data_source": "WebSearch"
+   },
+   {
+    "keyword": "pet odor carpet cleaning Midvale UT",
+    "intent": "Transactional/problem",
+    "target_page": "NEW /pet-odor-stain-removal",
+    "coverage": "Partial: odor/stain on /carpet-cleaning, thin",
+    "priority": "Medium",
+    "volume": null,
+    "difficulty": null,
+    "cpc": null,
+    "position": null,
+    "data_source": "WebSearch"
+   },
+   {
+    "keyword": "carpet stain removal Utah",
+    "intent": "Commercial/problem",
+    "target_page": "NEW /pet-odor-stain-removal",
+    "coverage": "Partial",
+    "priority": "Low",
+    "volume": null,
+    "difficulty": null,
+    "cpc": null,
+    "position": null,
+    "data_source": "WebSearch"
+   },
+   {
+    "keyword": "carpet protection Scotchgard Utah",
+    "intent": "Commercial",
+    "target_page": "https://www.extratouchcleaningspecialist.com/carpet-cleaning",
+    "coverage": "Partial: service listed, no detail",
+    "priority": "Low",
+    "volume": null,
+    "difficulty": null,
+    "cpc": null,
+    "position": null,
+    "data_source": "WebSearch"
+   },
+   {
+    "keyword": "how much does carpet cleaning cost Utah",
+    "intent": "Informational/commercial",
+    "target_page": "NEW /carpet-cleaning-cost-utah (TO CONFIRM pricing)",
+    "coverage": "None: no pricing guidance on site",
+    "priority": "High",
+    "volume": null,
+    "difficulty": null,
+    "cpc": null,
+    "position": null,
+    "data_source": "WebSearch"
+   },
+   {
+    "keyword": "is air duct cleaning worth it",
+    "intent": "Informational",
+    "target_page": "NEW blog/guide /air-duct-cleaning-worth-it",
+    "coverage": "None",
+    "priority": "Medium",
+    "volume": null,
+    "difficulty": null,
+    "cpc": null,
+    "position": null,
+    "data_source": "WebSearch"
+   },
+   {
+    "keyword": "how often clean dryer vent",
+    "intent": "Informational",
+    "target_page": "NEW guide /dryer-vent-cleaning#faq",
+    "coverage": "None",
+    "priority": "Medium",
+    "volume": null,
+    "difficulty": null,
+    "cpc": null,
+    "position": null,
+    "data_source": "WebSearch"
+   },
+   {
+    "keyword": "carpet cleaning reviews Sandy UT",
+    "intent": "Commercial",
+    "target_page": "/reviews",
+    "coverage": "Partial: /reviews 175 words; no Review schema",
+    "priority": "Medium",
+    "volume": null,
+    "difficulty": null,
+    "cpc": null,
+    "position": null,
+    "data_source": "WebSearch"
+   },
+   {
+    "keyword": "Extra Touch Cleaning Specialist",
+    "intent": "Navigational/brand",
+    "target_page": "https://www.extratouchcleaningspecialist.com/",
+    "coverage": "Strong brand n-gram coverage; home title lacks service/city",
+    "priority": "Low",
+    "volume": null,
+    "difficulty": null,
+    "cpc": null,
+    "position": null,
+    "data_source": "WebSearch"
+   },
+   {
+    "keyword": "carpet cleaning vs steam cleaning Utah",
+    "intent": "Informational/commercial",
+    "target_page": "NEW guide /carpet-cleaning-methods",
+    "coverage": "None",
+    "priority": "Low",
+    "volume": null,
+    "difficulty": null,
+    "cpc": null,
+    "position": null,
+    "data_source": "WebSearch"
+   },
+   {
+    "keyword": "Sandy UT cleaning service areas (Alta, Bell Canyon, White City)",
+    "intent": "Local",
+    "target_page": "NEW /service-areas",
+    "coverage": "None: areas in homepage text only",
+    "priority": "Medium",
+    "volume": null,
+    "difficulty": null,
+    "cpc": null,
+    "position": null,
+    "data_source": "WebSearch"
+   }
+  ]
+ },
+ "paa_and_questions": {
+  "data_source": "WebSearch question-mining fallback (live Google PAA boxes not exposed; derived from SERP titles, directory cost pages, advice articles)",
+  "items": [
+   {
+    "question": "How much does carpet cleaning cost in Sandy/Utah?",
+    "source": "SERP: Angi/HomeAdvisor/Thumbtack cost pages (inferred_question)",
+    "target_page": "NEW /carpet-cleaning-cost-utah"
+   },
+   {
+    "question": "How much does air duct cleaning cost in Sandy UT?",
+    "source": "SERP: Angi/HomeYou cost pages",
+    "target_page": "NEW /air-duct-cleaning"
+   },
+   {
+    "question": "Is air duct cleaning worth it?",
+    "source": "SERP: Angi, NerdWallet, CBS (inferred_question)",
+    "target_page": "NEW guide"
+   },
+   {
+    "question": "How often should you clean your dryer vent?",
+    "source": "SERP: Angi, Thumbtack, AOL",
+    "target_page": "NEW /dryer-vent-cleaning"
+   },
+   {
+    "question": "How long does carpet take to dry after cleaning?",
+    "source": "Competitor claim (Oxi Fresh one-hour dry claim); inferred",
+    "target_page": "/carpet-cleaning"
+   },
+   {
+    "question": "How long does it take to dry carpet after water damage?",
+    "source": "SERP: SLC carpet drying pages (2-5 days claim)",
+    "target_page": "NEW /water-damage-carpet-drying"
+   },
+   {
+    "question": "Does homeowners insurance cover flooded carpet?",
+    "source": "SERP: restoration pages (coverage depends on policy)",
+    "target_page": "NEW /water-damage-carpet-drying"
+   },
+   {
+    "question": "How do you remove pet urine odor from carpet?",
+    "source": "SERP: COIT, Chem-Dry, My Shiny Rhino",
+    "target_page": "NEW /pet-odor-stain-removal"
+   },
+   {
+    "question": "Can carpet be re-stretched and how much does it cost?",
+    "source": "SERP: HomeAdvisor Sandy carpet repair",
+    "target_page": "NEW /carpet-stretching-repair"
+   },
+   {
+    "question": "How do you clean grout and does it need sealing?",
+    "source": "SERP: Oxi Fresh Draper, tile quotes",
+    "target_page": "NEW /tile-and-grout-cleaning"
+   },
+   {
+    "question": "Do you clean hardwood floors in Cottonwood Heights?",
+    "source": "SERP: hardwood Cottonwood Heights results",
+    "target_page": "NEW /hardwood-floor-cleaning"
+   },
+   {
+    "question": "Is the cleaner licensed, insured and NADCA certified?",
+    "source": "SERP: SERVPRO/Sanitair/Crystal Clean Vents",
+    "target_page": "/about-us (TO CONFIRM credentials)"
+   }
+  ]
+ },
+ "competitor_comparison": {
+  "selection_method": "Organic local-pack/organic results seen in WebSearch for 'carpet cleaning Sandy UT', 'air duct cleaning Sandy Utah', 'tile and grout cleaning Draper UT'. Detail based on search snippets only; competitor pages not deeply crawled.",
+  "competitors": [
+   {
+    "name": "Oxi Fresh Carpet Cleaning (Sandy)",
+    "url": "https://www.oxifresh.com/locations/ut/sandy-carpet-cleaning/reviews/?pageid=1",
+    "notes": "Separate pages for Sandy carpet, commercial, steam, hardwood, tile/grout (also Draper, Cottonwood Heights); shows 4.7 stars/86 reviews and zip codes served; own review page. Franchise brand."
+   },
+   {
+    "name": "Crystal Clean Vents",
+    "url": "https://randy-gilbert-3s8p.squarespace.com/air-duct-cleaning-sandy-utah",
+    "notes": "Dedicated 'air duct cleaning in Sandy, Utah' page; claims since 1999, free inspection, vacuum truck (self-reported)."
+   },
+   {
+    "name": "SERVPRO of Sandy",
+    "url": "https://www.servpro.com/locations/ut/servpro-of-sandy/services/cleaning/specialty/hvac-air-duct-cleaning",
+    "notes": "Per-service pages (air duct, water damage); cites NADCA standards; 24/7 emergency positioning. Franchise brand."
+   }
+  ],
+  "dimensions": [
+   {
+    "dimension": "Service-specific landing pages",
+    "site": "2 service pages (/carpet-cleaning, /floor-and-vent-cleaning)",
+    "Oxi Fresh": "Separate page per service and city",
+    "Crystal Clean Vents": "Dedicated duct page with city",
+    "SERVPRO of Sandy": "Separate pages per service"
+   },
+   {
+    "dimension": "City/service-area pages",
+    "site": "None; areas listed on homepage",
+    "Oxi Fresh": "City pages (Sandy, Draper, Cottonwood Heights) with zip codes",
+    "Crystal Clean Vents": "City-named page",
+    "SERVPRO of Sandy": "Location-based pages"
+   },
+   {
+    "dimension": "Reviews shown",
+    "site": "/reviews page, 175 words; no review schema",
+    "Oxi Fresh": "Star average and count, review page",
+    "Crystal Clean Vents": "Not confirmed",
+    "SERVPRO of Sandy": "Not confirmed"
+   },
+   {
+    "dimension": "Credentials/trust",
+    "site": "None stated; yahoo.com email",
+    "Oxi Fresh": "Brand + ratings",
+    "Crystal Clean Vents": "Since 1999, free inspection (claimed)",
+    "SERVPRO of Sandy": "NADCA standards, 24/7"
+   },
+   {
+    "dimension": "Content depth/FAQs/pricing",
+    "site": "175-359 words/page; no pricing or FAQ",
+    "Oxi Fresh": "Per-service pages, protectant detail, dry-time claim",
+    "Crystal Clean Vents": "Process explanation",
+    "SERVPRO of Sandy": "Process explanation"
+   },
+   {
+    "dimension": "Schema",
+    "site": "Homepage JSON-LD only, no areaServed/sameAs",
+    "Oxi Fresh": "Not verified",
+    "Crystal Clean Vents": "Not verified",
+    "SERVPRO of Sandy": "Not verified"
+   }
+  ]
+ },
+ "content_gaps": [
+  {
+   "topic": "Dedicated air duct cleaning page (Sandy)",
+   "competitors": "Crystal Clean Vents, SERVPRO of Sandy, Sanitair",
+   "site_coverage": "Combined page only",
+   "recommendation": "Split /air-duct-cleaning with process, cost range (TO CONFIRM), FAQs, Service schema"
+  },
+  {
+   "topic": "Dryer vent cleaning",
+   "competitors": "Angi/Thumbtack guides; local duct firms",
+   "site_coverage": "Mention only",
+   "recommendation": "/dryer-vent-cleaning with annual-cleaning FAQ"
+  },
+  {
+   "topic": "City/service-area pages (Draper, Midvale, Cottonwood Heights, South Jordan)",
+   "competitors": "Oxi Fresh",
+   "site_coverage": "None",
+   "recommendation": "Unique city pages with local detail, avoid doorway duplicates; add /service-areas hub"
+  },
+  {
+   "topic": "Water damage carpet drying / flood",
+   "competitors": "SERVPRO, PuroClean, ServiceMaster",
+   "site_coverage": "One line",
+   "recommendation": "/water-damage-carpet-drying with process, timelines, insurance FAQ"
+  },
+  {
+   "topic": "Tile and grout cleaning",
+   "competitors": "Oxi Fresh (Draper, Cottonwood Heights)",
+   "site_coverage": "Combined page",
+   "recommendation": "/tile-and-grout-cleaning"
+  },
+  {
+   "topic": "Hardwood floor cleaning",
+   "competitors": "Oxi Fresh, ServiceMaster",
+   "site_coverage": "Combined page",
+   "recommendation": "/hardwood-floor-cleaning"
+  },
+  {
+   "topic": "Pet odor and stain removal",
+   "competitors": "Chem-Dry, COIT, My Shiny Rhino",
+   "site_coverage": "Thin",
+   "recommendation": "/pet-odor-stain-removal"
+  },
+  {
+   "topic": "Carpet stretching and repair",
+   "competitors": "Local flooring pros, A Spotless Carpet Cleaning",
+   "site_coverage": "One line",
+   "recommendation": "/carpet-stretching-repair"
+  },
+  {
+   "topic": "Pricing/cost guidance",
+   "competitors": "Angi, HomeAdvisor, Thumbtack, My Shiny Rhino",
+   "site_coverage": "None",
+   "recommendation": "Cost guide or 'starting at' info (TO CONFIRM prices)"
+  },
+  {
+   "topic": "Review proof and credentials",
+   "competitors": "Oxi Fresh, SERVPRO",
+   "site_coverage": "Thin /reviews, no schema",
+   "recommendation": "Expand /reviews, add aggregate rating from real reviews, license/insurance details (TO CONFIRM)"
+  }
+ ]
+}

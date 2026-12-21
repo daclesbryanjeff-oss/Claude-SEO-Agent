@@ -1,0 +1,99 @@
+{
+ "category": "Schema / Structured Data",
+ "score": 48,
+ "what_works": [
+  "JSON-LD present on homepage (WebSite + business) with address, geo, email, hours",
+  "Valid JSON, absolute URLs, 24h times, name matches site",
+  "No deprecated types (no FAQPage/HowTo), no self-serving review markup"
+ ],
+ "findings": [
+  {
+   "title": "Homepage business node uses non-standard @context and weak @id",
+   "severity": "Medium",
+   "description": "Business JSON-LD uses @context {\"@vocab\":\"http://schema.org/\"} (http, not https://schema.org) and @id equals bare URL https://www.extratouchcleaningspecialist.com (no fragment, collides with the WebSite/page URL). The WebSite and business nodes are separate unlinked blocks.",
+   "recommendation": "Replace with the @graph in fixes/01-organization-schema.jsonld (https context, #business/#website ids, publisher link).",
+   "effort": "Low",
+   "surface": "Codebase/CMS",
+   "verify_check": "View source of / and confirm one @graph with https://schema.org context."
+  },
+  {
+   "title": "Telephone not E.164",
+   "severity": "Medium",
+   "description": "telephone is \"8016749509\" (home.raw.html JSON-LD).",
+   "recommendation": "Use \"+18016749509\".",
+   "effort": "Low",
+   "surface": "Codebase/CMS",
+   "verify_check": "Rich Results/Schema validator shows +1 format."
+  },
+  {
+   "title": "Type choice: HomeAndConstructionBusiness",
+   "severity": "Low",
+   "description": "schema.org has no cleaning-specific LocalBusiness subtype; HomeAndConstructionBusiness is valid but generic.",
+   "recommendation": "Use LocalBusiness (as in fix 01) and describe services via Service nodes.",
+   "effort": "Low",
+   "surface": "Codebase/CMS",
+   "verify_check": "Validate type in validator.schema.org."
+  },
+  {
+   "title": "Logo hosted on third-party S3 (housecall-attachments)",
+   "severity": "Medium",
+   "description": "logo URL is on housecall-attachments-production.s3.us-west-1.amazonaws.com, a host the business does not control; may change/break, 2020-era file (image_1587088350).",
+   "recommendation": "Upload logo to the Duda site (irp.cdn-website.com or own domain) and update logo URL. Fix file keeps the existing URL until then.",
+   "effort": "Low",
+   "surface": "Codebase/CMS",
+   "verify_check": "HEAD request on new logo URL returns 200 image."
+  },
+  {
+   "title": "Missing areaServed, sameAs, image, priceRange",
+   "severity": "Medium",
+   "description": "None present in homepage JSON-LD although homepage lists 12 served areas and links Facebook, Yelp, Google Maps.",
+   "recommendation": "areaServed and sameAs added in fix 01. image and priceRange omitted: no verified value (TO CONFIRM).",
+   "effort": "Low",
+   "surface": "Codebase/CMS",
+   "verify_check": "Validator shows areaServed and sameAs on the business node."
+  },
+  {
+   "title": "No Service or BreadcrumbList on service pages",
+   "severity": "Medium",
+   "description": "jsonld arrays empty for /carpet-cleaning, /floor-and-vent-cleaning, /about-us, /reviews (crawl-summary.json; 0 ld+json in raw HTML).",
+   "recommendation": "Add Service + BreadcrumbList from fixes/02-page-schema.jsonld (split per page; each page should carry its own breadcrumb/service).",
+   "effort": "Low",
+   "surface": "Codebase/CMS",
+   "verify_check": "Each page source contains its JSON-LD; Rich Results Test passes breadcrumbs."
+  },
+  {
+   "title": "Review/AggregateRating: correctly absent, do not add",
+   "severity": "Info",
+   "description": "/reviews page has no review markup. Self-serving LocalBusiness/Organization review markup is not eligible for Google review stars.",
+   "recommendation": "Do not mark up on-site testimonials as Review/AggregateRating on the business entity. Rating figures are not verified and are not included.",
+   "effort": "Low",
+   "surface": "Codebase/CMS",
+   "verify_check": "No AggregateRating on business node."
+  },
+  {
+   "title": "Missing Duda-generated hours check / sparse description",
+   "severity": "Low",
+   "description": "Hours Mon-Fri 10:00-16:00 only; no description/image on business node.",
+   "recommendation": "Description added in fix 01 (derived from site copy). Add image URL once a business photo URL on own CDN is confirmed (TO CONFIRM).",
+   "effort": "Low",
+   "surface": "Codebase/CMS",
+   "verify_check": "Confirm hours with owner."
+  }
+ ],
+ "notes": [
+  "unconfirmed_facts: priceRange, image, aggregateRating/review counts, founding date, social profile ownership (Facebook/Yelp/Maps links taken from site's own links), Google Maps URL trimmed of tracking params",
+  "Rendered without live fetch (no DNS); analysis from saved corpus",
+  "Hours in fix = site schema value; areaServed place types (City vs Place) are best-effort, TO CONFIRM"
+ ],
+ "unconfirmed_facts": [
+  "priceRange",
+  "image",
+  "aggregateRating",
+  "foundingDate",
+  "sameAs ownership"
+ ],
+ "fix_files": [
+  "fixes/01-organization-schema.jsonld",
+  "fixes/02-page-schema.jsonld"
+ ]
+}

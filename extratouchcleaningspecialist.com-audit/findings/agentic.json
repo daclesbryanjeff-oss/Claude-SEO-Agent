@@ -1,0 +1,90 @@
+{
+ "category": "Agentic Readiness",
+ "score": null,
+ "what_works": [
+  "Server-rendered HTML contains tel:/mailto: links (6/3 in home.raw.html)",
+  "role=main and navigation landmarks present",
+  "robots.txt has Content-Signal search/ai-input/ai-train=yes, no Disallow",
+  "llms.txt present listing all 5 pages",
+  "Homepage JSON-LD gives name, address, geo, phone, hours"
+ ],
+ "findings": [
+  {
+   "title": "13 gallery links named only 'Button' with empty href",
+   "severity": "Medium",
+   "description": "Homepage 'See our work' caption-button anchors have href=\"\" and no usable text; agents and screen readers see 13 identical nameless links.",
+   "recommendation": "Remove the caption buttons or give each a descriptive label and real destination in the Duda gallery widget.",
+   "effort": "Low",
+   "surface": "Codebase/CMS",
+   "verify_check": "grep caption-button pages/home.html"
+  },
+  {
+   "title": "Booking depends on third-party Housecall Pro widget",
+   "severity": "Medium",
+   "description": "'Book Online' relies on BookingWidget.js/api.housecallpro.com (blocked in render); an agent without JS or that blocks the host has no confirmed booking path other than phone/email.",
+   "recommendation": "Add a plain link to the Housecall Pro online booking URL (TO CONFIRM) plus visible phone and hours next to the button.",
+   "effort": "Low",
+   "surface": "Codebase/CMS",
+   "verify_check": "Open home page with api.housecallpro.com blocked and confirm a usable booking link exists"
+  },
+  {
+   "title": "Broken internal link /house-cleaning (404)",
+   "severity": "Medium",
+   "description": "Homepage anchor 'Floor & Vent Cleaning' points to /house-cleaning, a Duda dmPageNotFound page, instead of /floor-and-vent-cleaning.",
+   "recommendation": "Repoint the link to /floor-and-vent-cleaning.",
+   "effort": "Low",
+   "surface": "Codebase/CMS",
+   "verify_check": "curl -I https://www.extratouchcleaningspecialist.com/house-cleaning"
+  },
+  {
+   "title": "Missing header/footer landmarks and duplicate H1s",
+   "severity": "Low",
+   "description": "No <header>/<footer> or banner/contentinfo roles on home; /carpet-cleaning and /floor-and-vent-cleaning have 2 H1s.",
+   "recommendation": "Use one H1 per page; add banner/contentinfo landmarks if the Duda theme allows.",
+   "effort": "Low",
+   "surface": "Codebase/CMS",
+   "verify_check": "Inspect accessibility tree"
+  },
+  {
+   "title": "Icon links have generic labels; tel formats inconsistent",
+   "severity": "Low",
+   "description": "aria-labels are 'phone','email'; tel: appears as 8016749509 and 801-674-9509.",
+   "recommendation": "Use 'Call Extra Touch Cleaning (801) 674-9509' style labels and one tel:+18016749509 format.",
+   "effort": "Low",
+   "surface": "Codebase/CMS",
+   "verify_check": "grep 'href=\"tel:' pages/home.raw.html"
+  },
+  {
+   "title": "AI training permitted by default",
+   "severity": "Info",
+   "description": "Content-Signal ai-train=yes with no per-bot rules; likely Duda default. Content-Signal is a draft proposal.",
+   "recommendation": "Confirm owner intent; set ai-train=no if training use is not wanted.",
+   "effort": "Low",
+   "surface": "Hosting/DNS",
+   "verify_check": "curl robots.txt"
+  },
+  {
+   "title": "No Markdown delivery, ai-catalog.json or WebMCP",
+   "severity": "Info",
+   "description": "All 404 or absent; llms.txt is generic and lacks phone, service areas, hours. These are opportunities and drafts, with no ranking or citation promise.",
+   "recommendation": "Optional: hand-edit llms.txt (if Duda allows) with services, service areas, phone, hours (TO CONFIRM).",
+   "effort": "Low",
+   "surface": "Codebase/CMS",
+   "verify_check": "curl -I /ai-catalog.json"
+  },
+  {
+   "title": "Lighthouse Agentic Browsing and Agent-UX not measured",
+   "severity": "Info",
+   "description": "Sandbox DNS blocks the scripts; PSI not attempted via script.",
+   "recommendation": "Run lighthouse_agentic.py and agent_ux_check.py from a networked machine.",
+   "effort": "Low",
+   "surface": "Hosting/DNS",
+   "verify_check": "run scripts live"
+  }
+ ],
+ "notes": [
+  "Offline heuristic 6/9 is not a Lighthouse X/N.",
+  "No Chromium accessibility snapshot taken; DOM-based only.",
+  "Findings feed AI Search Readiness."
+ ]
+}

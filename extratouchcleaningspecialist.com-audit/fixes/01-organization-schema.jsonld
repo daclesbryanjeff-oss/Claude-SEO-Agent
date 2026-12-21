@@ -1,0 +1,58 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.extratouchcleaningspecialist.com/#website",
+      "url": "https://www.extratouchcleaningspecialist.com/",
+      "name": "Extra Touch Cleaning Specialist",
+      "publisher": {"@id": "https://www.extratouchcleaningspecialist.com/#business"}
+    },
+    {
+      "@type": "LocalBusiness",
+      "@id": "https://www.extratouchcleaningspecialist.com/#business",
+      "name": "Extra Touch Cleaning Specialist",
+      "url": "https://www.extratouchcleaningspecialist.com/",
+      "description": "Carpet cleaning and floor and vent cleaning (air duct, dryer vent, tile and grout, hardwood) in Sandy, Utah.",
+      "telephone": "+18016749509",
+      "email": "extratouchcleaningspecialist@yahoo.com",
+      "logo": "https://housecall-attachments-production.s3.us-west-1.amazonaws.com/organizations/logos/000/024/533/original/image_1587088350.png",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "440 E 11000 S",
+        "addressLocality": "Sandy",
+        "addressRegion": "UT",
+        "postalCode": "84070",
+        "addressCountry": "US"
+      },
+      "geo": {"@type": "GeoCoordinates", "latitude": 40.55124, "longitude": -111.87864},
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+          "opens": "10:00",
+          "closes": "16:00"
+        }
+      ],
+      "areaServed": [
+        {"@type": "City", "name": "Sandy"},
+        {"@type": "City", "name": "Draper"},
+        {"@type": "City", "name": "Midvale"},
+        {"@type": "City", "name": "Cottonwood Heights"},
+        {"@type": "Place", "name": "White City"},
+        {"@type": "Place", "name": "Union"},
+        {"@type": "Place", "name": "Alta"},
+        {"@type": "Place", "name": "Willow Creek"},
+        {"@type": "Place", "name": "Granite"},
+        {"@type": "Place", "name": "Bell Canyon"},
+        {"@type": "Place", "name": "Little Cottonwood"},
+        {"@type": "Place", "name": "Eastridge"}
+      ],
+      "sameAs": [
+        "https://www.facebook.com/ExtraTouchCleaningSpecialist",
+        "https://www.yelp.com/biz/extra-touch-cleaning-specialist-sandy",
+        "https://www.google.com/maps/place/Extra+Touch+Cleaning+Specialist/@40.5512554,-111.8786121,15z/data=!4m2!3m1!1s0x0:0xfeb51af5f445174e"
+      ]
+    }
+  ]
+}
