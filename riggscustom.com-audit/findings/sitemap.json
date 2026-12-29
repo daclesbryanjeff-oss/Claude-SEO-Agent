@@ -1,0 +1,64 @@
+{
+ "category": "Sitemap",
+ "score": 68,
+ "score_rationale": "Valid, complete and all 200, but 16 of its 23 URLs are canonicalised elsewhere, with no lastmod and no robots.txt reference.",
+ "what_works": [
+  "/sitemap.xml returns 200 text/xml, parses as valid XML, 23 unique URLs, 3,344 bytes (well under 50,000 URL / 50 MB limits)",
+  "Exactly matches the 23 crawled pages; all 200, HTTPS, apex, no query strings",
+  "No noindex or redirected URLs listed; /thank-you correctly excluded",
+  "HTML head links the sitemap (<link rel=\"sitemap\">)",
+  "8 location pages, below the 30-page warning gate"
+ ],
+ "findings": [
+  {
+   "title": "16 of 23 sitemap URLs canonicalise to the homepage",
+   "severity": "High",
+   "description": "Sitemap asks to index URLs whose own canonical points to / (see technical Critical finding). Same root cause.",
+   "recommendation": "Fix canonicals; keep the URL list unchanged, then resubmit in Search Console.",
+   "effort": "Low",
+   "surface": "Codebase/CMS",
+   "verify_check": "Every <loc> equals that page canonical"
+  },
+  {
+   "title": "Location pages are near-identical (doorway risk)",
+   "severity": "High",
+   "description": "Body sentences (5+ words, header/footer removed) on the 8 /locations/* pages are about 67% identical between pairs; after replacing the city name they are about 99.8% identical. Below the 60%-unique gate for location pages.",
+   "recommendation": "Add genuine per-city content (real projects, photos, attributable reviews, permit or HOA notes that the business can verify), or consolidate cities with nothing distinct. Do not add more city pages until then.",
+   "effort": "High",
+   "surface": "Codebase/CMS",
+   "verify_check": "Pairwise city-normalised sentence overlap under 40%"
+  },
+  {
+   "title": "No lastmod",
+   "severity": "Low",
+   "description": "No <url> has <lastmod>.",
+   "recommendation": "Emit accurate lastmod from real content changes only.",
+   "effort": "Low",
+   "surface": "Codebase/CMS",
+   "verify_check": "sitemap.xml contains accurate lastmod values"
+  },
+  {
+   "title": "robots.txt has no Sitemap line",
+   "severity": "Low",
+   "description": "robots.txt contains only Allow groups.",
+   "recommendation": "Add \"Sitemap: https://riggscustom.com/sitemap.xml\".",
+   "effort": "Low",
+   "surface": "Codebase/CMS",
+   "verify_check": "curl robots.txt shows Sitemap line"
+  },
+  {
+   "title": "changefreq and priority are ignored by Google",
+   "severity": "Info",
+   "description": "All entries set both.",
+   "recommendation": "Optional removal.",
+   "effort": "Low",
+   "surface": "Codebase/CMS",
+   "verify_check": "n/a"
+  }
+ ],
+ "notes": [
+  "Missing URLs: none found among crawled and linked pages. Extra URLs: none.",
+  "sitemap_discovery.py not run (no DNS); checked with saved corpus and curl. /sitemap_index.xml is 404 and not required.",
+  "Overlap method differs from the ~55% literal figure in the audit context; both indicate templating."
+ ]
+}

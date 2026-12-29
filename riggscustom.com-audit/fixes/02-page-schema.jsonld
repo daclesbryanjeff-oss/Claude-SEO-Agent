@@ -1,0 +1,65 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://riggscustom.com/locations/chandler#webpage",
+      "url": "https://riggscustom.com/locations/chandler",
+      "name": "Home Remodeling Chandler AZ | Riggs Custom Renovations",
+      "isPartOf": {
+        "@id": "https://riggscustom.com/#website"
+      },
+      "about": {
+        "@id": "https://riggscustom.com/#organization"
+      },
+      "breadcrumb": {
+        "@id": "https://riggscustom.com/locations/chandler#breadcrumb"
+      },
+      "mainEntity": {
+        "@id": "https://riggscustom.com/locations/chandler#service"
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://riggscustom.com/locations/chandler#service",
+      "name": "Home Remodeling in Chandler, AZ",
+      "serviceType": "Home remodeling",
+      "url": "https://riggscustom.com/locations/chandler",
+      "provider": {
+        "@id": "https://riggscustom.com/#organization"
+      },
+      "areaServed": {
+        "@type": "City",
+        "name": "Chandler",
+        "containedInPlace": {
+          "@type": "State",
+          "name": "Arizona"
+        }
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://riggscustom.com/locations/chandler#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://riggscustom.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Locations",
+          "item": "https://riggscustom.com/locations"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Chandler",
+          "item": "https://riggscustom.com/locations/chandler"
+        }
+      ]
+    }
+  ]
+}

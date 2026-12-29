@@ -1,0 +1,196 @@
+{
+ "category": "Content Quality",
+ "score": 41,
+ "what_works": [
+  "Phone, ROC #359112 and hours consistent across pages",
+  "Named owner with a real first-person story and family photo",
+  "Gallery contains real phone photography (camera EXIF), including in-progress work",
+  "Service pages are well structured, specific on scope (e.g. Schluter-Kerdi in bathroom FAQ) and stay on topic",
+  "content_quality.py: overall 76-93 across pages; low filler and repetition",
+  "Server-rendered text; privacy and terms pages present, dated June 2026"
+ ],
+ "findings": [
+  {
+   "title": "Same two testimonials reused on 8 city pages with the city relabelled",
+   "severity": "Critical",
+   "description": "All 8 /locations/* pages show the identical quotes from 'Sarah & Mike T.' and 'David R.', each attributed to that page's city (e.g. pages/locations_gilbert.html 'Gilbert', locations_queen_creek.html 'Queen Creek'). /testimonials shows a different quote for 'Sarah & Mike T.' (Gilbert) and a 'David L.' (Chandler). The city attribution cannot be true on all 8 pages. This is a serious trust problem and, if any quote is not a real customer's, a legal risk under the FTC consumer review rule (16 CFR 465).",
+   "recommendation": "Remove the reused quotes from all location pages now. Publish only reviews you can source (Google, BBB, signed permission), with the real city, service, date and a link to the source.",
+   "effort": "Low",
+   "surface": "Codebase/CMS",
+   "verify_check": "Each quote appears on at most one city page and traces to a named source record."
+  },
+  {
+   "title": "Location pages are one template with the city name swapped",
+   "severity": "High",
+   "description": "With city names normalised, 100% of body sentences match across all 8 location pages (0 unique sentences of 49 per page; 71% match even without normalising). Includes claims such as 'historic neighborhood' for every city. Pattern matches scaled/doorway content.",
+   "recommendation": "Rebuild per the uniqueness plan in fixes/05; noindex or consolidate cities with no real project evidence.",
+   "effort": "High",
+   "surface": "Codebase/CMS",
+   "verify_check": "Each indexed city page has local project photos, a sourced review and at least 40% unique sentences."
+  },
+  {
+   "title": "Visible email differs from the mailto target",
+   "severity": "High",
+   "description": "Header link on each page displays info@riggscustom.com but its href is mailto:riggscustomrenovations@gmail.com (pages/home.html, contact.html; 46 gmail hrefs = 23 rendered + 23 raw files). Footer and JSON-LD use info@.",
+   "recommendation": "Point the header mailto to info@riggscustom.com (confirm that mailbox receives mail first).",
+   "effort": "Low",
+   "surface": "Codebase/CMS",
+   "verify_check": "No 'gmail.com' string in any page's HTML."
+  },
+  {
+   "title": "Project photos on the live site carry GPS EXIF data",
+   "severity": "High",
+   "description": "15 of 31 sampled home/gallery images served from vibe.filesafe.space contain EXIF GPS latitude (camera data: iPhone models, 2024-2026). This can disclose clients' home locations. Coordinates were not extracted into this report.",
+   "recommendation": "Strip EXIF (keep orientation applied to pixels), re-upload, replace URLs, delete the originals from the media library; check other pages' images too.",
+   "effort": "Low",
+   "surface": "Codebase/CMS",
+   "verify_check": "exiftool -gps:all returns nothing for every live image."
+  },
+  {
+   "title": "Gallery and before/after sliders give weak or misleading project evidence",
+   "severity": "High",
+   "description": "Gallery has 224 words, 19 tiles, no captions, city, scope or date; all alts read '<Category> Remodel'. Tiles 25 and 26 in sampling are byte-identical files; several others repeat the same shower/room. 'Living Space Before' and 'After' both show finished plank flooring; 'Bathroom Before' shows a newly tiled shower without glass; 'Full Home After' shows unpainted drywall. These read as progress shots rather than before/after.",
+   "recommendation": "Replace with true matched before/after pairs or relabel 'During / After'. Group photos into captioned project write-ups. Confirm every photo is Riggs' own work.",
+   "effort": "Medium",
+   "surface": "Codebase/CMS",
+   "verify_check": "Every gallery project has city, scope, duration, and true before/after labels; no duplicates."
+  },
+  {
+   "title": "Headline trust numbers are unsubstantiated or ambiguous",
+   "severity": "High",
+   "description": "Home claims '15+ Years Experience', 'Hundreds of Projects', '5.0 Rating' (no source or count); /testimonials says 'hundreds of satisfied homeowners' but shows 4. Home/About also say 8 years of project management and construction from age 15. These can all be true (personal experience since 15 vs company age) but the page does not say which. Note: the '18+' in Terms is the SMS user age requirement, not an experience claim.",
+   "recommendation": "TO CONFIRM each figure. State 'Tanner has worked in construction since age 15; company founded [YEAR]'. Link the rating to its source with review count or remove it.",
+   "effort": "Low",
+   "surface": "Codebase/CMS",
+   "verify_check": "Each number on the site has a written source."
+  },
+  {
+   "title": "Reviews page is thin and unverifiable",
+   "severity": "Medium",
+   "description": "290 words, 4 short quotes with initials only, no dates, source links or embedded Google/BBB reviews. Home 'What Homeowners Say' section rendered empty (possibly the blocked LeadConnector widget; not confirmed).",
+   "recommendation": "Show sourced reviews as server-rendered text with links to Google and BBB profiles.",
+   "effort": "Medium",
+   "surface": "Codebase/CMS",
+   "verify_check": "/testimonials links each review to its source; home section shows text in raw HTML."
+  },
+  {
+   "title": "Self-serving Review markup on home and service pages",
+   "severity": "Medium",
+   "description": "JSON-LD Review (rating 5) of the business by itself repeats the 'Sarah & Mike T.' quote, including on bathroom, flooring etc. pages, although it is about a kitchen. On service pages it is not visible in the body text. Not eligible for review rich results.",
+   "recommendation": "Remove Review nodes.",
+   "effort": "Low",
+   "surface": "Codebase/CMS",
+   "verify_check": "No Review type in JSON-LD."
+  },
+  {
+   "title": "Absolute guarantees conflict with the stated 2-year warranty",
+   "severity": "Medium",
+   "description": "Bathroom page: 'guarantees your shower will never leak or harbor hidden mold' (FAQ schema), 'completely leak-proof', 'built to last a lifetime', 'guaranteed waterproofing'. Home FAQ offers a 2-Year Labor Warranty. No warranty terms page exists.",
+   "recommendation": "Replace with the actual warranty terms and publish a warranty page (TO CONFIRM terms).",
+   "effort": "Low",
+   "surface": "Codebase/CMS",
+   "verify_check": "Search for 'never leak' and 'lifetime' returns nothing."
+  },
+  {
+   "title": "FAQ answers missing from page HTML",
+   "severity": "Medium",
+   "description": "Accordion answer containers are empty in server and rendered HTML (e.g. locations_gilbert.raw.html: empty role=region div). Location answers (permits, licensing) exist nowhere in the markup; service answers exist only in JSON-LD.",
+   "recommendation": "Render answers in the DOM (hidden with CSS is fine).",
+   "effort": "Medium",
+   "surface": "Codebase/CMS",
+   "verify_check": "curl of the page contains the answer text outside JSON-LD."
+  },
+  {
+   "title": "Thin E-E-A-T on owner and company",
+   "severity": "Medium",
+   "description": "About page tells a good story (ASU degree, started at 15) but names no ROC licence class, team or trade subcontractors, certifications, insurer, or specific past projects. No author/reviewer attribution elsewhere. No street address (acceptable for a service-area business) and BBB listing is under Tempe while site says Chandler.",
+   "recommendation": "Add the trust block in fixes/05; reconcile city on BBB.",
+   "effort": "Medium",
+   "surface": "Codebase/CMS",
+   "verify_check": "About page lists licence class with ROC lookup link; BBB city matches."
+  },
+  {
+   "title": "No cost, process or decision content",
+   "severity": "Medium",
+   "description": "23 pages contain no price ranges, step-by-step process, permit guidance or project case studies. Service pages (749-862 words incl. chrome) are generic and could describe any contractor; 'premier'/'leading' claims are unsupported.",
+   "recommendation": "Add process, timeline, cost-driver sections and 1 case study per service; drop 'leading'/'premier'.",
+   "effort": "High",
+   "surface": "Codebase/CMS",
+   "verify_check": "Each service page links to a case study and has a process section."
+  },
+  {
+   "title": "Four pages reuse the homepage title and description",
+   "severity": "Medium",
+   "description": "/services, /locations, /privacy-policy, /terms-and-conditions share the home title and description. metadata_template.py: site_risk low, templated_ratio 0.0 (it does not flag exact duplicates); contact description echoes its title.",
+   "recommendation": "Use the replacements in fixes/05.",
+   "effort": "Low",
+   "surface": "Codebase/CMS",
+   "verify_check": "23 unique titles and descriptions."
+  },
+  {
+   "title": "Thin hub pages",
+   "severity": "Low",
+   "description": "content_quality.py flags thin-content: /locations (104 body tokens), /contact (129), /gallery (146), /services (164), /testimonials (207).",
+   "recommendation": "Add intro copy to /services, /locations, /gallery; contact is fine as is.",
+   "effort": "Low",
+   "surface": "Codebase/CMS",
+   "verify_check": "Hubs have descriptive text per child link."
+  }
+ ],
+ "notes": [
+  "content_quality.py is advisory, not an AI detector. Only hits: 'transform your'/'elevate your'/'state-of-the-art', and 'when it comes to' on bathroom page.",
+  "ROC record, BBB rating, Google reviews and off-site reputation were not verified (no search tool/blocked hosts).",
+  "E-E-A-T weights are the skill's internal model, not Google's.",
+  "The home review area may rely on a blocked widget."
+ ],
+ "eeat": {
+  "experience": 45,
+  "expertise": 40,
+  "authoritativeness": 25,
+  "trustworthiness": 28,
+  "weighted": 34
+ },
+ "ai_citation_readiness": 35,
+ "fact_contradictions": [
+  {
+   "fact": "review attribution city",
+   "values": [
+    "same 'Sarah & Mike T.' and 'David R.' quotes labelled as each of 8 cities"
+   ],
+   "status": "TO CONFIRM"
+  },
+  {
+   "fact": "Sarah & Mike T. quote text",
+   "values": [
+    "location/schema quote",
+    "different quote on /testimonials"
+   ],
+   "status": "TO CONFIRM"
+  },
+  {
+   "fact": "email",
+   "values": [
+    "info@riggscustom.com (text)",
+    "riggscustomrenovations@gmail.com (header href)"
+   ],
+   "status": "observed"
+  },
+  {
+   "fact": "experience",
+   "values": [
+    "15+ years (home)",
+    "8 years project management (home, about)",
+    "started at age 15"
+   ],
+   "status": "ambiguous, TO CONFIRM"
+  },
+  {
+   "fact": "business city",
+   "values": [
+    "Chandler (site)",
+    "Tempe (BBB URL)"
+   ],
+   "status": "TO CONFIRM"
+  }
+ ]
+}

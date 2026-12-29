@@ -1,0 +1,633 @@
+{
+ "keyword_opportunities": {
+  "data_source": "WebSearch",
+  "note": "Unmeasured. 10 WebSearch queries, no autocomplete. Priority is a judgement from intent, service fit and observed SERP makeup; the search tool is US-only, not geolocated, and does not report rank order reliably or show map packs. Volume, difficulty, CPC and position are null. SERPs observed: directories (Angi, HomeAdvisor, Houzz, BBB, Thumbtack, HomeGuide) plus contractor city/service pages, led by phxhomeremodeling.com.",
+  "items": [
+   {
+    "keyword": "home remodeling contractor Chandler AZ",
+    "intent": "transactional",
+    "target_page": "/",
+    "coverage": "Targeted by home title and H1; /services, /locations and legal pages reuse the same title",
+    "priority": "High",
+    "volume": null,
+    "difficulty": null,
+    "cpc": null,
+    "position": null,
+    "data_source": "WebSearch"
+   },
+   {
+    "keyword": "home remodeling Chandler AZ",
+    "intent": "commercial",
+    "target_page": "/locations/chandler",
+    "coverage": "Templated page; canonical points to homepage; overlaps the homepage, so give it distinct local proof",
+    "priority": "High",
+    "volume": null,
+    "difficulty": null,
+    "cpc": null,
+    "position": null,
+    "data_source": "WebSearch"
+   },
+   {
+    "keyword": "kitchen remodel Chandler AZ",
+    "intent": "transactional",
+    "target_page": "/services/kitchen-remodeling",
+    "coverage": "Dedicated page, self-canonical; no prices or project case studies",
+    "priority": "High",
+    "volume": null,
+    "difficulty": null,
+    "cpc": null,
+    "position": null,
+    "data_source": "WebSearch"
+   },
+   {
+    "keyword": "bathroom remodel Chandler AZ",
+    "intent": "transactional",
+    "target_page": "/services/bathroom-remodeling",
+    "coverage": "Dedicated page, self-canonical; no prices or project case studies",
+    "priority": "High",
+    "volume": null,
+    "difficulty": null,
+    "cpc": null,
+    "position": null,
+    "data_source": "WebSearch"
+   },
+   {
+    "keyword": "bathroom remodel Gilbert AZ",
+    "intent": "transactional",
+    "target_page": "/locations/gilbert",
+    "coverage": "Partial: generic city page, canonical points to homepage",
+    "priority": "High",
+    "volume": null,
+    "difficulty": null,
+    "cpc": null,
+    "position": null,
+    "data_source": "WebSearch"
+   },
+   {
+    "keyword": "tub to walk-in shower conversion Gilbert / East Valley",
+    "intent": "transactional",
+    "target_page": "new: /services/walk-in-showers",
+    "coverage": "Section only on bathroom page",
+    "priority": "High",
+    "volume": null,
+    "difficulty": null,
+    "cpc": null,
+    "position": null,
+    "data_source": "WebSearch"
+   },
+   {
+    "keyword": "kitchen remodel cost Chandler AZ",
+    "intent": "informational",
+    "target_page": "new: /guides/kitchen-remodel-cost-chandler",
+    "coverage": "Missing",
+    "priority": "High",
+    "volume": null,
+    "difficulty": null,
+    "cpc": null,
+    "position": null,
+    "data_source": "WebSearch"
+   },
+   {
+    "keyword": "bathroom remodel cost Gilbert / East Valley",
+    "intent": "informational",
+    "target_page": "new: /guides/bathroom-remodel-cost-east-valley",
+    "coverage": "Missing",
+    "priority": "High",
+    "volume": null,
+    "difficulty": null,
+    "cpc": null,
+    "position": null,
+    "data_source": "WebSearch"
+   },
+   {
+    "keyword": "do I need a permit to remodel a kitchen or bathroom in Chandler",
+    "intent": "informational",
+    "target_page": "new: /guides/chandler-remodel-permits",
+    "coverage": "Thin: one FAQ on the Chandler location page",
+    "priority": "Medium",
+    "volume": null,
+    "difficulty": null,
+    "cpc": null,
+    "position": null,
+    "data_source": "WebSearch"
+   },
+   {
+    "keyword": "whole home remodel Chandler AZ",
+    "intent": "transactional",
+    "target_page": "/services/full-home-renovation",
+    "coverage": "Dedicated page; no cost or phasing detail",
+    "priority": "High",
+    "volume": null,
+    "difficulty": null,
+    "cpc": null,
+    "position": null,
+    "data_source": "WebSearch"
+   },
+   {
+    "keyword": "whole home remodel cost and timeline East Valley",
+    "intent": "informational",
+    "target_page": "/services/full-home-renovation",
+    "coverage": "Partial: timeline FAQ; no cost content",
+    "priority": "Medium",
+    "volume": null,
+    "difficulty": null,
+    "cpc": null,
+    "position": null,
+    "data_source": "WebSearch"
+   },
+   {
+    "keyword": "general contractor Chandler AZ",
+    "intent": "commercial",
+    "target_page": "/services/full-home-renovation",
+    "coverage": "Partial: phrase not a page target",
+    "priority": "Medium",
+    "volume": null,
+    "difficulty": null,
+    "cpc": null,
+    "position": null,
+    "data_source": "WebSearch"
+   },
+   {
+    "keyword": "design-build remodeler Gilbert Mesa AZ",
+    "intent": "commercial",
+    "target_page": "/about",
+    "coverage": "Partial: 'design-build' used on kitchen page; no process page",
+    "priority": "Medium",
+    "volume": null,
+    "difficulty": null,
+    "cpc": null,
+    "position": null,
+    "data_source": "WebSearch"
+   },
+   {
+    "keyword": "home remodeling Gilbert AZ",
+    "intent": "transactional",
+    "target_page": "/locations/gilbert",
+    "coverage": "Templated; canonical points to homepage",
+    "priority": "High",
+    "volume": null,
+    "difficulty": null,
+    "cpc": null,
+    "position": null,
+    "data_source": "WebSearch"
+   },
+   {
+    "keyword": "home remodeling Mesa AZ",
+    "intent": "transactional",
+    "target_page": "/locations/mesa",
+    "coverage": "Templated; canonical points to homepage",
+    "priority": "Medium",
+    "volume": null,
+    "difficulty": null,
+    "cpc": null,
+    "position": null,
+    "data_source": "WebSearch"
+   },
+   {
+    "keyword": "cabinet painting Chandler AZ",
+    "intent": "transactional",
+    "target_page": "/services/interior-painting",
+    "coverage": "Section and timeline FAQ only",
+    "priority": "Medium",
+    "volume": null,
+    "difficulty": null,
+    "cpc": null,
+    "position": null,
+    "data_source": "WebSearch"
+   },
+   {
+    "keyword": "LVP flooring installation Chandler AZ",
+    "intent": "transactional",
+    "target_page": "/services/flooring",
+    "coverage": "Covered as a section and FAQ",
+    "priority": "Medium",
+    "volume": null,
+    "difficulty": null,
+    "cpc": null,
+    "position": null,
+    "data_source": "WebSearch"
+   },
+   {
+    "keyword": "commercial tenant improvement contractor Chandler AZ",
+    "intent": "transactional",
+    "target_page": "/services/commercial-renovation",
+    "coverage": "Dedicated page; no commercial projects shown in gallery or testimonials",
+    "priority": "Low",
+    "volume": null,
+    "difficulty": null,
+    "cpc": null,
+    "position": null,
+    "data_source": "WebSearch"
+   },
+   {
+    "keyword": "licensed remodeling contractor East Valley ROC",
+    "intent": "commercial",
+    "target_page": "/about",
+    "coverage": "ROC #359112 shown site-wide; no ROC lookup link observed in text reviewed (TO CONFIRM)",
+    "priority": "Low",
+    "volume": null,
+    "difficulty": null,
+    "cpc": null,
+    "position": null,
+    "data_source": "WebSearch"
+   },
+   {
+    "keyword": "Riggs Custom Renovations reviews",
+    "intent": "navigational (tracking only)",
+    "target_page": "/testimonials",
+    "coverage": "Page has 4 quotes; canonical points to homepage; site and profiles did not surface in the one brand search",
+    "priority": "High",
+    "volume": null,
+    "difficulty": null,
+    "cpc": null,
+    "position": null,
+    "data_source": "WebSearch"
+   }
+  ]
+ },
+ "paa_and_questions": {
+  "data_source": "question-mining fallback (WebSearch result themes and on-site FAQs; live Google PAA boxes not visible)",
+  "items": [
+   {
+    "question": "How much does a kitchen remodel cost in Chandler?",
+    "source": "search: cost pages in results",
+    "source_type": "autocomplete_or_forum",
+    "target_page": "new: /guides/kitchen-remodel-cost-chandler",
+    "answered_on_site": false,
+    "intent": "informational",
+    "funnel_stage": "consideration",
+    "serp_format": "cost table"
+   },
+   {
+    "question": "How much does a guest or primary bathroom remodel cost in Gilbert?",
+    "source": "search: competitor cost figures in results",
+    "source_type": "autocomplete_or_forum",
+    "target_page": "new: /guides/bathroom-remodel-cost-east-valley",
+    "answered_on_site": false,
+    "intent": "informational",
+    "funnel_stage": "consideration",
+    "serp_format": "cost table"
+   },
+   {
+    "question": "How much does a whole-home remodel cost?",
+    "source": "search: competitor cost figures in results",
+    "source_type": "autocomplete_or_forum",
+    "target_page": "/services/full-home-renovation",
+    "answered_on_site": false,
+    "intent": "informational",
+    "funnel_stage": "consideration",
+    "serp_format": "FAQ answer"
+   },
+   {
+    "question": "Do I need a permit to remodel a kitchen or bathroom in Chandler?",
+    "source": "search: City of Chandler permit manual and third-party permit page",
+    "source_type": "autocomplete_or_forum",
+    "target_page": "new: /guides/chandler-remodel-permits",
+    "answered_on_site": "partial (location page FAQ on who handles permits)",
+    "intent": "informational",
+    "funnel_stage": "consideration",
+    "serp_format": "checklist"
+   },
+   {
+    "question": "Does my HOA need to approve an interior remodel?",
+    "source": "search: competitor claim in Gilbert results",
+    "source_type": "autocomplete_or_forum",
+    "target_page": "new: /guides/chandler-remodel-permits",
+    "answered_on_site": false,
+    "intent": "informational",
+    "funnel_stage": "consideration",
+    "serp_format": "FAQ answer"
+   },
+   {
+    "question": "How long does a remodel take?",
+    "source": "site: home FAQ",
+    "source_type": "inferred_question",
+    "target_page": "/",
+    "answered_on_site": true,
+    "intent": "informational",
+    "funnel_stage": "consideration",
+    "serp_format": "FAQ answer"
+   },
+   {
+    "question": "How long does a full kitchen remodel take?",
+    "source": "site: kitchen FAQ",
+    "source_type": "inferred_question",
+    "target_page": "/services/kitchen-remodeling",
+    "answered_on_site": true,
+    "intent": "informational",
+    "funnel_stage": "consideration",
+    "serp_format": "FAQ answer"
+   },
+   {
+    "question": "Can you convert my bathtub into a walk-in shower?",
+    "source": "site: bathroom FAQ",
+    "source_type": "inferred_question",
+    "target_page": "new: /services/walk-in-showers",
+    "answered_on_site": true,
+    "intent": "transactional",
+    "funnel_stage": "decision",
+    "serp_format": "FAQ answer"
+   },
+   {
+    "question": "How long does a tub-to-shower conversion take?",
+    "source": "search: review and HomeAdvisor themes",
+    "source_type": "autocomplete_or_forum",
+    "target_page": "new: /services/walk-in-showers",
+    "answered_on_site": false,
+    "intent": "informational",
+    "funnel_stage": "consideration",
+    "serp_format": "FAQ answer"
+   },
+   {
+    "question": "Do I need to move out during a full home renovation?",
+    "source": "site: full-home FAQ",
+    "source_type": "inferred_question",
+    "target_page": "/services/full-home-renovation",
+    "answered_on_site": true,
+    "intent": "informational",
+    "funnel_stage": "consideration",
+    "serp_format": "FAQ answer"
+   },
+   {
+    "question": "Should I paint or replace my kitchen cabinets?",
+    "source": "inferred: from cabinet painting section",
+    "source_type": "inferred_question",
+    "target_page": "/services/interior-painting",
+    "answered_on_site": "partial",
+    "intent": "informational",
+    "funnel_stage": "consideration",
+    "serp_format": "comparison table"
+   },
+   {
+    "question": "What warranty do you offer and what does it cover?",
+    "source": "site: home FAQ",
+    "source_type": "inferred_question",
+    "target_page": "/",
+    "answered_on_site": "partial (2-year labor claim; no written terms page)",
+    "intent": "commercial",
+    "funnel_stage": "decision",
+    "serp_format": "FAQ answer"
+   },
+   {
+    "question": "How do I verify an Arizona contractor's ROC license?",
+    "source": "search: advice repeated in result summaries",
+    "source_type": "autocomplete_or_forum",
+    "target_page": "/about",
+    "answered_on_site": false,
+    "intent": "informational",
+    "funnel_stage": "decision",
+    "serp_format": "steps"
+   }
+  ]
+ },
+ "competitor_comparison": {
+  "selection_method": "Real remodelers recurring in this audit's WebSearch results for East Valley queries: Phoenix Home Remodeling (most frequent, across Chandler, Gilbert and Mesa queries) and Premier Design-Build-Remodel (Mesa, design-build query). Not a ranking measurement. Competitor facts come from search-result summaries and listings, are self-reported and unverified; competitor pages were not fetched (host blocked).",
+  "competitors": [
+   {
+    "name": "Phoenix Home Remodeling",
+    "url": "https://phxhomeremodeling.com/",
+    "notes": "Self-reported: Chandler base, ROC #313636, 4.9 stars across 200+ reviews, 2-year labor warranty, $20,000 project minimum. City and service pages and named project stories appear in results."
+   },
+   {
+    "name": "Premier Design-Build-Remodel",
+    "url": "https://www.houzz.com/pro/premierdesignbuildremodel/",
+    "notes": "Self-reported via Houzz and listing sites: Mesa, since 1994, family-owned, 10-year labor warranty, casitas and additions. Listing/name overlap with 'Premier Kitchen and Bath'. Own website not seen."
+   }
+  ],
+  "dimensions": [
+   {
+    "dimension": "Local landing pages",
+    "site": "8 templated city pages (about 55% shared sentences), canonicalized to home",
+    "Phoenix Home Remodeling": "City x service pages for Chandler, Gilbert, Mesa surfaced (self-published)",
+    "Premier Design-Build-Remodel": "Not observed (only listings seen)"
+   },
+   {
+    "dimension": "Cost / pricing clarity",
+    "site": "No dollar figures found in server HTML",
+    "Phoenix Home Remodeling": "Self-reported ranges (whole home $150K-$300K) and $20,000 minimum",
+    "Premier Design-Build-Remodel": "Not observed"
+   },
+   {
+    "dimension": "Project proof",
+    "site": "Gallery of category-labeled images; 4 first-name testimonials",
+    "Phoenix Home Remodeling": "Named homeowner project pages in Chandler and Gilbert (self-published)",
+    "Premier Design-Build-Remodel": "Not observed"
+   },
+   {
+    "dimension": "Reviews",
+    "site": "'5.0 Rating' claim on home with no source link seen in page text (TO CONFIRM)",
+    "Phoenix Home Remodeling": "Self-reported 4.9 across 200+",
+    "Premier Design-Build-Remodel": "Listing reports BBB A+; review count not observed"
+   },
+   {
+    "dimension": "Warranty",
+    "site": "2-Year Labor Warranty (self-reported)",
+    "Phoenix Home Remodeling": "2-year labor warranty (self-reported)",
+    "Premier Design-Build-Remodel": "10-year labor warranty (self-reported via listings)"
+   },
+   {
+    "dimension": "Third-party presence",
+    "site": "Own site and profiles did not surface in the brand search",
+    "Phoenix Home Remodeling": "Houzz, Alignable, Builder, Patch listings surfaced",
+    "Premier Design-Build-Remodel": "Houzz, MapQuest, Lantern, HomeAdvisor listings surfaced"
+   }
+  ]
+ },
+ "content_gaps": [
+  {
+   "topic": "City pages indexable and unique",
+   "competitors": "Phoenix Home Remodeling publishes city/service pages (self-published)",
+   "site_coverage": "8 pages exist; canonical to home; templated",
+   "recommendation": "Fix canonicals first, then add per-city projects, permit office facts and reviews. Do not add more city pages until then.",
+   "gap_type": "technical+depth",
+   "funnel_stage": "decision",
+   "why_it_matters": "Canonical tag tells Google to consolidate these pages into the homepage",
+   "recommended_format": "unique city pages",
+   "priority": "Critical",
+   "effort": "Medium"
+  },
+  {
+   "topic": "Remodel cost guides (kitchen, bath, whole home)",
+   "competitors": "Phoenix Home Remodeling; HomeAdvisor, HomeBlue, Block Renovation",
+   "site_coverage": "None",
+   "recommendation": "Publish ranges from Riggs' own job data (TO CONFIRM); do not copy third-party figures.",
+   "gap_type": "missing",
+   "funnel_stage": "awareness/consideration",
+   "why_it_matters": "Cost queries returned many cost pages",
+   "recommended_format": "guide with scope-tier table",
+   "priority": "High",
+   "effort": "Medium"
+  },
+  {
+   "topic": "Project case studies",
+   "competitors": "Phoenix Home Remodeling named project pages",
+   "site_coverage": "Gallery images with category labels only",
+   "recommendation": "One page per real job: city, scope, duration, photos, client permission; link from service and city pages.",
+   "gap_type": "proof",
+   "funnel_stage": "decision",
+   "why_it_matters": "Supplies unique local content and trust",
+   "recommended_format": "case study",
+   "priority": "High",
+   "effort": "Medium"
+  },
+  {
+   "topic": "Walk-in shower / tub-to-shower",
+   "competitors": "Gilbert results include bath firms and reviews on conversions",
+   "site_coverage": "Section and FAQ on bathroom page",
+   "recommendation": "Dedicated page with options, pan type, timeline, accessibility.",
+   "gap_type": "depth",
+   "funnel_stage": "decision",
+   "why_it_matters": "High-intent sub-service",
+   "recommended_format": "service page",
+   "priority": "High",
+   "effort": "Low"
+  },
+  {
+   "topic": "Permits and HOA",
+   "competitors": "City manual, permitmint.com",
+   "site_coverage": "One short FAQ per city page",
+   "recommendation": "Guide citing City of Chandler sources; verify every rule with the city.",
+   "gap_type": "missing",
+   "funnel_stage": "consideration",
+   "why_it_matters": "Answers a pre-hire question",
+   "recommended_format": "guide/checklist",
+   "priority": "Medium",
+   "effort": "Low"
+  },
+  {
+   "topic": "Off-site listings and reviews",
+   "competitors": "Both competitors appear on Houzz and other listings",
+   "site_coverage": "Brand search showed only unrelated Riggs-named firms; Google/BBB/social links exist on site",
+   "recommendation": "Verify Google Business Profile, claim Houzz/Angi/HomeAdvisor, request reviews.",
+   "gap_type": "authority",
+   "funnel_stage": "decision",
+   "why_it_matters": "Directories fill the results seen",
+   "recommended_format": "profiles",
+   "priority": "High",
+   "effort": "Medium"
+  },
+  {
+   "topic": "Warranty, process and licensing page",
+   "competitors": "Premier 10-year and Phoenix Home Remodeling 2-year (self-reported)",
+   "site_coverage": "2-Year claim without terms",
+   "recommendation": "Publish written terms, process steps, ROC verification link.",
+   "gap_type": "proof",
+   "funnel_stage": "decision",
+   "why_it_matters": "Supports comparison shoppers",
+   "recommended_format": "trust page",
+   "priority": "Medium",
+   "effort": "Low"
+  },
+  {
+   "topic": "Cabinet painting vs replacement",
+   "competitors": "Not assessed",
+   "site_coverage": "Section only",
+   "recommendation": "Comparison article linking painting and kitchen pages.",
+   "gap_type": "depth",
+   "funnel_stage": "consideration",
+   "why_it_matters": "Bridges two services",
+   "recommended_format": "comparison",
+   "priority": "Low",
+   "effort": "Low"
+  }
+ ],
+ "category": "Topic clusters and keyword gaps",
+ "score": 42,
+ "what_works": [
+  "Six self-canonical service pages map one-to-one to core services",
+  "Home, service and city pages have Chandler/East Valley titles and H1s",
+  "On-site FAQs already answer timeline, shower conversion and occupancy questions"
+ ],
+ "findings": [
+  {
+   "title": "City pages canonicalize to the homepage",
+   "severity": "Critical",
+   "description": "All 8 /locations/* pages (and /locations) declare canonical https://riggscustom.com/ (raw/crawl-summary.json raw_canonical), so city keywords have no declared indexable target.",
+   "recommendation": "Self-canonicalize each page.",
+   "effort": "Low",
+   "surface": "Codebase/CMS",
+   "verify_check": "raw HTML canonical equals page URL"
+  },
+  {
+   "title": "Homepage, /services and /locations/chandler overlap on Chandler remodeling",
+   "severity": "High",
+   "description": "Home and /services and /locations share the title 'Home Remodeling Contractor Chandler AZ | Riggs Custom'; /locations/chandler targets 'Home Remodeling Chandler AZ'. Cannibalization risk, not measured.",
+   "recommendation": "Home owns the head term; retitle /services and /locations; make the Chandler page about Chandler projects, permits and neighborhoods.",
+   "effort": "Low",
+   "surface": "Codebase/CMS",
+   "verify_check": "titles unique in re-crawl"
+  },
+  {
+   "title": "No cost content",
+   "severity": "High",
+   "description": "No dollar figures in server HTML; cost queries are served by directories and competitors.",
+   "recommendation": "Publish cost guides from real job data (TO CONFIRM).",
+   "effort": "Medium",
+   "surface": "Codebase/CMS",
+   "verify_check": "guide URLs return 200 and are linked"
+  },
+  {
+   "title": "Templated city pages",
+   "severity": "High",
+   "description": "About 55% of sentences identical between any two city pages (audit context); 668-685 words each.",
+   "recommendation": "Add city-specific projects, reviews and facts.",
+   "effort": "Medium",
+   "surface": "Codebase/CMS",
+   "verify_check": "shared-sentence ratio drops"
+  },
+  {
+   "title": "Little project-level proof",
+   "severity": "Medium",
+   "description": "Gallery is 224 words with category labels; testimonials page has 4 quotes.",
+   "recommendation": "Add case studies.",
+   "effort": "Medium",
+   "surface": "Codebase/CMS",
+   "verify_check": "case study pages linked from service pages"
+  },
+  {
+   "title": "Brand search did not surface the business",
+   "severity": "Medium",
+   "description": "Query 'Riggs Custom Renovations Chandler AZ reviews' returned similarly named firms only. Single US-only search; not proof of non-indexing.",
+   "recommendation": "Check indexing in Search Console; strengthen listings.",
+   "effort": "Medium",
+   "surface": "Off-Site Accounts",
+   "verify_check": "brand search shows site and profiles"
+  }
+ ],
+ "clusters": {
+  "note": "Proposed hubs; groupings by intent and service fit, not pairwise SERP overlap (Audit Mode).",
+  "hubs": [
+   {
+    "hub": "/services/kitchen-remodeling",
+    "spokes": [
+     "kitchen cost guide",
+     "cabinet painting vs replacement",
+     "kitchen case studies"
+    ]
+   },
+   {
+    "hub": "/services/bathroom-remodeling",
+    "spokes": [
+     "walk-in showers",
+     "bathroom cost guide",
+     "bathroom case studies"
+    ]
+   },
+   {
+    "hub": "/services/full-home-renovation",
+    "spokes": [
+     "whole-home cost and timeline",
+     "Chandler permits and HOA guide",
+     "full-home case studies"
+    ]
+   }
+  ],
+  "linking": "Each spoke links to and from its hub; city pages link to hubs and local case studies."
+ },
+ "notes": [
+  "10 WebSearch queries used; autocomplete not used",
+  "phxhomeremodeling.com WebFetch failed (host not resolvable/allowed); allow it in network settings for a page-level comparison",
+  "Home page shows both '15+ Years' and '8 years' of project management: TO CONFIRM",
+  "No volumes, difficulty or positions; connect GSC for measurement"
+ ]
+}

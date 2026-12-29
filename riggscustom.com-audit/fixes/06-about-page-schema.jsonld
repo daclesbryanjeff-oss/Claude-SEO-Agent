@@ -1,0 +1,55 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "AboutPage",
+      "@id": "https://riggscustom.com/about#webpage",
+      "url": "https://riggscustom.com/about",
+      "name": "Meet Tanner Riggs | Riggs Custom Renovations",
+      "isPartOf": {
+        "@id": "https://riggscustom.com/#website"
+      },
+      "about": {
+        "@id": "https://riggscustom.com/#organization"
+      },
+      "mainEntity": {
+        "@id": "https://riggscustom.com/about#tanner-riggs"
+      },
+      "breadcrumb": {
+        "@id": "https://riggscustom.com/about#breadcrumb"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://riggscustom.com/about#tanner-riggs",
+      "name": "Tanner Riggs",
+      "jobTitle": "Founder",
+      "worksFor": {
+        "@id": "https://riggscustom.com/#organization"
+      },
+      "url": "https://riggscustom.com/about",
+      "alumniOf": {
+        "@type": "CollegeOrUniversity",
+        "name": "Arizona State University"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://riggscustom.com/about#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://riggscustom.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "About",
+          "item": "https://riggscustom.com/about"
+        }
+      ]
+    }
+  ]
+}

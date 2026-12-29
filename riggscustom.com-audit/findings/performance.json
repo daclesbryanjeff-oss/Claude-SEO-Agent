@@ -1,0 +1,91 @@
+{
+ "category": "Performance",
+ "score": 38,
+ "what_works": [
+  "TTFB good in lab (median 0.10-0.19 s desktop, 0.23-0.43 s mobile)",
+  "Lab CLS 0-0.004 on all tested pages (no scroll or widgets)",
+  "Desktop unthrottled lab LCP 0.70-1.12 s",
+  "JS, CSS and images cached 1 year (immutable for /assets); images on Cloudflare cache HIT",
+  "Text assets gzip-compressed; JS about 163 KB and CSS about 15 KB transferred"
+ ],
+ "findings": [
+  {
+   "title": "Full-size camera originals served to every device",
+   "severity": "Critical",
+   "description": "LAB: image transfer per page is 27.1 MB (/), 11.7 MB (/services/kitchen-remodeling), 14.7 MB (/locations/mesa), 29.2 MB (/gallery), identical on mobile and desktop. Many files are 4032x3024 JPEGs of 2.9-3.5 MB. Mobile network-idle took 144 s, 63 s, 79 s, 155 s.",
+   "recommendation": "Resize to display size and serve WebP with responsive srcset (e.g. 480/828/1600 w). Target under about 200 KB per content image and under 2 MB per page (targets, not measured). The GoHighLevel image proxy images.leadconnectorhq.com/image/f_webp/q_80/r_<width>/u_<url> returned 200 image/webp for bc556f42: 3,493,422 B original, 371,262 B at r_1600, 112,388 B at r_828.",
+   "effort": "Medium",
+   "surface": "Codebase/CMS",
+   "verify_check": "Image bytes per page under 2 MB in DevTools mobile; no content image over 300 KB"
+  },
+  {
+   "title": "Mobile LCP is Poor on all four tested pages (lab)",
+   "severity": "Critical",
+   "description": "LAB median of 3, mobile throttled: / 5.9 s, /services/kitchen-remodeling 8.9 s, /locations/mesa 9.8 s, /gallery 106.2 s. LCP element is a CSS background-image DIV hero in each case. The hero competes with every other image for bandwidth. Aborting all other content images (3 runs each) gave 2.8 s, 3.1 s, 3.3 s, 19.5 s. Desktop unthrottled LCP 0.70-1.12 s.",
+   "recommendation": "Lazy-load every below-the-fold image (loading=lazy; CSS backgrounds via IntersectionObserver), render the hero as a real <img fetchpriority=high> (or preload it), and compress it. Compress the gallery hero (bc556f42, 3.49 MB) first.",
+   "effort": "Medium",
+   "surface": "Codebase/CMS",
+   "verify_check": "Mobile LCP at or under 2.5 s in PSI lab and CrUX p75 once data exists"
+  },
+  {
+   "title": "Browsers receive an empty client-rendered shell; prerendered HTML goes to other clients",
+   "severity": "High",
+   "description": "Requests with 'Sec-Fetch-Dest: document' (real browsers) get a 2,937-character shell for /about with no <h1> and about 206 characters of text, then must download /assets/index-C_u-luQ2.js (163 KB transferred) before content and hero are discovered. Requests without that header (curl, a Googlebot UA string) get a 20,585-byte prerendered document. So the saved raw corpus is not what visitors receive. LAB mobile: TTFB 0.23-0.43 s, FCP 1.7-2.1 s, hero request starts at 1.6-1.7 s. Real Googlebot behaviour was not observed.",
+   "recommendation": "Serve the prerendered/SSR HTML to all visitors if the platform allows (ask GoHighLevel support); otherwise add a hero preload to the shell. Keep bot and user content equivalent.",
+   "effort": "High",
+   "surface": "Codebase/CMS",
+   "verify_check": "curl -H 'Sec-Fetch-Dest: document' returns an H1 and body text"
+  },
+  {
+   "title": "No lazy loading and no width/height on images",
+   "severity": "High",
+   "description": "Rendered DOM: 0 of 27/13/12/24 <img> elements have loading=lazy and 0 have both width and height (/, kitchen, mesa, gallery). Lab CLS was still 0-0.004, so the missing dimensions are a latent risk, not an observed CLS failure.",
+   "recommendation": "Add loading=lazy to below-the-fold images and intrinsic width/height to all.",
+   "effort": "Low",
+   "surface": "Codebase/CMS",
+   "verify_check": "All <img> have width and height; off-screen images are lazy"
+  },
+  {
+   "title": "Oversized icons, logo, favicon and chat avatar",
+   "severity": "Medium",
+   "description": "Instagram icon 2000x2000 PNG 1.24 MB; favicon 4167x4167 PNG 952 KB; logo 4167x4167 PNG 571 KB; Google badge 2000x2000 PNG 283 KB; a 2.0 MB chat avatar PNG (assets.cdn.filesafe.space, referenced in prerendered HTML; widget blocked in lab).",
+   "recommendation": "Use SVG or PNG/WebP at about 2x display size (each a few KB to tens of KB); favicon 48-180 px; avatar 96 px.",
+   "effort": "Low",
+   "surface": "Codebase/CMS",
+   "verify_check": "Each icon/logo under 30 KB"
+  },
+  {
+   "title": "Third-party widgets not measured",
+   "severity": "Info",
+   "description": "widgets.leadconnectorhq.com (chat/form, on tested pages) and links.riggscustom.com (review widget, /) were blocked by the sandbox proxy. Their main-thread, LCP, CLS and INP cost is excluded.",
+   "recommendation": "Re-run PSI/DevTools from an unrestricted network; load chat on interaction or after load if it is costly.",
+   "effort": "Low",
+   "surface": "Codebase/CMS",
+   "verify_check": "PSI run with widgets loading"
+  },
+  {
+   "title": "No field data; INP not assessed",
+   "severity": "Info",
+   "description": "PSI API returned 429 (daily quota) on the single attempt; CrUX was not obtained. INP needs real interactions. Lab long tasks on mobile totalled a median 117-350 ms, a proxy only.",
+   "recommendation": "Check Search Console Core Web Vitals and PSI field data with an API key.",
+   "effort": "Low",
+   "surface": "Off-Site Accounts",
+   "verify_check": "PSI/CrUX shows p75 LCP, INP, CLS or reports insufficient data"
+  },
+  {
+   "title": "HTML compression is gzip only",
+   "severity": "Info",
+   "description": "With Accept-Encoding br,gzip the server returned gzip for HTML, JS and CSS. Transfer sizes are small, so gain is minor.",
+   "recommendation": "Enable Brotli if the host exposes it.",
+   "effort": "Low",
+   "surface": "Hosting/DNS",
+   "verify_check": "content-encoding: br"
+  }
+ ],
+ "notes": [
+  "All metrics are LAB (Playwright Chromium via sandbox proxy), not CrUX field data and not Lighthouse. Score is an analyst judgement, not a Lighthouse score.",
+  "Lab mobile LCP can overstate field LCP on /gallery: field LCP stops updating at first scroll or tap.",
+  "Chromium ran with Playwright defaults, i.e. without the OS sandbox.",
+  "Evidence: raw/lab-cwv.json"
+ ]
+}

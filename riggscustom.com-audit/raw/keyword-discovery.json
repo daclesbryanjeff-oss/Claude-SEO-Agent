@@ -1,0 +1,1510 @@
+{
+  "data_source": "unmeasured_discovery",
+  "note": "Free discovery (on-site n-grams + optional autocomplete). Search volume and difficulty are unmeasured; connect GSC, DataForSEO, or Ahrefs for measured metrics.",
+  "autocomplete_status": "disabled",
+  "keywords": [
+    {
+      "keyword": "riggs custom",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 35,
+      "doc_frequency": 23,
+      "relevance_score": 567.0,
+      "cluster": "riggs",
+      "urls": [
+        "https://riggscustom.com/",
+        "https://riggscustom.com/about",
+        "https://riggscustom.com/contact",
+        "https://riggscustom.com/gallery",
+        "https://riggscustom.com/locations",
+        "https://riggscustom.com/locations/apache-junction",
+        "https://riggscustom.com/locations/chandler",
+        "https://riggscustom.com/locations/gilbert",
+        "https://riggscustom.com/locations/mesa",
+        "https://riggscustom.com/locations/phoenix",
+        "https://riggscustom.com/locations/queen-creek",
+        "https://riggscustom.com/locations/scottsdale",
+        "https://riggscustom.com/locations/tempe",
+        "https://riggscustom.com/privacy-policy",
+        "https://riggscustom.com/services",
+        "https://riggscustom.com/services/bathroom-remodeling",
+        "https://riggscustom.com/services/commercial-renovation",
+        "https://riggscustom.com/services/flooring",
+        "https://riggscustom.com/services/full-home-renovation",
+        "https://riggscustom.com/services/interior-painting",
+        "https://riggscustom.com/services/kitchen-remodeling",
+        "https://riggscustom.com/terms-and-conditions",
+        "https://riggscustom.com/testimonials"
+      ]
+    },
+    {
+      "keyword": "riggs custom renovations",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 26,
+      "doc_frequency": 23,
+      "relevance_score": 442.46,
+      "cluster": "riggs",
+      "urls": [
+        "https://riggscustom.com/",
+        "https://riggscustom.com/about",
+        "https://riggscustom.com/contact",
+        "https://riggscustom.com/gallery",
+        "https://riggscustom.com/locations",
+        "https://riggscustom.com/locations/apache-junction",
+        "https://riggscustom.com/locations/chandler",
+        "https://riggscustom.com/locations/gilbert",
+        "https://riggscustom.com/locations/mesa",
+        "https://riggscustom.com/locations/phoenix",
+        "https://riggscustom.com/locations/queen-creek",
+        "https://riggscustom.com/locations/scottsdale",
+        "https://riggscustom.com/locations/tempe",
+        "https://riggscustom.com/privacy-policy",
+        "https://riggscustom.com/services",
+        "https://riggscustom.com/services/bathroom-remodeling",
+        "https://riggscustom.com/services/commercial-renovation",
+        "https://riggscustom.com/services/flooring",
+        "https://riggscustom.com/services/full-home-renovation",
+        "https://riggscustom.com/services/interior-painting",
+        "https://riggscustom.com/services/kitchen-remodeling",
+        "https://riggscustom.com/terms-and-conditions",
+        "https://riggscustom.com/testimonials"
+      ]
+    },
+    {
+      "keyword": "custom renovations",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 26,
+      "doc_frequency": 23,
+      "relevance_score": 384.75,
+      "cluster": "renovations",
+      "urls": [
+        "https://riggscustom.com/",
+        "https://riggscustom.com/about",
+        "https://riggscustom.com/contact",
+        "https://riggscustom.com/gallery",
+        "https://riggscustom.com/locations",
+        "https://riggscustom.com/locations/apache-junction",
+        "https://riggscustom.com/locations/chandler",
+        "https://riggscustom.com/locations/gilbert",
+        "https://riggscustom.com/locations/mesa",
+        "https://riggscustom.com/locations/phoenix",
+        "https://riggscustom.com/locations/queen-creek",
+        "https://riggscustom.com/locations/scottsdale",
+        "https://riggscustom.com/locations/tempe",
+        "https://riggscustom.com/privacy-policy",
+        "https://riggscustom.com/services",
+        "https://riggscustom.com/services/bathroom-remodeling",
+        "https://riggscustom.com/services/commercial-renovation",
+        "https://riggscustom.com/services/flooring",
+        "https://riggscustom.com/services/full-home-renovation",
+        "https://riggscustom.com/services/interior-painting",
+        "https://riggscustom.com/services/kitchen-remodeling",
+        "https://riggscustom.com/terms-and-conditions",
+        "https://riggscustom.com/testimonials"
+      ]
+    },
+    {
+      "keyword": "remodeling contractor",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 17,
+      "doc_frequency": 14,
+      "relevance_score": 175.5,
+      "cluster": "remodeling",
+      "urls": [
+        "https://riggscustom.com/",
+        "https://riggscustom.com/locations",
+        "https://riggscustom.com/locations/apache-junction",
+        "https://riggscustom.com/locations/chandler",
+        "https://riggscustom.com/locations/gilbert",
+        "https://riggscustom.com/locations/mesa",
+        "https://riggscustom.com/locations/phoenix",
+        "https://riggscustom.com/locations/queen-creek",
+        "https://riggscustom.com/locations/scottsdale",
+        "https://riggscustom.com/privacy-policy",
+        "https://riggscustom.com/services",
+        "https://riggscustom.com/services/bathroom-remodeling",
+        "https://riggscustom.com/services/kitchen-remodeling",
+        "https://riggscustom.com/terms-and-conditions"
+      ]
+    },
+    {
+      "keyword": "chandler az",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 14,
+      "doc_frequency": 12,
+      "relevance_score": 160.0,
+      "cluster": "az",
+      "urls": [
+        "https://riggscustom.com/",
+        "https://riggscustom.com/locations",
+        "https://riggscustom.com/locations/chandler",
+        "https://riggscustom.com/privacy-policy",
+        "https://riggscustom.com/services",
+        "https://riggscustom.com/services/bathroom-remodeling",
+        "https://riggscustom.com/services/commercial-renovation",
+        "https://riggscustom.com/services/flooring",
+        "https://riggscustom.com/services/full-home-renovation",
+        "https://riggscustom.com/services/interior-painting",
+        "https://riggscustom.com/services/kitchen-remodeling",
+        "https://riggscustom.com/terms-and-conditions"
+      ]
+    },
+    {
+      "keyword": "contractor chandler az",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 10,
+      "doc_frequency": 10,
+      "relevance_score": 120.75,
+      "cluster": "az",
+      "urls": [
+        "https://riggscustom.com/",
+        "https://riggscustom.com/locations",
+        "https://riggscustom.com/privacy-policy",
+        "https://riggscustom.com/services",
+        "https://riggscustom.com/services/bathroom-remodeling",
+        "https://riggscustom.com/services/commercial-renovation",
+        "https://riggscustom.com/services/flooring",
+        "https://riggscustom.com/services/interior-painting",
+        "https://riggscustom.com/services/kitchen-remodeling",
+        "https://riggscustom.com/terms-and-conditions"
+      ]
+    },
+    {
+      "keyword": "contractor chandler",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 10,
+      "doc_frequency": 10,
+      "relevance_score": 105.0,
+      "cluster": "contractor",
+      "urls": [
+        "https://riggscustom.com/",
+        "https://riggscustom.com/locations",
+        "https://riggscustom.com/privacy-policy",
+        "https://riggscustom.com/services",
+        "https://riggscustom.com/services/bathroom-remodeling",
+        "https://riggscustom.com/services/commercial-renovation",
+        "https://riggscustom.com/services/flooring",
+        "https://riggscustom.com/services/interior-painting",
+        "https://riggscustom.com/services/kitchen-remodeling",
+        "https://riggscustom.com/terms-and-conditions"
+      ]
+    },
+    {
+      "keyword": "free estimate",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 11,
+      "doc_frequency": 10,
+      "relevance_score": 66.5,
+      "cluster": "estimate",
+      "urls": [
+        "https://riggscustom.com/",
+        "https://riggscustom.com/contact",
+        "https://riggscustom.com/locations",
+        "https://riggscustom.com/privacy-policy",
+        "https://riggscustom.com/services",
+        "https://riggscustom.com/services/bathroom-remodeling",
+        "https://riggscustom.com/services/commercial-renovation",
+        "https://riggscustom.com/services/full-home-renovation",
+        "https://riggscustom.com/services/kitchen-remodeling",
+        "https://riggscustom.com/terms-and-conditions"
+      ]
+    },
+    {
+      "keyword": "remodeling contractor chandler",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 7,
+      "doc_frequency": 7,
+      "relevance_score": 66.41,
+      "cluster": "remodeling",
+      "urls": [
+        "https://riggscustom.com/",
+        "https://riggscustom.com/locations",
+        "https://riggscustom.com/privacy-policy",
+        "https://riggscustom.com/services",
+        "https://riggscustom.com/services/bathroom-remodeling",
+        "https://riggscustom.com/services/kitchen-remodeling",
+        "https://riggscustom.com/terms-and-conditions"
+      ]
+    },
+    {
+      "keyword": "contractor in chandler",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 7,
+      "doc_frequency": 7,
+      "relevance_score": 52.18,
+      "cluster": "contractor",
+      "urls": [
+        "https://riggscustom.com/",
+        "https://riggscustom.com/locations/chandler",
+        "https://riggscustom.com/services/bathroom-remodeling",
+        "https://riggscustom.com/services/commercial-renovation",
+        "https://riggscustom.com/services/flooring",
+        "https://riggscustom.com/services/interior-painting",
+        "https://riggscustom.com/services/kitchen-remodeling"
+      ]
+    },
+    {
+      "keyword": "full home remodeling",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 8,
+      "doc_frequency": 6,
+      "relevance_score": 41.69,
+      "cluster": "remodeling",
+      "urls": [
+        "https://riggscustom.com/",
+        "https://riggscustom.com/locations",
+        "https://riggscustom.com/privacy-policy",
+        "https://riggscustom.com/services",
+        "https://riggscustom.com/services/full-home-renovation",
+        "https://riggscustom.com/terms-and-conditions"
+      ]
+    },
+    {
+      "keyword": "kitchen remodeling",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 7,
+      "doc_frequency": 5,
+      "relevance_score": 30.38,
+      "cluster": "remodeling",
+      "urls": [
+        "https://riggscustom.com/contact",
+        "https://riggscustom.com/locations/chandler",
+        "https://riggscustom.com/locations/phoenix",
+        "https://riggscustom.com/locations/tempe",
+        "https://riggscustom.com/services/kitchen-remodeling"
+      ]
+    },
+    {
+      "keyword": "bathroom renovations",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 7,
+      "doc_frequency": 7,
+      "relevance_score": 28.88,
+      "cluster": "renovations",
+      "urls": [
+        "https://riggscustom.com/contact",
+        "https://riggscustom.com/gallery",
+        "https://riggscustom.com/locations/chandler",
+        "https://riggscustom.com/locations/mesa",
+        "https://riggscustom.com/locations/phoenix",
+        "https://riggscustom.com/locations/queen-creek",
+        "https://riggscustom.com/locations/tempe"
+      ]
+    },
+    {
+      "keyword": "remodeling in chandler",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 6,
+      "doc_frequency": 6,
+      "relevance_score": 28.75,
+      "cluster": "remodeling",
+      "urls": [
+        "https://riggscustom.com/",
+        "https://riggscustom.com/locations",
+        "https://riggscustom.com/locations/chandler",
+        "https://riggscustom.com/privacy-policy",
+        "https://riggscustom.com/services",
+        "https://riggscustom.com/terms-and-conditions"
+      ]
+    },
+    {
+      "keyword": "flooring installation",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 6,
+      "doc_frequency": 4,
+      "relevance_score": 23.0,
+      "cluster": "flooring",
+      "urls": [
+        "https://riggscustom.com/locations/mesa",
+        "https://riggscustom.com/locations/phoenix",
+        "https://riggscustom.com/locations/tempe",
+        "https://riggscustom.com/services/flooring"
+      ]
+    },
+    {
+      "keyword": "custom renovations offers",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 5,
+      "doc_frequency": 5,
+      "relevance_score": 19.41,
+      "cluster": "renovations",
+      "urls": [
+        "https://riggscustom.com/",
+        "https://riggscustom.com/locations",
+        "https://riggscustom.com/privacy-policy",
+        "https://riggscustom.com/services",
+        "https://riggscustom.com/terms-and-conditions"
+      ]
+    },
+    {
+      "keyword": "renovations offers kitchen",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 5,
+      "doc_frequency": 5,
+      "relevance_score": 19.41,
+      "cluster": "renovations",
+      "urls": [
+        "https://riggscustom.com/",
+        "https://riggscustom.com/locations",
+        "https://riggscustom.com/privacy-policy",
+        "https://riggscustom.com/services",
+        "https://riggscustom.com/terms-and-conditions"
+      ]
+    },
+    {
+      "keyword": "today for free",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 5,
+      "doc_frequency": 5,
+      "relevance_score": 19.41,
+      "cluster": "free",
+      "urls": [
+        "https://riggscustom.com/",
+        "https://riggscustom.com/locations",
+        "https://riggscustom.com/privacy-policy",
+        "https://riggscustom.com/services",
+        "https://riggscustom.com/terms-and-conditions"
+      ]
+    },
+    {
+      "keyword": "remodeling services",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 5,
+      "doc_frequency": 3,
+      "relevance_score": 19.25,
+      "cluster": "remodeling",
+      "urls": [
+        "https://riggscustom.com/locations/tempe",
+        "https://riggscustom.com/services",
+        "https://riggscustom.com/services/full-home-renovation"
+      ]
+    },
+    {
+      "keyword": "call today",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 5,
+      "doc_frequency": 5,
+      "relevance_score": 16.88,
+      "cluster": "today",
+      "urls": [
+        "https://riggscustom.com/",
+        "https://riggscustom.com/locations",
+        "https://riggscustom.com/privacy-policy",
+        "https://riggscustom.com/services",
+        "https://riggscustom.com/terms-and-conditions"
+      ]
+    },
+    {
+      "keyword": "nearby areas",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 5,
+      "doc_frequency": 5,
+      "relevance_score": 16.88,
+      "cluster": "nearby",
+      "urls": [
+        "https://riggscustom.com/",
+        "https://riggscustom.com/locations",
+        "https://riggscustom.com/privacy-policy",
+        "https://riggscustom.com/services",
+        "https://riggscustom.com/terms-and-conditions"
+      ]
+    },
+    {
+      "keyword": "offers kitchen",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 5,
+      "doc_frequency": 5,
+      "relevance_score": 16.88,
+      "cluster": "kitchen",
+      "urls": [
+        "https://riggscustom.com/",
+        "https://riggscustom.com/locations",
+        "https://riggscustom.com/privacy-policy",
+        "https://riggscustom.com/services",
+        "https://riggscustom.com/terms-and-conditions"
+      ]
+    },
+    {
+      "keyword": "renovations offers",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 5,
+      "doc_frequency": 5,
+      "relevance_score": 16.88,
+      "cluster": "renovations",
+      "urls": [
+        "https://riggscustom.com/",
+        "https://riggscustom.com/locations",
+        "https://riggscustom.com/privacy-policy",
+        "https://riggscustom.com/services",
+        "https://riggscustom.com/terms-and-conditions"
+      ]
+    },
+    {
+      "keyword": "interior painting",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 5,
+      "doc_frequency": 2,
+      "relevance_score": 15.75,
+      "cluster": "painting",
+      "urls": [
+        "https://riggscustom.com/locations/tempe",
+        "https://riggscustom.com/services/interior-painting"
+      ]
+    },
+    {
+      "keyword": "apache junction",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 4,
+      "doc_frequency": 1,
+      "relevance_score": 11.25,
+      "cluster": "junction",
+      "urls": [
+        "https://riggscustom.com/locations/apache-junction"
+      ]
+    },
+    {
+      "keyword": "queen creek",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 4,
+      "doc_frequency": 1,
+      "relevance_score": 11.25,
+      "cluster": "queen",
+      "urls": [
+        "https://riggscustom.com/locations/queen-creek"
+      ]
+    },
+    {
+      "keyword": "apache junction az",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 3,
+      "doc_frequency": 1,
+      "relevance_score": 10.06,
+      "cluster": "az",
+      "urls": [
+        "https://riggscustom.com/locations/apache-junction"
+      ]
+    },
+    {
+      "keyword": "bathroom remodeling",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 3,
+      "doc_frequency": 1,
+      "relevance_score": 9.38,
+      "cluster": "remodeling",
+      "urls": [
+        "https://riggscustom.com/services/bathroom-remodeling"
+      ]
+    },
+    {
+      "keyword": "commercial renovation",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 3,
+      "doc_frequency": 1,
+      "relevance_score": 9.38,
+      "cluster": "renovation",
+      "urls": [
+        "https://riggscustom.com/services/commercial-renovation"
+      ]
+    },
+    {
+      "keyword": "renovations in chandler",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 3,
+      "doc_frequency": 3,
+      "relevance_score": 9.06,
+      "cluster": "renovations",
+      "urls": [
+        "https://riggscustom.com/services/bathroom-remodeling",
+        "https://riggscustom.com/services/full-home-renovation",
+        "https://riggscustom.com/services/kitchen-remodeling"
+      ]
+    },
+    {
+      "keyword": "gilbert az",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 3,
+      "doc_frequency": 1,
+      "relevance_score": 8.75,
+      "cluster": "az",
+      "urls": [
+        "https://riggscustom.com/locations/gilbert"
+      ]
+    },
+    {
+      "keyword": "junction az",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 3,
+      "doc_frequency": 1,
+      "relevance_score": 8.75,
+      "cluster": "az",
+      "urls": [
+        "https://riggscustom.com/locations/apache-junction"
+      ]
+    },
+    {
+      "keyword": "mesa az",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 3,
+      "doc_frequency": 1,
+      "relevance_score": 8.75,
+      "cluster": "az",
+      "urls": [
+        "https://riggscustom.com/locations/mesa"
+      ]
+    },
+    {
+      "keyword": "scottsdale az",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 3,
+      "doc_frequency": 1,
+      "relevance_score": 8.75,
+      "cluster": "az",
+      "urls": [
+        "https://riggscustom.com/locations/scottsdale"
+      ]
+    },
+    {
+      "keyword": "tanner riggs",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 3,
+      "doc_frequency": 1,
+      "relevance_score": 8.75,
+      "cluster": "riggs",
+      "urls": [
+        "https://riggscustom.com/about"
+      ]
+    },
+    {
+      "keyword": "tempe az",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 3,
+      "doc_frequency": 1,
+      "relevance_score": 8.75,
+      "cluster": "az",
+      "urls": [
+        "https://riggscustom.com/locations/tempe"
+      ]
+    },
+    {
+      "keyword": "bathroom remodeling contractor",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 2,
+      "doc_frequency": 1,
+      "relevance_score": 7.91,
+      "cluster": "remodeling",
+      "urls": [
+        "https://riggscustom.com/services/bathroom-remodeling"
+      ]
+    },
+    {
+      "keyword": "commercial renovation contractor",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 2,
+      "doc_frequency": 1,
+      "relevance_score": 7.91,
+      "cluster": "contractor",
+      "urls": [
+        "https://riggscustom.com/services/commercial-renovation"
+      ]
+    },
+    {
+      "keyword": "flooring installation contractor",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 2,
+      "doc_frequency": 1,
+      "relevance_score": 7.91,
+      "cluster": "contractor",
+      "urls": [
+        "https://riggscustom.com/services/flooring"
+      ]
+    },
+    {
+      "keyword": "interior painting contractor",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 2,
+      "doc_frequency": 1,
+      "relevance_score": 7.91,
+      "cluster": "contractor",
+      "urls": [
+        "https://riggscustom.com/services/interior-painting"
+      ]
+    },
+    {
+      "keyword": "kitchen remodeling contractor",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 2,
+      "doc_frequency": 1,
+      "relevance_score": 7.91,
+      "cluster": "remodeling",
+      "urls": [
+        "https://riggscustom.com/services/kitchen-remodeling"
+      ]
+    },
+    {
+      "keyword": "meet tanner riggs",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 2,
+      "doc_frequency": 1,
+      "relevance_score": 7.91,
+      "cluster": "riggs",
+      "urls": [
+        "https://riggscustom.com/about"
+      ]
+    },
+    {
+      "keyword": "queen creek az",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 2,
+      "doc_frequency": 1,
+      "relevance_score": 7.91,
+      "cluster": "az",
+      "urls": [
+        "https://riggscustom.com/locations/queen-creek"
+      ]
+    },
+    {
+      "keyword": "kitchen remodels",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 3,
+      "doc_frequency": 3,
+      "relevance_score": 7.88,
+      "cluster": "kitchen",
+      "urls": [
+        "https://riggscustom.com/gallery",
+        "https://riggscustom.com/locations/mesa",
+        "https://riggscustom.com/locations/queen-creek"
+      ]
+    },
+    {
+      "keyword": "creek az",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 2,
+      "doc_frequency": 1,
+      "relevance_score": 6.88,
+      "cluster": "az",
+      "urls": [
+        "https://riggscustom.com/locations/queen-creek"
+      ]
+    },
+    {
+      "keyword": "installation contractor",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 2,
+      "doc_frequency": 1,
+      "relevance_score": 6.88,
+      "cluster": "contractor",
+      "urls": [
+        "https://riggscustom.com/services/flooring"
+      ]
+    },
+    {
+      "keyword": "meet tanner",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 2,
+      "doc_frequency": 1,
+      "relevance_score": 6.88,
+      "cluster": "tanner",
+      "urls": [
+        "https://riggscustom.com/about"
+      ]
+    },
+    {
+      "keyword": "painting contractor",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 2,
+      "doc_frequency": 1,
+      "relevance_score": 6.88,
+      "cluster": "contractor",
+      "urls": [
+        "https://riggscustom.com/services/interior-painting"
+      ]
+    },
+    {
+      "keyword": "phoenix az",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 2,
+      "doc_frequency": 1,
+      "relevance_score": 6.88,
+      "cluster": "az",
+      "urls": [
+        "https://riggscustom.com/locations/phoenix"
+      ]
+    },
+    {
+      "keyword": "renovation contractor",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 2,
+      "doc_frequency": 1,
+      "relevance_score": 6.88,
+      "cluster": "contractor",
+      "urls": [
+        "https://riggscustom.com/services/commercial-renovation"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "question": "How does custom renovations work?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://riggscustom.com/",
+        "https://riggscustom.com/about",
+        "https://riggscustom.com/contact",
+        "https://riggscustom.com/gallery",
+        "https://riggscustom.com/locations",
+        "https://riggscustom.com/locations/apache-junction",
+        "https://riggscustom.com/locations/chandler",
+        "https://riggscustom.com/locations/gilbert",
+        "https://riggscustom.com/locations/mesa",
+        "https://riggscustom.com/locations/phoenix",
+        "https://riggscustom.com/locations/queen-creek",
+        "https://riggscustom.com/locations/scottsdale",
+        "https://riggscustom.com/locations/tempe",
+        "https://riggscustom.com/privacy-policy",
+        "https://riggscustom.com/services",
+        "https://riggscustom.com/services/bathroom-remodeling",
+        "https://riggscustom.com/services/commercial-renovation",
+        "https://riggscustom.com/services/flooring",
+        "https://riggscustom.com/services/full-home-renovation",
+        "https://riggscustom.com/services/interior-painting",
+        "https://riggscustom.com/services/kitchen-remodeling",
+        "https://riggscustom.com/terms-and-conditions",
+        "https://riggscustom.com/testimonials"
+      ]
+    },
+    {
+      "question": "How does riggs custom renovations work?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://riggscustom.com/",
+        "https://riggscustom.com/about",
+        "https://riggscustom.com/contact",
+        "https://riggscustom.com/gallery",
+        "https://riggscustom.com/locations",
+        "https://riggscustom.com/locations/apache-junction",
+        "https://riggscustom.com/locations/chandler",
+        "https://riggscustom.com/locations/gilbert",
+        "https://riggscustom.com/locations/mesa",
+        "https://riggscustom.com/locations/phoenix",
+        "https://riggscustom.com/locations/queen-creek",
+        "https://riggscustom.com/locations/scottsdale",
+        "https://riggscustom.com/locations/tempe",
+        "https://riggscustom.com/privacy-policy",
+        "https://riggscustom.com/services",
+        "https://riggscustom.com/services/bathroom-remodeling",
+        "https://riggscustom.com/services/commercial-renovation",
+        "https://riggscustom.com/services/flooring",
+        "https://riggscustom.com/services/full-home-renovation",
+        "https://riggscustom.com/services/interior-painting",
+        "https://riggscustom.com/services/kitchen-remodeling",
+        "https://riggscustom.com/terms-and-conditions",
+        "https://riggscustom.com/testimonials"
+      ]
+    },
+    {
+      "question": "How does riggs custom work?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://riggscustom.com/",
+        "https://riggscustom.com/about",
+        "https://riggscustom.com/contact",
+        "https://riggscustom.com/gallery",
+        "https://riggscustom.com/locations",
+        "https://riggscustom.com/locations/apache-junction",
+        "https://riggscustom.com/locations/chandler",
+        "https://riggscustom.com/locations/gilbert",
+        "https://riggscustom.com/locations/mesa",
+        "https://riggscustom.com/locations/phoenix",
+        "https://riggscustom.com/locations/queen-creek",
+        "https://riggscustom.com/locations/scottsdale",
+        "https://riggscustom.com/locations/tempe",
+        "https://riggscustom.com/privacy-policy",
+        "https://riggscustom.com/services",
+        "https://riggscustom.com/services/bathroom-remodeling",
+        "https://riggscustom.com/services/commercial-renovation",
+        "https://riggscustom.com/services/flooring",
+        "https://riggscustom.com/services/full-home-renovation",
+        "https://riggscustom.com/services/interior-painting",
+        "https://riggscustom.com/services/kitchen-remodeling",
+        "https://riggscustom.com/terms-and-conditions",
+        "https://riggscustom.com/testimonials"
+      ]
+    },
+    {
+      "question": "What is custom renovations?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://riggscustom.com/",
+        "https://riggscustom.com/about",
+        "https://riggscustom.com/contact",
+        "https://riggscustom.com/gallery",
+        "https://riggscustom.com/locations",
+        "https://riggscustom.com/locations/apache-junction",
+        "https://riggscustom.com/locations/chandler",
+        "https://riggscustom.com/locations/gilbert",
+        "https://riggscustom.com/locations/mesa",
+        "https://riggscustom.com/locations/phoenix",
+        "https://riggscustom.com/locations/queen-creek",
+        "https://riggscustom.com/locations/scottsdale",
+        "https://riggscustom.com/locations/tempe",
+        "https://riggscustom.com/privacy-policy",
+        "https://riggscustom.com/services",
+        "https://riggscustom.com/services/bathroom-remodeling",
+        "https://riggscustom.com/services/commercial-renovation",
+        "https://riggscustom.com/services/flooring",
+        "https://riggscustom.com/services/full-home-renovation",
+        "https://riggscustom.com/services/interior-painting",
+        "https://riggscustom.com/services/kitchen-remodeling",
+        "https://riggscustom.com/terms-and-conditions",
+        "https://riggscustom.com/testimonials"
+      ]
+    },
+    {
+      "question": "What is riggs custom renovations?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://riggscustom.com/",
+        "https://riggscustom.com/about",
+        "https://riggscustom.com/contact",
+        "https://riggscustom.com/gallery",
+        "https://riggscustom.com/locations",
+        "https://riggscustom.com/locations/apache-junction",
+        "https://riggscustom.com/locations/chandler",
+        "https://riggscustom.com/locations/gilbert",
+        "https://riggscustom.com/locations/mesa",
+        "https://riggscustom.com/locations/phoenix",
+        "https://riggscustom.com/locations/queen-creek",
+        "https://riggscustom.com/locations/scottsdale",
+        "https://riggscustom.com/locations/tempe",
+        "https://riggscustom.com/privacy-policy",
+        "https://riggscustom.com/services",
+        "https://riggscustom.com/services/bathroom-remodeling",
+        "https://riggscustom.com/services/commercial-renovation",
+        "https://riggscustom.com/services/flooring",
+        "https://riggscustom.com/services/full-home-renovation",
+        "https://riggscustom.com/services/interior-painting",
+        "https://riggscustom.com/services/kitchen-remodeling",
+        "https://riggscustom.com/terms-and-conditions",
+        "https://riggscustom.com/testimonials"
+      ]
+    },
+    {
+      "question": "What is riggs custom?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://riggscustom.com/",
+        "https://riggscustom.com/about",
+        "https://riggscustom.com/contact",
+        "https://riggscustom.com/gallery",
+        "https://riggscustom.com/locations",
+        "https://riggscustom.com/locations/apache-junction",
+        "https://riggscustom.com/locations/chandler",
+        "https://riggscustom.com/locations/gilbert",
+        "https://riggscustom.com/locations/mesa",
+        "https://riggscustom.com/locations/phoenix",
+        "https://riggscustom.com/locations/queen-creek",
+        "https://riggscustom.com/locations/scottsdale",
+        "https://riggscustom.com/locations/tempe",
+        "https://riggscustom.com/privacy-policy",
+        "https://riggscustom.com/services",
+        "https://riggscustom.com/services/bathroom-remodeling",
+        "https://riggscustom.com/services/commercial-renovation",
+        "https://riggscustom.com/services/flooring",
+        "https://riggscustom.com/services/full-home-renovation",
+        "https://riggscustom.com/services/interior-painting",
+        "https://riggscustom.com/services/kitchen-remodeling",
+        "https://riggscustom.com/terms-and-conditions",
+        "https://riggscustom.com/testimonials"
+      ]
+    },
+    {
+      "question": "How does remodeling contractor work?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://riggscustom.com/",
+        "https://riggscustom.com/locations",
+        "https://riggscustom.com/locations/apache-junction",
+        "https://riggscustom.com/locations/chandler",
+        "https://riggscustom.com/locations/gilbert",
+        "https://riggscustom.com/locations/mesa",
+        "https://riggscustom.com/locations/phoenix",
+        "https://riggscustom.com/locations/queen-creek",
+        "https://riggscustom.com/locations/scottsdale",
+        "https://riggscustom.com/privacy-policy",
+        "https://riggscustom.com/services",
+        "https://riggscustom.com/services/bathroom-remodeling",
+        "https://riggscustom.com/services/kitchen-remodeling",
+        "https://riggscustom.com/terms-and-conditions"
+      ]
+    },
+    {
+      "question": "What is remodeling contractor?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://riggscustom.com/",
+        "https://riggscustom.com/locations",
+        "https://riggscustom.com/locations/apache-junction",
+        "https://riggscustom.com/locations/chandler",
+        "https://riggscustom.com/locations/gilbert",
+        "https://riggscustom.com/locations/mesa",
+        "https://riggscustom.com/locations/phoenix",
+        "https://riggscustom.com/locations/queen-creek",
+        "https://riggscustom.com/locations/scottsdale",
+        "https://riggscustom.com/privacy-policy",
+        "https://riggscustom.com/services",
+        "https://riggscustom.com/services/bathroom-remodeling",
+        "https://riggscustom.com/services/kitchen-remodeling",
+        "https://riggscustom.com/terms-and-conditions"
+      ]
+    },
+    {
+      "question": "How does chandler az work?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://riggscustom.com/",
+        "https://riggscustom.com/locations",
+        "https://riggscustom.com/locations/chandler",
+        "https://riggscustom.com/privacy-policy",
+        "https://riggscustom.com/services",
+        "https://riggscustom.com/services/bathroom-remodeling",
+        "https://riggscustom.com/services/commercial-renovation",
+        "https://riggscustom.com/services/flooring",
+        "https://riggscustom.com/services/full-home-renovation",
+        "https://riggscustom.com/services/interior-painting",
+        "https://riggscustom.com/services/kitchen-remodeling",
+        "https://riggscustom.com/terms-and-conditions"
+      ]
+    },
+    {
+      "question": "What is chandler az?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://riggscustom.com/",
+        "https://riggscustom.com/locations",
+        "https://riggscustom.com/locations/chandler",
+        "https://riggscustom.com/privacy-policy",
+        "https://riggscustom.com/services",
+        "https://riggscustom.com/services/bathroom-remodeling",
+        "https://riggscustom.com/services/commercial-renovation",
+        "https://riggscustom.com/services/flooring",
+        "https://riggscustom.com/services/full-home-renovation",
+        "https://riggscustom.com/services/interior-painting",
+        "https://riggscustom.com/services/kitchen-remodeling",
+        "https://riggscustom.com/terms-and-conditions"
+      ]
+    },
+    {
+      "question": "How does contractor chandler az work?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://riggscustom.com/",
+        "https://riggscustom.com/locations",
+        "https://riggscustom.com/privacy-policy",
+        "https://riggscustom.com/services",
+        "https://riggscustom.com/services/bathroom-remodeling",
+        "https://riggscustom.com/services/commercial-renovation",
+        "https://riggscustom.com/services/flooring",
+        "https://riggscustom.com/services/interior-painting",
+        "https://riggscustom.com/services/kitchen-remodeling",
+        "https://riggscustom.com/terms-and-conditions"
+      ]
+    },
+    {
+      "question": "How does contractor chandler work?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://riggscustom.com/",
+        "https://riggscustom.com/locations",
+        "https://riggscustom.com/privacy-policy",
+        "https://riggscustom.com/services",
+        "https://riggscustom.com/services/bathroom-remodeling",
+        "https://riggscustom.com/services/commercial-renovation",
+        "https://riggscustom.com/services/flooring",
+        "https://riggscustom.com/services/interior-painting",
+        "https://riggscustom.com/services/kitchen-remodeling",
+        "https://riggscustom.com/terms-and-conditions"
+      ]
+    },
+    {
+      "question": "How does free estimate work?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://riggscustom.com/",
+        "https://riggscustom.com/contact",
+        "https://riggscustom.com/locations",
+        "https://riggscustom.com/privacy-policy",
+        "https://riggscustom.com/services",
+        "https://riggscustom.com/services/bathroom-remodeling",
+        "https://riggscustom.com/services/commercial-renovation",
+        "https://riggscustom.com/services/full-home-renovation",
+        "https://riggscustom.com/services/kitchen-remodeling",
+        "https://riggscustom.com/terms-and-conditions"
+      ]
+    },
+    {
+      "question": "What is contractor chandler az?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://riggscustom.com/",
+        "https://riggscustom.com/locations",
+        "https://riggscustom.com/privacy-policy",
+        "https://riggscustom.com/services",
+        "https://riggscustom.com/services/bathroom-remodeling",
+        "https://riggscustom.com/services/commercial-renovation",
+        "https://riggscustom.com/services/flooring",
+        "https://riggscustom.com/services/interior-painting",
+        "https://riggscustom.com/services/kitchen-remodeling",
+        "https://riggscustom.com/terms-and-conditions"
+      ]
+    },
+    {
+      "question": "What is contractor chandler?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://riggscustom.com/",
+        "https://riggscustom.com/locations",
+        "https://riggscustom.com/privacy-policy",
+        "https://riggscustom.com/services",
+        "https://riggscustom.com/services/bathroom-remodeling",
+        "https://riggscustom.com/services/commercial-renovation",
+        "https://riggscustom.com/services/flooring",
+        "https://riggscustom.com/services/interior-painting",
+        "https://riggscustom.com/services/kitchen-remodeling",
+        "https://riggscustom.com/terms-and-conditions"
+      ]
+    },
+    {
+      "question": "What is free estimate?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://riggscustom.com/",
+        "https://riggscustom.com/contact",
+        "https://riggscustom.com/locations",
+        "https://riggscustom.com/privacy-policy",
+        "https://riggscustom.com/services",
+        "https://riggscustom.com/services/bathroom-remodeling",
+        "https://riggscustom.com/services/commercial-renovation",
+        "https://riggscustom.com/services/full-home-renovation",
+        "https://riggscustom.com/services/kitchen-remodeling",
+        "https://riggscustom.com/terms-and-conditions"
+      ]
+    },
+    {
+      "question": "WHAT ARIZONA HOMEOWNERS SAY ABOUT RIGGS?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://riggscustom.com/testimonials"
+      ]
+    }
+  ],
+  "cannibalization_candidates": [
+    {
+      "phrase": "riggs custom",
+      "page_count": 21,
+      "urls": [
+        "https://riggscustom.com/",
+        "https://riggscustom.com/about",
+        "https://riggscustom.com/contact",
+        "https://riggscustom.com/gallery",
+        "https://riggscustom.com/locations",
+        "https://riggscustom.com/locations/apache-junction",
+        "https://riggscustom.com/locations/chandler",
+        "https://riggscustom.com/locations/gilbert",
+        "https://riggscustom.com/locations/mesa",
+        "https://riggscustom.com/locations/phoenix",
+        "https://riggscustom.com/locations/queen-creek",
+        "https://riggscustom.com/locations/scottsdale",
+        "https://riggscustom.com/locations/tempe",
+        "https://riggscustom.com/privacy-policy",
+        "https://riggscustom.com/services",
+        "https://riggscustom.com/services/bathroom-remodeling",
+        "https://riggscustom.com/services/full-home-renovation",
+        "https://riggscustom.com/services/interior-painting",
+        "https://riggscustom.com/services/kitchen-remodeling",
+        "https://riggscustom.com/terms-and-conditions",
+        "https://riggscustom.com/testimonials"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "chandler az",
+      "page_count": 12,
+      "urls": [
+        "https://riggscustom.com/",
+        "https://riggscustom.com/locations",
+        "https://riggscustom.com/locations/chandler",
+        "https://riggscustom.com/privacy-policy",
+        "https://riggscustom.com/services",
+        "https://riggscustom.com/services/bathroom-remodeling",
+        "https://riggscustom.com/services/commercial-renovation",
+        "https://riggscustom.com/services/flooring",
+        "https://riggscustom.com/services/full-home-renovation",
+        "https://riggscustom.com/services/interior-painting",
+        "https://riggscustom.com/services/kitchen-remodeling",
+        "https://riggscustom.com/terms-and-conditions"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "custom renovations",
+      "page_count": 12,
+      "urls": [
+        "https://riggscustom.com/about",
+        "https://riggscustom.com/contact",
+        "https://riggscustom.com/gallery",
+        "https://riggscustom.com/locations/apache-junction",
+        "https://riggscustom.com/locations/chandler",
+        "https://riggscustom.com/locations/gilbert",
+        "https://riggscustom.com/locations/mesa",
+        "https://riggscustom.com/locations/phoenix",
+        "https://riggscustom.com/locations/queen-creek",
+        "https://riggscustom.com/locations/scottsdale",
+        "https://riggscustom.com/locations/tempe",
+        "https://riggscustom.com/testimonials"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "riggs custom renovations",
+      "page_count": 12,
+      "urls": [
+        "https://riggscustom.com/about",
+        "https://riggscustom.com/contact",
+        "https://riggscustom.com/gallery",
+        "https://riggscustom.com/locations/apache-junction",
+        "https://riggscustom.com/locations/chandler",
+        "https://riggscustom.com/locations/gilbert",
+        "https://riggscustom.com/locations/mesa",
+        "https://riggscustom.com/locations/phoenix",
+        "https://riggscustom.com/locations/queen-creek",
+        "https://riggscustom.com/locations/scottsdale",
+        "https://riggscustom.com/locations/tempe",
+        "https://riggscustom.com/testimonials"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "contractor chandler",
+      "page_count": 10,
+      "urls": [
+        "https://riggscustom.com/",
+        "https://riggscustom.com/locations",
+        "https://riggscustom.com/privacy-policy",
+        "https://riggscustom.com/services",
+        "https://riggscustom.com/services/bathroom-remodeling",
+        "https://riggscustom.com/services/commercial-renovation",
+        "https://riggscustom.com/services/flooring",
+        "https://riggscustom.com/services/interior-painting",
+        "https://riggscustom.com/services/kitchen-remodeling",
+        "https://riggscustom.com/terms-and-conditions"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "contractor chandler az",
+      "page_count": 10,
+      "urls": [
+        "https://riggscustom.com/",
+        "https://riggscustom.com/locations",
+        "https://riggscustom.com/privacy-policy",
+        "https://riggscustom.com/services",
+        "https://riggscustom.com/services/bathroom-remodeling",
+        "https://riggscustom.com/services/commercial-renovation",
+        "https://riggscustom.com/services/flooring",
+        "https://riggscustom.com/services/interior-painting",
+        "https://riggscustom.com/services/kitchen-remodeling",
+        "https://riggscustom.com/terms-and-conditions"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "remodeling contractor",
+      "page_count": 7,
+      "urls": [
+        "https://riggscustom.com/",
+        "https://riggscustom.com/locations",
+        "https://riggscustom.com/privacy-policy",
+        "https://riggscustom.com/services",
+        "https://riggscustom.com/services/bathroom-remodeling",
+        "https://riggscustom.com/services/kitchen-remodeling",
+        "https://riggscustom.com/terms-and-conditions"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "remodeling contractor chandler",
+      "page_count": 7,
+      "urls": [
+        "https://riggscustom.com/",
+        "https://riggscustom.com/locations",
+        "https://riggscustom.com/privacy-policy",
+        "https://riggscustom.com/services",
+        "https://riggscustom.com/services/bathroom-remodeling",
+        "https://riggscustom.com/services/kitchen-remodeling",
+        "https://riggscustom.com/terms-and-conditions"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "contractor in chandler",
+      "page_count": 6,
+      "urls": [
+        "https://riggscustom.com/",
+        "https://riggscustom.com/services/bathroom-remodeling",
+        "https://riggscustom.com/services/commercial-renovation",
+        "https://riggscustom.com/services/flooring",
+        "https://riggscustom.com/services/interior-painting",
+        "https://riggscustom.com/services/kitchen-remodeling"
+      ],
+      "matched_in": [
+        "h1"
+      ]
+    },
+    {
+      "phrase": "remodeling services",
+      "page_count": 2,
+      "urls": [
+        "https://riggscustom.com/services",
+        "https://riggscustom.com/services/full-home-renovation"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+HTTP/1.1 200 Connection Established
+
+HTTP/2 200 
+date: Tue, 29 Dec 2026 04:42:35 GMT
+content-type: text/html; charset=utf-8
+set-cookie: __cf_bm=3neTAytR1CVd5Wu_4fNWJbEazZ2TF9NMkOYZdd802pw-1798519355.283668-1.0.1.1-nuK1qF1t0Nx1lgXF460uTLsx.rvbuobSt68CjTp4Cb_UnUshX.eAQweGk.pV6oER9em3HR4RvyfIcglZR99AfBDe7dHOtezDbKQyzhWHFVtxZxHWrkYCL.GKtvfBYCwK; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=riggscustom.com; Expires=Tue, 29 Dec 2026 05:12:35 GMT
+server: cloudflare
+cf-ray: a71623928c3180b3-IAD
+

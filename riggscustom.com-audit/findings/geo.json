@@ -1,0 +1,433 @@
+{
+ "category": "AI Search Readiness",
+ "score": 50,
+ "dimensions": {
+  "citability": 52,
+  "structural_readability": 66,
+  "multimodal": 40,
+  "authority_brand": 30,
+  "technical_accessibility": 58
+ },
+ "what_works": [
+  "Server-rendered HTML: page text and JSON-LD are present without JavaScript",
+  "robots.txt allows all crawlers including OAI-SearchBot, Claude-SearchBot, PerplexityBot; homepage returned 200 and identical size to curl requests with AI bot user-agent strings (indicative only, not from real bot IPs)",
+  "Consistent phone (480) 463-6651 and ROC #359112 across pages",
+  "Named founder with a specific biography",
+  "One H1 per page; service pages have question-style FAQs with short direct answers and matching FAQPage JSON-LD",
+  "Images have alt text",
+  "No hidden AI-directed instructions seen in the text reviewed"
+ ],
+ "findings": [
+  {
+   "title": "Canonical tags point 16 pages to the homepage",
+   "severity": "Critical",
+   "description": "Server HTML of /about, /services, /gallery, /testimonials, /contact, /locations, all 8 /locations/*, /privacy-policy and /terms-and-conditions declares canonical https://riggscustom.com/ (raw/crawl-summary.json raw_canonical). Search indexes that ground AI answers may drop these pages, including all city pages.",
+   "recommendation": "Emit a self-referencing canonical on every page.",
+   "effort": "Low",
+   "surface": "Codebase/CMS",
+   "verify_check": "curl each sitemap URL; canonical equals the URL"
+  },
+  {
+   "title": "Identical testimonials relabelled by city on all 8 location pages",
+   "severity": "High",
+   "description": "The same two quotes ('Sarah & Mike T.' kitchen; 'David R.' bathroom) appear on all 8 /locations/* raw pages, each attributed to that page's city (Gilbert, Chandler, Mesa, Tempe, Scottsdale, Queen Creek, Apache Junction, Phoenix). /testimonials places Sarah & Mike T. in Gilbert. This is a factual-accuracy and consumer-trust problem.",
+   "recommendation": "Owner to confirm each testimonial and the customer's real city; show it once with the true city and remove the rest.",
+   "effort": "Low",
+   "surface": "Codebase/CMS",
+   "verify_check": "Each quote carries one city across the whole site"
+  },
+  {
+   "title": "Email links open a Gmail address while showing info@riggscustom.com",
+   "severity": "High",
+   "description": "23 of 23 pages carry mailto:riggscustomrenovations@gmail.com; the header anchor in home.raw.html displays 'info@riggscustom.com' but links to the Gmail address. Each page also has a mailto:info@riggscustom.com. JSON-LD uses info@. TO CONFIRM which inbox is canonical.",
+   "recommendation": "Use one address for both link and text, preferably the domain address once confirmed to receive mail.",
+   "effort": "Low",
+   "surface": "Codebase/CMS",
+   "verify_check": "grep mailto: returns one address"
+  },
+  {
+   "title": "Brand is not surfaced for brand or local queries in the proxy check",
+   "severity": "High",
+   "description": "0 of 6 queries named the business or cited riggscustom.com (see queries). Brand queries returned similarly named firms (Riggs Construction, Riggs Restoration & Remodeling in Mesa, Riggs Custom Builders in Greenville SC). A supplementary search with the exact quoted name did find the site.",
+   "recommendation": "Build corroborating third-party profiles (Google Business Profile, BBB, Yelp, Houzz, Facebook, Instagram) with identical name, phone, address policy and URL; use the full name 'Riggs Custom Renovations' consistently. No change guarantees AI mentions.",
+   "effort": "High",
+   "surface": "Off-Site Accounts",
+   "verify_check": "Re-run the same 6 queries on 2027-01-28"
+  },
+  {
+   "title": "Entity graph is thin: sameAs lists only BBB",
+   "severity": "High",
+   "description": "Organization and HomeAndConstructionBusiness sameAs contain only the BBB URL, while the site links to Google Maps, Facebook and Instagram. No hasMap, no license identifier in JSON-LD. Non-home/service pages other than location pages have no JSON-LD; location pages use 'Riggs Custom Renovations' while home/service use '... LLC'.",
+   "recommendation": "Add the confirmed Facebook and Instagram URLs to sameAs (without fbclid), add hasMap with the Maps URL, ROC #359112 as identifier, one consistent name plus alternateName, and reuse the same @id sitewide.",
+   "effort": "Low",
+   "surface": "Codebase/CMS",
+   "verify_check": "Validate JSON-LD on home; sameAs lists all live profiles"
+  },
+  {
+   "title": "Experience and volume claims are not reconciled with the license record surfaced off-site",
+   "severity": "High",
+   "description": "Site says '15+ Years Experience' and 'Hundreds of Projects'; about page says Tanner started in construction at 15 and spent 8 years in project management (personal experience, not company age). A third-party directory (designingidea.com, seen via search summary, not fetched) reports 'AZ licensed since 2025', CR-61, expiring 2027-05-31. TO CONFIRM.",
+   "recommendation": "Owner to verify with AZ ROC; word claims precisely (e.g. founder's years in construction vs company founding year) and only publish project counts that can be substantiated. Confirm the license class covers the advertised full-home and commercial work.",
+   "effort": "Low",
+   "surface": "Codebase/CMS",
+   "verify_check": "Claims match AZ ROC record and owner documentation"
+  },
+  {
+   "title": "Location pages are templated with little city-specific information",
+   "severity": "Medium",
+   "description": "About 55% of sentences are identical between any two location pages; e.g. 'historic neighborhood or newer development' boilerplate is city-swapped. Little unique, citable local fact.",
+   "recommendation": "Add real local content per city (completed projects with photos, permit process links, neighborhoods actually served). Consolidate pages that cannot be differentiated.",
+   "effort": "High",
+   "surface": "Codebase/CMS",
+   "verify_check": "Each city page has unique project and process facts"
+  },
+  {
+   "title": "Little quotable, specific information for buyer questions",
+   "severity": "Medium",
+   "description": "No page gives price ranges, cost drivers, or process steps; the only concrete numbers found are timelines (bathroom 3-4 weeks, kitchen 6-8 weeks), a 2-year labor warranty, 24-hour reply and ROC number. The longest paragraphs are 50-96 words and most H2s are slogans rather than questions. The cost query was answered by other firms and marketplaces.",
+   "recommendation": "Add direct-answer sections (40-60 word answer first) for cost, timeline, permits and warranty on service pages, using the company's own confirmed data.",
+   "effort": "Medium",
+   "surface": "Codebase/CMS",
+   "verify_check": "Service pages answer cost and permit questions with owner-verified figures"
+  },
+  {
+   "title": "Absolute and superlative claims",
+   "severity": "Medium",
+   "description": "'guarantees your shower will never leak' (bathroom FAQ and JSON-LD) alongside a 2-year labor warranty; 'leading kitchen remodel contractor' and 'premier remodeling contractor' with no support.",
+   "recommendation": "Replace with verifiable statements (waterproofing system used, warranty terms).",
+   "effort": "Low",
+   "surface": "Codebase/CMS",
+   "verify_check": "No unqualified guarantee or unsupported ranking claim"
+  },
+  {
+   "title": "No authorship or dates",
+   "severity": "Low",
+   "description": "No datePublished/dateModified in any raw page; sitemap has no lastmod. The founder is named (Tanner Riggs), which is a strength. Person has no sameAs or job title.",
+   "recommendation": "Add Person jobTitle/url to the founder node and accurate dateModified/lastmod.",
+   "effort": "Low",
+   "surface": "Codebase/CMS",
+   "verify_check": "Founder node and lastmod present"
+  },
+  {
+   "title": "No video or off-site proof of work found",
+   "severity": "Low",
+   "description": "No YouTube channel or video embed observed; reviews widget is an iframe (home.html, links.riggscustom.com) whose content is not in server HTML. Images have alt text.",
+   "recommendation": "Publish real project walk-through videos and link them; keep key review text in HTML with true attribution.",
+   "effort": "High",
+   "surface": "Off-Site Accounts",
+   "verify_check": "Video profile exists and is linked"
+  },
+  {
+   "title": "Instagram link carries a tracking parameter",
+   "severity": "Low",
+   "description": "The site links instagram.com/riggscustomreno?fbclid=...",
+   "recommendation": "Use the clean profile URL.",
+   "effort": "Low",
+   "surface": "Codebase/CMS",
+   "verify_check": "No fbclid in links"
+  },
+  {
+   "title": "robots.txt has no Sitemap line",
+   "severity": "Low",
+   "description": "raw/robots.txt allows all agents; no AI-specific rules and no Sitemap directive. OAI-SearchBot, Claude-SearchBot and PerplexityBot are allowed via '*'.",
+   "recommendation": "Apply fixes/03-robots-or-llms.txt.",
+   "effort": "Low",
+   "surface": "Hosting/DNS",
+   "verify_check": "robots.txt contains Sitemap:"
+  },
+  {
+   "title": "llms.txt is missing",
+   "severity": "Info",
+   "description": "/llms.txt returns 404 (checked live). Optional; no Google Search ranking weight.",
+   "recommendation": "Optional: publish the draft after confirming TO CONFIRM items.",
+   "effort": "Low",
+   "surface": "Hosting/DNS",
+   "verify_check": "GET /llms.txt returns 200 text/plain"
+  },
+  {
+   "title": "Self-serving Review markup",
+   "severity": "Info",
+   "description": "Home and service pages mark up first-party testimonials as Review of the business; not eligible for review rich results.",
+   "recommendation": "Remove the Review node or keep only if genuine, without expecting stars.",
+   "effort": "Low",
+   "surface": "Codebase/CMS",
+   "verify_check": "No self-serving Review node"
+  }
+ ],
+ "notes": [
+  "Heuristic checklist score, not a predicted citation rate. No paid visibility tool data.",
+  "bbb.org, buildzoom.com, bestofarizona.net could not be fetched (network settings); third-party facts come from search summaries and are unverified.",
+  "Correction to audit context: '18+' is an age requirement, not years of experience.",
+  "GPTBot/ClaudeBot (training) are also allowed via '*'; blocking them is an optional business choice and does not govern search citation."
+ ],
+ "assistant_visibility": {
+  "tested_date": "2026-12-29",
+  "recheck_date": "2027-01-28",
+  "method": "Search & Entity Grounding Check (WebSearch Proxy)",
+  "disclaimer": "Point-in-time proxy check using the WebSearch tool (US-only), not a live ChatGPT, Perplexity, Gemini or AI Overviews measurement. Results vary by model, session and location; directional only. Sources are as returned by the tool.",
+  "queries": [
+   {
+    "query": "Riggs Custom Renovations",
+    "query_type": "Brand",
+    "appeared": false,
+    "brand_mentioned": false,
+    "domain_cited": false,
+    "site_cited": false,
+    "sources_cited": [
+     "homeadvisor.com/rated.RiggsConstruction.37749676.html",
+     "homeadvisor.com/rated.RiggsRenovating.161359866.html",
+     "guildquality.com/RiggsMartin",
+     "angi.com/.../riggs-remodeling-reviews-308522.htm",
+     "buildzoom.com/contractor/riggs-restoration-remodeling"
+    ],
+    "top_sources": [
+     "homeadvisor.com/rated.RiggsConstruction.37749676.html",
+     "homeadvisor.com/rated.RiggsRenovating.161359866.html",
+     "guildquality.com/RiggsMartin",
+     "angi.com/.../riggs-remodeling-reviews-308522.htm",
+     "buildzoom.com/contractor/riggs-restoration-remodeling"
+    ],
+    "factual_errors": "None observed",
+    "notes": "Only similarly named businesses; answer said no business by this name was found."
+   },
+   {
+    "query": "Riggs Custom Renovations Chandler AZ",
+    "query_type": "Brand",
+    "appeared": false,
+    "brand_mentioned": false,
+    "domain_cited": false,
+    "site_cited": false,
+    "sources_cited": [
+     "buildzoom.com/contractor/riggs-restoration-remodeling",
+     "homeguide.com/az/chandler/home-remodeling",
+     "phxhomeremodeling.com/general-contractor-chandler-az/",
+     "homeadvisor.com/rated.RiggsConstruction.37749676.html",
+     "bbb.org/us/az/chandler/category/home-renovation"
+    ],
+    "top_sources": [
+     "buildzoom.com/contractor/riggs-restoration-remodeling",
+     "homeguide.com/az/chandler/home-remodeling",
+     "phxhomeremodeling.com/general-contractor-chandler-az/",
+     "homeadvisor.com/rated.RiggsConstruction.37749676.html",
+     "bbb.org/us/az/chandler/category/home-renovation"
+    ],
+    "factual_errors": "None observed",
+    "notes": "Not found; possible confusion with Riggs Restoration & Remodeling (Mesa)."
+   },
+   {
+    "query": "kitchen remodeling Chandler AZ",
+    "query_type": "Category",
+    "appeared": false,
+    "brand_mentioned": false,
+    "domain_cited": false,
+    "site_cited": false,
+    "sources_cited": [
+     "phxhomeremodeling.com/kitchen-remodel-in-chandler/",
+     "bbb.org/us/az/chandler/category/kitchen-remodel",
+     "match.angi.com",
+     "homeadvisor.com",
+     "homeguide.com/az/chandler/kitchen-remodeling"
+    ],
+    "top_sources": [
+     "phxhomeremodeling.com/kitchen-remodel-in-chandler/",
+     "bbb.org/us/az/chandler/category/kitchen-remodel",
+     "match.angi.com",
+     "homeadvisor.com",
+     "homeguide.com/az/chandler/kitchen-remodeling"
+    ],
+    "factual_errors": "None observed",
+    "notes": "Phoenix Home Remodeling and directories dominate."
+   },
+   {
+    "query": "bathroom remodel Gilbert AZ",
+    "query_type": "Category",
+    "appeared": false,
+    "brand_mentioned": false,
+    "domain_cited": false,
+    "site_cited": false,
+    "sources_cited": [
+     "thumbtack.com/az/gilbert/bathroom-remodeling",
+     "thisoldhouse.com/near-me/arizona/gilbert/bathroom-remodeling",
+     "phxhomeremodeling.com",
+     "homeguide.com/az/gilbert/bathroom-remodeling",
+     "homeadvisor.com"
+    ],
+    "top_sources": [
+     "thumbtack.com/az/gilbert/bathroom-remodeling",
+     "thisoldhouse.com/near-me/arizona/gilbert/bathroom-remodeling",
+     "phxhomeremodeling.com",
+     "homeguide.com/az/gilbert/bathroom-remodeling",
+     "homeadvisor.com"
+    ],
+    "factual_errors": "None observed",
+    "notes": "Not present."
+   },
+   {
+    "query": "home remodeling contractor Chandler",
+    "query_type": "Use-Case",
+    "appeared": false,
+    "brand_mentioned": false,
+    "domain_cited": false,
+    "site_cited": false,
+    "sources_cited": [
+     "angi.com/companylist/us/az/chandler",
+     "thumbtack.com/az/chandler/remodeling-contractors",
+     "houzz.com",
+     "phxhomeremodeling.com",
+     "homeguide.com/az/chandler/home-remodeling"
+    ],
+    "top_sources": [
+     "angi.com/companylist/us/az/chandler",
+     "thumbtack.com/az/chandler/remodeling-contractors",
+     "houzz.com",
+     "phxhomeremodeling.com",
+     "homeguide.com/az/chandler/home-remodeling"
+    ],
+    "factual_errors": "None observed",
+    "notes": "Not present."
+   },
+   {
+    "query": "how much does a bathroom remodel cost in Chandler AZ",
+    "query_type": "Use-Case",
+    "appeared": false,
+    "brand_mentioned": false,
+    "domain_cited": false,
+    "site_cited": false,
+    "sources_cited": [
+     "thisoldhouse.com/near-me/arizona/chandler/bathroom-remodeling",
+     "blockrenovation.com",
+     "phxhomeremodeling.com/bathroom-remodel-chandler/",
+     "homeguide.com/az/chandler/bathroom-remodeling/",
+     "contractorplus.app"
+    ],
+    "top_sources": [
+     "thisoldhouse.com/near-me/arizona/chandler/bathroom-remodeling",
+     "blockrenovation.com",
+     "phxhomeremodeling.com/bathroom-remodel-chandler/",
+     "homeguide.com/az/chandler/bathroom-remodeling/",
+     "contractorplus.app"
+    ],
+    "factual_errors": "None observed",
+    "notes": "Site has no cost content."
+   }
+  ],
+  "supplementary_note": "Exact-phrase follow-up searches (not scored) surfaced riggscustom.com, a BuildZoom listing, bestofarizona.net and designingidea.com."
+ },
+ "offsite_entity": {
+  "canonical_name": "Riggs Custom Renovations LLC",
+  "alternate_names": [
+   "Riggs Custom Renovations",
+   "Riggs Custom Renovation (directory variant)",
+   "Riggs Custom (title tags)"
+  ],
+  "profiles": [
+   {
+    "platform": "Website",
+    "url": "https://riggscustom.com/",
+    "name": "Riggs Custom Renovations LLC (also 'Riggs Custom Renovations')",
+    "phone": "(480) 463-6651",
+    "address": "Chandler, AZ (no street)",
+    "notes": "ROC #359112; info@ text with Gmail mailto",
+    "links_to_site": "self",
+    "name_match": "canonical",
+    "facts_status": "observed in saved pages"
+   },
+   {
+    "platform": "Google Maps",
+    "url": "https://maps.app.goo.gl/92hUmzPyTTKjybxw6",
+    "name": "not observed",
+    "phone": "not observed",
+    "address": "not observed",
+    "notes": "Host not fetchable; profile contents unverified. Site shows '5.0 Rating' beside a Google icon.",
+    "links_to_site": "unverified",
+    "name_match": "unverified",
+    "facts_status": "TO CONFIRM"
+   },
+   {
+    "platform": "BBB",
+    "url": "https://www.bbb.org/us/az/tempe/profile/general-contractor/riggs-custom-renovations-llc-1126-1000162621",
+    "name": "riggs-custom-renovations-llc (from URL slug)",
+    "phone": "not observed",
+    "address": "Tempe, AZ (from URL path only)",
+    "notes": "Not fetched; rating and accreditation not observed. City differs from site's Chandler.",
+    "links_to_site": "unverified",
+    "name_match": "slug matches",
+    "facts_status": "TO CONFIRM"
+   },
+   {
+    "platform": "Facebook",
+    "url": "https://www.facebook.com/RiggsCustomRenovations",
+    "name": "not observed",
+    "phone": "not observed",
+    "address": "not observed",
+    "notes": "Not fetched; not returned by search. Not in sameAs.",
+    "links_to_site": "unverified",
+    "name_match": "handle matches",
+    "facts_status": "TO CONFIRM"
+   },
+   {
+    "platform": "Instagram",
+    "url": "https://www.instagram.com/riggscustomreno",
+    "name": "not observed",
+    "phone": "not observed",
+    "address": "not observed",
+    "notes": "Not fetched; not returned by search. Not in sameAs.",
+    "links_to_site": "unverified",
+    "name_match": "abbreviated handle",
+    "facts_status": "TO CONFIRM"
+   },
+   {
+    "platform": "BestOfArizona directory",
+    "url": "https://bestofarizona.net/chandler/home-remodeling/riggs-custom-renovation/",
+    "name": "Riggs Custom Renovation (singular)",
+    "phone": "(480) 463-6651",
+    "address": "2450 S Gilbert Rd #100, Chandler, AZ 85286",
+    "notes": "Search summary only. Reports 5.0 from 23 Google reviews and also says no reviews; unverified. A law firm is also listed at Suite 100 (MapQuest). Address TO CONFIRM.",
+    "links_to_site": "yes (per summary)",
+    "name_match": "singular variant",
+    "facts_status": "TO CONFIRM"
+   },
+   {
+    "platform": "BuildZoom",
+    "url": "https://www.buildzoom.com/contractor/riggs-custom-renovation-llc",
+    "name": "Riggs Custom Renovation LLC (singular)",
+    "phone": "not observed",
+    "address": "Tempe, AZ",
+    "notes": "Search summary only; license matches ROC #359112 per summary.",
+    "links_to_site": "unverified",
+    "name_match": "singular variant",
+    "facts_status": "TO CONFIRM"
+   },
+   {
+    "platform": "DesigningIdea",
+    "url": "https://designingidea.com/contractors/company/riggs-custom-renovation/",
+    "name": "Riggs Custom Renovation (singular)",
+    "phone": "not observed",
+    "address": "not observed",
+    "notes": "Search summary only: CR-61, active, expires 2027-05-31, licensed since 2025.",
+    "links_to_site": "unverified",
+    "name_match": "singular variant",
+    "facts_status": "TO CONFIRM"
+   },
+   {
+    "platform": "Yelp / Houzz / Angi",
+    "url": null,
+    "name": "not observed",
+    "phone": "not observed",
+    "address": "not observed",
+    "notes": "No profile for this business surfaced in searches; absence is not proof none exists.",
+    "links_to_site": "n/a",
+    "name_match": "n/a",
+    "facts_status": "not found"
+   }
+  ],
+  "fact_contradictions": [
+   "Name: 'Riggs Custom Renovations' (site) vs 'Riggs Custom Renovation' (BuildZoom, BestOfArizona, DesigningIdea)",
+   "Location: Chandler (site schema) vs Tempe (BBB URL, BuildZoom); street address 2450 S Gilbert Rd #100 appears on a directory but not on the site",
+   "Email: visible info@riggscustom.com vs linked riggscustomrenovations@gmail.com",
+   "Testimonials: same two quotes attributed to 8 different cities",
+   "Experience: '15+ Years' marketing claim vs directory 'licensed since 2025' (different measures; wording TO CONFIRM)",
+   "Note: '18+' in terms is the SMS age requirement, not an experience claim; it is not a contradiction"
+  ]
+ }
+}

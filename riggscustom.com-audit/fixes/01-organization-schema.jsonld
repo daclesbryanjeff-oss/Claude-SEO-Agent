@@ -1,0 +1,133 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "GeneralContractor",
+      "@id": "https://riggscustom.com/#organization",
+      "name": "Riggs Custom Renovations",
+      "legalName": "Riggs Custom Renovations LLC",
+      "url": "https://riggscustom.com/",
+      "logo": {
+        "@type": "ImageObject",
+        "@id": "https://riggscustom.com/#logo",
+        "url": "https://vibe.filesafe.space/1780881396095245587/attachments/d4e502c9-0990-41b1-a07e-a8f1c94d73ad.png",
+        "width": 4167,
+        "height": 4167
+      },
+      "image": "https://vibe.filesafe.space/1780881396095245587/attachments/db854542-f7aa-4b0a-a09a-6dbe2ae3d151.jpg",
+      "telephone": "+1-480-463-6651",
+      "email": "info@riggscustom.com",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Chandler",
+        "addressRegion": "AZ",
+        "addressCountry": "US"
+      },
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Chandler",
+          "containedInPlace": {
+            "@type": "State",
+            "name": "Arizona"
+          }
+        },
+        {
+          "@type": "City",
+          "name": "Gilbert",
+          "containedInPlace": {
+            "@type": "State",
+            "name": "Arizona"
+          }
+        },
+        {
+          "@type": "City",
+          "name": "Mesa",
+          "containedInPlace": {
+            "@type": "State",
+            "name": "Arizona"
+          }
+        },
+        {
+          "@type": "City",
+          "name": "Tempe",
+          "containedInPlace": {
+            "@type": "State",
+            "name": "Arizona"
+          }
+        },
+        {
+          "@type": "City",
+          "name": "Scottsdale",
+          "containedInPlace": {
+            "@type": "State",
+            "name": "Arizona"
+          }
+        },
+        {
+          "@type": "City",
+          "name": "Queen Creek",
+          "containedInPlace": {
+            "@type": "State",
+            "name": "Arizona"
+          }
+        },
+        {
+          "@type": "City",
+          "name": "Apache Junction",
+          "containedInPlace": {
+            "@type": "State",
+            "name": "Arizona"
+          }
+        },
+        {
+          "@type": "City",
+          "name": "Phoenix",
+          "containedInPlace": {
+            "@type": "State",
+            "name": "Arizona"
+          }
+        }
+      ],
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday"
+          ],
+          "opens": "08:00",
+          "closes": "17:00"
+        }
+      ],
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Arizona ROC",
+        "value": "359112"
+      },
+      "founder": {
+        "@type": "Person",
+        "@id": "https://riggscustom.com/about#tanner-riggs",
+        "name": "Tanner Riggs"
+      },
+      "hasMap": "https://maps.app.goo.gl/92hUmzPyTTKjybxw6",
+      "sameAs": [
+        "https://www.facebook.com/RiggsCustomRenovations",
+        "https://www.instagram.com/riggscustomreno",
+        "https://www.bbb.org/us/az/tempe/profile/general-contractor/riggs-custom-renovations-llc-1126-1000162621"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://riggscustom.com/#website",
+      "name": "Riggs Custom Renovations",
+      "url": "https://riggscustom.com/",
+      "publisher": {
+        "@id": "https://riggscustom.com/#organization"
+      }
+    }
+  ]
+}

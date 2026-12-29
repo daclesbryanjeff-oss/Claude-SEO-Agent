@@ -1,0 +1,54 @@
+==================================================================
+FILE 1: /robots.txt  (ready to publish)
+All crawlers, including AI search bots, stay allowed. Only the Sitemap line is new.
+==================================================================
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: Twitterbot
+Allow: /
+
+User-agent: facebookexternalhit
+Allow: /
+
+User-agent: *
+Allow: /
+
+Sitemap: https://riggscustom.com/sitemap.xml
+
+==================================================================
+FILE 2: /llms.txt  (DRAFT, optional; no Google ranking effect)
+Before publishing: resolve every TO CONFIRM item and delete the marker or the line.
+Facts below are as stated on riggscustom.com on 2026-12-29; they were not independently verified.
+Fix the canonical tags first.
+==================================================================
+# Riggs Custom Renovations
+
+> Home remodeling contractor based in Chandler, Arizona, founded by Tanner Riggs. Riggs Custom Renovations LLC offers kitchen, bathroom and full home remodeling, flooring, interior painting and commercial renovation in the Phoenix East Valley.
+
+## Business facts
+- Legal name: Riggs Custom Renovations LLC
+- Arizona ROC license: #359112 (license class and scope: TO CONFIRM)
+- Phone: (480) 463-6651
+- Email: info@riggscustom.com (TO CONFIRM: the site's links also use a Gmail address)
+- Hours: Monday to Friday, 8:00 AM to 5:00 PM
+- Areas served: Chandler, Gilbert, Mesa, Tempe, Scottsdale, Queen Creek, Apache Junction, Phoenix
+- Estimates: free
+- Warranty: 2-year labor warranty, plus manufacturer warranties (terms: TO CONFIRM)
+
+## Services
+- [Kitchen remodeling](https://riggscustom.com/services/kitchen-remodeling)
+- [Bathroom remodeling](https://riggscustom.com/services/bathroom-remodeling)
+- [Full home renovation](https://riggscustom.com/services/full-home-renovation)
+- [Flooring installation](https://riggscustom.com/services/flooring)
+- [Interior painting](https://riggscustom.com/services/interior-painting)
+- [Commercial renovation](https://riggscustom.com/services/commercial-renovation)
+
+## Company
+- [About Tanner Riggs](https://riggscustom.com/about)
+- [Project gallery](https://riggscustom.com/gallery)
+- [Service areas](https://riggscustom.com/locations)
+- [Contact and free estimate](https://riggscustom.com/contact)

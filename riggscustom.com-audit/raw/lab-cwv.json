@@ -1,0 +1,1203 @@
+{
+ "label": "LAB approximation (Playwright Chromium via sandbox egress proxy), NOT field/CrUX data, not Lighthouse. widgets.leadconnectorhq.com (chat widget) and other hosts blocked by proxy, so third-party cost is under-counted.",
+ "mobile_profile": {
+  "viewport": "360x640",
+  "dpr": 3,
+  "cpu_throttle": 4,
+  "rtt_ms": 150,
+  "down_bps": 1600000,
+  "up_bps": 750000,
+  "cap_ms": 240000
+ },
+ "desktop_profile": {
+  "viewport": "1350x940",
+  "dpr": 1,
+  "cpu_throttle": 1,
+  "throttling": "none"
+ },
+ "runs": [
+  {
+   "profile": "desktop",
+   "path": "/",
+   "run": 1,
+   "settled": true,
+   "settle_ms": 1478,
+   "lcp_ms": 716,
+   "lcp_el": {
+    "tag": "DIV",
+    "url": "https://vibe.filesafe.space/1780881396095245587/attachments/05437614-88f7-4145-947b-506fa39cffe1.jpg",
+    "text": null,
+    "alt": null,
+    "loading": null,
+    "size": 1061100
+   },
+   "lcp_res": {
+    "start": 436,
+    "end": 627
+   },
+   "fcp_ms": 512,
+   "ttfb_ms": 146,
+   "cls": 0.0038,
+   "shifts": [
+    {
+     "t": 587,
+     "v": 0.003806764731634708,
+     "n": [
+      "DIV.flex flex-col sm:flex-row justify-center items-center gap-4 "
+     ]
+    }
+   ],
+   "long_tasks": 1,
+   "long_task_total_ms": 72,
+   "dom_elements": 710,
+   "load_ms": 1454,
+   "requests": 34,
+   "failed": [
+    "widgets.leadconnectorhq.com net::ERR_TUNNEL_CONNECTION_FAILED",
+    "links.riggscustom.com net::ERR_TUNNEL_CONNECTION_FAILED"
+   ],
+   "bytes_by_type": {
+    "Document": 2015,
+    "Script": 167008,
+    "Stylesheet": 14864,
+    "Image": 28460886,
+    "Ping": 176
+   },
+   "imgs": 27,
+   "imgs_no_dims": 27,
+   "imgs_lazy": 0,
+   "scripts": [
+    "https://riggscustom.com/assets/index-C_u-luQ2.js",
+    "https://riggscustom.com/__vibe/analytics.js",
+    "application/ld+json",
+    "https://widgets.leadconnectorhq.com/loader.js",
+    "https://links.riggscustom.com/reputation/assets/review-widget.js"
+   ]
+  },
+  {
+   "profile": "desktop",
+   "path": "/",
+   "run": 2,
+   "settled": true,
+   "settle_ms": 961,
+   "lcp_ms": 700,
+   "lcp_el": {
+    "tag": "DIV",
+    "url": "https://vibe.filesafe.space/1780881396095245587/attachments/05437614-88f7-4145-947b-506fa39cffe1.jpg",
+    "text": null,
+    "alt": null,
+    "loading": null,
+    "size": 1061100
+   },
+   "lcp_res": {
+    "start": 482,
+    "end": 628
+   },
+   "fcp_ms": 544,
+   "ttfb_ms": 139,
+   "cls": 0.0038,
+   "shifts": [
+    {
+     "t": 596,
+     "v": 0.003806764731634708,
+     "n": [
+      "DIV.flex flex-col sm:flex-row justify-center items-center gap-4 "
+     ]
+    }
+   ],
+   "long_tasks": 1,
+   "long_task_total_ms": 60,
+   "dom_elements": 710,
+   "load_ms": 449,
+   "requests": 34,
+   "failed": [
+    "widgets.leadconnectorhq.com net::ERR_TUNNEL_CONNECTION_FAILED",
+    "links.riggscustom.com net::ERR_TUNNEL_CONNECTION_FAILED"
+   ],
+   "bytes_by_type": {
+    "Document": 2015,
+    "Script": 167237,
+    "Stylesheet": 14860,
+    "Ping": 514,
+    "Image": 28461222
+   },
+   "imgs": 27,
+   "imgs_no_dims": 27,
+   "imgs_lazy": 0,
+   "scripts": [
+    "https://riggscustom.com/assets/index-C_u-luQ2.js",
+    "https://riggscustom.com/__vibe/analytics.js",
+    "application/ld+json",
+    "https://widgets.leadconnectorhq.com/loader.js",
+    "https://links.riggscustom.com/reputation/assets/review-widget.js"
+   ]
+  },
+  {
+   "profile": "desktop",
+   "path": "/",
+   "run": 3,
+   "settled": true,
+   "settle_ms": 926,
+   "lcp_ms": 664,
+   "lcp_el": {
+    "tag": "DIV",
+    "url": "https://vibe.filesafe.space/1780881396095245587/attachments/05437614-88f7-4145-947b-506fa39cffe1.jpg",
+    "text": null,
+    "alt": null,
+    "loading": null,
+    "size": 1061100
+   },
+   "lcp_res": {
+    "start": 444,
+    "end": 594
+   },
+   "fcp_ms": 496,
+   "ttfb_ms": 97,
+   "cls": 0.0038,
+   "shifts": [
+    {
+     "t": 542,
+     "v": 0.003806764731634708,
+     "n": [
+      "DIV.flex flex-col sm:flex-row justify-center items-center gap-4 "
+     ]
+    }
+   ],
+   "long_tasks": 1,
+   "long_task_total_ms": 52,
+   "dom_elements": 710,
+   "load_ms": 413,
+   "requests": 34,
+   "failed": [
+    "widgets.leadconnectorhq.com net::ERR_TUNNEL_CONNECTION_FAILED",
+    "links.riggscustom.com net::ERR_TUNNEL_CONNECTION_FAILED"
+   ],
+   "bytes_by_type": {
+    "Document": 2014,
+    "Script": 167089,
+    "Stylesheet": 15202,
+    "Ping": 513,
+    "Image": 28460546
+   },
+   "imgs": 27,
+   "imgs_no_dims": 27,
+   "imgs_lazy": 0,
+   "scripts": [
+    "https://riggscustom.com/assets/index-C_u-luQ2.js",
+    "https://riggscustom.com/__vibe/analytics.js",
+    "application/ld+json",
+    "https://widgets.leadconnectorhq.com/loader.js",
+    "https://links.riggscustom.com/reputation/assets/review-widget.js"
+   ]
+  },
+  {
+   "profile": "desktop",
+   "path": "/services/kitchen-remodeling",
+   "run": 1,
+   "settled": true,
+   "settle_ms": 555,
+   "lcp_ms": 860,
+   "lcp_el": {
+    "tag": "DIV",
+    "url": "https://vibe.filesafe.space/1780881396095245587/attachments/c10bed86-f37d-4477-96dd-ee0f3f669ad5.jpg",
+    "text": null,
+    "alt": null,
+    "loading": null,
+    "size": 870750
+   },
+   "lcp_res": {
+    "start": 574,
+    "end": 731
+   },
+   "fcp_ms": 608,
+   "ttfb_ms": 229,
+   "cls": 0,
+   "shifts": [],
+   "long_tasks": 0,
+   "long_task_total_ms": 0,
+   "dom_elements": 470,
+   "load_ms": 544,
+   "requests": 18,
+   "failed": [
+    "widgets.leadconnectorhq.com net::ERR_TUNNEL_CONNECTION_FAILED"
+   ],
+   "bytes_by_type": {
+    "Document": 2015,
+    "Script": 166916,
+    "Stylesheet": 15202,
+    "Ping": 513,
+    "Image": 12228367
+   },
+   "imgs": 13,
+   "imgs_no_dims": 13,
+   "imgs_lazy": 0,
+   "scripts": [
+    "https://riggscustom.com/assets/index-C_u-luQ2.js",
+    "https://riggscustom.com/__vibe/analytics.js",
+    "application/ld+json",
+    "https://widgets.leadconnectorhq.com/loader.js"
+   ]
+  },
+  {
+   "profile": "desktop",
+   "path": "/services/kitchen-remodeling",
+   "run": 2,
+   "settled": true,
+   "settle_ms": 423,
+   "lcp_ms": 696,
+   "lcp_el": {
+    "tag": "DIV",
+    "url": "https://vibe.filesafe.space/1780881396095245587/attachments/c10bed86-f37d-4477-96dd-ee0f3f669ad5.jpg",
+    "text": null,
+    "alt": null,
+    "loading": null,
+    "size": 870750
+   },
+   "lcp_res": {
+    "start": 434,
+    "end": 550
+   },
+   "fcp_ms": 476,
+   "ttfb_ms": 96,
+   "cls": 0,
+   "shifts": [],
+   "long_tasks": 0,
+   "long_task_total_ms": 0,
+   "dom_elements": 470,
+   "load_ms": 409,
+   "requests": 18,
+   "failed": [
+    "widgets.leadconnectorhq.com net::ERR_TUNNEL_CONNECTION_FAILED"
+   ],
+   "bytes_by_type": {
+    "Document": 2015,
+    "Script": 167239,
+    "Stylesheet": 14816,
+    "Ping": 514,
+    "Image": 12229038
+   },
+   "imgs": 13,
+   "imgs_no_dims": 13,
+   "imgs_lazy": 0,
+   "scripts": [
+    "https://riggscustom.com/assets/index-C_u-luQ2.js",
+    "https://riggscustom.com/__vibe/analytics.js",
+    "application/ld+json",
+    "https://widgets.leadconnectorhq.com/loader.js"
+   ]
+  },
+  {
+   "profile": "desktop",
+   "path": "/services/kitchen-remodeling",
+   "run": 3,
+   "settled": true,
+   "settle_ms": 447,
+   "lcp_ms": 604,
+   "lcp_el": {
+    "tag": "DIV",
+    "url": "https://vibe.filesafe.space/1780881396095245587/attachments/c10bed86-f37d-4477-96dd-ee0f3f669ad5.jpg",
+    "text": null,
+    "alt": null,
+    "loading": null,
+    "size": 870750
+   },
+   "lcp_res": {
+    "start": 459,
+    "end": 562
+   },
+   "fcp_ms": 500,
+   "ttfb_ms": 102,
+   "cls": 0,
+   "shifts": [],
+   "long_tasks": 0,
+   "long_task_total_ms": 0,
+   "dom_elements": 470,
+   "load_ms": 432,
+   "requests": 18,
+   "failed": [
+    "widgets.leadconnectorhq.com net::ERR_TUNNEL_CONNECTION_FAILED"
+   ],
+   "bytes_by_type": {
+    "Document": 2013,
+    "Script": 167233,
+    "Stylesheet": 14769,
+    "Ping": 514,
+    "Image": 12229040
+   },
+   "imgs": 13,
+   "imgs_no_dims": 13,
+   "imgs_lazy": 0,
+   "scripts": [
+    "https://riggscustom.com/assets/index-C_u-luQ2.js",
+    "https://riggscustom.com/__vibe/analytics.js",
+    "application/ld+json",
+    "https://widgets.leadconnectorhq.com/loader.js"
+   ]
+  },
+  {
+   "profile": "desktop",
+   "path": "/locations/mesa",
+   "run": 1,
+   "settled": true,
+   "settle_ms": 537,
+   "lcp_ms": 824,
+   "lcp_el": {
+    "tag": "DIV",
+    "url": "https://vibe.filesafe.space/1780881396095245587/attachments/28a21542-9fd4-437b-bf50-9ad283e846aa.jpg",
+    "text": null,
+    "alt": null,
+    "loading": null,
+    "size": 660909
+   },
+   "lcp_res": {
+    "start": 548,
+    "end": 652
+   },
+   "fcp_ms": 584,
+   "ttfb_ms": 215,
+   "cls": 0,
+   "shifts": [],
+   "long_tasks": 0,
+   "long_task_total_ms": 0,
+   "dom_elements": 420,
+   "load_ms": 524,
+   "requests": 19,
+   "failed": [
+    "widgets.leadconnectorhq.com net::ERR_TUNNEL_CONNECTION_FAILED"
+   ],
+   "bytes_by_type": {
+    "Document": 2015,
+    "Script": 167236,
+    "Stylesheet": 14860,
+    "Ping": 514,
+    "Image": 15387100
+   },
+   "imgs": 12,
+   "imgs_no_dims": 12,
+   "imgs_lazy": 0,
+   "scripts": [
+    "https://riggscustom.com/assets/index-C_u-luQ2.js",
+    "https://riggscustom.com/__vibe/analytics.js",
+    "application/ld+json",
+    "https://widgets.leadconnectorhq.com/loader.js"
+   ]
+  },
+  {
+   "profile": "desktop",
+   "path": "/locations/mesa",
+   "run": 2,
+   "settled": true,
+   "settle_ms": 1069,
+   "lcp_ms": 956,
+   "lcp_el": {
+    "tag": "DIV",
+    "url": "https://vibe.filesafe.space/1780881396095245587/attachments/28a21542-9fd4-437b-bf50-9ad283e846aa.jpg",
+    "text": null,
+    "alt": null,
+    "loading": null,
+    "size": 660909
+   },
+   "lcp_res": {
+    "start": 580,
+    "end": 709
+   },
+   "fcp_ms": 620,
+   "ttfb_ms": 185,
+   "cls": 0,
+   "shifts": [],
+   "long_tasks": 0,
+   "long_task_total_ms": 0,
+   "dom_elements": 420,
+   "load_ms": 556,
+   "requests": 19,
+   "failed": [
+    "widgets.leadconnectorhq.com net::ERR_TUNNEL_CONNECTION_FAILED"
+   ],
+   "bytes_by_type": {
+    "Document": 2015,
+    "Script": 167090,
+    "Stylesheet": 14864,
+    "Ping": 514,
+    "Image": 15387437
+   },
+   "imgs": 12,
+   "imgs_no_dims": 12,
+   "imgs_lazy": 0,
+   "scripts": [
+    "https://riggscustom.com/assets/index-C_u-luQ2.js",
+    "https://riggscustom.com/__vibe/analytics.js",
+    "application/ld+json",
+    "https://widgets.leadconnectorhq.com/loader.js"
+   ]
+  },
+  {
+   "profile": "desktop",
+   "path": "/locations/mesa",
+   "run": 3,
+   "settled": true,
+   "settle_ms": 430,
+   "lcp_ms": 760,
+   "lcp_el": {
+    "tag": "DIV",
+    "url": "https://vibe.filesafe.space/1780881396095245587/attachments/28a21542-9fd4-437b-bf50-9ad283e846aa.jpg",
+    "text": null,
+    "alt": null,
+    "loading": null,
+    "size": 660909
+   },
+   "lcp_res": {
+    "start": 442,
+    "end": 587
+   },
+   "fcp_ms": 484,
+   "ttfb_ms": 105,
+   "cls": 0,
+   "shifts": [],
+   "long_tasks": 0,
+   "long_task_total_ms": 0,
+   "dom_elements": 420,
+   "load_ms": 416,
+   "requests": 19,
+   "failed": [
+    "widgets.leadconnectorhq.com net::ERR_TUNNEL_CONNECTION_FAILED"
+   ],
+   "bytes_by_type": {
+    "Document": 2014,
+    "Script": 167124,
+    "Stylesheet": 14864,
+    "Ping": 514,
+    "Image": 15387105
+   },
+   "imgs": 12,
+   "imgs_no_dims": 12,
+   "imgs_lazy": 0,
+   "scripts": [
+    "https://riggscustom.com/assets/index-C_u-luQ2.js",
+    "https://riggscustom.com/__vibe/analytics.js",
+    "application/ld+json",
+    "https://widgets.leadconnectorhq.com/loader.js"
+   ]
+  },
+  {
+   "profile": "desktop",
+   "path": "/gallery",
+   "run": 1,
+   "settled": true,
+   "settle_ms": 1090,
+   "lcp_ms": 1204,
+   "lcp_el": {
+    "tag": "DIV",
+    "url": "https://vibe.filesafe.space/1780881396095245587/attachments/bc556f42-0377-482e-84f6-296624a94bd1.jpg",
+    "text": null,
+    "alt": null,
+    "loading": null,
+    "size": 596109
+   },
+   "lcp_res": {
+    "start": 595,
+    "end": 854
+   },
+   "fcp_ms": 620,
+   "ttfb_ms": 264,
+   "cls": 0,
+   "shifts": [],
+   "long_tasks": 0,
+   "long_task_total_ms": 0,
+   "dom_elements": 303,
+   "load_ms": 575,
+   "requests": 30,
+   "failed": [
+    "widgets.leadconnectorhq.com net::ERR_TUNNEL_CONNECTION_FAILED"
+   ],
+   "bytes_by_type": {
+    "Document": 2015,
+    "Script": 167229,
+    "Stylesheet": 14864,
+    "Ping": 514,
+    "Image": 30596360
+   },
+   "imgs": 24,
+   "imgs_no_dims": 24,
+   "imgs_lazy": 0,
+   "scripts": [
+    "https://riggscustom.com/assets/index-C_u-luQ2.js",
+    "https://riggscustom.com/__vibe/analytics.js",
+    "https://widgets.leadconnectorhq.com/loader.js"
+   ]
+  },
+  {
+   "profile": "desktop",
+   "path": "/gallery",
+   "run": 2,
+   "settled": true,
+   "settle_ms": 934,
+   "lcp_ms": 1072,
+   "lcp_el": {
+    "tag": "DIV",
+    "url": "https://vibe.filesafe.space/1780881396095245587/attachments/bc556f42-0377-482e-84f6-296624a94bd1.jpg",
+    "text": null,
+    "alt": null,
+    "loading": null,
+    "size": 596109
+   },
+   "lcp_res": {
+    "start": 443,
+    "end": 669
+   },
+   "fcp_ms": 472,
+   "ttfb_ms": 130,
+   "cls": 0,
+   "shifts": [],
+   "long_tasks": 0,
+   "long_task_total_ms": 0,
+   "dom_elements": 303,
+   "load_ms": 421,
+   "requests": 30,
+   "failed": [
+    "widgets.leadconnectorhq.com net::ERR_TUNNEL_CONNECTION_FAILED"
+   ],
+   "bytes_by_type": {
+    "Document": 2015,
+    "Script": 167090,
+    "Stylesheet": 14864,
+    "Ping": 513,
+    "Image": 30596354
+   },
+   "imgs": 24,
+   "imgs_no_dims": 24,
+   "imgs_lazy": 0,
+   "scripts": [
+    "https://riggscustom.com/assets/index-C_u-luQ2.js",
+    "https://riggscustom.com/__vibe/analytics.js",
+    "https://widgets.leadconnectorhq.com/loader.js"
+   ]
+  },
+  {
+   "profile": "desktop",
+   "path": "/gallery",
+   "run": 3,
+   "settled": true,
+   "settle_ms": 925,
+   "lcp_ms": 1116,
+   "lcp_el": {
+    "tag": "DIV",
+    "url": "https://vibe.filesafe.space/1780881396095245587/attachments/bc556f42-0377-482e-84f6-296624a94bd1.jpg",
+    "text": null,
+    "alt": null,
+    "loading": null,
+    "size": 596109
+   },
+   "lcp_res": {
+    "start": 430,
+    "end": 717
+   },
+   "fcp_ms": 456,
+   "ttfb_ms": 97,
+   "cls": 0,
+   "shifts": [],
+   "long_tasks": 0,
+   "long_task_total_ms": 0,
+   "dom_elements": 303,
+   "load_ms": 408,
+   "requests": 30,
+   "failed": [
+    "widgets.leadconnectorhq.com net::ERR_TUNNEL_CONNECTION_FAILED"
+   ],
+   "bytes_by_type": {
+    "Document": 2014,
+    "Script": 167010,
+    "Stylesheet": 14864,
+    "Ping": 514,
+    "Image": 30596689
+   },
+   "imgs": 24,
+   "imgs_no_dims": 24,
+   "imgs_lazy": 0,
+   "scripts": [
+    "https://riggscustom.com/assets/index-C_u-luQ2.js",
+    "https://riggscustom.com/__vibe/analytics.js",
+    "https://widgets.leadconnectorhq.com/loader.js"
+   ]
+  },
+  {
+   "profile": "mobile",
+   "path": "/",
+   "run": 1,
+   "settled": true,
+   "settle_ms": 144452,
+   "lcp_ms": 5612,
+   "lcp_el": {
+    "tag": "DIV",
+    "url": "https://vibe.filesafe.space/1780881396095245587/attachments/05437614-88f7-4145-947b-506fa39cffe1.jpg",
+    "text": null,
+    "alt": null,
+    "loading": null,
+    "size": 187560
+   },
+   "lcp_res": {
+    "start": 1995,
+    "end": 5540
+   },
+   "fcp_ms": 2308,
+   "ttfb_ms": 225,
+   "cls": 0,
+   "shifts": [],
+   "long_tasks": 1,
+   "long_task_total_ms": 490,
+   "dom_elements": 710,
+   "load_ms": 1724,
+   "requests": 34,
+   "failed": [
+    "widgets.leadconnectorhq.com net::ERR_TUNNEL_CONNECTION_FAILED",
+    "links.riggscustom.com net::ERR_TUNNEL_CONNECTION_FAILED"
+   ],
+   "bytes_by_type": {
+    "Document": 2015,
+    "Script": 167225,
+    "Stylesheet": 14864,
+    "Ping": 513,
+    "Image": 28461222
+   },
+   "imgs": 27,
+   "imgs_no_dims": 27,
+   "imgs_lazy": 0,
+   "scripts": [
+    "https://riggscustom.com/assets/index-C_u-luQ2.js",
+    "https://riggscustom.com/__vibe/analytics.js",
+    "application/ld+json",
+    "https://widgets.leadconnectorhq.com/loader.js",
+    "https://links.riggscustom.com/reputation/assets/review-widget.js"
+   ]
+  },
+  {
+   "profile": "mobile",
+   "path": "/",
+   "run": 2,
+   "settled": true,
+   "settle_ms": 144148,
+   "lcp_ms": 5876,
+   "lcp_el": {
+    "tag": "DIV",
+    "url": "https://vibe.filesafe.space/1780881396095245587/attachments/05437614-88f7-4145-947b-506fa39cffe1.jpg",
+    "text": null,
+    "alt": null,
+    "loading": null,
+    "size": 187560
+   },
+   "lcp_res": {
+    "start": 1639,
+    "end": 5829
+   },
+   "fcp_ms": 1868,
+   "ttfb_ms": 204,
+   "cls": 0,
+   "shifts": [],
+   "long_tasks": 1,
+   "long_task_total_ms": 350,
+   "dom_elements": 710,
+   "load_ms": 1467,
+   "requests": 34,
+   "failed": [
+    "widgets.leadconnectorhq.com net::ERR_TUNNEL_CONNECTION_FAILED",
+    "links.riggscustom.com net::ERR_TUNNEL_CONNECTION_FAILED"
+   ],
+   "bytes_by_type": {
+    "Document": 2015,
+    "Script": 167248,
+    "Stylesheet": 14864,
+    "Ping": 513,
+    "Image": 28461231
+   },
+   "imgs": 27,
+   "imgs_no_dims": 27,
+   "imgs_lazy": 0,
+   "scripts": [
+    "https://riggscustom.com/assets/index-C_u-luQ2.js",
+    "https://riggscustom.com/__vibe/analytics.js",
+    "application/ld+json",
+    "https://widgets.leadconnectorhq.com/loader.js",
+    "https://links.riggscustom.com/reputation/assets/review-widget.js"
+   ]
+  },
+  {
+   "profile": "mobile",
+   "path": "/",
+   "run": 3,
+   "settled": true,
+   "settle_ms": 144406,
+   "lcp_ms": 6060,
+   "lcp_el": {
+    "tag": "DIV",
+    "url": "https://vibe.filesafe.space/1780881396095245587/attachments/05437614-88f7-4145-947b-506fa39cffe1.jpg",
+    "text": null,
+    "alt": null,
+    "loading": null,
+    "size": 187560
+   },
+   "lcp_res": {
+    "start": 1906,
+    "end": 6033
+   },
+   "fcp_ms": 2080,
+   "ttfb_ms": 412,
+   "cls": 0,
+   "shifts": [],
+   "long_tasks": 1,
+   "long_task_total_ms": 305,
+   "dom_elements": 710,
+   "load_ms": 1734,
+   "requests": 34,
+   "failed": [
+    "widgets.leadconnectorhq.com net::ERR_TUNNEL_CONNECTION_FAILED",
+    "links.riggscustom.com net::ERR_TUNNEL_CONNECTION_FAILED"
+   ],
+   "bytes_by_type": {
+    "Document": 2015,
+    "Script": 167229,
+    "Stylesheet": 14865,
+    "Ping": 176,
+    "Image": 28460585
+   },
+   "imgs": 27,
+   "imgs_no_dims": 27,
+   "imgs_lazy": 0,
+   "scripts": [
+    "https://riggscustom.com/assets/index-C_u-luQ2.js",
+    "https://riggscustom.com/__vibe/analytics.js",
+    "application/ld+json",
+    "https://widgets.leadconnectorhq.com/loader.js",
+    "https://links.riggscustom.com/reputation/assets/review-widget.js"
+   ]
+  },
+  {
+   "profile": "mobile",
+   "path": "/services/kitchen-remodeling",
+   "run": 1,
+   "settled": true,
+   "settle_ms": 63460,
+   "lcp_ms": 9080,
+   "lcp_el": {
+    "tag": "DIV",
+    "url": "https://vibe.filesafe.space/1780881396095245587/attachments/c10bed86-f37d-4477-96dd-ee0f3f669ad5.jpg",
+    "text": null,
+    "alt": null,
+    "loading": null,
+    "size": 189000
+   },
+   "lcp_res": {
+    "start": 2087,
+    "end": 9041
+   },
+   "fcp_ms": 2300,
+   "ttfb_ms": 459,
+   "cls": 0,
+   "shifts": [],
+   "long_tasks": 1,
+   "long_task_total_ms": 398,
+   "dom_elements": 470,
+   "load_ms": 1857,
+   "requests": 18,
+   "failed": [
+    "widgets.leadconnectorhq.com net::ERR_TUNNEL_CONNECTION_FAILED"
+   ],
+   "bytes_by_type": {
+    "Document": 2015,
+    "Script": 167228,
+    "Stylesheet": 15202,
+    "Ping": 514,
+    "Image": 12229037
+   },
+   "imgs": 13,
+   "imgs_no_dims": 13,
+   "imgs_lazy": 0,
+   "scripts": [
+    "https://riggscustom.com/assets/index-C_u-luQ2.js",
+    "https://riggscustom.com/__vibe/analytics.js",
+    "application/ld+json",
+    "https://widgets.leadconnectorhq.com/loader.js"
+   ]
+  },
+  {
+   "profile": "mobile",
+   "path": "/services/kitchen-remodeling",
+   "run": 2,
+   "settled": true,
+   "settle_ms": 62671,
+   "lcp_ms": 8588,
+   "lcp_el": {
+    "tag": "DIV",
+    "url": "https://vibe.filesafe.space/1780881396095245587/attachments/c10bed86-f37d-4477-96dd-ee0f3f669ad5.jpg",
+    "text": null,
+    "alt": null,
+    "loading": null,
+    "size": 189000
+   },
+   "lcp_res": {
+    "start": 1690,
+    "end": 8551
+   },
+   "fcp_ms": 1840,
+   "ttfb_ms": 273,
+   "cls": 0,
+   "shifts": [],
+   "long_tasks": 1,
+   "long_task_total_ms": 251,
+   "dom_elements": 470,
+   "load_ms": 1555,
+   "requests": 18,
+   "failed": [
+    "widgets.leadconnectorhq.com net::ERR_TUNNEL_CONNECTION_FAILED"
+   ],
+   "bytes_by_type": {
+    "Document": 2015,
+    "Script": 166899,
+    "Stylesheet": 14864,
+    "Ping": 176,
+    "Image": 12229034
+   },
+   "imgs": 13,
+   "imgs_no_dims": 13,
+   "imgs_lazy": 0,
+   "scripts": [
+    "https://riggscustom.com/assets/index-C_u-luQ2.js",
+    "https://riggscustom.com/__vibe/analytics.js",
+    "application/ld+json",
+    "https://widgets.leadconnectorhq.com/loader.js"
+   ]
+  },
+  {
+   "profile": "mobile",
+   "path": "/services/kitchen-remodeling",
+   "run": 3,
+   "settled": true,
+   "settle_ms": 63414,
+   "lcp_ms": 8892,
+   "lcp_el": {
+    "tag": "DIV",
+    "url": "https://vibe.filesafe.space/1780881396095245587/attachments/c10bed86-f37d-4477-96dd-ee0f3f669ad5.jpg",
+    "text": null,
+    "alt": null,
+    "loading": null,
+    "size": 189000
+   },
+   "lcp_res": {
+    "start": 1960,
+    "end": 8852
+   },
+   "fcp_ms": 2124,
+   "ttfb_ms": 433,
+   "cls": 0,
+   "shifts": [],
+   "long_tasks": 1,
+   "long_task_total_ms": 263,
+   "dom_elements": 470,
+   "load_ms": 1810,
+   "requests": 18,
+   "failed": [
+    "widgets.leadconnectorhq.com net::ERR_TUNNEL_CONNECTION_FAILED"
+   ],
+   "bytes_by_type": {
+    "Document": 2015,
+    "Script": 167229,
+    "Stylesheet": 14864,
+    "Ping": 513,
+    "Image": 12229035
+   },
+   "imgs": 13,
+   "imgs_no_dims": 13,
+   "imgs_lazy": 0,
+   "scripts": [
+    "https://riggscustom.com/assets/index-C_u-luQ2.js",
+    "https://riggscustom.com/__vibe/analytics.js",
+    "application/ld+json",
+    "https://widgets.leadconnectorhq.com/loader.js"
+   ]
+  },
+  {
+   "profile": "mobile",
+   "path": "/locations/mesa",
+   "run": 1,
+   "settled": true,
+   "settle_ms": 78869,
+   "lcp_ms": 9996,
+   "lcp_el": {
+    "tag": "DIV",
+    "url": "https://vibe.filesafe.space/1780881396095245587/attachments/28a21542-9fd4-437b-bf50-9ad283e846aa.jpg",
+    "text": null,
+    "alt": null,
+    "loading": null,
+    "size": 153720
+   },
+   "lcp_res": {
+    "start": 1924,
+    "end": 9951
+   },
+   "fcp_ms": 2244,
+   "ttfb_ms": 479,
+   "cls": 0,
+   "shifts": [],
+   "long_tasks": 1,
+   "long_task_total_ms": 402,
+   "dom_elements": 420,
+   "load_ms": 1756,
+   "requests": 19,
+   "failed": [
+    "widgets.leadconnectorhq.com net::ERR_TUNNEL_CONNECTION_FAILED"
+   ],
+   "bytes_by_type": {
+    "Document": 2015,
+    "Script": 166909,
+    "Stylesheet": 14860,
+    "Ping": 514,
+    "Image": 15387438
+   },
+   "imgs": 12,
+   "imgs_no_dims": 12,
+   "imgs_lazy": 0,
+   "scripts": [
+    "https://riggscustom.com/assets/index-C_u-luQ2.js",
+    "https://riggscustom.com/__vibe/analytics.js",
+    "application/ld+json",
+    "https://widgets.leadconnectorhq.com/loader.js"
+   ]
+  },
+  {
+   "profile": "mobile",
+   "path": "/locations/mesa",
+   "run": 2,
+   "settled": true,
+   "settle_ms": 78583,
+   "lcp_ms": 9776,
+   "lcp_el": {
+    "tag": "DIV",
+    "url": "https://vibe.filesafe.space/1780881396095245587/attachments/28a21542-9fd4-437b-bf50-9ad283e846aa.jpg",
+    "text": null,
+    "alt": null,
+    "loading": null,
+    "size": 153720
+   },
+   "lcp_res": {
+    "start": 1576,
+    "end": 9751
+   },
+   "fcp_ms": 1684,
+   "ttfb_ms": 211,
+   "cls": 0,
+   "shifts": [],
+   "long_tasks": 1,
+   "long_task_total_ms": 191,
+   "dom_elements": 420,
+   "load_ms": 1469,
+   "requests": 19,
+   "failed": [
+    "widgets.leadconnectorhq.com net::ERR_TUNNEL_CONNECTION_FAILED"
+   ],
+   "bytes_by_type": {
+    "Document": 2014,
+    "Script": 166889,
+    "Stylesheet": 15202,
+    "Ping": 514,
+    "Image": 15387440
+   },
+   "imgs": 12,
+   "imgs_no_dims": 12,
+   "imgs_lazy": 0,
+   "scripts": [
+    "https://riggscustom.com/assets/index-C_u-luQ2.js",
+    "https://riggscustom.com/__vibe/analytics.js",
+    "application/ld+json",
+    "https://widgets.leadconnectorhq.com/loader.js"
+   ]
+  },
+  {
+   "profile": "mobile",
+   "path": "/locations/mesa",
+   "run": 3,
+   "settled": true,
+   "settle_ms": 78665,
+   "lcp_ms": 9728,
+   "lcp_el": {
+    "tag": "DIV",
+    "url": "https://vibe.filesafe.space/1780881396095245587/attachments/28a21542-9fd4-437b-bf50-9ad283e846aa.jpg",
+    "text": null,
+    "alt": null,
+    "loading": null,
+    "size": 153720
+   },
+   "lcp_res": {
+    "start": 1697,
+    "end": 9696
+   },
+   "fcp_ms": 1852,
+   "ttfb_ms": 277,
+   "cls": 0,
+   "shifts": [],
+   "long_tasks": 1,
+   "long_task_total_ms": 273,
+   "dom_elements": 420,
+   "load_ms": 1541,
+   "requests": 19,
+   "failed": [
+    "widgets.leadconnectorhq.com net::ERR_TUNNEL_CONNECTION_FAILED"
+   ],
+   "bytes_by_type": {
+    "Document": 2014,
+    "Script": 167090,
+    "Stylesheet": 14860,
+    "Ping": 514,
+    "Image": 15386764
+   },
+   "imgs": 12,
+   "imgs_no_dims": 12,
+   "imgs_lazy": 0,
+   "scripts": [
+    "https://riggscustom.com/assets/index-C_u-luQ2.js",
+    "https://riggscustom.com/__vibe/analytics.js",
+    "application/ld+json",
+    "https://widgets.leadconnectorhq.com/loader.js"
+   ]
+  },
+  {
+   "profile": "mobile",
+   "path": "/gallery",
+   "run": 1,
+   "settled": true,
+   "settle_ms": 154822,
+   "lcp_ms": 106304,
+   "lcp_el": {
+    "tag": "DIV",
+    "url": "https://vibe.filesafe.space/1780881396095245587/attachments/bc556f42-0377-482e-84f6-296624a94bd1.jpg",
+    "text": null,
+    "alt": null,
+    "loading": null,
+    "size": 111600
+   },
+   "lcp_res": {
+    "start": 1692,
+    "end": 106091
+   },
+   "fcp_ms": 1780,
+   "ttfb_ms": 369,
+   "cls": 0,
+   "shifts": [],
+   "long_tasks": 1,
+   "long_task_total_ms": 93,
+   "dom_elements": 303,
+   "load_ms": 1600,
+   "requests": 30,
+   "failed": [
+    "widgets.leadconnectorhq.com net::ERR_TUNNEL_CONNECTION_FAILED"
+   ],
+   "bytes_by_type": {
+    "Document": 2015,
+    "Script": 166889,
+    "Stylesheet": 15198,
+    "Ping": 514,
+    "Image": 30596355
+   },
+   "imgs": 24,
+   "imgs_no_dims": 24,
+   "imgs_lazy": 0,
+   "scripts": [
+    "https://riggscustom.com/assets/index-C_u-luQ2.js",
+    "https://riggscustom.com/__vibe/analytics.js",
+    "https://widgets.leadconnectorhq.com/loader.js"
+   ]
+  },
+  {
+   "profile": "mobile",
+   "path": "/gallery",
+   "run": 2,
+   "settled": true,
+   "settle_ms": 154623,
+   "lcp_ms": 106128,
+   "lcp_el": {
+    "tag": "DIV",
+    "url": "https://vibe.filesafe.space/1780881396095245587/attachments/bc556f42-0377-482e-84f6-296624a94bd1.jpg",
+    "text": null,
+    "alt": null,
+    "loading": null,
+    "size": 111600
+   },
+   "lcp_res": {
+    "start": 1564,
+    "end": 105887
+   },
+   "fcp_ms": 1624,
+   "ttfb_ms": 218,
+   "cls": 0,
+   "shifts": [],
+   "long_tasks": 1,
+   "long_task_total_ms": 123,
+   "dom_elements": 303,
+   "load_ms": 1439,
+   "requests": 30,
+   "failed": [
+    "widgets.leadconnectorhq.com net::ERR_TUNNEL_CONNECTION_FAILED"
+   ],
+   "bytes_by_type": {
+    "Document": 2015,
+    "Script": 166579,
+    "Stylesheet": 15119,
+    "Ping": 514,
+    "Image": 30596368
+   },
+   "imgs": 24,
+   "imgs_no_dims": 24,
+   "imgs_lazy": 0,
+   "scripts": [
+    "https://riggscustom.com/assets/index-C_u-luQ2.js",
+    "https://riggscustom.com/__vibe/analytics.js",
+    "https://widgets.leadconnectorhq.com/loader.js"
+   ]
+  },
+  {
+   "profile": "mobile",
+   "path": "/gallery",
+   "run": 3,
+   "settled": true,
+   "settle_ms": 154726,
+   "lcp_ms": 106180,
+   "lcp_el": {
+    "tag": "DIV",
+    "url": "https://vibe.filesafe.space/1780881396095245587/attachments/bc556f42-0377-482e-84f6-296624a94bd1.jpg",
+    "text": null,
+    "alt": null,
+    "loading": null,
+    "size": 111600
+   },
+   "lcp_res": {
+    "start": 1656,
+    "end": 105955
+   },
+   "fcp_ms": 1712,
+   "ttfb_ms": 303,
+   "cls": 0,
+   "shifts": [],
+   "long_tasks": 1,
+   "long_task_total_ms": 117,
+   "dom_elements": 303,
+   "load_ms": 1542,
+   "requests": 30,
+   "failed": [
+    "widgets.leadconnectorhq.com net::ERR_TUNNEL_CONNECTION_FAILED"
+   ],
+   "bytes_by_type": {
+    "Document": 2015,
+    "Script": 166752,
+    "Stylesheet": 15192,
+    "Ping": 176,
+    "Image": 30596047
+   },
+   "imgs": 24,
+   "imgs_no_dims": 24,
+   "imgs_lazy": 0,
+   "scripts": [
+    "https://riggscustom.com/assets/index-C_u-luQ2.js",
+    "https://riggscustom.com/__vibe/analytics.js",
+    "https://widgets.leadconnectorhq.com/loader.js"
+   ]
+  }
+ ],
+ "method_notes": "Desktop runs sequential; mobile runs in 4 parallel browser processes on 4 cores (one per page, each with its own CDP throttle). Cache disabled. load_ms is the load event of the client-rendered SPA shell and does not include images added by JS; settle_ms is time until network idle. Chromium launched by Playwright defaults (no OS sandbox)."
+}
