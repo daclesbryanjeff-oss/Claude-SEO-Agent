@@ -74,3 +74,17 @@ Performance was not re-measured, because the images are unchanged.
 - City pages: still 100% identical once the city is normalised.
 - Trust badges: unchanged.
 - Favicon: still the 4167px original PNG. A 2.0 MB PNG on assets.cdn.filesafe.space is also still served as the original.
+
+# Re-check 4 (2026-12-29)
+
+**Score: 68 → 68** (Technical: 70 → 72)
+
+## Half fixed
+- /locations/zzz and /made-up-page: the browser now renders "Page Not Found | Riggs Custom Renovations" with noindex, follow and no canonical.
+- /thank-you: the browser now renders "Thank You | Riggs Custom Renovations" with noindex, follow.
+- But the prerendered HTML served to Googlebot and other crawlers, checked with both a Chrome and a Googlebot UA, is unchanged: the homepage title, index,follow, canonical to /, and status 200.
+
+## Not fixed
+- GPS: 17 of 43 served photos still carry GPS. All 49 photo files are the same as before.
+- City pages: still 100% identical once the city is normalised.
+- Trust badges: unchanged.

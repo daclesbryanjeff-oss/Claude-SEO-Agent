@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en-US">
+  <head>
+    <!-- Google Analytics (gtag.js) is loaded dynamically after cookie consent -->
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="robots" content="index, follow" />
+
+    <!-- Font optimizations: ensure fonts loaded from bunny.net use font-display: swap -->
+    <link rel="preconnect" href="https://fonts.bunny.net" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.bunny.net/css?family=Roboto:400,700&display=swap"
+    />
+    <script>
+      (function () {
+        var origCreate = document.createElement;
+        document.createElement = function (tag) {
+          var el = origCreate.apply(document, arguments);
+          if (tag && typeof tag === "string" && tag.toLowerCase() === "link") {
+            var origSetAttr = el.setAttribute;
+            el.setAttribute = function (name, val) {
+              if (
+                name === "href" &&
+                typeof val === "string" &&
+                val.indexOf("fonts.bunny.net") !== -1 &&
+                val.indexOf("display=") === -1
+              ) {
+                val += (val.indexOf("?") === -1 ? "?" : "&") + "display=swap";
+              }
+              return origSetAttr.call(el, name, val);
+            };
+            try {
+              Object.defineProperty(el, "href", {
+                set: function (val) {
+                  if (
+                    typeof val === "string" &&
+                    val.indexOf("fonts.bunny.net") !== -1 &&
+                    val.indexOf("display=") === -1
+                  ) {
+                    val +=
+                      (val.indexOf("?") === -1 ? "?" : "&") + "display=swap";
+                  }
+                  origSetAttr.call(el, "href", val);
+                },
+                get: function () {
+                  return el.getAttribute("href");
+                },
+                configurable: true,
+              });
+            } catch (e) {}
+          }
+          return el;
+        };
+      })();
+    </script>
+
+    <!-- Each page preloads its own hero image via useSEO({ heroImage }) -->
+
+    <title>Home Remodeling Contractor Chandler AZ | Riggs Custom</title>
+    <meta
+      name="description"
+      content="Riggs Custom Renovations offers kitchen, bathroom, and full home remodeling in Chandler, AZ, and nearby areas. Call today for a free estimate."
+    />
+    <meta name="author" content="Riggs Custom Renovations LLC" />
+    <meta name="publisher" content="Riggs Custom Renovations LLC" />
+    <meta
+      name="keywords"
+      content="home remodeling company, home remodeling Chandler AZ, home remodeling Gilbert AZ, home remodeling Mesa AZ, home remodeling Phoenix AZ"
+    />
+
+    <!-- Open Graph / Facebook -->
+    <meta
+      property="og:title"
+      content="Home Remodeling Contractor Chandler AZ | Riggs Custom"
+    />
+    <meta
+      property="og:description"
+      content="Riggs Custom Renovations offers kitchen, bathroom, and full home remodeling in Chandler, AZ, and nearby areas. Call today for a free estimate."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://riggscustom.com/" />
+    <meta
+      property="og:image"
+      content="https://vibe.filesafe.space/1780881396095245587/attachments/db854542-f7aa-4b0a-a09a-6dbe2ae3d151.jpg"
+    />
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:title"
+      content="Home Remodeling Contractor Chandler AZ | Riggs Custom"
+    />
+    <meta
+      name="twitter:description"
+      content="Riggs Custom Renovations offers kitchen, bathroom, and full home remodeling in Chandler, AZ, and nearby areas. Call today for a free estimate."
+    />
+    <meta
+      name="twitter:image"
+      content="https://vibe.filesafe.space/1780881396095245587/attachments/db854542-f7aa-4b0a-a09a-6dbe2ae3d151.jpg"
+    />
+
+    <link
+      rel="icon"
+      type="image/png"
+      href="https://vibe.filesafe.space/1780881396095245587/attachments/d4e502c9-0990-41b1-a07e-a8f1c94d73ad.png"
+    />
+    <meta
+      name="google-site-verification"
+      content="s3ypaNYeGaz7TOj_jrQbzFoikQubSg9Ed7HkdYCHdK4"
+    />
+    <link rel="canonical" href="https://riggscustom.com/" />
+    <link rel="sitemap" type="application/xml" href="/sitemap.xml" />
+    <script type="module" crossorigin src="/assets/index-LPtvmdhK.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-B8ovB2li.css">
+  </head>
+  <body>
+    <div id="root"></div>
+    <!-- LeadConnector Chat Widget deferred to prevent chaining critical requests and blocking initial page load -->
+    <script>
+      (function () {
+        var loaded = false;
+        function loadChatWidget() {
+          if (loaded) return;
+          loaded = true;
+          ["scroll", "mousemove", "touchstart", "click", "keydown"].forEach(
+            function (evt) {
+              window.removeEventListener(evt, loadChatWidget, {
+                passive: true,
+              });
+            },
+          );
+          var s = document.createElement("script");
+          s.src = "https://widgets.leadconnectorhq.com/loader.js";
+          s.setAttribute(
+            "data-resources-url",
+            "https://widgets.leadconnectorhq.com/chat-widget/loader.js",
+          );
+          s.setAttribute("data-widget-id", "6a5582bbc9f31412b2e62fed");
+          s.async = true;
+          document.body.appendChild(s);
+        }
+
+        ["scroll", "mousemove", "touchstart", "click", "keydown"].forEach(
+          function (evt) {
+            window.addEventListener(evt, loadChatWidget, {
+              once: true,
+              passive: true,
+            });
+          },
+        );
+
+        window.addEventListener("load", function () {
+          if ("requestIdleCallback" in window) {
+            requestIdleCallback(loadChatWidget, { timeout: 3500 });
+          } else {
+            setTimeout(loadChatWidget, 3000);
+          }
+        });
+      })();
+    </script>
+  </body>
+</html>
