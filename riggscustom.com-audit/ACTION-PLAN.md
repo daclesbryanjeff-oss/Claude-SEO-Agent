@@ -1,6 +1,6 @@
 # Action Plan: riggscustom.com
 
-Audit 2026-12-29 · Health score 58/100 · Recheck 2027-01-28
+Audit 2026-12-29 · Health score 62/100 · Recheck 2027-01-28
 
 Tags: **Priority** · **Surface** (Codebase/CMS, Off-Site Accounts, Hosting/DNS) · **Effort** · **Depends on / Unblocks** · **Verify** · **Leading indicator**
 
@@ -11,10 +11,8 @@ Tags: **Priority** · **Surface** (Codebase/CMS, Off-Site Accounts, Hosting/DNS)
 | Task | Priority | Surface | Effort | Depends / Unblocks | Verify | Leading indicator |
 |---|---|---|---|---|---|---|
 | Strip GPS location data (EXIF) from all project photos and re-upload; delete the originals from the media library | High | Codebase/CMS | Low | - | No live image returns GPS tags (exiftool -gps:all) | - |
-| Merge the two business entities (Organization + HomeAndConstructionBusiness) into one using fixes/01-organization-schema.jsonld | Medium | Codebase/CMS | Low | - | One business @id site-wide | - |
-| Give /services, /locations, /privacy-policy and /terms-and-conditions their own titles and descriptions (fixes/04-titles-and-descriptions.csv) | High | Codebase/CMS | Low | - | No duplicate titles in a crawl | CTR in GSC |
 | Return a real 404 for unknown URLs (e.g. /locations/zzz currently builds a 'Zzz AZ' page) and noindex /thank-you | High | Codebase/CMS | Medium | Platform support may be needed | curl -I /locations/zzz returns 404 | No soft-404s in GSC |
-| Add 'Sitemap: https://riggscustom.com/sitemap.xml' to robots.txt; verify Google Search Console and Bing Webmaster Tools and submit the sitemap; use URL Inspection to confirm what Googlebot receives | High | Off-Site Accounts | Low | Depends on canonical fix | Sitemap status Success; rendered HTML in URL Inspection shows content | Indexed pages rise |
+| Verify Google Search Console and Bing Webmaster Tools, submit the sitemap and request indexing for the city pages | High | Off-Site Accounts | Low | - | Sitemap status Success | Indexed pages rise |
 
 ## Strategic Investments (Weeks 2-8)
 
@@ -23,8 +21,6 @@ Tags: **Priority** · **Surface** (Codebase/CMS, Off-Site Accounts, Hosting/DNS)
 | Task | Priority | Surface | Effort | Depends / Unblocks | Verify | Leading indicator |
 |---|---|---|---|---|---|---|
 | Resize photos to web size (max ~2000px, WebP/AVIF, under 300KB) and lazy-load everything below the fold; add width/height | High | Codebase/CMS | Medium | - | Homepage image weight under 3MB; PageSpeed mobile LCP < 2.5s | CrUX LCP once eligible |
-| Fix mobile layout: remove horizontal overflow on service and location pages; make the cookie notice smaller so it doesn't cover the hero buttons; label the menu and call icon buttons | Medium | Codebase/CMS | Low | - | scrollWidth = 390 at 390px; buttons have accessible names | Mobile estimate requests |
-| Make the estimate form check the server response before showing /thank-you, and include the SMS consent value in the submission | High | Codebase/CMS | Low | - | A rejected submission shows an error; CRM receives sms_consent | No lost leads |
 | Confirm and align trust facts: years in business ('15+ Years' vs '8 years' project management), '5.0 Rating', 'Hundreds of Projects', BBB city (Tempe vs Chandler), ROC #359112 status and class; remove absolute guarantees that conflict with the 2-year warranty | High | Codebase/CMS | Low | Owner supplies facts | Same facts on site, GBP, BBB and ROC record | - |
 | Complete Google Business Profile, Houzz, Angi, Yelp and Nextdoor with one name ('Riggs Custom Renovations'), phone and service area; add them to sameAs | High | Off-Site Accounts | Medium | Decide on name and whether to show an address | Profiles live with matching details | GBP calls |
 

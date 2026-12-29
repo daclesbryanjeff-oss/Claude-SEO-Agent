@@ -4,9 +4,9 @@
 
 ## 1. Executive Verdict
 
-**SEO Health Score: 58/100**
+**SEO Health Score: 62/100**
 
-Good progress: the biggest problem is fixed. Every page, including all 8 city pages, now tells Google it is its own page, so they can finally show in search. The relabelled testimonials, the mismatched email link, the self-review markup and the unlabelled mobile buttons are also fixed. What still needs doing: project photos still carry GPS location data and are full-size (57MB in total), so phones load slowly; the estimate form still shows 'thank you' without checking that the lead was received; the city pages are still one template with the city name swapped; four pages still reuse the homepage title; and robots.txt still has no Sitemap line.
+Strong progress across two rounds of fixes. Every page now points to itself, has its own title, and carries clean business information without self-reviews; the estimate form now confirms each lead; and robots.txt lists the sitemap. The biggest remaining items are the photos: 16 of 44 still carry GPS location data, and all are full-size (57MB in total) with no lazy loading, which keeps phones slow. Also still open: made-up addresses and the thank-you page are still indexable, the 8 city pages are still one template with the city name swapped, and the trust badges ('15+ Years', '5.0', 'Hundreds of Projects') need backing up.
 
 **Fixed since the previous audit**
 
@@ -17,24 +17,27 @@ Good progress: the biggest problem is fixed. Every page, including all 8 city pa
 - ✅ Business schema now links Facebook, Instagram and BBB (sameAs)
 - ✅ Mobile menu and floating call buttons now have clear labels
 - ✅ Gallery image descriptions are now short service labels instead of keyword-stuffed text
+- ✅ Every page now has its own title and description (/services, /locations, /privacy-policy and /terms-and-conditions fixed)
+- ✅ robots.txt now points to the sitemap
+- ✅ The estimate form now checks that the lead was received before showing 'thank you', and sends the SMS consent choice
+- ✅ FAQ answers are now part of the page text on the home and 6 service pages
+- ✅ The two business entries in the schema are merged into one
+- ✅ Service and city pages no longer scroll sideways on phones
 
 **Top blockers**
 
 1. Privacy: 16 of 44 live project photos still carry the GPS location where they were taken (content)
-2. Photos are still full-size phone pictures (57MB in total, up to 3.8MB each) with no lazy loading; mobile pages load slowly (images, performance)
-3. The estimate form still goes to 'thank you' without checking the server response, and the SMS consent choice is still not sent (agentic)
-4. City pages are still the same template with only the city name swapped (100% identical once the city is normalised) (content, technical)
-5. /services, /locations, /privacy-policy and /terms-and-conditions still reuse the homepage title and description (on-page)
-6. Unknown URLs still return a page (e.g. /locations/zzz) instead of 404; /thank-you is indexable (technical)
-7. robots.txt still has no Sitemap line; llms.txt still missing (technical, AI search)
+2. Photos are still full-size phone pictures (57MB in total) with no lazy loading or width/height; mobile pages load slowly (images, performance)
+3. Made-up addresses (e.g. /locations/zzz) still return a page instead of 404, and /thank-you is still indexable with the homepage title (technical)
+4. The 8 city pages are still 100% identical apart from the city name (content, technical)
+5. Trust badges '15+ Years', '5.0 Rating' and 'Hundreds of Projects' are still unsupported on the page (content, local)
+6. llms.txt is still missing (AI search)
 
 **Quick wins (this week)**
 
 - Strip GPS location data (EXIF) from all project photos and re-upload; delete the originals from the media library
-- Merge the two business entities (Organization + HomeAndConstructionBusiness) into one using fixes/01-organization-schema.jsonld
-- Give /services, /locations, /privacy-policy and /terms-and-conditions their own titles and descriptions (fixes/04-titles-and-descriptions.csv)
 - Return a real 404 for unknown URLs (e.g. /locations/zzz currently builds a 'Zzz AZ' page) and noindex /thank-you
-- Add 'Sitemap: https://riggscustom.com/sitemap.xml' to robots.txt; verify Google Search Console and Bing Webmaster Tools and submit the sitemap; use URL Inspection to confirm what Googlebot receives
+- Verify Google Search Console and Bing Webmaster Tools, submit the sitemap and request indexing for the city pages
 
 ## 2. Coverage & Data Limitations
 
@@ -42,7 +45,7 @@ Good progress: the biggest problem is fixed. Every page, including all 8 city pa
 |---|---|
 | Pages crawled / HTML pages | 23 / 23 (crawl complete) |
 | Sitemap URLs | 23 |
-| Data sources used | Playwright render (system, via proxy), curl server-HTML and header checks, page_checks.py --file, content_quality.py, metadata_template.py, keyword_discover.py, Playwright lab CWV approximation, WebSearch, EXIF sample check (Pillow), Re-check 2026-12-29: curl server HTML of all 23 pages, Playwright render (390px), live bundle read, EXIF check of all 44 live images |
+| Data sources used | Playwright render (system, via proxy), curl server-HTML and header checks, page_checks.py --file, content_quality.py, metadata_template.py, keyword_discover.py, Playwright lab CWV approximation, WebSearch, EXIF sample check (Pillow), Re-check 2026-12-29: curl server HTML of all 23 pages, Playwright render (390px), live bundle read, EXIF check of all 44 live images, Re-check 2 2026-12-29: curl server HTML (23 pages + 404 tests), Playwright render at 390px, live bundle index-vnuwNIAq.js, EXIF check of all 44 live images |
 | Unavailable | GSC, GA4, CrUX, PageSpeed Insights (keyless quota), DataForSEO, Moz/Bing backlinks, Common Crawl, Lighthouse, transport_check.py (no local DNS), LeadConnector chat/review widgets (blocked hosts), BBB, Google Maps, Yelp, ROC registry (blocked hosts) |
 
 - Audit ran in a cloud sandbox without local DNS: bundled claude-seo fetch/render/crawl/transport scripts could not run; the corpus was built with system Playwright and curl through the session HTTPS proxy.
@@ -61,14 +64,14 @@ Good progress: the biggest problem is fixed. Every page, including all 8 city pa
 
 | Category | Weight | Score | Weighted | Top takeaway |
 |---|---|---|---|---|
-| Technical SEO | 22% | 64 | 14.1 | Unknown URLs return 200 (soft 404); any /locations/<slug> builds a location page |
-| Content Quality | 23% | 52 | 12.0 | Location pages are one template with the city name swapped |
-| On-Page SEO | 20% | 66 | 13.2 | Homepage title and description reused on /services, /locations, /privacy-policy, /terms-and-conditions |
-| Schema / Structured Data | 10% | 70 | 7.0 | Two entities for one business, redefined differently by template |
+| Technical SEO | 22% | 68 | 15.0 | Unknown URLs return 200 (soft 404); any /locations/<slug> builds a location page |
+| Content Quality | 23% | 55 | 12.7 | Location pages are one template with the city name swapped |
+| On-Page SEO | 20% | 74 | 14.8 | Thin hub pages |
+| Schema / Structured Data | 10% | 76 | 7.6 | 8 of 23 pages have no structured data |
 | Performance (CWV) | 10% | 38 | 3.8 | Full-size camera originals served to every device |
-| AI Search Readiness | 10% | 60 | 6.0 | Brand is not surfaced for brand or local queries in the proxy check |
+| AI Search Readiness | 10% | 64 | 6.4 | Brand is not surfaced for brand or local queries in the proxy check |
 | Images | 5% | 44 | 2.2 | Full-resolution phone photos served to the page |
-| **Total** | 100% |  | **58** |  |
+| **Total** | 100% |  | **62** |  |
 
 Supplementary (not weighted): Local SEO **42**, SXO **51**, Visual/Mobile **not scored**, Sitemap **68**, Agentic **not measured (5/10 offline checks)**.
 
@@ -187,45 +190,41 @@ Canonical name: **Riggs Custom Renovations LLC** · variants: Riggs Custom Renov
 
 ## 7. Top Copy-Paste Fixes
 
-**1. Remove the location data from the project photos.** 16 of the 44 live photos still contain GPS data. Export each photo without location data (on iPhone, Share → Options → turn off Location), resize it to about 2000px wide, upload it again, and delete the original upload.
+**1. Remove the location data from the project photos, and shrink them.** 16 of the 44 live photos still contain GPS data, and all 44 are the full-size originals (57 MB in total). For each photo:
+1. Export it without location data (on iPhone, Share → Options → turn off Location).
+2. Resize it to about 2000px wide.
+3. Save it as WebP or a high-quality JPEG, under 300 KB.
+4. Upload it, swap it into the page, and delete the original upload.
 
-**2. Make the estimate form check that the lead was received**, and send the text-message consent choice with it. In the contact form submit code, change:
+**2. Lazy-load the images below the first screen** and give every image its size, for example:
 
-```js
-const E = await fetch(".../webhook-trigger/contact-form", {...});
+```html
+<img src="..." alt="Kitchen remodel in Chandler" width="1600" height="1200" loading="lazy" decoding="async">
 ```
 
-to:
+Keep the first (hero) image loading straight away, with `fetchpriority="high"`.
 
-```js
-const E = await fetch(".../webhook-trigger/contact-form", {...});
-if (!E.ok) throw new Error("Lead not accepted: " + E.status);
+**3. Show "page not found" for unknown addresses.** `/locations/zzz` and `/made-up-page` still return a normal page marked `index, follow`. Only the 8 real city pages should render. Everything else should show a 404 page with `<meta name="robots" content="noindex">`.
+
+**4. Hide the thank-you page from Google:**
+
+```html
+<title>Thank You | Riggs Custom Renovations</title>
+<meta name="robots" content="noindex, follow">
 ```
 
-Also add `sms_consent: c` to the data the form sends (the `P = {...}` object).
-
-**3. Give the four pages their own titles** (`fixes/04-titles-and-descriptions.csv`). For example, /services could be titled "Remodeling Services in Chandler & the East Valley | Riggs Custom".
-
-**4. Add the sitemap to robots.txt:**
-
-```
-User-agent: *
-Allow: /
-Sitemap: https://riggscustom.com/sitemap.xml
-```
-
-**5. Show "page not found" for unknown addresses.** `/locations/zzz` currently builds a "Zzz AZ" page. Also set /thank-you to noindex.
+**5. Back up or remove the homepage badges** "15+ Years Experience", "5.0 Rating" and "Hundreds of Projects". For example, link "5.0 Rating" to the Google reviews and give a real project count.
 
 ## 8. Category Findings
 
-### Technical SEO (64/100)
+### Technical SEO (68/100)
 
-**What works:** Every page now declares its own URL as canonical (23/23) and og:url matches; robots.txt allows all crawlers; no meta robots noindex on the 23 sitemap pages; http->https and www->apex are 301s; query strings are canonicalised by the existing tag; Prerendered HTML (one H1) for all 23 URLs with a Chrome user agent; a sample of them returned the same with Googlebot, Bingbot, GPTBot, ClaudeBot and PerplexityBot user agents; The 6 /services/* pages self-canonicalise; lang, viewport and doctype present; Asset-like missing URLs (/llms.txt, /sitemap_index.xml, /assets/nope.js, /favicon.ico) return a real 404 (the first three checked carry a custom page); Hashed JS asset is gzip-served with a one-year immutable cache; /sitemap.xml returns 200 text/xml, parses as valid XML, 23 unique URLs, 3,344 bytes (well under 50,000 URL / 50 MB limits); Exactly matches the 23 crawled pages; all 200, HTTPS, apex, no query strings
+**What works:** robots.txt now lists the sitemap; Mobile pages no longer scroll sideways (390-392px at a 390px screen); Every page now declares its own URL as canonical (23/23) and og:url matches; robots.txt allows all crawlers; no meta robots noindex on the 23 sitemap pages; http->https and www->apex are 301s; query strings are canonicalised by the existing tag; Prerendered HTML (one H1) for all 23 URLs with a Chrome user agent; a sample of them returned the same with Googlebot, Bingbot, GPTBot, ClaudeBot and PerplexityBot user agents; The 6 /services/* pages self-canonicalise; lang, viewport and doctype present; Asset-like missing URLs (/llms.txt, /sitemap_index.xml, /assets/nope.js, /favicon.ico) return a real 404 (the first three checked carry a custom page); Hashed JS asset is gzip-served with a one-year immutable cache; /sitemap.xml returns 200 text/xml, parses as valid XML, 23 unique URLs, 3,344 bytes (well under 50,000 URL / 50 MB limits); Exactly matches the 23 crawled pages; all 200, HTTPS, apex, no query strings
 
-- **[High] Unknown URLs return 200 (soft 404); any /locations/<slug> builds a location page**: /zzz-not-exist-123, /services/zzz, /locations/zzz return HTTP 200 with a 2,887-byte shell titled as the homepage, canonical = homepage, no noindex. Rendered: /zzz-nope shows "404"; /locations/zzz renders a full page "HOME REMODELING IN ZZZ AZ" titled "Home Remodeling Zzz AZ | Riggs Custom Renovations". /llms.txt correctly returns 404, so the gap is extensionless paths.
+- **[High] Unknown URLs return 200 (soft 404); any /locations/<slug> builds a location page**: /zzz-not-exist-123, /services/zzz, /locations/zzz return HTTP 200 with a 2,887-byte shell titled as the homepage, canonical = homepage, no noindex. Rendered: /zzz-nope shows "404"; /locations/zzz renders a full page "HOME REMODELING IN ZZZ AZ" titled "Home Remodeling Zzz AZ | Riggs Custom Renovations". /llms.txt correctly returns 404, so the gap is extensionless paths. Re-check 2: unchanged (/locations/zzz and /made-up-page return 200 with index,follow; /thank-you still index,follow with the homepage title).
   - *Fix:* Restrict the city route to the 8 real slugs; serve status 404 with noindex for unknown paths (Cloudflare/GoHighLevel routing rule; platform support TO CONFIRM). · *Effort:* Medium · *Surface:* Hosting/DNS
   - *Verify:* curl -sI https://riggscustom.com/locations/zzz returns 404
-- **[High] Location pages are near-identical (doorway risk)**: Body sentences (5+ words, header/footer removed) on the 8 /locations/* pages are about 67% identical between pairs; after replacing the city name they are about 99.8% identical. Below the 60%-unique gate for location pages.
+- **[High] Location pages are near-identical (doorway risk)**: Body sentences (5+ words, header/footer removed) on the 8 /locations/* pages are about 67% identical between pairs; after replacing the city name they are about 99.8% identical. Below the 60%-unique gate for location pages. Re-check 2: pages grew to 661-680 words but remain 100% identical once the city name is normalised.
   - *Fix:* Add genuine per-city content (real projects, photos, attributable reviews, permit or HOA notes that the business can verify), or consolidate cities with nothing distinct. Do not add more city pages until then. · *Effort:* High · *Surface:* Codebase/CMS
   - *Verify:* Pairwise city-normalised sentence overlap under 40%
 - **[Medium] Browser-style requests get an empty client-rendered shell; other requests get prerendered HTML**: Adding the header "Sec-Fetch-Dest: document" (sent by real browsers) returns a 2,937-byte shell (empty #root, homepage title and canonical, even for /services/flooring). Without it the same URL returns prerendered HTML (e.g. /about 20,585 bytes), for every user agent tested. So visitors render client-side from a 641 KB JS bundle (164 KB gzipped), and crawlers see a different initial document. Whether Google receives the shell was not verified.
@@ -237,16 +236,13 @@ Sitemap: https://riggscustom.com/sitemap.xml
 - **[Medium] No security headers**: curl -sI on / (and raw/home.headers) shows no Strict-Transport-Security, Content-Security-Policy, X-Frame-Options, X-Content-Type-Options, Referrer-Policy or Permissions-Policy.
   - *Fix:* Add HSTS (start with a short max-age), X-Content-Type-Options: nosniff, Referrer-Policy and frame-ancestors via Cloudflare Transform Rules; introduce CSP in report-only mode first because of the third-party widgets. · *Effort:* Low · *Surface:* Hosting/DNS
   - *Verify:* curl -sI https://riggscustom.com/ lists strict-transport-security and x-content-type-options
-- **[Low] Horizontal overflow on mobile inner pages**: At a 390 px viewport, /about, /about/, /services/flooring and /locations/mesa have scrollWidth 409. Elements past the edge include rotated decorative DIVs ("absolute -inset-4 ... rotate-3"), the toast list OL and a CTA link. Home is 390.
-  - *Fix:* Add overflow-x: clip to the section wrappers and let the CTA text wrap. · *Effort:* Low · *Surface:* Codebase/CMS
-  - *Verify:* document.documentElement.scrollWidth equals 390 at 390 px width
 - **[Low] Images lack width and height**: page_checks: images-missing-dimensions on all 23 pages (home 27 of 28). Lab CLS was 0 in an unthrottled headless run, so shift is a risk, not a measured problem. LCP element on several pages is a CSS background DIV or a vibe.filesafe.space image, discovered only after JS when the shell is served.
   - *Fix:* Set width/height (or aspect-ratio); preload the hero image; do not lazy-load it. No field CWV data available. · *Effort:* Medium · *Surface:* Codebase/CMS
   - *Verify:* page_checks.py reports no images-missing-dimensions
 - **[Low] Small tap targets in footer links**: Headless 390 px run: footer text links (Services, Gallery, city names) render under 24 px tall.
   - *Fix:* Add vertical padding so targets are at least 24 px (48 px preferred). · *Effort:* Low · *Surface:* Codebase/CMS
   - *Verify:* Footer link boxes are >=24 px tall
-- **[Low] /thank-you is indexable with homepage metadata**: Route exists in the JS bundle; curl /thank-you returns 200 shell, homepage title and canonical, no robots noindex (rendered H1 "Thanks!").
+- **[Low] /thank-you is indexable with homepage metadata**: Route exists in the JS bundle; curl /thank-you returns 200 shell, homepage title and canonical, no robots noindex (rendered H1 "Thanks!"). Re-check 2: unchanged (/locations/zzz and /made-up-page return 200 with index,follow; /thank-you still index,follow with the homepage title).
   - *Fix:* Set noindex and its own title. · *Effort:* Low · *Surface:* Codebase/CMS
   - *Verify:* Rendered /thank-you has meta robots noindex
 - **[Low] http://www takes two redirects**: http://www.riggscustom.com/ -> 301 https://www.riggscustom.com/ -> 301 https://riggscustom.com/.
@@ -255,9 +251,6 @@ Sitemap: https://riggscustom.com/sitemap.xml
 - **[Low] No lastmod**: No <url> has <lastmod>.
   - *Fix:* Emit accurate lastmod from real content changes only. · *Effort:* Low · *Surface:* Codebase/CMS
   - *Verify:* sitemap.xml contains accurate lastmod values
-- **[Low] robots.txt has no Sitemap line**: robots.txt contains only Allow groups.
-  - *Fix:* Add "Sitemap: https://riggscustom.com/sitemap.xml". · *Effort:* Low · *Surface:* Codebase/CMS
-  - *Verify:* curl robots.txt shows Sitemap line
 - **[Info] IndexNow not evidenced**: No IndexNow key or submission was observed; a key file at an unknown name cannot be ruled out.
   - *Fix:* Optionally submit URLs via IndexNow after the canonical fix. · *Effort:* Low · *Surface:* Hosting/DNS
   - *Verify:* Bing Webmaster Tools shows IndexNow submissions
@@ -268,14 +261,14 @@ Sitemap: https://riggscustom.com/sitemap.xml
   - *Fix:* Optional removal. · *Effort:* Low · *Surface:* Codebase/CMS
   - *Verify:* n/a
 
-### Content Quality (52/100)
+### Content Quality (55/100)
 
 **What works:** Phone, ROC #359112 and hours consistent across pages; Named owner with a real first-person story and family photo; Gallery contains real phone photography (camera EXIF), including in-progress work; Service pages are well structured, specific on scope (e.g. Schluter-Kerdi in bathroom FAQ) and stay on topic; content_quality.py: overall 76-93 across pages; low filler and repetition; Server-rendered text; privacy and terms pages present, dated June 2026
 
-- **[High] Location pages are one template with the city name swapped**: With city names normalised, 100% of body sentences match across all 8 location pages (0 unique sentences of 49 per page; 71% match even without normalising). Includes claims such as 'historic neighborhood' for every city. Pattern matches scaled/doorway content.
+- **[High] Location pages are one template with the city name swapped**: With city names normalised, 100% of body sentences match across all 8 location pages (0 unique sentences of 49 per page; 71% match even without normalising). Includes claims such as 'historic neighborhood' for every city. Pattern matches scaled/doorway content. Re-check 2: pages grew to 661-680 words but remain 100% identical once the city name is normalised.
   - *Fix:* Rebuild per the uniqueness plan in fixes/05; noindex or consolidate cities with no real project evidence. · *Effort:* High · *Surface:* Codebase/CMS
   - *Verify:* Each indexed city page has local project photos, a sourced review and at least 40% unique sentences.
-- **[High] Project photos on the live site carry GPS EXIF data**: 15 of 31 sampled home/gallery images served from vibe.filesafe.space contain EXIF GPS latitude (camera data: iPhone models, 2024-2026). This can disclose clients' home locations. Coordinates were not extracted into this report. Re-check 2026-12-29: still present, 16 of 44 live images carry GPS EXIF (coordinates not read).
+- **[High] Project photos on the live site carry GPS EXIF data**: 15 of 31 sampled home/gallery images served from vibe.filesafe.space contain EXIF GPS latitude (camera data: iPhone models, 2024-2026). This can disclose clients' home locations. Coordinates were not extracted into this report. Re-check 2026-12-29: still present, 16 of 44 live images carry GPS EXIF (coordinates not read). Re-check 2 (2026-12-29): still 16 of 44 live images.
   - *Fix:* Strip EXIF (keep orientation applied to pixels), re-upload, replace URLs, delete the originals from the media library; check other pages' images too. · *Effort:* Low · *Surface:* Codebase/CMS
   - *Verify:* exiftool -gps:all returns nothing for every live image.
 - **[High] Gallery and before/after sliders give weak or misleading project evidence**: Gallery has 224 words, 19 tiles, no captions, city, scope or date; all alts read '<Category> Remodel'. Tiles 25 and 26 in sampling are byte-identical files; several others repeat the same shower/room. 'Living Space Before' and 'After' both show finished plank flooring; 'Bathroom Before' shows a newly tiled shower without glass; 'Full Home After' shows unpainted drywall. These read as progress shots rather than before/after.
@@ -290,9 +283,6 @@ Sitemap: https://riggscustom.com/sitemap.xml
 - **[Medium] Absolute guarantees conflict with the stated 2-year warranty**: Bathroom page: 'guarantees your shower will never leak or harbor hidden mold' (FAQ schema), 'completely leak-proof', 'built to last a lifetime', 'guaranteed waterproofing'. Home FAQ offers a 2-Year Labor Warranty. No warranty terms page exists.
   - *Fix:* Replace with the actual warranty terms and publish a warranty page (TO CONFIRM terms). · *Effort:* Low · *Surface:* Codebase/CMS
   - *Verify:* Search for 'never leak' and 'lifetime' returns nothing.
-- **[Medium] FAQ answers missing from page HTML**: Accordion answer containers are empty in server and rendered HTML (e.g. locations_gilbert.raw.html: empty role=region div). Location answers (permits, licensing) exist nowhere in the markup; service answers exist only in JSON-LD.
-  - *Fix:* Render answers in the DOM (hidden with CSS is fine). · *Effort:* Medium · *Surface:* Codebase/CMS
-  - *Verify:* curl of the page contains the answer text outside JSON-LD.
 - **[Medium] Thin E-E-A-T on owner and company**: About page tells a good story (ASU degree, started at 15) but names no ROC licence class, team or trade subcontractors, certifications, insurer, or specific past projects. No author/reviewer attribution elsewhere. No street address (acceptable for a service-area business) and BBB listing is under Tempe while site says Chandler.
   - *Fix:* Add the trust block in fixes/05; reconcile city on BBB. · *Effort:* Medium · *Surface:* Codebase/CMS
   - *Verify:* About page lists licence class with ROC lookup link; BBB city matches.
@@ -300,13 +290,10 @@ Sitemap: https://riggscustom.com/sitemap.xml
   - *Fix:* Add process, timeline, cost-driver sections and 1 case study per service; drop 'leading'/'premier'. · *Effort:* High · *Surface:* Codebase/CMS
   - *Verify:* Each service page links to a case study and has a process section.
 
-### On-Page SEO (66/100)
+### On-Page SEO (74/100)
 
-**What works:** Every page has exactly one H1; home and service H1s carry service + Chandler, AZ; Six service pages have unique titles (52-57 chars) and descriptions (143-152 chars); Every sitemap page is linked from all 22 others (header/footer); service and city anchors are descriptive in navigation and footer; All images have alt text; OG and Twitter card tags present on every page
+**What works:** Every page now has its own title and description (no duplicates); Every page has exactly one H1; home and service H1s carry service + Chandler, AZ; Six service pages have unique titles (52-57 chars) and descriptions (143-152 chars); Every sitemap page is linked from all 22 others (header/footer); service and city anchors are descriptive in navigation and footer; All images have alt text; OG and Twitter card tags present on every page
 
-- **[High] Homepage title and description reused on /services, /locations, /privacy-policy, /terms-and-conditions**: All five pages: "Home Remodeling Contractor Chandler AZ | Riggs Custom" and the same 142-char description (also in og/twitter tags). The browser shell carries it for every URL before JS runs.
-  - *Fix:* Apply fixes/04-titles-and-descriptions.csv. · *Effort:* Low · *Surface:* Codebase/CMS
-  - *Verify:* No two sitemap URLs share a title or description
 - **[Medium] Thin hub pages**: Visible body words per page_checks: /locations 114, /gallery 156, /services 174.
   - *Fix:* Add short useful copy: service summaries, project descriptions, area overview. · *Effort:* Medium · *Surface:* Codebase/CMS
   - *Verify:* Each hub has meaningful unique copy
@@ -326,22 +313,16 @@ Sitemap: https://riggscustom.com/sitemap.xml
   - *Fix:* Use CSV title. · *Effort:* Low · *Surface:* Codebase/CMS
   - *Verify:* Length <=60
 
-### Schema / Structured Data (70/100)
+### Schema / Structured Data (76/100)
 
-**What works:** JSON-LD format, https://schema.org context, absolute URLs; all blocks on 15 pages parse; Server-rendered, so crawlers see markup without JavaScript; Home has WebSite, WebPage and business nodes with phone, hours, 8 service cities; Service pages have Service (provider, areaServed) and BreadcrumbList
+**What works:** One business entity (@id #business) used site-wide; all @id references resolve; JSON-LD format, https://schema.org context, absolute URLs; all blocks on 15 pages parse; Server-rendered, so crawlers see markup without JavaScript; Home has WebSite, WebPage and business nodes with phone, hours, 8 service cities; Service pages have Service (provider, areaServed) and BreadcrumbList
 
-- **[Medium] Two entities for one business, redefined differently by template**: Organization (#organization) and HomeAndConstructionBusiness (#localbusiness) describe the same company. Home: name with 'LLC', founder, address. 8 location pages: name without 'LLC', Organization has only contactPoint, business lacks areaServed and email.
-  - *Fix:* Use one GeneralContractor node with @id https://riggscustom.com/#organization on all pages (fixes/01); remove the old blocks and repoint provider/about/publisher references. · *Effort:* Medium · *Surface:* Codebase/CMS
-  - *Verify:* Exactly one business node, identical on all pages.
 - **[Medium] 8 of 23 pages have no structured data**: /about, /contact, /gallery, /testimonials, /locations, /services, /privacy-policy, /terms-and-conditions have zero JSON-LD, Microdata or RDFa.
   - *Fix:* Deploy fixes/01 site-wide and fixes/03 on /about. Optionally ContactPage (/contact) and CollectionPage (/gallery, /locations, /services). No Review markup on /testimonials. None of these page types creates a rich result on its own. · *Effort:* Medium · *Surface:* Codebase/CMS
   - *Verify:* Each indexable page returns at least the business node.
-- **[Medium] Location pages lack page-level schema**: All 8 carry only the generic business pair: no WebPage, Service with the city as areaServed, or BreadcrumbList.
+- **[Medium] Location pages lack page-level schema**: All 8 carry only the generic business pair: no WebPage, Service with the city as areaServed, or BreadcrumbList. Re-check 2: pages grew to 661-680 words but remain 100% identical once the city name is normalised.
   - *Fix:* Apply fixes/02 (Chandler instance) per city, changing URL slug, city name and page title. · *Effort:* Medium · *Surface:* Codebase/CMS
   - *Verify:* Rich Results Test detects a breadcrumb on each location page.
-- **[Low] Unresolved @id references on the 6 service pages**: WebPage.publisher points to #organization and isPartOf to #website, but neither node is defined on those pages.
-  - *Fix:* Emit fixes/01 site-wide so references resolve on each page. · *Effort:* Low · *Surface:* Codebase/CMS
-  - *Verify:* Every @id reference has a definition on the same page.
 - **[Low] LocalBusiness address has no street; several recommended properties absent**: PostalAddress has only Chandler, AZ, US; no streetAddress, postalCode, geo or priceRange. Google lists address as required, and a locality-only value may limit local business eligibility.
   - *Fix:* Add street/postal code only if the business publishes a real staffed address. Otherwise keep locality and areaServed and manage the service area in Google Business Profile. · *Effort:* Low · *Surface:* Codebase/CMS
   - *Verify:* Rich Results Test on home shows no errors.
@@ -359,7 +340,7 @@ Sitemap: https://riggscustom.com/sitemap.xml
 
 **What works:** TTFB good in lab (median 0.10-0.19 s desktop, 0.23-0.43 s mobile); Lab CLS 0-0.004 on all tested pages (no scroll or widgets); Desktop unthrottled lab LCP 0.70-1.12 s; JS, CSS and images cached 1 year (immutable for /assets); images on Cloudflare cache HIT; Text assets gzip-compressed; JS about 163 KB and CSS about 15 KB transferred
 
-- **[Critical] Full-size camera originals served to every device**: LAB: image transfer per page is 27.1 MB (/), 11.7 MB (/services/kitchen-remodeling), 14.7 MB (/locations/mesa), 29.2 MB (/gallery), identical on mobile and desktop. Many files are 4032x3024 JPEGs of 2.9-3.5 MB. Mobile network-idle took 144 s, 63 s, 79 s, 155 s.
+- **[Critical] Full-size camera originals served to every device**: LAB: image transfer per page is 27.1 MB (/), 11.7 MB (/services/kitchen-remodeling), 14.7 MB (/locations/mesa), 29.2 MB (/gallery), identical on mobile and desktop. Many files are 4032x3024 JPEGs of 2.9-3.5 MB. Mobile network-idle took 144 s, 63 s, 79 s, 155 s. Re-check 2: unchanged (same original files, 57MB; no lazy loading beyond 2 homepage images; no width/height in the rendered DOM).
   - *Fix:* Resize to display size and serve WebP with responsive srcset (e.g. 480/828/1600 w). Target under about 200 KB per content image and under 2 MB per page (targets, not measured). The GoHighLevel image proxy images.leadconnectorhq.com/image/f_webp/q_80/r_<width>/u_<url> returned 200 image/webp for bc556f42: 3,493,422 B original, 371,262 B at r_1600, 112,388 B at r_828. · *Effort:* Medium · *Surface:* Codebase/CMS
   - *Verify:* Image bytes per page under 2 MB in DevTools mobile; no content image over 300 KB
 - **[Critical] Mobile LCP is Poor on all four tested pages (lab)**: LAB median of 3, mobile throttled: / 5.9 s, /services/kitchen-remodeling 8.9 s, /locations/mesa 9.8 s, /gallery 106.2 s. LCP element is a CSS background-image DIV hero in each case. The hero competes with every other image for bandwidth. Aborting all other content images (3 runs each) gave 2.8 s, 3.1 s, 3.3 s, 19.5 s. Desktop unthrottled LCP 0.70-1.12 s.
@@ -368,7 +349,7 @@ Sitemap: https://riggscustom.com/sitemap.xml
 - **[High] Browsers receive an empty client-rendered shell; prerendered HTML goes to other clients**: Requests with 'Sec-Fetch-Dest: document' (real browsers) get a 2,937-character shell for /about with no <h1> and about 206 characters of text, then must download /assets/index-C_u-luQ2.js (163 KB transferred) before content and hero are discovered. Requests without that header (curl, a Googlebot UA string) get a 20,585-byte prerendered document. So the saved raw corpus is not what visitors receive. LAB mobile: TTFB 0.23-0.43 s, FCP 1.7-2.1 s, hero request starts at 1.6-1.7 s. Real Googlebot behaviour was not observed.
   - *Fix:* Serve the prerendered/SSR HTML to all visitors if the platform allows (ask GoHighLevel support); otherwise add a hero preload to the shell. Keep bot and user content equivalent. · *Effort:* High · *Surface:* Codebase/CMS
   - *Verify:* curl -H 'Sec-Fetch-Dest: document' returns an H1 and body text
-- **[High] No lazy loading and no width/height on images**: Rendered DOM: 0 of 27/13/12/24 <img> elements have loading=lazy and 0 have both width and height (/, kitchen, mesa, gallery). Lab CLS was still 0-0.004, so the missing dimensions are a latent risk, not an observed CLS failure.
+- **[High] No lazy loading and no width/height on images**: Rendered DOM: 0 of 27/13/12/24 <img> elements have loading=lazy and 0 have both width and height (/, kitchen, mesa, gallery). Lab CLS was still 0-0.004, so the missing dimensions are a latent risk, not an observed CLS failure. Re-check 2: unchanged (same original files, 57MB; no lazy loading beyond 2 homepage images; no width/height in the rendered DOM).
   - *Fix:* Add loading=lazy to below-the-fold images and intrinsic width/height to all. · *Effort:* Low · *Surface:* Codebase/CMS
   - *Verify:* All <img> have width and height; off-screen images are lazy
 - **[Medium] Oversized icons, logo, favicon and chat avatar**: Instagram icon 2000x2000 PNG 1.24 MB; favicon 4167x4167 PNG 952 KB; logo 4167x4167 PNG 571 KB; Google badge 2000x2000 PNG 283 KB; a 2.0 MB chat avatar PNG (assets.cdn.filesafe.space, referenced in prerendered HTML; widget blocked in lab).
@@ -384,7 +365,7 @@ Sitemap: https://riggscustom.com/sitemap.xml
   - *Fix:* Enable Brotli if the host exposes it. · *Effort:* Low · *Surface:* Hosting/DNS
   - *Verify:* content-encoding: br
 
-### AI Search Readiness (60/100)
+### AI Search Readiness (64/100)
 
 **What works:** Server-rendered HTML: page text and JSON-LD are present without JavaScript; robots.txt allows all crawlers including OAI-SearchBot, Claude-SearchBot, PerplexityBot; homepage returned 200 and identical size to curl requests with AI bot user-agent strings (indicative only, not from real bot IPs); Consistent phone (480) 463-6651 and ROC #359112 across pages; Named founder with a specific biography; One H1 per page; service pages have question-style FAQs with short direct answers and matching FAQPage JSON-LD; Images have alt text; No hidden AI-directed instructions seen in the text reviewed; Content is present in server HTML.
 
@@ -394,10 +375,7 @@ Sitemap: https://riggscustom.com/sitemap.xml
 - **[High] Experience and volume claims are not reconciled with the license record surfaced off-site**: Site says '15+ Years Experience' and 'Hundreds of Projects'; about page says Tanner started in construction at 15 and spent 8 years in project management (personal experience, not company age). A third-party directory (designingidea.com, seen via search summary, not fetched) reports 'AZ licensed since 2025', CR-61, expiring 2027-05-31. TO CONFIRM.
   - *Fix:* Owner to verify with AZ ROC; word claims precisely (e.g. founder's years in construction vs company founding year) and only publish project counts that can be substantiated. Confirm the license class covers the advertised full-home and commercial work. · *Effort:* Low · *Surface:* Codebase/CMS
   - *Verify:* Claims match AZ ROC record and owner documentation
-- **[High] [P1] SMS consent choice is not included in the form submission**: In /assets/index-C_u-luQ2.js the contact submit handler builds its payload (name, email, phone, city, services, message, tags, locationId) without sms_consent; the checkbox only sets local component state, and the external-tracking call omits it too. A person or agent cannot have the choice recorded from this request. Static code reading; the receiving GoHighLevel workflow was not inspected.
-  - *Fix:* Send the consent value and timestamp with the lead, and check how the CRM currently sets SMS permission. · *Effort:* Low · *Surface:* Codebase/CMS
-  - *Verify:* Submit a test lead (owner only) and confirm the consent field arrives.
-- **[Medium] Location pages are templated with little city-specific information**: About 55% of sentences are identical between any two location pages; e.g. 'historic neighborhood or newer development' boilerplate is city-swapped. Little unique, citable local fact.
+- **[Medium] Location pages are templated with little city-specific information**: About 55% of sentences are identical between any two location pages; e.g. 'historic neighborhood or newer development' boilerplate is city-swapped. Little unique, citable local fact. Re-check 2: pages grew to 661-680 words but remain 100% identical once the city name is normalised.
   - *Fix:* Add real local content per city (completed projects with photos, permit process links, neighborhoods actually served). Consolidate pages that cannot be differentiated. · *Effort:* High · *Surface:* Codebase/CMS
   - *Verify:* Each city page has unique project and process facts
 - **[Medium] Little quotable, specific information for buyer questions**: No page gives price ranges, cost drivers, or process steps; the only concrete numbers found are timelines (bathroom 3-4 weeks, kitchen 6-8 weeks), a 2-year labor warranty, 24-hour reply and ROC number. The longest paragraphs are 50-96 words and most H2s are slogans rather than questions. The cost query was answered by other firms and marketplaces.
@@ -406,9 +384,6 @@ Sitemap: https://riggscustom.com/sitemap.xml
 - **[Medium] Absolute and superlative claims**: 'guarantees your shower will never leak' (bathroom FAQ and JSON-LD) alongside a 2-year labor warranty; 'leading kitchen remodel contractor' and 'premier remodeling contractor' with no support.
   - *Fix:* Replace with verifiable statements (waterproofing system used, warranty terms). · *Effort:* Low · *Surface:* Codebase/CMS
   - *Verify:* No unqualified guarantee or unsupported ranking claim
-- **[Medium] [P1] Form can report success when the endpoint rejects the lead**: The handler awaits fetch() to services.leadconnectorhq.com/hooks/.../contact-form but never checks response.ok, then navigates to /thank-you. Only a network or CORS error reaches the 'Something went wrong' toast, so an HTTP 4xx/5xx that returns CORS headers looks like success. Not exercised: no form was submitted.
-  - *Fix:* Treat non-2xx as failure and keep a persistent inline error; verify the /thank-you confirmation manually. · *Effort:* Low · *Surface:* Codebase/CMS
-  - *Verify:* Simulate a 500 response and confirm an error state.
 - **[Medium] [P1] Unknown URLs return HTTP 200 (soft 404)**: /zz-no-such-page-7f3a, /zz/deep/x, /about.md and /index.md return 200 text/html, 2887 bytes: the empty app shell with homepage title and canonical. Paths with .txt/.json return a real 404 (8619 bytes).
   - *Fix:* Serve status 404 for unknown extensionless routes, keeping /thank-you and other real client routes working. · *Effort:* Medium · *Surface:* Hosting/DNS
   - *Verify:* curl -I a random path returns 404.
@@ -444,13 +419,13 @@ Sitemap: https://riggscustom.com/sitemap.xml
 
 **What works:** All 273 <img> instances in the rendered corpus have non-empty alt text.; Images served over HTTPS with cache-control public, max-age=31536000.; <img> tags are present in server HTML, so content images are crawlable.; og:image and twitter:card are set; real project and owner photos are used.
 
-- **[High] Full-resolution phone photos served to the page**: Many JPEGs are 4032x3024 (MPO/multi-picture iPhone files), e.g. e6bf4a0c 3.82MB, 5ed0ad4f 3.52MB, 7831e9d1 3.42MB, a27f5274 3.26MB. 50 unique images total 61.6MB; referenced bytes are 28.4MB on home, 30.6MB on /gallery, about 15MB on each location page (sum of content-length, not a measured transfer). A test re-encode of e6bf4a0c to 900x1200 WebP q75 gave 91KB (vs 3.82MB). Re-check 2026-12-29: unchanged, 44 live images total 57MB; 16 over 1MB.
+- **[High] Full-resolution phone photos served to the page**: Many JPEGs are 4032x3024 (MPO/multi-picture iPhone files), e.g. e6bf4a0c 3.82MB, 5ed0ad4f 3.52MB, 7831e9d1 3.42MB, a27f5274 3.26MB. 50 unique images total 61.6MB; referenced bytes are 28.4MB on home, 30.6MB on /gallery, about 15MB on each location page (sum of content-length, not a measured transfer). A test re-encode of e6bf4a0c to 900x1200 WebP q75 gave 91KB (vs 3.82MB). Re-check 2026-12-29: unchanged, 44 live images total 57MB; 16 over 1MB. Re-check 2: unchanged (same original files, 57MB; no lazy loading beyond 2 homepage images; no width/height in the rendered DOM).
   - *Fix:* Resize to the display size (max about 1600px long edge), export WebP/AVIF, strip MPO/metadata, re-upload. · *Effort:* Medium · *Surface:* Codebase/CMS
   - *Verify:* No image over 300KB; home image transfer under 2MB.
-- **[High] No lazy loading**: 0 of 273 <img> instances have a loading attribute, so below-the-fold images load eagerly.
+- **[High] No lazy loading**: 0 of 273 <img> instances have a loading attribute, so below-the-fold images load eagerly. Re-check 2: unchanged (same original files, 57MB; no lazy loading beyond 2 homepage images; no width/height in the rendered DOM).
   - *Fix:* Add loading='lazy' decoding='async' to below-the-fold images; keep hero and logo eager. · *Effort:* Low · *Surface:* Codebase/CMS
   - *Verify:* Below-fold <img> carry loading=lazy; initial requests drop.
-- **[Medium] No width/height or srcset on any image**: 0 of 273 tags have width and height attributes and 0 have srcset. Lab CLS was near zero, so layout is largely held by CSS containers, but mobile gets the same files as desktop.
+- **[Medium] No width/height or srcset on any image**: 0 of 273 tags have width and height attributes and 0 have srcset. Lab CLS was near zero, so layout is largely held by CSS containers, but mobile gets the same files as desktop. Re-check 2: unchanged (same original files, 57MB; no lazy loading beyond 2 homepage images; no width/height in the rendered DOM).
   - *Fix:* Emit intrinsic width/height and responsive srcset/sizes. · *Effort:* Medium · *Surface:* Codebase/CMS
   - *Verify:* Tags include width, height, srcset.
 - **[Medium] Hero (LCP) image is a JS-applied CSS background, undiscoverable in server HTML**: LCP element on the four tested pages is a background-image div. Home hero 05437614 (135KB, 1440x1920) does not appear in raw/home.raw.html and no preload exists. The home hero is a rotating set of several backgrounds.
@@ -505,9 +480,6 @@ Sitemap: https://riggscustom.com/sitemap.xml
 - **[Medium] Portfolio gallery lacks project context**: /gallery: 224 words, 19 'View Project' tiles labelled only by category. Home featured projects name cities (Gilbert, Chandler, Scottsdale, Mesa) without detail.
   - *Fix:* Add project pages with city, scope, before/after and real client quote; link from matching location and service pages. · *Effort:* High · *Surface:* Codebase/CMS
   - *Verify:* Location pages link to at least one local project.
-- **[Medium] /services and /locations reuse homepage title**: Both (and privacy, terms) use 'Home Remodeling Contractor Chandler AZ | Riggs Custom'.
-  - *Fix:* Write unique titles. · *Effort:* Low · *Surface:* Codebase/CMS
-  - *Verify:* Titles unique in crawl.
 - **[Info] No streetAddress or geo in schema**: Address is locality and region only. This suits a service-area business that hides its address, though Google's LocalBusiness rich result expects a full address.
   - *Fix:* Do not publish a home address just for schema; keep areaServed. Add streetAddress/geo only if it is a public, staffed location matching GBP. · *Effort:* Low · *Surface:* Codebase/CMS
   - *Verify:* Matches GBP address visibility.
@@ -547,9 +519,6 @@ _seo-maps not run (no DataForSEO); GBP, BBB and ROC records not reachable from t
 
 **What works:** H1 and 'Get A Free Estimate' CTA are above the fold on homepage desktop (1440x900) and mobile (390x844), and on kitchen and Mesa mobile (screenshots/*.png).; Sticky header on all viewports; desktop header carries a 'Get A Free Estimate' button and top-bar phone link; mobile has a fixed 56x56 tap-to-call button.; Body text is 16-20px; no sub-16px text measured on the four captured pages.; Mobile menu exposes all sections plus an estimate button; primary CTAs are 48-58px tall.; Lab CLS near zero (0.003 desktop, 0 mobile); no horizontal overflow on homepage at 390/768/1366/1440.
 
-- **[Medium] Horizontal overflow on service and location pages at 390px**: On /services/kitchen-remodeling and /locations/mesa the mobile layout viewport widens to 409px (scrollWidth 409). The 'Request Your Remodeling Quote' button is 393px wide (right edge 403px; nowrap); rotated '-inset-4' decorative blocks reach 409px. Only these two pages were measured; templates suggest the rest are affected.
-  - *Fix:* Let the button wrap (white-space: normal; max-width:100%) and add overflow-x: clip to the decorated sections. · *Effort:* Low · *Surface:* Codebase/CMS
-  - *Verify:* At 390px with mobile emulation, document.documentElement.scrollWidth == 390.
 - **[Medium] Cookie banner covers the mobile hero CTAs on first visit**: The consent card is 358x372px (about 44% of a 844px screen) and hides both hero buttons (screenshots/homepage-mobile-consent-banner.png). On service/location pages it spans y=498-870.
   - *Fix:* Use a compact bottom bar on mobile (short text, buttons in a row). · *Effort:* Low · *Surface:* Codebase/CMS
   - *Verify:* At 390x844 the hero estimate button is fully visible with the banner open.

@@ -24,3 +24,26 @@ Fresh crawl of all 23 sitemap URLs: the server HTML via curl and a Playwright re
 - Trust claims: "15+ Years", "5.0" and "Hundreds of Projects" are still not backed up. FAQ answers are still not in the HTML.
 
 Performance and the grounding queries were not re-run.
+
+# Re-check 2 (2026-12-29, after the AI-builder prompt)
+
+**Score: 58 → 62** (first audit: 48)
+
+## Fixed
+- Titles: /services, /locations, /privacy-policy and /terms-and-conditions now have their own titles and descriptions. No duplicate titles remain.
+- robots.txt: now `User-agent: * / Allow: / / Sitemap: https://riggscustom.com/sitemap.xml`.
+- Contact form (bundle index-vnuwNIAq.js): now checks `if(!E.ok) throw`, and `sms_consent:c` is in the payload.
+- FAQ: answers are now in the page HTML. Home 5/5, service pages 3/3 or 5/5.
+- Schema: one business @id (#business), and all @id references resolve.
+- Mobile: page width is now 390–392px at a 390px viewport (was 409px).
+
+## Not fixed
+- Photos: 16 of 44 still carry GPS EXIF. Same original files, 57 MB.
+- Images: lazy loading only on 2 homepage images; no width or height anywhere.
+- Soft 404: /locations/zzz and /made-up-page return 200 with index,follow and the homepage title.
+- /thank-you: still index,follow with the homepage title (it is correctly absent from the sitemap).
+- City pages: 661–680 words each, still 100% identical once the city is normalised.
+- Trust claims: the "15+ Years", "5.0" and "Hundreds of Projects" badges are unchanged.
+- llms.txt: still 404.
+
+Performance was not re-measured, because the images are unchanged.

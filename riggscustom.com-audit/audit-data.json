@@ -16,7 +16,8 @@
    "Playwright lab CWV approximation",
    "WebSearch",
    "EXIF sample check (Pillow)",
-   "Re-check 2026-12-29: curl server HTML of all 23 pages, Playwright render (390px), live bundle read, EXIF check of all 44 live images"
+   "Re-check 2026-12-29: curl server HTML of all 23 pages, Playwright render (390px), live bundle read, EXIF check of all 44 live images",
+   "Re-check 2 2026-12-29: curl server HTML (23 pages + 404 tests), Playwright render at 390px, live bundle index-vnuwNIAq.js, EXIF check of all 44 live images"
   ],
   "unavailable": [
    "GSC",
@@ -33,24 +34,21 @@
   ]
  },
  "summary": {
-  "health_score": 58,
+  "health_score": 62,
   "business_type": "Local home-remodeling contractor (service-area business), Chandler AZ and the East Valley",
-  "verdict": "Good progress: the biggest problem is fixed. Every page, including all 8 city pages, now tells Google it is its own page, so they can finally show in search. The relabelled testimonials, the mismatched email link, the self-review markup and the unlabelled mobile buttons are also fixed. What still needs doing: project photos still carry GPS location data and are full-size (57MB in total), so phones load slowly; the estimate form still shows 'thank you' without checking that the lead was received; the city pages are still one template with the city name swapped; four pages still reuse the homepage title; and robots.txt still has no Sitemap line.",
+  "verdict": "Strong progress across two rounds of fixes. Every page now points to itself, has its own title, and carries clean business information without self-reviews; the estimate form now confirms each lead; and robots.txt lists the sitemap. The biggest remaining items are the photos: 16 of 44 still carry GPS location data, and all are full-size (57MB in total) with no lazy loading, which keeps phones slow. Also still open: made-up addresses and the thank-you page are still indexable, the 8 city pages are still one template with the city name swapped, and the trust badges ('15+ Years', '5.0', 'Hundreds of Projects') need backing up.",
   "top_findings": [
    "Privacy: 16 of 44 live project photos still carry the GPS location where they were taken (content)",
-   "Photos are still full-size phone pictures (57MB in total, up to 3.8MB each) with no lazy loading; mobile pages load slowly (images, performance)",
-   "The estimate form still goes to 'thank you' without checking the server response, and the SMS consent choice is still not sent (agentic)",
-   "City pages are still the same template with only the city name swapped (100% identical once the city is normalised) (content, technical)",
-   "/services, /locations, /privacy-policy and /terms-and-conditions still reuse the homepage title and description (on-page)",
-   "Unknown URLs still return a page (e.g. /locations/zzz) instead of 404; /thank-you is indexable (technical)",
-   "robots.txt still has no Sitemap line; llms.txt still missing (technical, AI search)"
+   "Photos are still full-size phone pictures (57MB in total) with no lazy loading or width/height; mobile pages load slowly (images, performance)",
+   "Made-up addresses (e.g. /locations/zzz) still return a page instead of 404, and /thank-you is still indexable with the homepage title (technical)",
+   "The 8 city pages are still 100% identical apart from the city name (content, technical)",
+   "Trust badges '15+ Years', '5.0 Rating' and 'Hundreds of Projects' are still unsupported on the page (content, local)",
+   "llms.txt is still missing (AI search)"
   ],
   "quick_wins": [
    "Strip GPS location data (EXIF) from all project photos and re-upload; delete the originals from the media library",
-   "Merge the two business entities (Organization + HomeAndConstructionBusiness) into one using fixes/01-organization-schema.jsonld",
-   "Give /services, /locations, /privacy-policy and /terms-and-conditions their own titles and descriptions (fixes/04-titles-and-descriptions.csv)",
    "Return a real 404 for unknown URLs (e.g. /locations/zzz currently builds a 'Zzz AZ' page) and noindex /thank-you",
-   "Add 'Sitemap: https://riggscustom.com/sitemap.xml' to robots.txt; verify Google Search Console and Bing Webmaster Tools and submit the sitemap; use URL Inspection to confirm what Googlebot receives"
+   "Verify Google Search Console and Bing Webmaster Tools, submit the sitemap and request indexing for the city pages"
   ],
   "progress": [
    "All 23 pages now point to themselves as the main version (canonical fixed on 16 pages, including all 8 city pages)",
@@ -59,15 +57,23 @@
    "Self-serving 5-star Review markup removed from the home and 6 service pages",
    "Business schema now links Facebook, Instagram and BBB (sameAs)",
    "Mobile menu and floating call buttons now have clear labels",
-   "Gallery image descriptions are now short service labels instead of keyword-stuffed text"
+   "Gallery image descriptions are now short service labels instead of keyword-stuffed text",
+   "Every page now has its own title and description (/services, /locations, /privacy-policy and /terms-and-conditions fixed)",
+   "robots.txt now points to the sitemap",
+   "The estimate form now checks that the lead was received before showing 'thank you', and sends the SMS consent choice",
+   "FAQ answers are now part of the page text on the home and 6 service pages",
+   "The two business entries in the schema are merged into one",
+   "Service and city pages no longer scroll sideways on phones"
   ]
  },
  "categories": [
   {
    "name": "Technical SEO",
-   "score": 64,
+   "score": 68,
    "weight": 22,
    "what_works": [
+    "robots.txt now lists the sitemap",
+    "Mobile pages no longer scroll sideways (390-392px at a 390px screen)",
     "Every page now declares its own URL as canonical (23/23) and og:url matches",
     "robots.txt allows all crawlers; no meta robots noindex on the 23 sitemap pages",
     "http->https and www->apex are 301s; query strings are canonicalised by the existing tag",
@@ -82,7 +88,7 @@
     {
      "title": "Unknown URLs return 200 (soft 404); any /locations/<slug> builds a location page",
      "severity": "High",
-     "description": "/zzz-not-exist-123, /services/zzz, /locations/zzz return HTTP 200 with a 2,887-byte shell titled as the homepage, canonical = homepage, no noindex. Rendered: /zzz-nope shows \"404\"; /locations/zzz renders a full page \"HOME REMODELING IN ZZZ AZ\" titled \"Home Remodeling Zzz AZ | Riggs Custom Renovations\". /llms.txt correctly returns 404, so the gap is extensionless paths.",
+     "description": "/zzz-not-exist-123, /services/zzz, /locations/zzz return HTTP 200 with a 2,887-byte shell titled as the homepage, canonical = homepage, no noindex. Rendered: /zzz-nope shows \"404\"; /locations/zzz renders a full page \"HOME REMODELING IN ZZZ AZ\" titled \"Home Remodeling Zzz AZ | Riggs Custom Renovations\". /llms.txt correctly returns 404, so the gap is extensionless paths. Re-check 2: unchanged (/locations/zzz and /made-up-page return 200 with index,follow; /thank-you still index,follow with the homepage title).",
      "recommendation": "Restrict the city route to the 8 real slugs; serve status 404 with noindex for unknown paths (Cloudflare/GoHighLevel routing rule; platform support TO CONFIRM).",
      "effort": "Medium",
      "surface": "Hosting/DNS",
@@ -116,15 +122,6 @@
      "verify_check": "curl -sI https://riggscustom.com/ lists strict-transport-security and x-content-type-options"
     },
     {
-     "title": "Horizontal overflow on mobile inner pages",
-     "severity": "Low",
-     "description": "At a 390 px viewport, /about, /about/, /services/flooring and /locations/mesa have scrollWidth 409. Elements past the edge include rotated decorative DIVs (\"absolute -inset-4 ... rotate-3\"), the toast list OL and a CTA link. Home is 390.",
-     "recommendation": "Add overflow-x: clip to the section wrappers and let the CTA text wrap.",
-     "effort": "Low",
-     "surface": "Codebase/CMS",
-     "verify_check": "document.documentElement.scrollWidth equals 390 at 390 px width"
-    },
-    {
      "title": "Images lack width and height",
      "severity": "Low",
      "description": "page_checks: images-missing-dimensions on all 23 pages (home 27 of 28). Lab CLS was 0 in an unthrottled headless run, so shift is a risk, not a measured problem. LCP element on several pages is a CSS background DIV or a vibe.filesafe.space image, discovered only after JS when the shell is served.",
@@ -145,7 +142,7 @@
     {
      "title": "/thank-you is indexable with homepage metadata",
      "severity": "Low",
-     "description": "Route exists in the JS bundle; curl /thank-you returns 200 shell, homepage title and canonical, no robots noindex (rendered H1 \"Thanks!\").",
+     "description": "Route exists in the JS bundle; curl /thank-you returns 200 shell, homepage title and canonical, no robots noindex (rendered H1 \"Thanks!\"). Re-check 2: unchanged (/locations/zzz and /made-up-page return 200 with index,follow; /thank-you still index,follow with the homepage title).",
      "recommendation": "Set noindex and its own title.",
      "effort": "Low",
      "surface": "Codebase/CMS",
@@ -181,7 +178,7 @@
     {
      "title": "Location pages are near-identical (doorway risk)",
      "severity": "High",
-     "description": "Body sentences (5+ words, header/footer removed) on the 8 /locations/* pages are about 67% identical between pairs; after replacing the city name they are about 99.8% identical. Below the 60%-unique gate for location pages.",
+     "description": "Body sentences (5+ words, header/footer removed) on the 8 /locations/* pages are about 67% identical between pairs; after replacing the city name they are about 99.8% identical. Below the 60%-unique gate for location pages. Re-check 2: pages grew to 661-680 words but remain 100% identical once the city name is normalised.",
      "recommendation": "Add genuine per-city content (real projects, photos, attributable reviews, permit or HOA notes that the business can verify), or consolidate cities with nothing distinct. Do not add more city pages until then.",
      "effort": "High",
      "surface": "Codebase/CMS",
@@ -197,15 +194,6 @@
      "verify_check": "sitemap.xml contains accurate lastmod values"
     },
     {
-     "title": "robots.txt has no Sitemap line",
-     "severity": "Low",
-     "description": "robots.txt contains only Allow groups.",
-     "recommendation": "Add \"Sitemap: https://riggscustom.com/sitemap.xml\".",
-     "effort": "Low",
-     "surface": "Codebase/CMS",
-     "verify_check": "curl robots.txt shows Sitemap line"
-    },
-    {
      "title": "changefreq and priority are ignored by Google",
      "severity": "Info",
      "description": "All entries set both.",
@@ -218,7 +206,7 @@
   },
   {
    "name": "Content Quality",
-   "score": 52,
+   "score": 55,
    "weight": 23,
    "what_works": [
     "Phone, ROC #359112 and hours consistent across pages",
@@ -232,7 +220,7 @@
     {
      "title": "Location pages are one template with the city name swapped",
      "severity": "High",
-     "description": "With city names normalised, 100% of body sentences match across all 8 location pages (0 unique sentences of 49 per page; 71% match even without normalising). Includes claims such as 'historic neighborhood' for every city. Pattern matches scaled/doorway content.",
+     "description": "With city names normalised, 100% of body sentences match across all 8 location pages (0 unique sentences of 49 per page; 71% match even without normalising). Includes claims such as 'historic neighborhood' for every city. Pattern matches scaled/doorway content. Re-check 2: pages grew to 661-680 words but remain 100% identical once the city name is normalised.",
      "recommendation": "Rebuild per the uniqueness plan in fixes/05; noindex or consolidate cities with no real project evidence.",
      "effort": "High",
      "surface": "Codebase/CMS",
@@ -241,7 +229,7 @@
     {
      "title": "Project photos on the live site carry GPS EXIF data",
      "severity": "High",
-     "description": "15 of 31 sampled home/gallery images served from vibe.filesafe.space contain EXIF GPS latitude (camera data: iPhone models, 2024-2026). This can disclose clients' home locations. Coordinates were not extracted into this report. Re-check 2026-12-29: still present, 16 of 44 live images carry GPS EXIF (coordinates not read).",
+     "description": "15 of 31 sampled home/gallery images served from vibe.filesafe.space contain EXIF GPS latitude (camera data: iPhone models, 2024-2026). This can disclose clients' home locations. Coordinates were not extracted into this report. Re-check 2026-12-29: still present, 16 of 44 live images carry GPS EXIF (coordinates not read). Re-check 2 (2026-12-29): still 16 of 44 live images.",
      "recommendation": "Strip EXIF (keep orientation applied to pixels), re-upload, replace URLs, delete the originals from the media library; check other pages' images too.",
      "effort": "Low",
      "surface": "Codebase/CMS",
@@ -284,15 +272,6 @@
      "verify_check": "Search for 'never leak' and 'lifetime' returns nothing."
     },
     {
-     "title": "FAQ answers missing from page HTML",
-     "severity": "Medium",
-     "description": "Accordion answer containers are empty in server and rendered HTML (e.g. locations_gilbert.raw.html: empty role=region div). Location answers (permits, licensing) exist nowhere in the markup; service answers exist only in JSON-LD.",
-     "recommendation": "Render answers in the DOM (hidden with CSS is fine).",
-     "effort": "Medium",
-     "surface": "Codebase/CMS",
-     "verify_check": "curl of the page contains the answer text outside JSON-LD."
-    },
-    {
      "title": "Thin E-E-A-T on owner and company",
      "severity": "Medium",
      "description": "About page tells a good story (ASU degree, started at 15) but names no ROC licence class, team or trade subcontractors, certifications, insurer, or specific past projects. No author/reviewer attribution elsewhere. No street address (acceptable for a service-area business) and BBB listing is under Tempe while site says Chandler.",
@@ -314,24 +293,16 @@
   },
   {
    "name": "On-Page SEO",
-   "score": 66,
+   "score": 74,
    "weight": 20,
    "what_works": [
+    "Every page now has its own title and description (no duplicates)",
     "Every page has exactly one H1; home and service H1s carry service + Chandler, AZ",
     "Six service pages have unique titles (52-57 chars) and descriptions (143-152 chars)",
     "Every sitemap page is linked from all 22 others (header/footer); service and city anchors are descriptive in navigation and footer",
     "All images have alt text; OG and Twitter card tags present on every page"
    ],
    "findings": [
-    {
-     "title": "Homepage title and description reused on /services, /locations, /privacy-policy, /terms-and-conditions",
-     "severity": "High",
-     "description": "All five pages: \"Home Remodeling Contractor Chandler AZ | Riggs Custom\" and the same 142-char description (also in og/twitter tags). The browser shell carries it for every URL before JS runs.",
-     "recommendation": "Apply fixes/04-titles-and-descriptions.csv.",
-     "effort": "Low",
-     "surface": "Codebase/CMS",
-     "verify_check": "No two sitemap URLs share a title or description"
-    },
     {
      "title": "Thin hub pages",
      "severity": "Medium",
@@ -390,33 +361,16 @@
   },
   {
    "name": "Schema / Structured Data",
-   "score": 70,
+   "score": 76,
    "weight": 10,
    "what_works": [
+    "One business entity (@id #business) used site-wide; all @id references resolve",
     "JSON-LD format, https://schema.org context, absolute URLs; all blocks on 15 pages parse",
     "Server-rendered, so crawlers see markup without JavaScript",
     "Home has WebSite, WebPage and business nodes with phone, hours, 8 service cities",
     "Service pages have Service (provider, areaServed) and BreadcrumbList"
    ],
    "findings": [
-    {
-     "title": "Two entities for one business, redefined differently by template",
-     "severity": "Medium",
-     "description": "Organization (#organization) and HomeAndConstructionBusiness (#localbusiness) describe the same company. Home: name with 'LLC', founder, address. 8 location pages: name without 'LLC', Organization has only contactPoint, business lacks areaServed and email.",
-     "recommendation": "Use one GeneralContractor node with @id https://riggscustom.com/#organization on all pages (fixes/01); remove the old blocks and repoint provider/about/publisher references.",
-     "effort": "Medium",
-     "verify_check": "Exactly one business node, identical on all pages.",
-     "surface": "Codebase/CMS"
-    },
-    {
-     "title": "Unresolved @id references on the 6 service pages",
-     "severity": "Low",
-     "description": "WebPage.publisher points to #organization and isPartOf to #website, but neither node is defined on those pages.",
-     "recommendation": "Emit fixes/01 site-wide so references resolve on each page.",
-     "effort": "Low",
-     "verify_check": "Every @id reference has a definition on the same page.",
-     "surface": "Codebase/CMS"
-    },
     {
      "title": "8 of 23 pages have no structured data",
      "severity": "Medium",
@@ -429,7 +383,7 @@
     {
      "title": "Location pages lack page-level schema",
      "severity": "Medium",
-     "description": "All 8 carry only the generic business pair: no WebPage, Service with the city as areaServed, or BreadcrumbList.",
+     "description": "All 8 carry only the generic business pair: no WebPage, Service with the city as areaServed, or BreadcrumbList. Re-check 2: pages grew to 661-680 words but remain 100% identical once the city name is normalised.",
      "recommendation": "Apply fixes/02 (Chandler instance) per city, changing URL slug, city name and page title.",
      "effort": "Medium",
      "verify_check": "Rich Results Test detects a breadcrumb on each location page.",
@@ -488,7 +442,7 @@
     {
      "title": "Full-size camera originals served to every device",
      "severity": "Critical",
-     "description": "LAB: image transfer per page is 27.1 MB (/), 11.7 MB (/services/kitchen-remodeling), 14.7 MB (/locations/mesa), 29.2 MB (/gallery), identical on mobile and desktop. Many files are 4032x3024 JPEGs of 2.9-3.5 MB. Mobile network-idle took 144 s, 63 s, 79 s, 155 s.",
+     "description": "LAB: image transfer per page is 27.1 MB (/), 11.7 MB (/services/kitchen-remodeling), 14.7 MB (/locations/mesa), 29.2 MB (/gallery), identical on mobile and desktop. Many files are 4032x3024 JPEGs of 2.9-3.5 MB. Mobile network-idle took 144 s, 63 s, 79 s, 155 s. Re-check 2: unchanged (same original files, 57MB; no lazy loading beyond 2 homepage images; no width/height in the rendered DOM).",
      "recommendation": "Resize to display size and serve WebP with responsive srcset (e.g. 480/828/1600 w). Target under about 200 KB per content image and under 2 MB per page (targets, not measured). The GoHighLevel image proxy images.leadconnectorhq.com/image/f_webp/q_80/r_<width>/u_<url> returned 200 image/webp for bc556f42: 3,493,422 B original, 371,262 B at r_1600, 112,388 B at r_828.",
      "effort": "Medium",
      "surface": "Codebase/CMS",
@@ -515,7 +469,7 @@
     {
      "title": "No lazy loading and no width/height on images",
      "severity": "High",
-     "description": "Rendered DOM: 0 of 27/13/12/24 <img> elements have loading=lazy and 0 have both width and height (/, kitchen, mesa, gallery). Lab CLS was still 0-0.004, so the missing dimensions are a latent risk, not an observed CLS failure.",
+     "description": "Rendered DOM: 0 of 27/13/12/24 <img> elements have loading=lazy and 0 have both width and height (/, kitchen, mesa, gallery). Lab CLS was still 0-0.004, so the missing dimensions are a latent risk, not an observed CLS failure. Re-check 2: unchanged (same original files, 57MB; no lazy loading beyond 2 homepage images; no width/height in the rendered DOM).",
      "recommendation": "Add loading=lazy to below-the-fold images and intrinsic width/height to all.",
      "effort": "Low",
      "surface": "Codebase/CMS",
@@ -561,7 +515,7 @@
   },
   {
    "name": "AI Search Readiness",
-   "score": 60,
+   "score": 64,
    "weight": 10,
    "what_works": [
     "Server-rendered HTML: page text and JSON-LD are present without JavaScript",
@@ -595,7 +549,7 @@
     {
      "title": "Location pages are templated with little city-specific information",
      "severity": "Medium",
-     "description": "About 55% of sentences are identical between any two location pages; e.g. 'historic neighborhood or newer development' boilerplate is city-swapped. Little unique, citable local fact.",
+     "description": "About 55% of sentences are identical between any two location pages; e.g. 'historic neighborhood or newer development' boilerplate is city-swapped. Little unique, citable local fact. Re-check 2: pages grew to 661-680 words but remain 100% identical once the city name is normalised.",
      "recommendation": "Add real local content per city (completed projects with photos, permit process links, neighborhoods actually served). Consolidate pages that cannot be differentiated.",
      "effort": "High",
      "surface": "Codebase/CMS",
@@ -654,24 +608,6 @@
      "effort": "Low",
      "surface": "Hosting/DNS",
      "verify_check": "GET /llms.txt returns 200 text/plain"
-    },
-    {
-     "title": "[P1] SMS consent choice is not included in the form submission",
-     "severity": "High",
-     "description": "In /assets/index-C_u-luQ2.js the contact submit handler builds its payload (name, email, phone, city, services, message, tags, locationId) without sms_consent; the checkbox only sets local component state, and the external-tracking call omits it too. A person or agent cannot have the choice recorded from this request. Static code reading; the receiving GoHighLevel workflow was not inspected.",
-     "recommendation": "Send the consent value and timestamp with the lead, and check how the CRM currently sets SMS permission.",
-     "effort": "Low",
-     "surface": "Codebase/CMS",
-     "verify_check": "Submit a test lead (owner only) and confirm the consent field arrives."
-    },
-    {
-     "title": "[P1] Form can report success when the endpoint rejects the lead",
-     "severity": "Medium",
-     "description": "The handler awaits fetch() to services.leadconnectorhq.com/hooks/.../contact-form but never checks response.ok, then navigates to /thank-you. Only a network or CORS error reaches the 'Something went wrong' toast, so an HTTP 4xx/5xx that returns CORS headers looks like success. Not exercised: no form was submitted.",
-     "recommendation": "Treat non-2xx as failure and keep a persistent inline error; verify the /thank-you confirmation manually.",
-     "effort": "Low",
-     "surface": "Codebase/CMS",
-     "verify_check": "Simulate a 500 response and confirm an error state."
     },
     {
      "title": "[P1] Unknown URLs return HTTP 200 (soft 404)",
@@ -743,7 +679,7 @@
     {
      "title": "Full-resolution phone photos served to the page",
      "severity": "High",
-     "description": "Many JPEGs are 4032x3024 (MPO/multi-picture iPhone files), e.g. e6bf4a0c 3.82MB, 5ed0ad4f 3.52MB, 7831e9d1 3.42MB, a27f5274 3.26MB. 50 unique images total 61.6MB; referenced bytes are 28.4MB on home, 30.6MB on /gallery, about 15MB on each location page (sum of content-length, not a measured transfer). A test re-encode of e6bf4a0c to 900x1200 WebP q75 gave 91KB (vs 3.82MB). Re-check 2026-12-29: unchanged, 44 live images total 57MB; 16 over 1MB.",
+     "description": "Many JPEGs are 4032x3024 (MPO/multi-picture iPhone files), e.g. e6bf4a0c 3.82MB, 5ed0ad4f 3.52MB, 7831e9d1 3.42MB, a27f5274 3.26MB. 50 unique images total 61.6MB; referenced bytes are 28.4MB on home, 30.6MB on /gallery, about 15MB on each location page (sum of content-length, not a measured transfer). A test re-encode of e6bf4a0c to 900x1200 WebP q75 gave 91KB (vs 3.82MB). Re-check 2026-12-29: unchanged, 44 live images total 57MB; 16 over 1MB. Re-check 2: unchanged (same original files, 57MB; no lazy loading beyond 2 homepage images; no width/height in the rendered DOM).",
      "recommendation": "Resize to the display size (max about 1600px long edge), export WebP/AVIF, strip MPO/metadata, re-upload.",
      "effort": "Medium",
      "surface": "Codebase/CMS",
@@ -752,7 +688,7 @@
     {
      "title": "No lazy loading",
      "severity": "High",
-     "description": "0 of 273 <img> instances have a loading attribute, so below-the-fold images load eagerly.",
+     "description": "0 of 273 <img> instances have a loading attribute, so below-the-fold images load eagerly. Re-check 2: unchanged (same original files, 57MB; no lazy loading beyond 2 homepage images; no width/height in the rendered DOM).",
      "recommendation": "Add loading='lazy' decoding='async' to below-the-fold images; keep hero and logo eager.",
      "effort": "Low",
      "surface": "Codebase/CMS",
@@ -761,7 +697,7 @@
     {
      "title": "No width/height or srcset on any image",
      "severity": "Medium",
-     "description": "0 of 273 tags have width and height attributes and 0 have srcset. Lab CLS was near zero, so layout is largely held by CSS containers, but mobile gets the same files as desktop.",
+     "description": "0 of 273 tags have width and height attributes and 0 have srcset. Lab CLS was near zero, so layout is largely held by CSS containers, but mobile gets the same files as desktop. Re-check 2: unchanged (same original files, 57MB; no lazy loading beyond 2 homepage images; no width/height in the rendered DOM).",
      "recommendation": "Emit intrinsic width/height and responsive srcset/sizes.",
      "effort": "Medium",
      "surface": "Codebase/CMS",
@@ -1827,15 +1763,6 @@
      "effort": "High",
      "surface": "Codebase/CMS",
      "verify_check": "Location pages link to at least one local project."
-    },
-    {
-     "title": "/services and /locations reuse homepage title",
-     "severity": "Medium",
-     "description": "Both (and privacy, terms) use 'Home Remodeling Contractor Chandler AZ | Riggs Custom'.",
-     "recommendation": "Write unique titles.",
-     "effort": "Low",
-     "surface": "Codebase/CMS",
-     "verify_check": "Titles unique in crawl."
     }
    ],
    "note": "seo-maps not run (no DataForSEO); GBP, BBB and ROC records not reachable from the sandbox."
@@ -1934,15 +1861,6 @@
     "Lab CLS near zero (0.003 desktop, 0 mobile); no horizontal overflow on homepage at 390/768/1366/1440."
    ],
    "findings": [
-    {
-     "title": "Horizontal overflow on service and location pages at 390px",
-     "severity": "Medium",
-     "description": "On /services/kitchen-remodeling and /locations/mesa the mobile layout viewport widens to 409px (scrollWidth 409). The 'Request Your Remodeling Quote' button is 393px wide (right edge 403px; nowrap); rotated '-inset-4' decorative blocks reach 409px. Only these two pages were measured; templates suggest the rest are affected.",
-     "recommendation": "Let the button wrap (white-space: normal; max-width:100%) and add overflow-x: clip to the decorated sections.",
-     "effort": "Low",
-     "surface": "Codebase/CMS",
-     "verify_check": "At 390px with mobile emulation, document.documentElement.scrollWidth == 390."
-    },
     {
      "title": "Cookie banner covers the mobile hero CTAs on first visit",
      "severity": "Medium",
@@ -2203,24 +2121,6 @@
       "leading_indicator": "-"
      },
      {
-      "title": "Merge the two business entities (Organization + HomeAndConstructionBusiness) into one using fixes/01-organization-schema.jsonld",
-      "priority": "Medium",
-      "surface": "Codebase/CMS",
-      "effort": "Low",
-      "unblocks_or_depends_on": "-",
-      "verify_check": "One business @id site-wide",
-      "leading_indicator": "-"
-     },
-     {
-      "title": "Give /services, /locations, /privacy-policy and /terms-and-conditions their own titles and descriptions (fixes/04-titles-and-descriptions.csv)",
-      "priority": "High",
-      "surface": "Codebase/CMS",
-      "effort": "Low",
-      "unblocks_or_depends_on": "-",
-      "verify_check": "No duplicate titles in a crawl",
-      "leading_indicator": "CTR in GSC"
-     },
-     {
       "title": "Return a real 404 for unknown URLs (e.g. /locations/zzz currently builds a 'Zzz AZ' page) and noindex /thank-you",
       "priority": "High",
       "surface": "Codebase/CMS",
@@ -2230,12 +2130,12 @@
       "leading_indicator": "No soft-404s in GSC"
      },
      {
-      "title": "Add 'Sitemap: https://riggscustom.com/sitemap.xml' to robots.txt; verify Google Search Console and Bing Webmaster Tools and submit the sitemap; use URL Inspection to confirm what Googlebot receives",
+      "title": "Verify Google Search Console and Bing Webmaster Tools, submit the sitemap and request indexing for the city pages",
       "priority": "High",
       "surface": "Off-Site Accounts",
       "effort": "Low",
-      "unblocks_or_depends_on": "Depends on canonical fix",
-      "verify_check": "Sitemap status Success; rendered HTML in URL Inspection shows content",
+      "unblocks_or_depends_on": "-",
+      "verify_check": "Sitemap status Success",
       "leading_indicator": "Indexed pages rise"
      }
     ]
@@ -2252,24 +2152,6 @@
       "unblocks_or_depends_on": "-",
       "verify_check": "Homepage image weight under 3MB; PageSpeed mobile LCP < 2.5s",
       "leading_indicator": "CrUX LCP once eligible"
-     },
-     {
-      "title": "Fix mobile layout: remove horizontal overflow on service and location pages; make the cookie notice smaller so it doesn't cover the hero buttons; label the menu and call icon buttons",
-      "priority": "Medium",
-      "surface": "Codebase/CMS",
-      "effort": "Low",
-      "unblocks_or_depends_on": "-",
-      "verify_check": "scrollWidth = 390 at 390px; buttons have accessible names",
-      "leading_indicator": "Mobile estimate requests"
-     },
-     {
-      "title": "Make the estimate form check the server response before showing /thank-you, and include the SMS consent value in the submission",
-      "priority": "High",
-      "surface": "Codebase/CMS",
-      "effort": "Low",
-      "unblocks_or_depends_on": "-",
-      "verify_check": "A rejected submission shows an error; CRM receives sms_consent",
-      "leading_indicator": "No lost leads"
      },
      {
       "title": "Confirm and align trust facts: years in business ('15+ Years' vs '8 years' project management), '5.0 Rating', 'Hundreds of Projects', BBB city (Tempe vs Chandler), ROC #359112 status and class; remove absolute guarantees that conflict with the 2-year warranty",
