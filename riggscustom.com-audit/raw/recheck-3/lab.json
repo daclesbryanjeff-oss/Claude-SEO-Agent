@@ -1,0 +1,134 @@
+[
+ {
+  "p": "/",
+  "run": 0,
+  "lcp": 3040,
+  "cls": 0,
+  "sw": 360,
+  "lcpEl": "",
+  "kb": 406,
+  "imgKb": 214,
+  "loadS": 5.6
+ },
+ {
+  "p": "/",
+  "run": 1,
+  "lcp": 2332,
+  "cls": 0,
+  "sw": 360,
+  "lcpEl": "",
+  "kb": 782,
+  "imgKb": 590,
+  "loadS": 5
+ },
+ {
+  "p": "/",
+  "run": 2,
+  "lcp": 2244,
+  "cls": 0,
+  "sw": 360,
+  "lcpEl": "",
+  "kb": 782,
+  "imgKb": 590,
+  "loadS": 4.9
+ },
+ {
+  "p": "/services/kitchen-remodeling",
+  "run": 0,
+  "lcp": 2920,
+  "cls": 0,
+  "sw": 361,
+  "lcpEl": "",
+  "kb": 395,
+  "imgKb": 203,
+  "loadS": 4.9
+ },
+ {
+  "p": "/services/kitchen-remodeling",
+  "run": 1,
+  "lcp": 2956,
+  "cls": 0,
+  "sw": 361,
+  "lcpEl": "",
+  "kb": 394,
+  "imgKb": 203,
+  "loadS": 4.9
+ },
+ {
+  "p": "/services/kitchen-remodeling",
+  "run": 2,
+  "lcp": 2964,
+  "cls": 0,
+  "sw": 361,
+  "lcpEl": "",
+  "kb": 395,
+  "imgKb": 203,
+  "loadS": 4.9
+ },
+ {
+  "p": "/locations/mesa",
+  "run": 0,
+  "lcp": 3024,
+  "cls": 0,
+  "sw": 361,
+  "lcpEl": "",
+  "kb": 380,
+  "imgKb": 188,
+  "loadS": 5
+ },
+ {
+  "p": "/locations/mesa",
+  "run": 1,
+  "lcp": 2828,
+  "cls": 0,
+  "sw": 361,
+  "lcpEl": "",
+  "kb": 379,
+  "imgKb": 188,
+  "loadS": 4.9
+ },
+ {
+  "p": "/locations/mesa",
+  "run": 2,
+  "lcp": 2884,
+  "cls": 0,
+  "sw": 361,
+  "lcpEl": "",
+  "kb": 380,
+  "imgKb": 188,
+  "loadS": 4.9
+ },
+ {
+  "p": "/gallery",
+  "run": 0,
+  "lcp": 3124,
+  "cls": 0,
+  "sw": 360,
+  "lcpEl": "",
+  "kb": 371,
+  "imgKb": 179,
+  "loadS": 5.1
+ },
+ {
+  "p": "/gallery",
+  "run": 1,
+  "lcp": 3064,
+  "cls": 0,
+  "sw": 360,
+  "lcpEl": "",
+  "kb": 371,
+  "imgKb": 179,
+  "loadS": 4.9
+ },
+ {
+  "p": "/gallery",
+  "run": 2,
+  "lcp": 2952,
+  "cls": 0,
+  "sw": 360,
+  "lcpEl": "",
+  "kb": 371,
+  "imgKb": 179,
+  "loadS": 4.9
+ }
+]

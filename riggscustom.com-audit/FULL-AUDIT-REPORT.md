@@ -4,9 +4,9 @@
 
 ## 1. Executive Verdict
 
-**SEO Health Score: 62/100**
+**SEO Health Score: 68/100**
 
-Strong progress across two rounds of fixes. Every page now points to itself, has its own title, and carries clean business information without self-reviews; the estimate form now confirms each lead; and robots.txt lists the sitemap. The biggest remaining items are the photos: 16 of 44 still carry GPS location data, and all are full-size (57MB in total) with no lazy loading, which keeps phones slow. Also still open: made-up addresses and the thank-you page are still indexable, the 8 city pages are still one template with the city name swapped, and the trust badges ('15+ Years', '5.0', 'Hundreds of Projects') need backing up.
+Three rounds of fixes have turned the site around. Every page points to itself and has its own title, the business information is clean, the estimate form confirms each lead, and the photos are now served small: phones load the main image in about 3 seconds instead of 6 to 106 seconds, and each page downloads under 1 MB instead of about 28 MB. The one serious item left is privacy: 17 of the photos still carry the GPS location where they were taken, because the image service keeps that data and the original files are still online. Also still open: made-up addresses and the thank-you page can appear in Google, the 8 city pages are one template with the city name swapped, and the homepage badges need backing up.
 
 **Fixed since the previous audit**
 
@@ -23,15 +23,16 @@ Strong progress across two rounds of fixes. Every page now points to itself, has
 - ✅ FAQ answers are now part of the page text on the home and 6 service pages
 - ✅ The two business entries in the schema are merged into one
 - ✅ Service and city pages no longer scroll sideways on phones
+- ✅ Photos are now served as small WebP images with lazy loading and set sizes: mobile pages load their main image in about 2.3-3.1 s instead of 6-106 s
+- ✅ llms.txt is published with the business facts, services and service areas
 
 **Top blockers**
 
-1. Privacy: 16 of 44 live project photos still carry the GPS location where they were taken (content)
-2. Photos are still full-size phone pictures (57MB in total) with no lazy loading or width/height; mobile pages load slowly (images, performance)
-3. Made-up addresses (e.g. /locations/zzz) still return a page instead of 404, and /thank-you is still indexable with the homepage title (technical)
-4. The 8 city pages are still 100% identical apart from the city name (content, technical)
-5. Trust badges '15+ Years', '5.0 Rating' and 'Hundreds of Projects' are still unsupported on the page (content, local)
-6. llms.txt is still missing (AI search)
+1. Privacy: 17 of 43 photos visitors receive still carry the GPS location where they were taken; the original files are unchanged (images, content)
+2. Made-up addresses (e.g. /locations/zzz) still return a page instead of 404, and /thank-you is still indexable with the homepage title (technical)
+3. The 8 city pages are still 100% identical apart from the city name (content, technical)
+4. Trust badges '15+ Years', '5.0 Rating' and 'Hundreds of Projects' are still unsupported on the page (content, local)
+5. Mobile main-image load is 2.3-3.1 s in the lab: good on the homepage, just over the 2.5 s target elsewhere (performance)
 
 **Quick wins (this week)**
 
@@ -45,7 +46,7 @@ Strong progress across two rounds of fixes. Every page now points to itself, has
 |---|---|
 | Pages crawled / HTML pages | 23 / 23 (crawl complete) |
 | Sitemap URLs | 23 |
-| Data sources used | Playwright render (system, via proxy), curl server-HTML and header checks, page_checks.py --file, content_quality.py, metadata_template.py, keyword_discover.py, Playwright lab CWV approximation, WebSearch, EXIF sample check (Pillow), Re-check 2026-12-29: curl server HTML of all 23 pages, Playwright render (390px), live bundle read, EXIF check of all 44 live images, Re-check 2 2026-12-29: curl server HTML (23 pages + 404 tests), Playwright render at 390px, live bundle index-vnuwNIAq.js, EXIF check of all 44 live images |
+| Data sources used | Playwright render (system, via proxy), curl server-HTML and header checks, page_checks.py --file, content_quality.py, metadata_template.py, keyword_discover.py, Playwright lab CWV approximation, WebSearch, EXIF sample check (Pillow), Re-check 2026-12-29: curl server HTML of all 23 pages, Playwright render (390px), live bundle read, EXIF check of all 44 live images, Re-check 2 2026-12-29: curl server HTML (23 pages + 404 tests), Playwright render at 390px, live bundle index-vnuwNIAq.js, EXIF check of all 44 live images, Re-check 3 2026-12-29: curl server HTML (23 pages + 404 tests + llms.txt), throttled mobile lab (3 runs x 4 pages, raw/recheck-3/lab.json), EXIF check of 43 served WebP photos |
 | Unavailable | GSC, GA4, CrUX, PageSpeed Insights (keyless quota), DataForSEO, Moz/Bing backlinks, Common Crawl, Lighthouse, transport_check.py (no local DNS), LeadConnector chat/review widgets (blocked hosts), BBB, Google Maps, Yelp, ROC registry (blocked hosts) |
 
 - Audit ran in a cloud sandbox without local DNS: bundled claude-seo fetch/render/crawl/transport scripts could not run; the corpus was built with system Playwright and curl through the session HTTPS proxy.
@@ -58,20 +59,20 @@ Strong progress across two rounds of fixes. Every page now points to itself, has
 - Photo GPS check was a sample (12 images checked by the orchestrator, 31 by the content reviewer); coordinates were not read or stored.
 - Backlink profile not assessed.
 - Local SEO, SXO, Visual/Mobile, Agentic and Sitemap results are supplementary and not part of the weighted health score.
-- Re-check: performance was not re-measured; photos, lazy loading and the hero image are unchanged, so the earlier lab figures still apply. Search visibility (grounding queries) was not re-run; Google needs time to re-crawl after the canonical fix.
+- Re-check 3 speed figures are lab measurements through this sandbox's proxy with the chat and review widgets blocked; they are not field data.
 
 ## 3. Weighted Score Breakdown
 
 | Category | Weight | Score | Weighted | Top takeaway |
 |---|---|---|---|---|
-| Technical SEO | 22% | 68 | 15.0 | Unknown URLs return 200 (soft 404); any /locations/<slug> builds a location page |
+| Technical SEO | 22% | 70 | 15.4 | Unknown URLs return 200 (soft 404); any /locations/<slug> builds a location page |
 | Content Quality | 23% | 55 | 12.7 | Location pages are one template with the city name swapped |
 | On-Page SEO | 20% | 74 | 14.8 | Thin hub pages |
 | Schema / Structured Data | 10% | 76 | 7.6 | 8 of 23 pages have no structured data |
-| Performance (CWV) | 10% | 38 | 3.8 | Full-size camera originals served to every device |
-| AI Search Readiness | 10% | 64 | 6.4 | Brand is not surfaced for brand or local queries in the proxy check |
-| Images | 5% | 44 | 2.2 | Full-resolution phone photos served to the page |
-| **Total** | 100% |  | **62** |  |
+| Performance (CWV) | 10% | 72 | 7.2 | Browsers receive an empty client-rendered shell; prerendered HTML goes to other clients |
+| AI Search Readiness | 10% | 68 | 6.8 | Brand is not surfaced for brand or local queries in the proxy check |
+| Images | 5% | 66 | 3.3 | Resized WebP copies still carry the photos' GPS location |
+| **Total** | 100% |  | **68** |  |
 
 Supplementary (not weighted): Local SEO **42**, SXO **51**, Visual/Mobile **not scored**, Sitemap **68**, Agentic **not measured (5/10 offline checks)**.
 
@@ -150,7 +151,7 @@ Competitors: Phoenix Home Remodeling, Premier Design-Build-Remodel
 
 All search and AI crawlers are allowed (robots.txt Allow / for all). There is no llms.txt (404) and no AI-specific policy. The 16 wrong canonicals hide the city pages from AI search too; sameAs lists only BBB; and the brand did not surface in 6 search-proxy queries.
 
-AI readiness score **50** · agentic Not measured (Lighthouse unavailable); 5/10 offline agent-readiness checks pass · llms.txt: Missing (404)
+AI readiness score **50** · agentic Not measured (Lighthouse unavailable); 5/10 offline agent-readiness checks pass · llms.txt: Present (published 2026-12-29)
 
 
 ### Search & Entity Grounding Check (WebSearch Proxy)
@@ -190,38 +191,36 @@ Canonical name: **Riggs Custom Renovations LLC** · variants: Riggs Custom Renov
 
 ## 7. Top Copy-Paste Fixes
 
-**1. Remove the location data from the project photos, and shrink them.** 16 of the 44 live photos still contain GPS data, and all 44 are the full-size originals (57 MB in total). For each photo:
-1. Export it without location data (on iPhone, Share → Options → turn off Location).
-2. Resize it to about 2000px wide.
-3. Save it as WebP or a high-quality JPEG, under 300 KB.
-4. Upload it, swap it into the page, and delete the original upload.
+**1. Remove the location data from the photos.** This is the main item left. The image service now shrinks every photo, but it keeps the GPS location: 17 of the 43 photos visitors receive still contain it. The original files are also still public. For each photo:
+1. Re-export it without location data (on iPhone, Share → Options → turn off Location).
+2. Upload it and swap it into the page.
+3. Delete the original from the media library.
 
-**2. Lazy-load the images below the first screen** and give every image its size, for example:
+**2. Show "page not found" for unknown addresses.** `/locations/zzz` and `/made-up-page` still return a normal homepage-style page marked `index, follow`. Only the 8 real city pages should render. Everything else should show a 404 page with:
 
 ```html
-<img src="..." alt="Kitchen remodel in Chandler" width="1600" height="1200" loading="lazy" decoding="async">
+<title>Page Not Found | Riggs Custom Renovations</title>
+<meta name="robots" content="noindex, follow">
 ```
 
-Keep the first (hero) image loading straight away, with `fetchpriority="high"`.
-
-**3. Show "page not found" for unknown addresses.** `/locations/zzz` and `/made-up-page` still return a normal page marked `index, follow`. Only the 8 real city pages should render. Everything else should show a 404 page with `<meta name="robots" content="noindex">`.
-
-**4. Hide the thank-you page from Google:**
+**3. Hide the thank-you page from Google.** It must be in the prerendered HTML, not only added by JavaScript:
 
 ```html
 <title>Thank You | Riggs Custom Renovations</title>
 <meta name="robots" content="noindex, follow">
 ```
 
-**5. Back up or remove the homepage badges** "15+ Years Experience", "5.0 Rating" and "Hundreds of Projects". For example, link "5.0 Rating" to the Google reviews and give a real project count.
+**4. Back up or remove the homepage badges** "15+ Years Experience", "5.0 Rating" and "Hundreds of Projects".
+
+**5. Give each city page real local content.** That means projects completed there, the neighbourhoods served, permit notes and a review from that city.
 
 ## 8. Category Findings
 
-### Technical SEO (68/100)
+### Technical SEO (70/100)
 
 **What works:** robots.txt now lists the sitemap; Mobile pages no longer scroll sideways (390-392px at a 390px screen); Every page now declares its own URL as canonical (23/23) and og:url matches; robots.txt allows all crawlers; no meta robots noindex on the 23 sitemap pages; http->https and www->apex are 301s; query strings are canonicalised by the existing tag; Prerendered HTML (one H1) for all 23 URLs with a Chrome user agent; a sample of them returned the same with Googlebot, Bingbot, GPTBot, ClaudeBot and PerplexityBot user agents; The 6 /services/* pages self-canonicalise; lang, viewport and doctype present; Asset-like missing URLs (/llms.txt, /sitemap_index.xml, /assets/nope.js, /favicon.ico) return a real 404 (the first three checked carry a custom page); Hashed JS asset is gzip-served with a one-year immutable cache; /sitemap.xml returns 200 text/xml, parses as valid XML, 23 unique URLs, 3,344 bytes (well under 50,000 URL / 50 MB limits); Exactly matches the 23 crawled pages; all 200, HTTPS, apex, no query strings
 
-- **[High] Unknown URLs return 200 (soft 404); any /locations/<slug> builds a location page**: /zzz-not-exist-123, /services/zzz, /locations/zzz return HTTP 200 with a 2,887-byte shell titled as the homepage, canonical = homepage, no noindex. Rendered: /zzz-nope shows "404"; /locations/zzz renders a full page "HOME REMODELING IN ZZZ AZ" titled "Home Remodeling Zzz AZ | Riggs Custom Renovations". /llms.txt correctly returns 404, so the gap is extensionless paths. Re-check 2: unchanged (/locations/zzz and /made-up-page return 200 with index,follow; /thank-you still index,follow with the homepage title).
+- **[High] Unknown URLs return 200 (soft 404); any /locations/<slug> builds a location page**: /zzz-not-exist-123, /services/zzz, /locations/zzz return HTTP 200 with a 2,887-byte shell titled as the homepage, canonical = homepage, no noindex. Rendered: /zzz-nope shows "404"; /locations/zzz renders a full page "HOME REMODELING IN ZZZ AZ" titled "Home Remodeling Zzz AZ | Riggs Custom Renovations". /llms.txt correctly returns 404, so the gap is extensionless paths. Re-check 2: unchanged (/locations/zzz and /made-up-page return 200 with index,follow; /thank-you still index,follow with the homepage title). Re-check 3: unchanged.
   - *Fix:* Restrict the city route to the 8 real slugs; serve status 404 with noindex for unknown paths (Cloudflare/GoHighLevel routing rule; platform support TO CONFIRM). · *Effort:* Medium · *Surface:* Hosting/DNS
   - *Verify:* curl -sI https://riggscustom.com/locations/zzz returns 404
 - **[High] Location pages are near-identical (doorway risk)**: Body sentences (5+ words, header/footer removed) on the 8 /locations/* pages are about 67% identical between pairs; after replacing the city name they are about 99.8% identical. Below the 60%-unique gate for location pages. Re-check 2: pages grew to 661-680 words but remain 100% identical once the city name is normalised.
@@ -236,13 +235,10 @@ Keep the first (hero) image loading straight away, with `fetchpriority="high"`.
 - **[Medium] No security headers**: curl -sI on / (and raw/home.headers) shows no Strict-Transport-Security, Content-Security-Policy, X-Frame-Options, X-Content-Type-Options, Referrer-Policy or Permissions-Policy.
   - *Fix:* Add HSTS (start with a short max-age), X-Content-Type-Options: nosniff, Referrer-Policy and frame-ancestors via Cloudflare Transform Rules; introduce CSP in report-only mode first because of the third-party widgets. · *Effort:* Low · *Surface:* Hosting/DNS
   - *Verify:* curl -sI https://riggscustom.com/ lists strict-transport-security and x-content-type-options
-- **[Low] Images lack width and height**: page_checks: images-missing-dimensions on all 23 pages (home 27 of 28). Lab CLS was 0 in an unthrottled headless run, so shift is a risk, not a measured problem. LCP element on several pages is a CSS background DIV or a vibe.filesafe.space image, discovered only after JS when the shell is served.
-  - *Fix:* Set width/height (or aspect-ratio); preload the hero image; do not lazy-load it. No field CWV data available. · *Effort:* Medium · *Surface:* Codebase/CMS
-  - *Verify:* page_checks.py reports no images-missing-dimensions
 - **[Low] Small tap targets in footer links**: Headless 390 px run: footer text links (Services, Gallery, city names) render under 24 px tall.
   - *Fix:* Add vertical padding so targets are at least 24 px (48 px preferred). · *Effort:* Low · *Surface:* Codebase/CMS
   - *Verify:* Footer link boxes are >=24 px tall
-- **[Low] /thank-you is indexable with homepage metadata**: Route exists in the JS bundle; curl /thank-you returns 200 shell, homepage title and canonical, no robots noindex (rendered H1 "Thanks!"). Re-check 2: unchanged (/locations/zzz and /made-up-page return 200 with index,follow; /thank-you still index,follow with the homepage title).
+- **[Low] /thank-you is indexable with homepage metadata**: Route exists in the JS bundle; curl /thank-you returns 200 shell, homepage title and canonical, no robots noindex (rendered H1 "Thanks!"). Re-check 2: unchanged (/locations/zzz and /made-up-page return 200 with index,follow; /thank-you still index,follow with the homepage title). Re-check 3: unchanged.
   - *Fix:* Set noindex and its own title. · *Effort:* Low · *Surface:* Codebase/CMS
   - *Verify:* Rendered /thank-you has meta robots noindex
 - **[Low] http://www takes two redirects**: http://www.riggscustom.com/ -> 301 https://www.riggscustom.com/ -> 301 https://riggscustom.com/.
@@ -254,7 +250,7 @@ Keep the first (hero) image loading straight away, with `fetchpriority="high"`.
 - **[Info] IndexNow not evidenced**: No IndexNow key or submission was observed; a key file at an unknown name cannot be ruled out.
   - *Fix:* Optionally submit URLs via IndexNow after the canonical fix. · *Effort:* Low · *Surface:* Hosting/DNS
   - *Verify:* Bing Webmaster Tools shows IndexNow submissions
-- **[Info] No llms.txt and no AI-crawler rules**: /llms.txt is 404; robots.txt has no AI-specific tokens, so AI crawlers are allowed by the * group.
+- **[Info] No AI-crawler rules (llms.txt now published)**: /llms.txt is 404; robots.txt has no AI-specific tokens, so AI crawlers are allowed by the * group.
   - *Fix:* No action needed for crawl access; llms.txt is optional. · *Effort:* Low · *Surface:* Codebase/CMS
   - *Verify:* n/a
 - **[Info] changefreq and priority are ignored by Google**: All entries set both.
@@ -268,7 +264,7 @@ Keep the first (hero) image loading straight away, with `fetchpriority="high"`.
 - **[High] Location pages are one template with the city name swapped**: With city names normalised, 100% of body sentences match across all 8 location pages (0 unique sentences of 49 per page; 71% match even without normalising). Includes claims such as 'historic neighborhood' for every city. Pattern matches scaled/doorway content. Re-check 2: pages grew to 661-680 words but remain 100% identical once the city name is normalised.
   - *Fix:* Rebuild per the uniqueness plan in fixes/05; noindex or consolidate cities with no real project evidence. · *Effort:* High · *Surface:* Codebase/CMS
   - *Verify:* Each indexed city page has local project photos, a sourced review and at least 40% unique sentences.
-- **[High] Project photos on the live site carry GPS EXIF data**: 15 of 31 sampled home/gallery images served from vibe.filesafe.space contain EXIF GPS latitude (camera data: iPhone models, 2024-2026). This can disclose clients' home locations. Coordinates were not extracted into this report. Re-check 2026-12-29: still present, 16 of 44 live images carry GPS EXIF (coordinates not read). Re-check 2 (2026-12-29): still 16 of 44 live images.
+- **[High] Project photos on the live site carry GPS EXIF data**: 15 of 31 sampled home/gallery images served from vibe.filesafe.space contain EXIF GPS latitude (camera data: iPhone models, 2024-2026). This can disclose clients' home locations. Coordinates were not extracted into this report. Re-check 2026-12-29: still present, 16 of 44 live images carry GPS EXIF (coordinates not read). Re-check 2 (2026-12-29): still 16 of 44 live images. Re-check 3: the photos are now served as resized WebP through images.leadconnectorhq.com, but 17 of 43 served copies still carry GPS EXIF (the service keeps it), and the original files are unchanged and still public.
   - *Fix:* Strip EXIF (keep orientation applied to pixels), re-upload, replace URLs, delete the originals from the media library; check other pages' images too. · *Effort:* Low · *Surface:* Codebase/CMS
   - *Verify:* exiftool -gps:all returns nothing for every live image.
 - **[High] Gallery and before/after sliders give weak or misleading project evidence**: Gallery has 224 words, 19 tiles, no captions, city, scope or date; all alts read '<Category> Remodel'. Tiles 25 and 26 in sampling are byte-identical files; several others repeat the same shower/room. 'Living Space Before' and 'After' both show finished plank flooring; 'Bathroom Before' shows a newly tiled shower without glass; 'Full Home After' shows unpainted drywall. These read as progress shots rather than before/after.
@@ -336,23 +332,17 @@ Keep the first (hero) image loading straight away, with `fetchpriority="high"`.
   - *Fix:* No action needed; keep answers in sync with the page, or remove. Any AI-search benefit is unconfirmed. · *Effort:* Low · *Surface:* Codebase/CMS
   - *Verify:* Answers match visible accordion text.
 
-### Performance (CWV) (38/100)
+### Performance (CWV) (72/100)
 
-**What works:** TTFB good in lab (median 0.10-0.19 s desktop, 0.23-0.43 s mobile); Lab CLS 0-0.004 on all tested pages (no scroll or widgets); Desktop unthrottled lab LCP 0.70-1.12 s; JS, CSS and images cached 1 year (immutable for /assets); images on Cloudflare cache HIT; Text assets gzip-compressed; JS about 163 KB and CSS about 15 KB transferred
+**What works:** Mobile lab LCP down from 5.9-106 s to 2.3-3.1 s; page transfer under 0.8 MB; Lab CLS 0 on all tested pages; Desktop unthrottled lab LCP 0.70-1.12 s; JS, CSS and images cached 1 year (immutable for /assets); images on Cloudflare cache HIT; Text assets gzip-compressed; JS about 163 KB and CSS about 15 KB transferred
 
-- **[Critical] Full-size camera originals served to every device**: LAB: image transfer per page is 27.1 MB (/), 11.7 MB (/services/kitchen-remodeling), 14.7 MB (/locations/mesa), 29.2 MB (/gallery), identical on mobile and desktop. Many files are 4032x3024 JPEGs of 2.9-3.5 MB. Mobile network-idle took 144 s, 63 s, 79 s, 155 s. Re-check 2: unchanged (same original files, 57MB; no lazy loading beyond 2 homepage images; no width/height in the rendered DOM).
-  - *Fix:* Resize to display size and serve WebP with responsive srcset (e.g. 480/828/1600 w). Target under about 200 KB per content image and under 2 MB per page (targets, not measured). The GoHighLevel image proxy images.leadconnectorhq.com/image/f_webp/q_80/r_<width>/u_<url> returned 200 image/webp for bc556f42: 3,493,422 B original, 371,262 B at r_1600, 112,388 B at r_828. · *Effort:* Medium · *Surface:* Codebase/CMS
-  - *Verify:* Image bytes per page under 2 MB in DevTools mobile; no content image over 300 KB
-- **[Critical] Mobile LCP is Poor on all four tested pages (lab)**: LAB median of 3, mobile throttled: / 5.9 s, /services/kitchen-remodeling 8.9 s, /locations/mesa 9.8 s, /gallery 106.2 s. LCP element is a CSS background-image DIV hero in each case. The hero competes with every other image for bandwidth. Aborting all other content images (3 runs each) gave 2.8 s, 3.1 s, 3.3 s, 19.5 s. Desktop unthrottled LCP 0.70-1.12 s.
-  - *Fix:* Lazy-load every below-the-fold image (loading=lazy; CSS backgrounds via IntersectionObserver), render the hero as a real <img fetchpriority=high> (or preload it), and compress it. Compress the gallery hero (bc556f42, 3.49 MB) first. · *Effort:* Medium · *Surface:* Codebase/CMS
-  - *Verify:* Mobile LCP at or under 2.5 s in PSI lab and CrUX p75 once data exists
 - **[High] Browsers receive an empty client-rendered shell; prerendered HTML goes to other clients**: Requests with 'Sec-Fetch-Dest: document' (real browsers) get a 2,937-character shell for /about with no <h1> and about 206 characters of text, then must download /assets/index-C_u-luQ2.js (163 KB transferred) before content and hero are discovered. Requests without that header (curl, a Googlebot UA string) get a 20,585-byte prerendered document. So the saved raw corpus is not what visitors receive. LAB mobile: TTFB 0.23-0.43 s, FCP 1.7-2.1 s, hero request starts at 1.6-1.7 s. Real Googlebot behaviour was not observed.
   - *Fix:* Serve the prerendered/SSR HTML to all visitors if the platform allows (ask GoHighLevel support); otherwise add a hero preload to the shell. Keep bot and user content equivalent. · *Effort:* High · *Surface:* Codebase/CMS
   - *Verify:* curl -H 'Sec-Fetch-Dest: document' returns an H1 and body text
-- **[High] No lazy loading and no width/height on images**: Rendered DOM: 0 of 27/13/12/24 <img> elements have loading=lazy and 0 have both width and height (/, kitchen, mesa, gallery). Lab CLS was still 0-0.004, so the missing dimensions are a latent risk, not an observed CLS failure. Re-check 2: unchanged (same original files, 57MB; no lazy loading beyond 2 homepage images; no width/height in the rendered DOM).
-  - *Fix:* Add loading=lazy to below-the-fold images and intrinsic width/height to all. · *Effort:* Low · *Surface:* Codebase/CMS
-  - *Verify:* All <img> have width and height; off-screen images are lazy
-- **[Medium] Oversized icons, logo, favicon and chat avatar**: Instagram icon 2000x2000 PNG 1.24 MB; favicon 4167x4167 PNG 952 KB; logo 4167x4167 PNG 571 KB; Google badge 2000x2000 PNG 283 KB; a 2.0 MB chat avatar PNG (assets.cdn.filesafe.space, referenced in prerendered HTML; widget blocked in lab).
+- **[Medium] Mobile LCP is borderline on three of four tested pages (lab)**: Re-check 3 LAB median of 3, mobile throttled (4x CPU, 150 ms RTT, 1.6 Mbps, 360x640): / 2.3 s, /services/kitchen-remodeling 3.0 s, /locations/mesa 2.9 s, /gallery 3.1 s (first audit: 5.9 s, 8.9 s, 9.8 s, 106.2 s). CLS 0. Page transfer 0.37-0.78 MB (first audit about 28 MB on /). Lab only; no field data.
+  - *Fix:* Serve the hero at r_480/r_640 on phones (sizes=100vw at DPR 3 picks r_1600), keep fetchpriority=high, and defer the chat widget until interaction. · *Effort:* Medium · *Surface:* Codebase/CMS
+  - *Verify:* Mobile LCP at or under 2.5 s in PSI lab and CrUX p75 once data exists
+- **[Medium] Oversized icons, logo, favicon and chat avatar**: Instagram icon 2000x2000 PNG 1.24 MB; favicon 4167x4167 PNG 952 KB; logo 4167x4167 PNG 571 KB; Google badge 2000x2000 PNG 283 KB; a 2.0 MB chat avatar PNG (assets.cdn.filesafe.space, referenced in prerendered HTML; widget blocked in lab). Re-check 3: content photos and icons now go through the image service; the favicon (4167px PNG via rel=icon) and a 2.0 MB PNG on assets.cdn.filesafe.space are still originals.
   - *Fix:* Use SVG or PNG/WebP at about 2x display size (each a few KB to tens of KB); favicon 48-180 px; avatar 96 px. · *Effort:* Low · *Surface:* Codebase/CMS
   - *Verify:* Each icon/logo under 30 KB
 - **[Info] Third-party widgets not measured**: widgets.leadconnectorhq.com (chat/form, on tested pages) and links.riggscustom.com (review widget, /) were blocked by the sandbox proxy. Their main-thread, LCP, CLS and INP cost is excluded.
@@ -365,9 +355,9 @@ Keep the first (hero) image loading straight away, with `fetchpriority="high"`.
   - *Fix:* Enable Brotli if the host exposes it. · *Effort:* Low · *Surface:* Hosting/DNS
   - *Verify:* content-encoding: br
 
-### AI Search Readiness (64/100)
+### AI Search Readiness (68/100)
 
-**What works:** Server-rendered HTML: page text and JSON-LD are present without JavaScript; robots.txt allows all crawlers including OAI-SearchBot, Claude-SearchBot, PerplexityBot; homepage returned 200 and identical size to curl requests with AI bot user-agent strings (indicative only, not from real bot IPs); Consistent phone (480) 463-6651 and ROC #359112 across pages; Named founder with a specific biography; One H1 per page; service pages have question-style FAQs with short direct answers and matching FAQPage JSON-LD; Images have alt text; No hidden AI-directed instructions seen in the text reviewed; Content is present in server HTML.
+**What works:** llms.txt published (200, text/plain) with services, areas and contact facts; Server-rendered HTML: page text and JSON-LD are present without JavaScript; robots.txt allows all crawlers including OAI-SearchBot, Claude-SearchBot, PerplexityBot; homepage returned 200 and identical size to curl requests with AI bot user-agent strings (indicative only, not from real bot IPs); Consistent phone (480) 463-6651 and ROC #359112 across pages; Named founder with a specific biography; One H1 per page; service pages have question-style FAQs with short direct answers and matching FAQPage JSON-LD; Images have alt text; No hidden AI-directed instructions seen in the text reviewed; Content is present in server HTML.
 
 - **[High] Brand is not surfaced for brand or local queries in the proxy check**: 0 of 6 queries named the business or cited riggscustom.com (see queries). Brand queries returned similarly named firms (Riggs Construction, Riggs Restoration & Remodeling in Mesa, Riggs Custom Builders in Greenville SC). A supplementary search with the exact quoted name did find the site.
   - *Fix:* Build corroborating third-party profiles (Google Business Profile, BBB, Yelp, Houzz, Facebook, Instagram) with identical name, phone, address policy and URL; use the full name 'Riggs Custom Renovations' consistently. No change guarantees AI mentions. · *Effort:* High · *Surface:* Off-Site Accounts
@@ -384,7 +374,7 @@ Keep the first (hero) image loading straight away, with `fetchpriority="high"`.
 - **[Medium] Absolute and superlative claims**: 'guarantees your shower will never leak' (bathroom FAQ and JSON-LD) alongside a 2-year labor warranty; 'leading kitchen remodel contractor' and 'premier remodeling contractor' with no support.
   - *Fix:* Replace with verifiable statements (waterproofing system used, warranty terms). · *Effort:* Low · *Surface:* Codebase/CMS
   - *Verify:* No unqualified guarantee or unsupported ranking claim
-- **[Medium] [P1] Unknown URLs return HTTP 200 (soft 404)**: /zz-no-such-page-7f3a, /zz/deep/x, /about.md and /index.md return 200 text/html, 2887 bytes: the empty app shell with homepage title and canonical. Paths with .txt/.json return a real 404 (8619 bytes).
+- **[Medium] [P1] Unknown URLs return HTTP 200 (soft 404)**: /zz-no-such-page-7f3a, /zz/deep/x, /about.md and /index.md return 200 text/html, 2887 bytes: the empty app shell with homepage title and canonical. Paths with .txt/.json return a real 404 (8619 bytes). Re-check 3: unchanged.
   - *Fix:* Serve status 404 for unknown extensionless routes, keeping /thank-you and other real client routes working. · *Effort:* Medium · *Surface:* Hosting/DNS
   - *Verify:* curl -I a random path returns 404.
 - **[Low] No authorship or dates**: No datePublished/dateModified in any raw page; sitemap has no lastmod. The founder is named (Tanner Riggs), which is a strength. Person has no sameAs or job title.
@@ -402,41 +392,26 @@ Keep the first (hero) image loading straight away, with `fetchpriority="high"`.
 - **[Low] [P2] Heading levels skip**: Saved HTML: skips h1 to h3 and h2 to h4 on most templates (contact: h1,h3,h2,h4...). Small eyebrow labels are marked h3 before the section h2 (home: 'Meet The Owner' h3 then 'Tanner Riggs' h2).
   - *Fix:* Make eyebrow labels non-heading text and use h2 then h3 in order. · *Effort:* Low · *Surface:* Codebase/CMS
   - *Verify:* No level jumps greater than one.
-- **[Info] llms.txt is missing**: /llms.txt returns 404 (checked live). Optional; no Google Search ranking weight.
-  - *Fix:* Optional: publish the draft after confirming TO CONFIRM items. · *Effort:* Low · *Surface:* Hosting/DNS
-  - *Verify:* GET /llms.txt returns 200 text/plain
 - **[Info] [P2] No robots.txt policy specific to AI agents and no Content-Signal**: robots.txt (160 bytes, 200) has Googlebot, Bingbot, Twitterbot, facebookexternalhit and * groups, all Allow: /. No AI tokens, Content-Signal or Sitemap line. Everything is allowed, so this is an unstated preference, not a block.
   - *Fix:* Owner decides the training preference; if wanted, add Content-Signal inside each group (policy/draft, checked 2026-09-23) and a Sitemap line. · *Effort:* Low · *Surface:* Hosting/DNS
   - *Verify:* curl /robots.txt.
-- **[Info] [P2] llms.txt absent**: /llms.txt and /llms-full.txt return 404. Opportunity only; no ranking or citation effect is claimed.
-  - *Fix:* Optionally publish an H1, summary and links to services, areas and contact, using verified facts only. · *Effort:* Low · *Surface:* Codebase/CMS
-  - *Verify:* /llms.txt returns 200 text/markdown or text/plain.
 - **[Info] [P3] Markdown delivery, ai-catalog.json, /.well-known files and WebMCP not present**: Accept: text/markdown returns text/html; no Vary: Accept. ai-catalog.json, agent-card.json, agent.json, api-catalog, mcp.json, mcp/server-card.json, ucp, security.txt and OAuth metadata all 404. No modelContext or toolname in saved HTML or the JS bundle. These are opportunities; the site exposes no agent resources that need a catalog. WebMCP and ai-catalog are drafts/proposals (checked 2026-09-23).
   - *Fix:* No action needed now. A WebMCP estimate-request tool is a later option only after the P0/P1 form items, with human confirmation before sending. · *Effort:* Medium · *Surface:* Codebase/CMS
   - *Verify:* Re-probe the paths.
 
-### Images (44/100)
+### Images (66/100)
 
-**What works:** All 273 <img> instances in the rendered corpus have non-empty alt text.; Images served over HTTPS with cache-control public, max-age=31536000.; <img> tags are present in server HTML, so content images are crawlable.; og:image and twitter:card are set; real project and owner photos are used.
+**What works:** Every content photo is served as resized WebP with srcset (480/828/1600), width/height and lazy loading below the fold; Hero image preloaded with fetchpriority=high; All 273 <img> instances in the rendered corpus have non-empty alt text.; Images served over HTTPS with cache-control public, max-age=31536000.; <img> tags are present in server HTML, so content images are crawlable.; og:image and twitter:card are set; real project and owner photos are used.
 
-- **[High] Full-resolution phone photos served to the page**: Many JPEGs are 4032x3024 (MPO/multi-picture iPhone files), e.g. e6bf4a0c 3.82MB, 5ed0ad4f 3.52MB, 7831e9d1 3.42MB, a27f5274 3.26MB. 50 unique images total 61.6MB; referenced bytes are 28.4MB on home, 30.6MB on /gallery, about 15MB on each location page (sum of content-length, not a measured transfer). A test re-encode of e6bf4a0c to 900x1200 WebP q75 gave 91KB (vs 3.82MB). Re-check 2026-12-29: unchanged, 44 live images total 57MB; 16 over 1MB. Re-check 2: unchanged (same original files, 57MB; no lazy loading beyond 2 homepage images; no width/height in the rendered DOM).
-  - *Fix:* Resize to the display size (max about 1600px long edge), export WebP/AVIF, strip MPO/metadata, re-upload. · *Effort:* Medium · *Surface:* Codebase/CMS
-  - *Verify:* No image over 300KB; home image transfer under 2MB.
-- **[High] No lazy loading**: 0 of 273 <img> instances have a loading attribute, so below-the-fold images load eagerly. Re-check 2: unchanged (same original files, 57MB; no lazy loading beyond 2 homepage images; no width/height in the rendered DOM).
-  - *Fix:* Add loading='lazy' decoding='async' to below-the-fold images; keep hero and logo eager. · *Effort:* Low · *Surface:* Codebase/CMS
-  - *Verify:* Below-fold <img> carry loading=lazy; initial requests drop.
-- **[Medium] No width/height or srcset on any image**: 0 of 273 tags have width and height attributes and 0 have srcset. Lab CLS was near zero, so layout is largely held by CSS containers, but mobile gets the same files as desktop. Re-check 2: unchanged (same original files, 57MB; no lazy loading beyond 2 homepage images; no width/height in the rendered DOM).
-  - *Fix:* Emit intrinsic width/height and responsive srcset/sizes. · *Effort:* Medium · *Surface:* Codebase/CMS
-  - *Verify:* Tags include width, height, srcset.
-- **[Medium] Hero (LCP) image is a JS-applied CSS background, undiscoverable in server HTML**: LCP element on the four tested pages is a background-image div. Home hero 05437614 (135KB, 1440x1920) does not appear in raw/home.raw.html and no preload exists. The home hero is a rotating set of several backgrounds.
-  - *Fix:* Render the first hero slide as an <img fetchpriority='high'> in server HTML, or add <link rel=preload as=image fetchpriority=high>. · *Effort:* Medium · *Surface:* Codebase/CMS
-  - *Verify:* Hero URL present in server HTML; Lighthouse 'LCP request discovery' passes.
-- **[Medium] Icons and logo are vastly oversized PNGs**: Instagram icon 2000x2000, 1.24MB (on all 23 pages); logo 4167x4167, 571KB (rendered 112px); Google icon 2000x2000, 283KB; commercial PNG 1200x1200, 1.56MB. 240px WebP versions of Instagram and logo are 5KB and 11KB.
-  - *Fix:* Use SVG for icons; export logo at about 240px. · *Effort:* Low · *Surface:* Codebase/CMS
-  - *Verify:* Each icon/logo under 20KB.
+- **[High] Resized WebP copies still carry the photos' GPS location**: 17 of 43 photos served through images.leadconnectorhq.com (r_828 WebP) keep the GPS EXIF block of the original iPhone photo. The original files on vibe.filesafe.space are unchanged and still publicly reachable. Coordinates were not read.
+  - *Fix:* Re-export the affected photos without location data, upload them, swap them in, and delete the originals from the media library. · *Effort:* Medium · *Surface:* Codebase/CMS
+  - *Verify:* 0 served images with an EXIF GPS IFD
 - **[Medium] Alt text is keyword-stuffed or generic**: Service and home alts prefix search phrases with other cities, e.g. 'shower remodel gilbert az - Spacious modern bathroom design' and 'whole home remodel scottsdale az - ...' (the photo location is unverified). /gallery uses 'Bathrooms Remodel' 15 times.
   - *Fix:* Describe what each photo shows; name a city only if the project was there (TO CONFIRM per photo). · *Effort:* Low · *Surface:* Codebase/CMS
   - *Verify:* No 'keyword az -' prefixes; gallery alts unique.
+- **[Low] Icons and logo are vastly oversized PNGs**: Instagram icon 2000x2000, 1.24MB (on all 23 pages); logo 4167x4167, 571KB (rendered 112px); Google icon 2000x2000, 283KB; commercial PNG 1200x1200, 1.56MB. 240px WebP versions of Instagram and logo are 5KB and 11KB. Re-check 3: logo and social icons now served resized; the favicon and a 2.0 MB PNG (assets.cdn.filesafe.space) remain originals.
+  - *Fix:* Use SVG for icons; export logo at about 240px. · *Effort:* Low · *Surface:* Codebase/CMS
+  - *Verify:* Each icon/logo under 20KB.
 - **[Low] OG image is one portrait photo for every page**: og:image db854542 is 1536x2048 (3:4), 233KB; social cards crop to about 1.91:1. No og:image:width/height.
   - *Fix:* Create 1200x630 images, per service where possible. · *Effort:* Low · *Surface:* Codebase/CMS
   - *Verify:* og:image is 1200x630 and differs on service pages.

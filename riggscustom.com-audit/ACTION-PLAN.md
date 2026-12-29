@@ -1,6 +1,6 @@
 # Action Plan: riggscustom.com
 
-Audit 2026-12-29 · Health score 62/100 · Recheck 2027-01-28
+Audit 2026-12-29 · Health score 68/100 · Recheck 2027-01-28
 
 Tags: **Priority** · **Surface** (Codebase/CMS, Off-Site Accounts, Hosting/DNS) · **Effort** · **Depends on / Unblocks** · **Verify** · **Leading indicator**
 
@@ -20,7 +20,6 @@ Tags: **Priority** · **Surface** (Codebase/CMS, Off-Site Accounts, Hosting/DNS)
 
 | Task | Priority | Surface | Effort | Depends / Unblocks | Verify | Leading indicator |
 |---|---|---|---|---|---|---|
-| Resize photos to web size (max ~2000px, WebP/AVIF, under 300KB) and lazy-load everything below the fold; add width/height | High | Codebase/CMS | Medium | - | Homepage image weight under 3MB; PageSpeed mobile LCP < 2.5s | CrUX LCP once eligible |
 | Confirm and align trust facts: years in business ('15+ Years' vs '8 years' project management), '5.0 Rating', 'Hundreds of Projects', BBB city (Tempe vs Chandler), ROC #359112 status and class; remove absolute guarantees that conflict with the 2-year warranty | High | Codebase/CMS | Low | Owner supplies facts | Same facts on site, GBP, BBB and ROC record | - |
 | Complete Google Business Profile, Houzz, Angi, Yelp and Nextdoor with one name ('Riggs Custom Renovations'), phone and service area; add them to sameAs | High | Off-Site Accounts | Medium | Decide on name and whether to show an address | Profiles live with matching details | GBP calls |
 
@@ -33,7 +32,6 @@ Tags: **Priority** · **Surface** (Codebase/CMS, Off-Site Accounts, Hosting/DNS)
 | Turn the gallery into project case studies: city, scope, timeline, before/after | Medium | Codebase/CMS | Medium | - | Each project has a caption with city and scope | Gallery engagement |
 | Add a clear process page/section (consultation, design, permits, build, warranty) and show FAQ answers as visible text | Medium | Codebase/CMS | Medium | - | FAQ answers present in page HTML | Question-query impressions |
 | Ask every client for a Google review after each job | High | Off-Site Accounts | Low | Depends on GBP | Review count rising monthly | Map-pack visibility |
-| Publish llms.txt from fixes/03-robots-or-llms.txt once TO CONFIRM items are cleared | Low | Codebase/CMS | Low | - | /llms.txt returns 200 | - |
 
 ### Phase 4: Monitoring & Iteration (Ongoing)
 

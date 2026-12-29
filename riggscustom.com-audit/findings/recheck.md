@@ -47,3 +47,30 @@ Performance and the grounding queries were not re-run.
 - llms.txt: still 404.
 
 Performance was not re-measured, because the images are unchanged.
+
+# Re-check 3 (2026-12-29, after the round-2 builder prompt)
+
+**Score: 62 → 68** (first audit: 48)
+
+## Fixed
+- Images: every content photo is now served through images.leadconnectorhq.com as WebP, with srcset 480/828/1600. All images have width and height set, and images below the first screen are lazy-loaded.
+- Hero image: now preloaded with fetchpriority=high. No page references the full-size originals any more.
+- Mobile speed (lab median of 3; 4x CPU, 150 ms RTT, 1.6 Mbps):
+
+  | Page | Before | Now |
+  |---|---|---|
+  | / | 5.9 s | 2.3 s |
+  | /services/kitchen-remodeling | 8.9 s | 3.0 s |
+  | /locations/mesa | 9.8 s | 2.9 s |
+  | /gallery | 106.2 s | 3.1 s |
+
+  CLS is 0 on all four pages, and each page now transfers 0.37–0.78 MB.
+- llms.txt: now live (200, text/plain).
+
+## Not fixed
+- GPS: 17 of 43 served WebP photos still carry GPS EXIF. The image service keeps it, and the original files are unchanged.
+- Soft 404: /locations/zzz and /made-up-page still return 200 with index,follow, the homepage title and a canonical to /.
+- /thank-you: still index,follow with the homepage title.
+- City pages: still 100% identical once the city is normalised.
+- Trust badges: unchanged.
+- Favicon: still the 4167px original PNG. A 2.0 MB PNG on assets.cdn.filesafe.space is also still served as the original.

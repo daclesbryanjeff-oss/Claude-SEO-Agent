@@ -17,7 +17,8 @@
    "WebSearch",
    "EXIF sample check (Pillow)",
    "Re-check 2026-12-29: curl server HTML of all 23 pages, Playwright render (390px), live bundle read, EXIF check of all 44 live images",
-   "Re-check 2 2026-12-29: curl server HTML (23 pages + 404 tests), Playwright render at 390px, live bundle index-vnuwNIAq.js, EXIF check of all 44 live images"
+   "Re-check 2 2026-12-29: curl server HTML (23 pages + 404 tests), Playwright render at 390px, live bundle index-vnuwNIAq.js, EXIF check of all 44 live images",
+   "Re-check 3 2026-12-29: curl server HTML (23 pages + 404 tests + llms.txt), throttled mobile lab (3 runs x 4 pages, raw/recheck-3/lab.json), EXIF check of 43 served WebP photos"
   ],
   "unavailable": [
    "GSC",
@@ -34,16 +35,15 @@
   ]
  },
  "summary": {
-  "health_score": 62,
+  "health_score": 68,
   "business_type": "Local home-remodeling contractor (service-area business), Chandler AZ and the East Valley",
-  "verdict": "Strong progress across two rounds of fixes. Every page now points to itself, has its own title, and carries clean business information without self-reviews; the estimate form now confirms each lead; and robots.txt lists the sitemap. The biggest remaining items are the photos: 16 of 44 still carry GPS location data, and all are full-size (57MB in total) with no lazy loading, which keeps phones slow. Also still open: made-up addresses and the thank-you page are still indexable, the 8 city pages are still one template with the city name swapped, and the trust badges ('15+ Years', '5.0', 'Hundreds of Projects') need backing up.",
+  "verdict": "Three rounds of fixes have turned the site around. Every page points to itself and has its own title, the business information is clean, the estimate form confirms each lead, and the photos are now served small: phones load the main image in about 3 seconds instead of 6 to 106 seconds, and each page downloads under 1 MB instead of about 28 MB. The one serious item left is privacy: 17 of the photos still carry the GPS location where they were taken, because the image service keeps that data and the original files are still online. Also still open: made-up addresses and the thank-you page can appear in Google, the 8 city pages are one template with the city name swapped, and the homepage badges need backing up.",
   "top_findings": [
-   "Privacy: 16 of 44 live project photos still carry the GPS location where they were taken (content)",
-   "Photos are still full-size phone pictures (57MB in total) with no lazy loading or width/height; mobile pages load slowly (images, performance)",
+   "Privacy: 17 of 43 photos visitors receive still carry the GPS location where they were taken; the original files are unchanged (images, content)",
    "Made-up addresses (e.g. /locations/zzz) still return a page instead of 404, and /thank-you is still indexable with the homepage title (technical)",
    "The 8 city pages are still 100% identical apart from the city name (content, technical)",
    "Trust badges '15+ Years', '5.0 Rating' and 'Hundreds of Projects' are still unsupported on the page (content, local)",
-   "llms.txt is still missing (AI search)"
+   "Mobile main-image load is 2.3-3.1 s in the lab: good on the homepage, just over the 2.5 s target elsewhere (performance)"
   ],
   "quick_wins": [
    "Strip GPS location data (EXIF) from all project photos and re-upload; delete the originals from the media library",
@@ -63,13 +63,15 @@
    "The estimate form now checks that the lead was received before showing 'thank you', and sends the SMS consent choice",
    "FAQ answers are now part of the page text on the home and 6 service pages",
    "The two business entries in the schema are merged into one",
-   "Service and city pages no longer scroll sideways on phones"
+   "Service and city pages no longer scroll sideways on phones",
+   "Photos are now served as small WebP images with lazy loading and set sizes: mobile pages load their main image in about 2.3-3.1 s instead of 6-106 s",
+   "llms.txt is published with the business facts, services and service areas"
   ]
  },
  "categories": [
   {
    "name": "Technical SEO",
-   "score": 68,
+   "score": 70,
    "weight": 22,
    "what_works": [
     "robots.txt now lists the sitemap",
@@ -88,7 +90,7 @@
     {
      "title": "Unknown URLs return 200 (soft 404); any /locations/<slug> builds a location page",
      "severity": "High",
-     "description": "/zzz-not-exist-123, /services/zzz, /locations/zzz return HTTP 200 with a 2,887-byte shell titled as the homepage, canonical = homepage, no noindex. Rendered: /zzz-nope shows \"404\"; /locations/zzz renders a full page \"HOME REMODELING IN ZZZ AZ\" titled \"Home Remodeling Zzz AZ | Riggs Custom Renovations\". /llms.txt correctly returns 404, so the gap is extensionless paths. Re-check 2: unchanged (/locations/zzz and /made-up-page return 200 with index,follow; /thank-you still index,follow with the homepage title).",
+     "description": "/zzz-not-exist-123, /services/zzz, /locations/zzz return HTTP 200 with a 2,887-byte shell titled as the homepage, canonical = homepage, no noindex. Rendered: /zzz-nope shows \"404\"; /locations/zzz renders a full page \"HOME REMODELING IN ZZZ AZ\" titled \"Home Remodeling Zzz AZ | Riggs Custom Renovations\". /llms.txt correctly returns 404, so the gap is extensionless paths. Re-check 2: unchanged (/locations/zzz and /made-up-page return 200 with index,follow; /thank-you still index,follow with the homepage title). Re-check 3: unchanged.",
      "recommendation": "Restrict the city route to the 8 real slugs; serve status 404 with noindex for unknown paths (Cloudflare/GoHighLevel routing rule; platform support TO CONFIRM).",
      "effort": "Medium",
      "surface": "Hosting/DNS",
@@ -122,15 +124,6 @@
      "verify_check": "curl -sI https://riggscustom.com/ lists strict-transport-security and x-content-type-options"
     },
     {
-     "title": "Images lack width and height",
-     "severity": "Low",
-     "description": "page_checks: images-missing-dimensions on all 23 pages (home 27 of 28). Lab CLS was 0 in an unthrottled headless run, so shift is a risk, not a measured problem. LCP element on several pages is a CSS background DIV or a vibe.filesafe.space image, discovered only after JS when the shell is served.",
-     "recommendation": "Set width/height (or aspect-ratio); preload the hero image; do not lazy-load it. No field CWV data available.",
-     "effort": "Medium",
-     "surface": "Codebase/CMS",
-     "verify_check": "page_checks.py reports no images-missing-dimensions"
-    },
-    {
      "title": "Small tap targets in footer links",
      "severity": "Low",
      "description": "Headless 390 px run: footer text links (Services, Gallery, city names) render under 24 px tall.",
@@ -142,7 +135,7 @@
     {
      "title": "/thank-you is indexable with homepage metadata",
      "severity": "Low",
-     "description": "Route exists in the JS bundle; curl /thank-you returns 200 shell, homepage title and canonical, no robots noindex (rendered H1 \"Thanks!\"). Re-check 2: unchanged (/locations/zzz and /made-up-page return 200 with index,follow; /thank-you still index,follow with the homepage title).",
+     "description": "Route exists in the JS bundle; curl /thank-you returns 200 shell, homepage title and canonical, no robots noindex (rendered H1 \"Thanks!\"). Re-check 2: unchanged (/locations/zzz and /made-up-page return 200 with index,follow; /thank-you still index,follow with the homepage title). Re-check 3: unchanged.",
      "recommendation": "Set noindex and its own title.",
      "effort": "Low",
      "surface": "Codebase/CMS",
@@ -167,7 +160,7 @@
      "verify_check": "Bing Webmaster Tools shows IndexNow submissions"
     },
     {
-     "title": "No llms.txt and no AI-crawler rules",
+     "title": "No AI-crawler rules (llms.txt now published)",
      "severity": "Info",
      "description": "/llms.txt is 404; robots.txt has no AI-specific tokens, so AI crawlers are allowed by the * group.",
      "recommendation": "No action needed for crawl access; llms.txt is optional.",
@@ -229,7 +222,7 @@
     {
      "title": "Project photos on the live site carry GPS EXIF data",
      "severity": "High",
-     "description": "15 of 31 sampled home/gallery images served from vibe.filesafe.space contain EXIF GPS latitude (camera data: iPhone models, 2024-2026). This can disclose clients' home locations. Coordinates were not extracted into this report. Re-check 2026-12-29: still present, 16 of 44 live images carry GPS EXIF (coordinates not read). Re-check 2 (2026-12-29): still 16 of 44 live images.",
+     "description": "15 of 31 sampled home/gallery images served from vibe.filesafe.space contain EXIF GPS latitude (camera data: iPhone models, 2024-2026). This can disclose clients' home locations. Coordinates were not extracted into this report. Re-check 2026-12-29: still present, 16 of 44 live images carry GPS EXIF (coordinates not read). Re-check 2 (2026-12-29): still 16 of 44 live images. Re-check 3: the photos are now served as resized WebP through images.leadconnectorhq.com, but 17 of 43 served copies still carry GPS EXIF (the service keeps it), and the original files are unchanged and still public.",
      "recommendation": "Strip EXIF (keep orientation applied to pixels), re-upload, replace URLs, delete the originals from the media library; check other pages' images too.",
      "effort": "Low",
      "surface": "Codebase/CMS",
@@ -429,30 +422,21 @@
   },
   {
    "name": "Performance (CWV)",
-   "score": 38,
+   "score": 72,
    "weight": 10,
    "what_works": [
-    "TTFB good in lab (median 0.10-0.19 s desktop, 0.23-0.43 s mobile)",
-    "Lab CLS 0-0.004 on all tested pages (no scroll or widgets)",
+    "Mobile lab LCP down from 5.9-106 s to 2.3-3.1 s; page transfer under 0.8 MB",
+    "Lab CLS 0 on all tested pages",
     "Desktop unthrottled lab LCP 0.70-1.12 s",
     "JS, CSS and images cached 1 year (immutable for /assets); images on Cloudflare cache HIT",
     "Text assets gzip-compressed; JS about 163 KB and CSS about 15 KB transferred"
    ],
    "findings": [
     {
-     "title": "Full-size camera originals served to every device",
-     "severity": "Critical",
-     "description": "LAB: image transfer per page is 27.1 MB (/), 11.7 MB (/services/kitchen-remodeling), 14.7 MB (/locations/mesa), 29.2 MB (/gallery), identical on mobile and desktop. Many files are 4032x3024 JPEGs of 2.9-3.5 MB. Mobile network-idle took 144 s, 63 s, 79 s, 155 s. Re-check 2: unchanged (same original files, 57MB; no lazy loading beyond 2 homepage images; no width/height in the rendered DOM).",
-     "recommendation": "Resize to display size and serve WebP with responsive srcset (e.g. 480/828/1600 w). Target under about 200 KB per content image and under 2 MB per page (targets, not measured). The GoHighLevel image proxy images.leadconnectorhq.com/image/f_webp/q_80/r_<width>/u_<url> returned 200 image/webp for bc556f42: 3,493,422 B original, 371,262 B at r_1600, 112,388 B at r_828.",
-     "effort": "Medium",
-     "surface": "Codebase/CMS",
-     "verify_check": "Image bytes per page under 2 MB in DevTools mobile; no content image over 300 KB"
-    },
-    {
-     "title": "Mobile LCP is Poor on all four tested pages (lab)",
-     "severity": "Critical",
-     "description": "LAB median of 3, mobile throttled: / 5.9 s, /services/kitchen-remodeling 8.9 s, /locations/mesa 9.8 s, /gallery 106.2 s. LCP element is a CSS background-image DIV hero in each case. The hero competes with every other image for bandwidth. Aborting all other content images (3 runs each) gave 2.8 s, 3.1 s, 3.3 s, 19.5 s. Desktop unthrottled LCP 0.70-1.12 s.",
-     "recommendation": "Lazy-load every below-the-fold image (loading=lazy; CSS backgrounds via IntersectionObserver), render the hero as a real <img fetchpriority=high> (or preload it), and compress it. Compress the gallery hero (bc556f42, 3.49 MB) first.",
+     "title": "Mobile LCP is borderline on three of four tested pages (lab)",
+     "severity": "Medium",
+     "description": "Re-check 3 LAB median of 3, mobile throttled (4x CPU, 150 ms RTT, 1.6 Mbps, 360x640): / 2.3 s, /services/kitchen-remodeling 3.0 s, /locations/mesa 2.9 s, /gallery 3.1 s (first audit: 5.9 s, 8.9 s, 9.8 s, 106.2 s). CLS 0. Page transfer 0.37-0.78 MB (first audit about 28 MB on /). Lab only; no field data.",
+     "recommendation": "Serve the hero at r_480/r_640 on phones (sizes=100vw at DPR 3 picks r_1600), keep fetchpriority=high, and defer the chat widget until interaction.",
      "effort": "Medium",
      "surface": "Codebase/CMS",
      "verify_check": "Mobile LCP at or under 2.5 s in PSI lab and CrUX p75 once data exists"
@@ -467,18 +451,9 @@
      "verify_check": "curl -H 'Sec-Fetch-Dest: document' returns an H1 and body text"
     },
     {
-     "title": "No lazy loading and no width/height on images",
-     "severity": "High",
-     "description": "Rendered DOM: 0 of 27/13/12/24 <img> elements have loading=lazy and 0 have both width and height (/, kitchen, mesa, gallery). Lab CLS was still 0-0.004, so the missing dimensions are a latent risk, not an observed CLS failure. Re-check 2: unchanged (same original files, 57MB; no lazy loading beyond 2 homepage images; no width/height in the rendered DOM).",
-     "recommendation": "Add loading=lazy to below-the-fold images and intrinsic width/height to all.",
-     "effort": "Low",
-     "surface": "Codebase/CMS",
-     "verify_check": "All <img> have width and height; off-screen images are lazy"
-    },
-    {
      "title": "Oversized icons, logo, favicon and chat avatar",
      "severity": "Medium",
-     "description": "Instagram icon 2000x2000 PNG 1.24 MB; favicon 4167x4167 PNG 952 KB; logo 4167x4167 PNG 571 KB; Google badge 2000x2000 PNG 283 KB; a 2.0 MB chat avatar PNG (assets.cdn.filesafe.space, referenced in prerendered HTML; widget blocked in lab).",
+     "description": "Instagram icon 2000x2000 PNG 1.24 MB; favicon 4167x4167 PNG 952 KB; logo 4167x4167 PNG 571 KB; Google badge 2000x2000 PNG 283 KB; a 2.0 MB chat avatar PNG (assets.cdn.filesafe.space, referenced in prerendered HTML; widget blocked in lab). Re-check 3: content photos and icons now go through the image service; the favicon (4167px PNG via rel=icon) and a 2.0 MB PNG on assets.cdn.filesafe.space are still originals.",
      "recommendation": "Use SVG or PNG/WebP at about 2x display size (each a few KB to tens of KB); favicon 48-180 px; avatar 96 px.",
      "effort": "Low",
      "surface": "Codebase/CMS",
@@ -515,9 +490,10 @@
   },
   {
    "name": "AI Search Readiness",
-   "score": 64,
+   "score": 68,
    "weight": 10,
    "what_works": [
+    "llms.txt published (200, text/plain) with services, areas and contact facts",
     "Server-rendered HTML: page text and JSON-LD are present without JavaScript",
     "robots.txt allows all crawlers including OAI-SearchBot, Claude-SearchBot, PerplexityBot; homepage returned 200 and identical size to curl requests with AI bot user-agent strings (indicative only, not from real bot IPs)",
     "Consistent phone (480) 463-6651 and ROC #359112 across pages",
@@ -601,18 +577,9 @@
      "verify_check": "No fbclid in links"
     },
     {
-     "title": "llms.txt is missing",
-     "severity": "Info",
-     "description": "/llms.txt returns 404 (checked live). Optional; no Google Search ranking weight.",
-     "recommendation": "Optional: publish the draft after confirming TO CONFIRM items.",
-     "effort": "Low",
-     "surface": "Hosting/DNS",
-     "verify_check": "GET /llms.txt returns 200 text/plain"
-    },
-    {
      "title": "[P1] Unknown URLs return HTTP 200 (soft 404)",
      "severity": "Medium",
-     "description": "/zz-no-such-page-7f3a, /zz/deep/x, /about.md and /index.md return 200 text/html, 2887 bytes: the empty app shell with homepage title and canonical. Paths with .txt/.json return a real 404 (8619 bytes).",
+     "description": "/zz-no-such-page-7f3a, /zz/deep/x, /about.md and /index.md return 200 text/html, 2887 bytes: the empty app shell with homepage title and canonical. Paths with .txt/.json return a real 404 (8619 bytes). Re-check 3: unchanged.",
      "recommendation": "Serve status 404 for unknown extensionless routes, keeping /thank-you and other real client routes working.",
      "effort": "Medium",
      "surface": "Hosting/DNS",
@@ -646,15 +613,6 @@
      "verify_check": "curl /robots.txt."
     },
     {
-     "title": "[P2] llms.txt absent",
-     "severity": "Info",
-     "description": "/llms.txt and /llms-full.txt return 404. Opportunity only; no ranking or citation effect is claimed.",
-     "recommendation": "Optionally publish an H1, summary and links to services, areas and contact, using verified facts only.",
-     "effort": "Low",
-     "surface": "Codebase/CMS",
-     "verify_check": "/llms.txt returns 200 text/markdown or text/plain."
-    },
-    {
      "title": "[P3] Markdown delivery, ai-catalog.json, /.well-known files and WebMCP not present",
      "severity": "Info",
      "description": "Accept: text/markdown returns text/html; no Vary: Accept. ai-catalog.json, agent-card.json, agent.json, api-catalog, mcp.json, mcp/server-card.json, ucp, security.txt and OAuth metadata all 404. No modelContext or toolname in saved HTML or the JS bundle. These are opportunities; the site exposes no agent resources that need a catalog. WebMCP and ai-catalog are drafts/proposals (checked 2026-09-23).",
@@ -667,9 +625,11 @@
   },
   {
    "name": "Images",
-   "score": 44,
+   "score": 66,
    "weight": 5,
    "what_works": [
+    "Every content photo is served as resized WebP with srcset (480/828/1600), width/height and lazy loading below the fold",
+    "Hero image preloaded with fetchpriority=high",
     "All 273 <img> instances in the rendered corpus have non-empty alt text.",
     "Images served over HTTPS with cache-control public, max-age=31536000.",
     "<img> tags are present in server HTML, so content images are crawlable.",
@@ -677,45 +637,18 @@
    ],
    "findings": [
     {
-     "title": "Full-resolution phone photos served to the page",
+     "title": "Resized WebP copies still carry the photos' GPS location",
      "severity": "High",
-     "description": "Many JPEGs are 4032x3024 (MPO/multi-picture iPhone files), e.g. e6bf4a0c 3.82MB, 5ed0ad4f 3.52MB, 7831e9d1 3.42MB, a27f5274 3.26MB. 50 unique images total 61.6MB; referenced bytes are 28.4MB on home, 30.6MB on /gallery, about 15MB on each location page (sum of content-length, not a measured transfer). A test re-encode of e6bf4a0c to 900x1200 WebP q75 gave 91KB (vs 3.82MB). Re-check 2026-12-29: unchanged, 44 live images total 57MB; 16 over 1MB. Re-check 2: unchanged (same original files, 57MB; no lazy loading beyond 2 homepage images; no width/height in the rendered DOM).",
-     "recommendation": "Resize to the display size (max about 1600px long edge), export WebP/AVIF, strip MPO/metadata, re-upload.",
+     "description": "17 of 43 photos served through images.leadconnectorhq.com (r_828 WebP) keep the GPS EXIF block of the original iPhone photo. The original files on vibe.filesafe.space are unchanged and still publicly reachable. Coordinates were not read.",
+     "recommendation": "Re-export the affected photos without location data, upload them, swap them in, and delete the originals from the media library.",
      "effort": "Medium",
      "surface": "Codebase/CMS",
-     "verify_check": "No image over 300KB; home image transfer under 2MB."
-    },
-    {
-     "title": "No lazy loading",
-     "severity": "High",
-     "description": "0 of 273 <img> instances have a loading attribute, so below-the-fold images load eagerly. Re-check 2: unchanged (same original files, 57MB; no lazy loading beyond 2 homepage images; no width/height in the rendered DOM).",
-     "recommendation": "Add loading='lazy' decoding='async' to below-the-fold images; keep hero and logo eager.",
-     "effort": "Low",
-     "surface": "Codebase/CMS",
-     "verify_check": "Below-fold <img> carry loading=lazy; initial requests drop."
-    },
-    {
-     "title": "No width/height or srcset on any image",
-     "severity": "Medium",
-     "description": "0 of 273 tags have width and height attributes and 0 have srcset. Lab CLS was near zero, so layout is largely held by CSS containers, but mobile gets the same files as desktop. Re-check 2: unchanged (same original files, 57MB; no lazy loading beyond 2 homepage images; no width/height in the rendered DOM).",
-     "recommendation": "Emit intrinsic width/height and responsive srcset/sizes.",
-     "effort": "Medium",
-     "surface": "Codebase/CMS",
-     "verify_check": "Tags include width, height, srcset."
-    },
-    {
-     "title": "Hero (LCP) image is a JS-applied CSS background, undiscoverable in server HTML",
-     "severity": "Medium",
-     "description": "LCP element on the four tested pages is a background-image div. Home hero 05437614 (135KB, 1440x1920) does not appear in raw/home.raw.html and no preload exists. The home hero is a rotating set of several backgrounds.",
-     "recommendation": "Render the first hero slide as an <img fetchpriority='high'> in server HTML, or add <link rel=preload as=image fetchpriority=high>.",
-     "effort": "Medium",
-     "surface": "Codebase/CMS",
-     "verify_check": "Hero URL present in server HTML; Lighthouse 'LCP request discovery' passes."
+     "verify_check": "0 served images with an EXIF GPS IFD"
     },
     {
      "title": "Icons and logo are vastly oversized PNGs",
-     "severity": "Medium",
-     "description": "Instagram icon 2000x2000, 1.24MB (on all 23 pages); logo 4167x4167, 571KB (rendered 112px); Google icon 2000x2000, 283KB; commercial PNG 1200x1200, 1.56MB. 240px WebP versions of Instagram and logo are 5KB and 11KB.",
+     "severity": "Low",
+     "description": "Instagram icon 2000x2000, 1.24MB (on all 23 pages); logo 4167x4167, 571KB (rendered 112px); Google icon 2000x2000, 283KB; commercial PNG 1200x1200, 1.56MB. 240px WebP versions of Instagram and logo are 5KB and 11KB. Re-check 3: logo and social icons now served resized; the favicon and a 2.0 MB PNG (assets.cdn.filesafe.space) remain originals.",
      "recommendation": "Use SVG for icons; export logo at about 240px.",
      "effort": "Low",
      "surface": "Codebase/CMS",
@@ -1288,7 +1221,7 @@
   "score": 50,
   "citability_score": null,
   "agentic_fraction": "Not measured (Lighthouse unavailable); 5/10 offline agent-readiness checks pass",
-  "llms_txt": "Missing (404)",
+  "llms_txt": "Present (published 2026-12-29)",
   "crawlers": {}
  },
  "assistant_visibility": {
@@ -2090,7 +2023,7 @@
   "Photo GPS check was a sample (12 images checked by the orchestrator, 31 by the content reviewer); coordinates were not read or stored.",
   "Backlink profile not assessed.",
   "Local SEO, SXO, Visual/Mobile, Agentic and Sitemap results are supplementary and not part of the weighted health score.",
-  "Re-check: performance was not re-measured; photos, lazy loading and the hero image are unchanged, so the earlier lab figures still apply. Search visibility (grounding queries) was not re-run; Google needs time to re-crawl after the canonical fix."
+  "Re-check 3 speed figures are lab measurements through this sandbox's proxy with the chat and review widgets blocked; they are not field data."
  ],
  "recheck": {
   "target_date": "2027-01-28",
@@ -2144,15 +2077,6 @@
     "name": "Phase 2: High-Impact Improvements",
     "timeframe": "Weeks 2-3",
     "items": [
-     {
-      "title": "Resize photos to web size (max ~2000px, WebP/AVIF, under 300KB) and lazy-load everything below the fold; add width/height",
-      "priority": "High",
-      "surface": "Codebase/CMS",
-      "effort": "Medium",
-      "unblocks_or_depends_on": "-",
-      "verify_check": "Homepage image weight under 3MB; PageSpeed mobile LCP < 2.5s",
-      "leading_indicator": "CrUX LCP once eligible"
-     },
      {
       "title": "Confirm and align trust facts: years in business ('15+ Years' vs '8 years' project management), '5.0 Rating', 'Hundreds of Projects', BBB city (Tempe vs Chandler), ROC #359112 status and class; remove absolute guarantees that conflict with the 2-year warranty",
       "priority": "High",
@@ -2221,15 +2145,6 @@
       "unblocks_or_depends_on": "Depends on GBP",
       "verify_check": "Review count rising monthly",
       "leading_indicator": "Map-pack visibility"
-     },
-     {
-      "title": "Publish llms.txt from fixes/03-robots-or-llms.txt once TO CONFIRM items are cleared",
-      "priority": "Low",
-      "surface": "Codebase/CMS",
-      "effort": "Low",
-      "unblocks_or_depends_on": "-",
-      "verify_check": "/llms.txt returns 200",
-      "leading_indicator": "-"
      }
     ]
    },
