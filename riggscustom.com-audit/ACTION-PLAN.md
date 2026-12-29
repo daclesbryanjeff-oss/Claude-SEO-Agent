@@ -1,6 +1,6 @@
 # Action Plan: riggscustom.com
 
-Audit 2026-12-29 · Health score 48/100 · Recheck 2027-01-28
+Audit 2026-12-29 · Health score 58/100 · Recheck 2027-01-28
 
 Tags: **Priority** · **Surface** (Codebase/CMS, Off-Site Accounts, Hosting/DNS) · **Effort** · **Depends on / Unblocks** · **Verify** · **Leading indicator**
 
@@ -10,11 +10,8 @@ Tags: **Priority** · **Surface** (Codebase/CMS, Off-Site Accounts, Hosting/DNS)
 
 | Task | Priority | Surface | Effort | Depends / Unblocks | Verify | Leading indicator |
 |---|---|---|---|---|---|---|
-| Set each page's canonical URL to itself on the 16 pages that point to the homepage (/about, /services, /gallery, /testimonials, /contact, /locations, all 8 /locations/* pages, /privacy-policy, /terms-and-conditions); also fix og:url | Critical | Codebase/CMS | Low | Unblocks indexing of city, about and contact pages | curl each URL: <link rel=canonical> equals the page's own URL; GSC URL Inspection 'User-declared canonical' = page | City pages appear in site:riggscustom.com and GSC impressions |
-| Remove the two testimonials ('Sarah & Mike T.', 'David R.') that are relabelled with each city on the 8 location pages; use only real, city-correct reviews with permission | Critical | Codebase/CMS | Low | Owner confirms which reviews are real and where they came from | Each testimonial appears once, with its true city | - |
 | Strip GPS location data (EXIF) from all project photos and re-upload; delete the originals from the media library | High | Codebase/CMS | Low | - | No live image returns GPS tags (exiftool -gps:all) | - |
-| Make the header email link match its text: mailto:info@riggscustom.com (or show the Gmail address), on all 23 pages | High | Codebase/CMS | Low | Owner chooses one public email | Clicking the email opens the address shown | Email leads |
-| Remove self-serving Review JSON-LD from the home and 6 service pages; deploy fixes/01-organization-schema.jsonld (one business entity, Facebook/Instagram/BBB sameAs) | High | Codebase/CMS | Low | Depends on confirmed email | Rich Results Test: 0 errors, no Review on the business | - |
+| Merge the two business entities (Organization + HomeAndConstructionBusiness) into one using fixes/01-organization-schema.jsonld | Medium | Codebase/CMS | Low | - | One business @id site-wide | - |
 | Give /services, /locations, /privacy-policy and /terms-and-conditions their own titles and descriptions (fixes/04-titles-and-descriptions.csv) | High | Codebase/CMS | Low | - | No duplicate titles in a crawl | CTR in GSC |
 | Return a real 404 for unknown URLs (e.g. /locations/zzz currently builds a 'Zzz AZ' page) and noindex /thank-you | High | Codebase/CMS | Medium | Platform support may be needed | curl -I /locations/zzz returns 404 | No soft-404s in GSC |
 | Add 'Sitemap: https://riggscustom.com/sitemap.xml' to robots.txt; verify Google Search Console and Bing Webmaster Tools and submit the sitemap; use URL Inspection to confirm what Googlebot receives | High | Off-Site Accounts | Low | Depends on canonical fix | Sitemap status Success; rendered HTML in URL Inspection shows content | Indexed pages rise |

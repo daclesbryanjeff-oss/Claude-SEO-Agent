@@ -15,7 +15,8 @@
    "keyword_discover.py",
    "Playwright lab CWV approximation",
    "WebSearch",
-   "EXIF sample check (Pillow)"
+   "EXIF sample check (Pillow)",
+   "Re-check 2026-12-29: curl server HTML of all 23 pages, Playwright render (390px), live bundle read, EXIF check of all 44 live images"
   ],
   "unavailable": [
    "GSC",
@@ -32,33 +33,42 @@
   ]
  },
  "summary": {
-  "health_score": 48,
+  "health_score": 58,
   "business_type": "Local home-remodeling contractor (service-area business), Chandler AZ and the East Valley",
-  "verdict": "The website has a strong base: clear service pages that name the service and city, a named owner, one licence number and one phone number everywhere, and pages that load fast on computers. The biggest problem is a settings error: 16 of 23 pages, including every city page, tell Google that the homepage is the real page, so those pages are unlikely to show in search. Right behind it are trust risks that need fixing this week: the same two testimonials are relabelled for every city, some photos reveal where they were taken, and the email link opens a different address. After that, smaller photos, unique city pages, a cost guide and a complete Google Business Profile will drive growth.",
+  "verdict": "Good progress: the biggest problem is fixed. Every page, including all 8 city pages, now tells Google it is its own page, so they can finally show in search. The relabelled testimonials, the mismatched email link, the self-review markup and the unlabelled mobile buttons are also fixed. What still needs doing: project photos still carry GPS location data and are full-size (57MB in total), so phones load slowly; the estimate form still shows 'thank you' without checking that the lead was received; the city pages are still one template with the city name swapped; four pages still reuse the homepage title; and robots.txt still has no Sitemap line.",
   "top_findings": [
-   "16 of 23 pages, including all 8 city pages, About, Contact and Gallery, tell Google the homepage is the real page (canonical tag), so they are unlikely to be shown in search (technical, sitemap, sxo, local)",
-   "The same two testimonials are shown on all 8 city pages with the city name changed, a misleading-review risk; Review markup on the business is also self-serving (content, local, schema)",
-   "Privacy: some project photos still carry the GPS location where they were taken, which can reveal clients' homes (content, verified on 3 of 12 sampled photos)",
-   "The header email shows info@riggscustom.com but opens a Gmail address on every page; the estimate form can show 'thank you' even if sending fails (visual, agentic)",
-   "City pages are the same template with only the city swapped (about 99.8% identical), and four pages reuse the homepage title; made-up URLs like /locations/zzz build fake city pages (technical, content)",
-   "Photos are full-size phone pictures (up to 3.8MB each, about 28MB on the homepage) with no lazy loading (images, performance)",
-   "The business did not appear in 6 test searches; directories (Angi, Thumbtack, Houzz, BBB) and competitors with cost and project content take the results (geo, sxo, cluster)"
+   "Privacy: 16 of 44 live project photos still carry the GPS location where they were taken (content)",
+   "Photos are still full-size phone pictures (57MB in total, up to 3.8MB each) with no lazy loading; mobile pages load slowly (images, performance)",
+   "The estimate form still goes to 'thank you' without checking the server response, and the SMS consent choice is still not sent (agentic)",
+   "City pages are still the same template with only the city name swapped (100% identical once the city is normalised) (content, technical)",
+   "/services, /locations, /privacy-policy and /terms-and-conditions still reuse the homepage title and description (on-page)",
+   "Unknown URLs still return a page (e.g. /locations/zzz) instead of 404; /thank-you is indexable (technical)",
+   "robots.txt still has no Sitemap line; llms.txt still missing (technical, AI search)"
   ],
   "quick_wins": [
-   "Set each page's canonical URL to itself on the 16 pages that point to the homepage (/about, /services, /gallery, /testimonials, /contact, /locations, all 8 /locations/* pages, /privacy-policy, /terms-and-conditions); also fix og:url",
-   "Remove the two testimonials ('Sarah & Mike T.', 'David R.') that are relabelled with each city on the 8 location pages; use only real, city-correct reviews with permission",
    "Strip GPS location data (EXIF) from all project photos and re-upload; delete the originals from the media library",
-   "Make the header email link match its text: mailto:info@riggscustom.com (or show the Gmail address), on all 23 pages",
-   "Remove self-serving Review JSON-LD from the home and 6 service pages; deploy fixes/01-organization-schema.jsonld (one business entity, Facebook/Instagram/BBB sameAs)",
-   "Give /services, /locations, /privacy-policy and /terms-and-conditions their own titles and descriptions (fixes/04-titles-and-descriptions.csv)"
+   "Merge the two business entities (Organization + HomeAndConstructionBusiness) into one using fixes/01-organization-schema.jsonld",
+   "Give /services, /locations, /privacy-policy and /terms-and-conditions their own titles and descriptions (fixes/04-titles-and-descriptions.csv)",
+   "Return a real 404 for unknown URLs (e.g. /locations/zzz currently builds a 'Zzz AZ' page) and noindex /thank-you",
+   "Add 'Sitemap: https://riggscustom.com/sitemap.xml' to robots.txt; verify Google Search Console and Bing Webmaster Tools and submit the sitemap; use URL Inspection to confirm what Googlebot receives"
+  ],
+  "progress": [
+   "All 23 pages now point to themselves as the main version (canonical fixed on 16 pages, including all 8 city pages)",
+   "The relabelled testimonials are gone from all 8 city pages",
+   "The header email link now opens info@riggscustom.com, matching what it shows, on every page",
+   "Self-serving 5-star Review markup removed from the home and 6 service pages",
+   "Business schema now links Facebook, Instagram and BBB (sameAs)",
+   "Mobile menu and floating call buttons now have clear labels",
+   "Gallery image descriptions are now short service labels instead of keyword-stuffed text"
   ]
  },
  "categories": [
   {
    "name": "Technical SEO",
-   "score": 45,
+   "score": 64,
    "weight": 22,
    "what_works": [
+    "Every page now declares its own URL as canonical (23/23) and og:url matches",
     "robots.txt allows all crawlers; no meta robots noindex on the 23 sitemap pages",
     "http->https and www->apex are 301s; query strings are canonicalised by the existing tag",
     "Prerendered HTML (one H1) for all 23 URLs with a Chrome user agent; a sample of them returned the same with Googlebot, Bingbot, GPTBot, ClaudeBot and PerplexityBot user agents",
@@ -69,15 +79,6 @@
     "Exactly matches the 23 crawled pages; all 200, HTTPS, apex, no query strings"
    ],
    "findings": [
-    {
-     "title": "16 of 22 non-home pages declare the homepage as canonical",
-     "severity": "Critical",
-     "description": "/about, /services, /gallery, /testimonials, /contact, /locations, all 8 /locations/*, /privacy-policy, /terms-and-conditions carry <link rel=\"canonical\" href=\"https://riggscustom.com/\"> and og:url = homepage in server HTML (raw/pages/*.raw.html) and after JS render (/about/, /About, /locations/mesa). page_checks: canonical-points-elsewhere x16. Cause (inference from /assets/index-C_u-luQ2.js): the SEO component sets canonical only when a page passes one, and only home and the six service pages do; others inherit the template default. Client-side navigation also keeps the previous value: /services/flooring -> /about left canonical = /services/flooring.",
-     "recommendation": "Pass a self-referencing canonical on every route (including the city template) or derive it from the path; do not ship a homepage canonical in the base template. Regenerate the prerendered HTML and republish (GoHighLevel). Then request indexing in Search Console.",
-     "effort": "Low",
-     "surface": "Codebase/CMS",
-     "verify_check": "curl -s https://riggscustom.com/about | grep canonical shows /about; repeat for all 23 sitemap URLs"
-    },
     {
      "title": "Unknown URLs return 200 (soft 404); any /locations/<slug> builds a location page",
      "severity": "High",
@@ -178,15 +179,6 @@
      "verify_check": "n/a"
     },
     {
-     "title": "16 of 23 sitemap URLs canonicalise to the homepage",
-     "severity": "High",
-     "description": "Sitemap asks to index URLs whose own canonical points to / (see technical Critical finding). Same root cause.",
-     "recommendation": "Fix canonicals; keep the URL list unchanged, then resubmit in Search Console.",
-     "effort": "Low",
-     "surface": "Codebase/CMS",
-     "verify_check": "Every <loc> equals that page canonical"
-    },
-    {
      "title": "Location pages are near-identical (doorway risk)",
      "severity": "High",
      "description": "Body sentences (5+ words, header/footer removed) on the 8 /locations/* pages are about 67% identical between pairs; after replacing the city name they are about 99.8% identical. Below the 60%-unique gate for location pages.",
@@ -226,7 +218,7 @@
   },
   {
    "name": "Content Quality",
-   "score": 41,
+   "score": 52,
    "weight": 23,
    "what_works": [
     "Phone, ROC #359112 and hours consistent across pages",
@@ -238,15 +230,6 @@
    ],
    "findings": [
     {
-     "title": "Same two testimonials reused on 8 city pages with the city relabelled",
-     "severity": "Critical",
-     "description": "All 8 /locations/* pages show the identical quotes from 'Sarah & Mike T.' and 'David R.', each attributed to that page's city (e.g. pages/locations_gilbert.html 'Gilbert', locations_queen_creek.html 'Queen Creek'). /testimonials shows a different quote for 'Sarah & Mike T.' (Gilbert) and a 'David L.' (Chandler). The city attribution cannot be true on all 8 pages. This is a serious trust problem and, if any quote is not a real customer's, a legal risk under the FTC consumer review rule (16 CFR 465).",
-     "recommendation": "Remove the reused quotes from all location pages now. Publish only reviews you can source (Google, BBB, signed permission), with the real city, service, date and a link to the source.",
-     "effort": "Low",
-     "surface": "Codebase/CMS",
-     "verify_check": "Each quote appears on at most one city page and traces to a named source record."
-    },
-    {
      "title": "Location pages are one template with the city name swapped",
      "severity": "High",
      "description": "With city names normalised, 100% of body sentences match across all 8 location pages (0 unique sentences of 49 per page; 71% match even without normalising). Includes claims such as 'historic neighborhood' for every city. Pattern matches scaled/doorway content.",
@@ -256,18 +239,9 @@
      "verify_check": "Each indexed city page has local project photos, a sourced review and at least 40% unique sentences."
     },
     {
-     "title": "Visible email differs from the mailto target",
-     "severity": "High",
-     "description": "Header link on each page displays info@riggscustom.com but its href is mailto:riggscustomrenovations@gmail.com (pages/home.html, contact.html; 46 gmail hrefs = 23 rendered + 23 raw files). Footer and JSON-LD use info@.",
-     "recommendation": "Point the header mailto to info@riggscustom.com (confirm that mailbox receives mail first).",
-     "effort": "Low",
-     "surface": "Codebase/CMS",
-     "verify_check": "No 'gmail.com' string in any page's HTML."
-    },
-    {
      "title": "Project photos on the live site carry GPS EXIF data",
      "severity": "High",
-     "description": "15 of 31 sampled home/gallery images served from vibe.filesafe.space contain EXIF GPS latitude (camera data: iPhone models, 2024-2026). This can disclose clients' home locations. Coordinates were not extracted into this report.",
+     "description": "15 of 31 sampled home/gallery images served from vibe.filesafe.space contain EXIF GPS latitude (camera data: iPhone models, 2024-2026). This can disclose clients' home locations. Coordinates were not extracted into this report. Re-check 2026-12-29: still present, 16 of 44 live images carry GPS EXIF (coordinates not read).",
      "recommendation": "Strip EXIF (keep orientation applied to pixels), re-upload, replace URLs, delete the originals from the media library; check other pages' images too.",
      "effort": "Low",
      "surface": "Codebase/CMS",
@@ -294,7 +268,7 @@
     {
      "title": "Reviews page is thin and unverifiable",
      "severity": "Medium",
-     "description": "290 words, 4 short quotes with initials only, no dates, source links or embedded Google/BBB reviews. Home 'What Homeowners Say' section rendered empty (possibly the blocked LeadConnector widget; not confirmed).",
+     "description": "290 words, 4 short quotes with initials only, no dates, source links or embedded Google/BBB reviews. Home 'What Homeowners Say' section rendered empty (possibly the blocked LeadConnector widget; not confirmed). Update 2026-12-29: the old quotes were removed; /testimonials now loads a GoHighLevel review widget (iframe from links.riggscustom.com, blocked in this sandbox). No review text is in the page HTML, so search engines see no reviews there.",
      "recommendation": "Show sourced reviews as server-rendered text with links to Google and BBB profiles.",
      "effort": "Medium",
      "surface": "Codebase/CMS",
@@ -340,7 +314,7 @@
   },
   {
    "name": "On-Page SEO",
-   "score": 62,
+   "score": 66,
    "weight": 20,
    "what_works": [
     "Every page has exactly one H1; home and service H1s carry service + Chandler, AZ",
@@ -357,15 +331,6 @@
      "effort": "Low",
      "surface": "Codebase/CMS",
      "verify_check": "No two sitemap URLs share a title or description"
-    },
-    {
-     "title": "og:url is the homepage on 16 pages; one og:image site-wide",
-     "severity": "Medium",
-     "description": "Same 16 pages as the canonical bug have og:url https://riggscustom.com/, so shares may collapse to the homepage. All pages use the same og:image; no og:site_name.",
-     "recommendation": "Set og:url to the page URL with the canonical fix; add page-specific images.",
-     "effort": "Low",
-     "surface": "Codebase/CMS",
-     "verify_check": "og:url equals the page URL"
     },
     {
      "title": "Thin hub pages",
@@ -404,9 +369,9 @@
      "verify_check": "No generic-anchor-text finding"
     },
     {
-     "title": "Heading level skips and icon phone link without a name",
+     "title": "Heading level skips",
      "severity": "Low",
-     "description": "heading-level-skip on 19 pages; a tel:4804636651 link with no accessible text on all 23 pages.",
+     "description": "heading-level-skip on 19 pages; a tel:4804636651 link with no accessible text on all 23 pages. Update 2026-12-29: the icon phone link now has an accessible name; heading skips remain.",
      "recommendation": "Use sequential headings; add aria-label \"Call (480) 463-6651\".",
      "effort": "Low",
      "surface": "Codebase/CMS",
@@ -425,7 +390,7 @@
   },
   {
    "name": "Schema / Structured Data",
-   "score": 55,
+   "score": 70,
    "weight": 10,
    "what_works": [
     "JSON-LD format, https://schema.org context, absolute URLs; all blocks on 15 pages parse",
@@ -434,24 +399,6 @@
     "Service pages have Service (provider, areaServed) and BreadcrumbList"
    ],
    "findings": [
-    {
-     "title": "Self-serving Review markup on the business (home and 6 service pages)",
-     "severity": "High",
-     "description": "A first-party 5/5 Review by 'Sarah & Mike T.' with itemReviewed #localbusiness is repeated on 7 pages (raw/pages/home.raw.html, services_*.raw.html), including flooring and painting, though it describes a kitchen. The quote is not the one shown for that name on /testimonials, and was not found in the rendered text of home or flooring (home reviews load in a blocked links.riggscustom.com iframe, so widget content is unverified). Google gives no review stars for self-serving LocalBusiness/Organization reviews, and markup must match visible content.",
-     "recommendation": "Delete every Review/Rating node. Keep testimonials as visible HTML. Do not add aggregateRating.",
-     "effort": "Low",
-     "verify_check": "No '\"@type\": \"Review\"' in any page source.",
-     "surface": "Codebase/CMS"
-    },
-    {
-     "title": "Schema pages canonicalise to the homepage",
-     "severity": "High",
-     "description": "All 8 location pages carry JSON-LD but their server canonical is https://riggscustom.com/, as do /about, /contact, /gallery (raw_canonical in raw/crawl-summary.json). Page-level markup on a URL declared as a duplicate is likely to be disregarded.",
-     "recommendation": "Self-canonicalise every page before deploying page schema (tracked under technical SEO).",
-     "effort": "Low",
-     "verify_check": "Each page's rel=canonical equals its own URL.",
-     "surface": "Codebase/CMS"
-    },
     {
      "title": "Two entities for one business, redefined differently by template",
      "severity": "Medium",
@@ -486,15 +433,6 @@
      "recommendation": "Apply fixes/02 (Chandler instance) per city, changing URL slug, city name and page title.",
      "effort": "Medium",
      "verify_check": "Rich Results Test detects a breadcrumb on each location page.",
-     "surface": "Codebase/CMS"
-    },
-    {
-     "title": "sameAs omits Facebook and Instagram",
-     "severity": "Medium",
-     "description": "sameAs lists only BBB, while facebook.com/RiggsCustomRenovations, instagram.com/riggscustomreno and a Google Maps link are linked on-site (crawl-summary external_links).",
-     "recommendation": "Add Facebook and Instagram (without fbclid) to sameAs and the Maps link as hasMap (fixes/01).",
-     "effort": "Low",
-     "verify_check": "sameAs holds three profile URLs.",
      "surface": "Codebase/CMS"
     },
     {
@@ -623,7 +561,7 @@
   },
   {
    "name": "AI Search Readiness",
-   "score": 50,
+   "score": 60,
    "weight": 10,
    "what_works": [
     "Server-rendered HTML: page text and JSON-LD are present without JavaScript",
@@ -644,15 +582,6 @@
      "effort": "High",
      "surface": "Off-Site Accounts",
      "verify_check": "Re-run the same 6 queries on 2027-01-28"
-    },
-    {
-     "title": "Entity graph is thin: sameAs lists only BBB",
-     "severity": "High",
-     "description": "Organization and HomeAndConstructionBusiness sameAs contain only the BBB URL, while the site links to Google Maps, Facebook and Instagram. No hasMap, no license identifier in JSON-LD. Non-home/service pages other than location pages have no JSON-LD; location pages use 'Riggs Custom Renovations' while home/service use '... LLC'.",
-     "recommendation": "Add the confirmed Facebook and Instagram URLs to sameAs (without fbclid), add hasMap with the Maps URL, ROC #359112 as identifier, one consistent name plus alternateName, and reuse the same @id sitewide.",
-     "effort": "Low",
-     "surface": "Codebase/CMS",
-     "verify_check": "Validate JSON-LD on home; sameAs lists all live profiles"
     },
     {
      "title": "Experience and volume claims are not reconciled with the license record surfaced off-site",
@@ -725,24 +654,6 @@
      "effort": "Low",
      "surface": "Hosting/DNS",
      "verify_check": "GET /llms.txt returns 200 text/plain"
-    },
-    {
-     "title": "[P0] Mobile menu button and floating call button have no accessible name",
-     "severity": "High",
-     "description": "Live Chromium accessibility tree at 390px (/contact) shows an unnamed 'button' (lg:hidden hamburger, icon only) and an unnamed 'link' to tel:4804636651 (fixed bottom-right). Saved HTML of every page has the same 2 unnamed controls. An agent using the tree cannot tell which opens navigation or places a call.",
-     "recommendation": "Add aria-label='Open menu' plus aria-expanded to the button, and aria-label='Call (480) 463-6651' to the floating link; mark their SVGs aria-hidden.",
-     "effort": "Low",
-     "surface": "Codebase/CMS",
-     "verify_check": "ariaSnapshot at 390px shows both names."
-    },
-    {
-     "title": "[P1] Header email link shows info@ but opens a Gmail address",
-     "severity": "High",
-     "description": "The header link text is info@riggscustom.com, its href is mailto:riggscustomrenovations@gmail.com (saved HTML and live tree). The footer link uses mailto:info@riggscustom.com. An agent asked to email the business gets two different recipients.",
-     "recommendation": "Confirm the monitored inbox (TO CONFIRM) and make text and href match everywhere.",
-     "effort": "Low",
-     "surface": "Codebase/CMS",
-     "verify_check": "Every mailto href equals its visible text."
     },
     {
      "title": "[P1] SMS consent choice is not included in the form submission",
@@ -820,7 +731,7 @@
   },
   {
    "name": "Images",
-   "score": 42,
+   "score": 44,
    "weight": 5,
    "what_works": [
     "All 273 <img> instances in the rendered corpus have non-empty alt text.",
@@ -832,7 +743,7 @@
     {
      "title": "Full-resolution phone photos served to the page",
      "severity": "High",
-     "description": "Many JPEGs are 4032x3024 (MPO/multi-picture iPhone files), e.g. e6bf4a0c 3.82MB, 5ed0ad4f 3.52MB, 7831e9d1 3.42MB, a27f5274 3.26MB. 50 unique images total 61.6MB; referenced bytes are 28.4MB on home, 30.6MB on /gallery, about 15MB on each location page (sum of content-length, not a measured transfer). A test re-encode of e6bf4a0c to 900x1200 WebP q75 gave 91KB (vs 3.82MB).",
+     "description": "Many JPEGs are 4032x3024 (MPO/multi-picture iPhone files), e.g. e6bf4a0c 3.82MB, 5ed0ad4f 3.52MB, 7831e9d1 3.42MB, a27f5274 3.26MB. 50 unique images total 61.6MB; referenced bytes are 28.4MB on home, 30.6MB on /gallery, about 15MB on each location page (sum of content-length, not a measured transfer). A test re-encode of e6bf4a0c to 900x1200 WebP q75 gave 91KB (vs 3.82MB). Re-check 2026-12-29: unchanged, 44 live images total 57MB; 16 over 1MB.",
      "recommendation": "Resize to the display size (max about 1600px long edge), export WebP/AVIF, strip MPO/metadata, re-upload.",
      "effort": "Medium",
      "surface": "Codebase/CMS",
@@ -1819,24 +1730,6 @@
    ],
    "findings": [
     {
-     "title": "Same two testimonials attributed to all 8 cities",
-     "severity": "Critical",
-     "description": "All 8 /locations/* pages show the identical 'Sarah & Mike T.' and 'David R.' quotes, each labelled with that page's city (raw/pages/locations_*.html). /testimonials places Sarah & Mike T. in Gilbert and lists a 'David L.' (Chandler), not 'David R.'. The city attributions cannot all be accurate; risk of misleading-endorsement (FTC) and trust harm.",
-     "recommendation": "Remove the city-relabelled quotes now. Show only real, permissioned reviews with their true city, name and date. Confirm that both quotes come from real customers (TO CONFIRM).",
-     "effort": "Low",
-     "surface": "Codebase/CMS",
-     "verify_check": "No quote appears with more than one city across the site."
-    },
-    {
-     "title": "Location pages canonicalize to the homepage",
-     "severity": "Critical",
-     "description": "All 8 location pages and /locations have rel=canonical https://riggscustom.com/ in server HTML (raw_canonical, crawl-summary.json), asking Google to consolidate them into the home page.",
-     "recommendation": "Self-canonical every indexable page, after or together with the location-page rewrite.",
-     "effort": "Low",
-     "surface": "Codebase/CMS",
-     "verify_check": "Each /locations/* raw HTML canonical equals its own URL."
-    },
-    {
      "title": "Location pages are city-swap duplicates (doorway pattern)",
      "severity": "High",
      "description": "After replacing the city name, main content of all 8 location pages is 100% line-identical (difflib, every pair). Includes generic 'historic neighborhood' and 'building codes' claims; 668-685 words each.",
@@ -1844,24 +1737,6 @@
      "effort": "High",
      "surface": "Codebase/CMS",
      "verify_check": "City-normalised similarity between any two pages is well below 100% and each has unique project content."
-    },
-    {
-     "title": "Visible email links to a different address",
-     "severity": "High",
-     "description": "The first mailto on home, contact and terms displays 'info@riggscustom.com' but its href is mailto:riggscustomrenovations@gmail.com; a second link uses info@. Seen site-wide in link extraction. Schema uses info@.",
-     "recommendation": "Pick one canonical address (info@ suggested, TO CONFIRM it is monitored), fix the href, and use it on GBP, BBB and social profiles.",
-     "effort": "Low",
-     "surface": "Codebase/CMS",
-     "verify_check": "grep for riggscustomrenovations@gmail.com in rendered HTML returns nothing."
-    },
-    {
-     "title": "Review schema is self-serving and its quote is not visible",
-     "severity": "High",
-     "description": "Home and all 6 service pages carry a Review node (5/5, 'Sarah & Mike T.') about the business itself. The quoted text occurs only in JSON-LD on those pages, not in visible HTML. Not eligible for review stars and breaks the visible-content rule.",
-     "recommendation": "Remove the Review nodes. Do not add first-party aggregateRating.",
-     "effort": "Low",
-     "surface": "Codebase/CMS",
-     "verify_check": "No Review or AggregateRating in JSON-LD."
     },
     {
      "title": "'5.0 Rating' and BBB accreditation badges are unsubstantiated on page",
@@ -1985,15 +1860,6 @@
      "verify_check": "Gilbert and Mesa URLs self-canonicalize and each names at least one real local project with scope and photos."
     },
     {
-     "title": "Location pages canonicalize to the homepage, removing the only city-specific landing pages",
-     "severity": "Critical",
-     "description": "raw_canonical on /locations/gilbert, /locations/mesa and /locations/chandler is https://riggscustom.com/ (crawl-summary.json). Cross-reference the technical findings.",
-     "recommendation": "Emit a self-referencing canonical on each page.",
-     "effort": "Low",
-     "surface": "Codebase/CMS",
-     "verify_check": "curl each /locations/* URL and check canonical equals the URL."
-    },
-    {
      "title": "No pricing or budget information anywhere",
      "severity": "High",
      "description": "No rendered page contains a dollar amount. Cost is a recurring theme in the sampled results (This Old House, ConsumerAffairs, Block Renovation, competitor cost page). Site says 'transparent pricing' but shows none.",
@@ -2069,15 +1935,6 @@
    ],
    "findings": [
     {
-     "title": "Visible email 'info@riggscustom.com' links to a Gmail address",
-     "severity": "High",
-     "description": "Header top bar displays info@riggscustom.com but its href is mailto:riggscustomrenovations@gmail.com (raw/pages/home.html; desktop DOM). Elsewhere info@ links to info@. Visitors write to an address other than the one shown.",
-     "recommendation": "Confirm the monitored inbox (TO CONFIRM) and make text and href match, preferably the domain address.",
-     "effort": "Low",
-     "surface": "Codebase/CMS",
-     "verify_check": "Every mailto href equals its visible text."
-    },
-    {
      "title": "Horizontal overflow on service and location pages at 390px",
      "severity": "Medium",
      "description": "On /services/kitchen-remodeling and /locations/mesa the mobile layout viewport widens to 409px (scrollWidth 409). The 'Request Your Remodeling Quote' button is 393px wide (right edge 403px; nowrap); rotated '-inset-4' decorative blocks reach 409px. Only these two pages were measured; templates suggest the rest are affected.",
@@ -2094,15 +1951,6 @@
      "effort": "Low",
      "surface": "Codebase/CMS",
      "verify_check": "At 390x844 the hero estimate button is fully visible with the banner open."
-    },
-    {
-     "title": "Icon-only call button and hamburger have no accessible name",
-     "severity": "Medium",
-     "description": "The floating tel: link (md:hidden fixed) and the header menu <button> contain only an icon, with no aria-label or text in the DOM. Hamburger hit box is 32x32px.",
-     "recommendation": "Add aria-label='Call (480) 463-6651' and 'Open menu' with aria-expanded; pad the hamburger to 48x48.",
-     "effort": "Low",
-     "surface": "Codebase/CMS",
-     "verify_check": "Accessibility tree shows names for both controls."
     },
     {
      "title": "Mobile shows no phone number or sticky estimate CTA",
@@ -2323,7 +2171,8 @@
   "Off-site facts (Google Business Profile, BBB, ROC licence record, Yelp) could not be verified; several hosts were unreachable.",
   "Photo GPS check was a sample (12 images checked by the orchestrator, 31 by the content reviewer); coordinates were not read or stored.",
   "Backlink profile not assessed.",
-  "Local SEO, SXO, Visual/Mobile, Agentic and Sitemap results are supplementary and not part of the weighted health score."
+  "Local SEO, SXO, Visual/Mobile, Agentic and Sitemap results are supplementary and not part of the weighted health score.",
+  "Re-check: performance was not re-measured; photos, lazy loading and the hero image are unchanged, so the earlier lab figures still apply. Search visibility (grounding queries) was not re-run; Google needs time to re-crawl after the canonical fix."
  ],
  "recheck": {
   "target_date": "2027-01-28",
@@ -2345,24 +2194,6 @@
     "timeframe": "Week 1",
     "items": [
      {
-      "title": "Set each page's canonical URL to itself on the 16 pages that point to the homepage (/about, /services, /gallery, /testimonials, /contact, /locations, all 8 /locations/* pages, /privacy-policy, /terms-and-conditions); also fix og:url",
-      "priority": "Critical",
-      "surface": "Codebase/CMS",
-      "effort": "Low",
-      "unblocks_or_depends_on": "Unblocks indexing of city, about and contact pages",
-      "verify_check": "curl each URL: <link rel=canonical> equals the page's own URL; GSC URL Inspection 'User-declared canonical' = page",
-      "leading_indicator": "City pages appear in site:riggscustom.com and GSC impressions"
-     },
-     {
-      "title": "Remove the two testimonials ('Sarah & Mike T.', 'David R.') that are relabelled with each city on the 8 location pages; use only real, city-correct reviews with permission",
-      "priority": "Critical",
-      "surface": "Codebase/CMS",
-      "effort": "Low",
-      "unblocks_or_depends_on": "Owner confirms which reviews are real and where they came from",
-      "verify_check": "Each testimonial appears once, with its true city",
-      "leading_indicator": "-"
-     },
-     {
       "title": "Strip GPS location data (EXIF) from all project photos and re-upload; delete the originals from the media library",
       "priority": "High",
       "surface": "Codebase/CMS",
@@ -2372,21 +2203,12 @@
       "leading_indicator": "-"
      },
      {
-      "title": "Make the header email link match its text: mailto:info@riggscustom.com (or show the Gmail address), on all 23 pages",
-      "priority": "High",
+      "title": "Merge the two business entities (Organization + HomeAndConstructionBusiness) into one using fixes/01-organization-schema.jsonld",
+      "priority": "Medium",
       "surface": "Codebase/CMS",
       "effort": "Low",
-      "unblocks_or_depends_on": "Owner chooses one public email",
-      "verify_check": "Clicking the email opens the address shown",
-      "leading_indicator": "Email leads"
-     },
-     {
-      "title": "Remove self-serving Review JSON-LD from the home and 6 service pages; deploy fixes/01-organization-schema.jsonld (one business entity, Facebook/Instagram/BBB sameAs)",
-      "priority": "High",
-      "surface": "Codebase/CMS",
-      "effort": "Low",
-      "unblocks_or_depends_on": "Depends on confirmed email",
-      "verify_check": "Rich Results Test: 0 errors, no Review on the business",
+      "unblocks_or_depends_on": "-",
+      "verify_check": "One business @id site-wide",
       "leading_indicator": "-"
      },
      {
