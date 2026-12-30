@@ -116,3 +116,7 @@ Performance was not re-measured, because the images are unchanged.
 - Browser render (Playwright, 10 pages): the same 17 of 40 photos still carry GPS. The 17 old originals still return 200.
 - Crawler HTML: Cloudflare `cf-cache-status: HIT`, `age: 20844`, `last-modified 02:14 UTC`. /locations/zzz, /made-up-page and /thank-you still have the homepage title, index,follow and canonical to /.
 - City pages and trust badges: unchanged.
+
+# Re-check 7 (2026-12-30 08:08 UTC)
+
+**Score: 69, no change.** Home HTML is byte-identical to re-check 6, and all 50 image files are unchanged. 17 of 49 served images still carry GPS, and the old originals still return 200. Crawler HTML for the 404 and thank-you pages is unchanged. City pages and trust badges are unchanged.
