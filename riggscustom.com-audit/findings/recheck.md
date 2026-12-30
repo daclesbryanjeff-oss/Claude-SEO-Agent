@@ -120,3 +120,16 @@ Performance was not re-measured, because the images are unchanged.
 # Re-check 7 (2026-12-30 08:08 UTC)
 
 **Score: 69, no change.** Home HTML is byte-identical to re-check 6, and all 50 image files are unchanged. 17 of 49 served images still carry GPS, and the old originals still return 200. Crawler HTML for the 404 and thank-you pages is unchanged. City pages and trust badges are unchanged.
+
+# Re-check 8 (2026-12-30 14:24 UTC)
+
+**Score: 69, no change** (Technical: 72 → 75; AI Search: 68 → 69; overall 69.35)
+
+## Mostly fixed
+- All 23 pages have a new inline <head> script. For /thank-you and any path not in the 23 public routes, it sets meta robots to "noindex, follow" and the correct title before the app boots. The app then removes the canonical.
+- Remaining: the raw HTML still says index,follow with a canonical to / until the script runs, and the HTTP status is still 200.
+
+## Not fixed
+- GPS: 17 of 49 served images still carry GPS. All 50 image files are the same as before, and the old originals still return 200.
+- City pages: still 100% identical once the city is normalised.
+- Trust badges: unchanged.
