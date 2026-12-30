@@ -107,3 +107,12 @@ Performance was not re-measured, because the images are unchanged.
 - Prerendered HTML for /locations/zzz, /made-up-page and /thank-you (Googlebot UA): still homepage title, index,follow and canonical to /.
 - City pages: still 100% identical.
 - Trust badges: unchanged.
+
+# Re-check 6 (2026-12-30 08:06 UTC)
+
+**Score: 69, no change.**
+
+- Home HTML is byte-identical to re-check 5. The bundle is unchanged (index-Iih15-o0.js) and all 50 image files are unchanged.
+- Browser render (Playwright, 10 pages): the same 17 of 40 photos still carry GPS. The 17 old originals still return 200.
+- Crawler HTML: Cloudflare `cf-cache-status: HIT`, `age: 20844`, `last-modified 02:14 UTC`. /locations/zzz, /made-up-page and /thank-you still have the homepage title, index,follow and canonical to /.
+- City pages and trust badges: unchanged.
