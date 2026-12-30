@@ -4,7 +4,7 @@
 
 ## 1. Executive Verdict
 
-**SEO Health Score: 68/100**
+**SEO Health Score: 69/100**
 
 Three rounds of fixes have turned the site around. Every page points to itself and has its own title, the business information is clean, the estimate form confirms each lead, and the photos are now served small: phones load the main image in about 3 seconds instead of 6 to 106 seconds, and each page downloads under 1 MB instead of about 28 MB. The one serious item left is privacy: 17 of the photos still carry the GPS location where they were taken, because the image service keeps that data and the original files are still online. Also still open: made-up addresses and the thank-you page can appear in Google, the 8 city pages are one template with the city name swapped, and the homepage badges need backing up.
 
@@ -26,10 +26,11 @@ Three rounds of fixes have turned the site around. Every page points to itself a
 - ✅ Photos are now served as small WebP images with lazy loading and set sizes: mobile pages load their main image in about 2.3-3.1 s instead of 6-106 s
 - ✅ llms.txt is published with the business facts, services and service areas
 - ✅ 'Page not found' and thank-you pages now show the right title and a noindex tag in the browser (the version sent to Google still needs the same change)
+- ✅ Gallery photos now have specific descriptions, and the favicon is small
 
 **Top blockers**
 
-1. Privacy: 17 of 43 photos visitors receive still carry the GPS location where they were taken; the original files are unchanged (images, content)
+1. Privacy: the 17 photos were re-uploaded, but the new copies still carry GPS location data, and the 17 old files are still public (images, content)
 2. Made-up addresses and /thank-you now show noindex in the browser, but the prerendered HTML Google receives still says index, follow with the homepage title (technical)
 3. The 8 city pages are still 100% identical apart from the city name (content, technical)
 4. Trust badges '15+ Years', '5.0 Rating' and 'Hundreds of Projects' are still unsupported on the page (content, local)
@@ -47,7 +48,7 @@ Three rounds of fixes have turned the site around. Every page points to itself a
 |---|---|
 | Pages crawled / HTML pages | 23 / 23 (crawl complete) |
 | Sitemap URLs | 23 |
-| Data sources used | Playwright render (system, via proxy), curl server-HTML and header checks, page_checks.py --file, content_quality.py, metadata_template.py, keyword_discover.py, Playwright lab CWV approximation, WebSearch, EXIF sample check (Pillow), Re-check 2026-12-29: curl server HTML of all 23 pages, Playwright render (390px), live bundle read, EXIF check of all 44 live images, Re-check 2 2026-12-29: curl server HTML (23 pages + 404 tests), Playwright render at 390px, live bundle index-vnuwNIAq.js, EXIF check of all 44 live images, Re-check 3 2026-12-29: curl server HTML (23 pages + 404 tests + llms.txt), throttled mobile lab (3 runs x 4 pages, raw/recheck-3/lab.json), EXIF check of 43 served WebP photos, Re-check 4 2026-12-29: curl server HTML (browser and Googlebot UA), Playwright render of 404 and thank-you pages, EXIF check of 43 served photos |
+| Data sources used | Playwright render (system, via proxy), curl server-HTML and header checks, page_checks.py --file, content_quality.py, metadata_template.py, keyword_discover.py, Playwright lab CWV approximation, WebSearch, EXIF sample check (Pillow), Re-check 2026-12-29: curl server HTML of all 23 pages, Playwright render (390px), live bundle read, EXIF check of all 44 live images, Re-check 2 2026-12-29: curl server HTML (23 pages + 404 tests), Playwright render at 390px, live bundle index-vnuwNIAq.js, EXIF check of all 44 live images, Re-check 3 2026-12-29: curl server HTML (23 pages + 404 tests + llms.txt), throttled mobile lab (3 runs x 4 pages, raw/recheck-3/lab.json), EXIF check of 43 served WebP photos, Re-check 4 2026-12-29: curl server HTML (browser and Googlebot UA), Playwright render of 404 and thank-you pages, EXIF check of 43 served photos, Re-check 5 2026-12-30: curl server HTML (browser and Googlebot UA), EXIF check of all 50 served images and 5 new originals, HTTP check of the 17 old originals |
 | Unavailable | GSC, GA4, CrUX, PageSpeed Insights (keyless quota), DataForSEO, Moz/Bing backlinks, Common Crawl, Lighthouse, transport_check.py (no local DNS), LeadConnector chat/review widgets (blocked hosts), BBB, Google Maps, Yelp, ROC registry (blocked hosts) |
 
 - Audit ran in a cloud sandbox without local DNS: bundled claude-seo fetch/render/crawl/transport scripts could not run; the corpus was built with system Playwright and curl through the session HTTPS proxy.
@@ -68,12 +69,12 @@ Three rounds of fixes have turned the site around. Every page points to itself a
 |---|---|---|---|---|
 | Technical SEO | 22% | 72 | 15.8 | Location pages are near-identical (doorway risk) |
 | Content Quality | 23% | 55 | 12.7 | Location pages are one template with the city name swapped |
-| On-Page SEO | 20% | 74 | 14.8 | Thin hub pages |
+| On-Page SEO | 20% | 75 | 15.0 | Thin hub pages |
 | Schema / Structured Data | 10% | 76 | 7.6 | 8 of 23 pages have no structured data |
 | Performance (CWV) | 10% | 72 | 7.2 | Browsers receive an empty client-rendered shell; prerendered HTML goes to other clients |
 | AI Search Readiness | 10% | 68 | 6.8 | Brand is not surfaced for brand or local queries in the proxy check |
-| Images | 5% | 66 | 3.3 | Resized WebP copies still carry the photos' GPS location |
-| **Total** | 100% |  | **68** |  |
+| Images | 5% | 70 | 3.5 | Resized WebP copies still carry the photos' GPS location |
+| **Total** | 100% |  | **69** |  |
 
 Supplementary (not weighted): Local SEO **42**, SXO **51**, Visual/Mobile **not scored**, Sitemap **68**, Agentic **not measured (5/10 offline checks)**.
 
@@ -224,7 +225,7 @@ Canonical name: **Riggs Custom Renovations LLC** · variants: Riggs Custom Renov
 - **[High] Location pages are near-identical (doorway risk)**: Body sentences (5+ words, header/footer removed) on the 8 /locations/* pages are about 67% identical between pairs; after replacing the city name they are about 99.8% identical. Below the 60%-unique gate for location pages. Re-check 2: pages grew to 661-680 words but remain 100% identical once the city name is normalised.
   - *Fix:* Add genuine per-city content (real projects, photos, attributable reviews, permit or HOA notes that the business can verify), or consolidate cities with nothing distinct. Do not add more city pages until then. · *Effort:* High · *Surface:* Codebase/CMS
   - *Verify:* Pairwise city-normalised sentence overlap under 40%
-- **[Medium] Unknown URLs return 200 (soft 404); any /locations/<slug> builds a location page**: /zzz-not-exist-123, /services/zzz, /locations/zzz return HTTP 200 with a 2,887-byte shell titled as the homepage, canonical = homepage, no noindex. Rendered: /zzz-nope shows "404"; /locations/zzz renders a full page "HOME REMODELING IN ZZZ AZ" titled "Home Remodeling Zzz AZ | Riggs Custom Renovations". /llms.txt correctly returns 404, so the gap is extensionless paths. Re-check 2: unchanged (/locations/zzz and /made-up-page return 200 with index,follow; /thank-you still index,follow with the homepage title). Re-check 3: unchanged. Re-check 4 (2026-12-29): half fixed. In a browser the page now renders "Page not found" / "Thanks!" with <title> updated and meta robots "noindex, follow". But the prerendered HTML served to Googlebot and other crawlers is unchanged: homepage title, robots "index, follow", canonical to https://riggscustom.com/, HTTP 200. The prerender layer must output the same title and noindex (and ideally a 404 status).
+- **[Medium] Unknown URLs return 200 (soft 404); any /locations/<slug> builds a location page**: /zzz-not-exist-123, /services/zzz, /locations/zzz return HTTP 200 with a 2,887-byte shell titled as the homepage, canonical = homepage, no noindex. Rendered: /zzz-nope shows "404"; /locations/zzz renders a full page "HOME REMODELING IN ZZZ AZ" titled "Home Remodeling Zzz AZ | Riggs Custom Renovations". /llms.txt correctly returns 404, so the gap is extensionless paths. Re-check 2: unchanged (/locations/zzz and /made-up-page return 200 with index,follow; /thank-you still index,follow with the homepage title). Re-check 3: unchanged. Re-check 4 (2026-12-29): half fixed. In a browser the page now renders "Page not found" / "Thanks!" with <title> updated and meta robots "noindex, follow". But the prerendered HTML served to Googlebot and other crawlers is unchanged: homepage title, robots "index, follow", canonical to https://riggscustom.com/, HTTP 200. The prerender layer must output the same title and noindex (and ideally a 404 status). Re-check 5: prerendered HTML still unchanged.
   - *Fix:* Restrict the city route to the 8 real slugs; serve status 404 with noindex for unknown paths (Cloudflare/GoHighLevel routing rule; platform support TO CONFIRM). · *Effort:* Medium · *Surface:* Hosting/DNS
   - *Verify:* curl -sI https://riggscustom.com/locations/zzz returns 404
 - **[Medium] Browser-style requests get an empty client-rendered shell; other requests get prerendered HTML**: Adding the header "Sec-Fetch-Dest: document" (sent by real browsers) returns a 2,937-byte shell (empty #root, homepage title and canonical, even for /services/flooring). Without it the same URL returns prerendered HTML (e.g. /about 20,585 bytes), for every user agent tested. So visitors render client-side from a 641 KB JS bundle (164 KB gzipped), and crawlers see a different initial document. Whether Google receives the shell was not verified.
@@ -239,7 +240,7 @@ Canonical name: **Riggs Custom Renovations LLC** · variants: Riggs Custom Renov
 - **[Low] Small tap targets in footer links**: Headless 390 px run: footer text links (Services, Gallery, city names) render under 24 px tall.
   - *Fix:* Add vertical padding so targets are at least 24 px (48 px preferred). · *Effort:* Low · *Surface:* Codebase/CMS
   - *Verify:* Footer link boxes are >=24 px tall
-- **[Low] /thank-you is indexable with homepage metadata**: Route exists in the JS bundle; curl /thank-you returns 200 shell, homepage title and canonical, no robots noindex (rendered H1 "Thanks!"). Re-check 2: unchanged (/locations/zzz and /made-up-page return 200 with index,follow; /thank-you still index,follow with the homepage title). Re-check 3: unchanged. Re-check 4 (2026-12-29): half fixed. In a browser the page now renders "Page not found" / "Thanks!" with <title> updated and meta robots "noindex, follow". But the prerendered HTML served to Googlebot and other crawlers is unchanged: homepage title, robots "index, follow", canonical to https://riggscustom.com/, HTTP 200. The prerender layer must output the same title and noindex (and ideally a 404 status).
+- **[Low] /thank-you is indexable with homepage metadata**: Route exists in the JS bundle; curl /thank-you returns 200 shell, homepage title and canonical, no robots noindex (rendered H1 "Thanks!"). Re-check 2: unchanged (/locations/zzz and /made-up-page return 200 with index,follow; /thank-you still index,follow with the homepage title). Re-check 3: unchanged. Re-check 4 (2026-12-29): half fixed. In a browser the page now renders "Page not found" / "Thanks!" with <title> updated and meta robots "noindex, follow". But the prerendered HTML served to Googlebot and other crawlers is unchanged: homepage title, robots "index, follow", canonical to https://riggscustom.com/, HTTP 200. The prerender layer must output the same title and noindex (and ideally a 404 status). Re-check 5: prerendered HTML still unchanged.
   - *Fix:* Set noindex and its own title. · *Effort:* Low · *Surface:* Codebase/CMS
   - *Verify:* Rendered /thank-you has meta robots noindex
 - **[Low] http://www takes two redirects**: http://www.riggscustom.com/ -> 301 https://www.riggscustom.com/ -> 301 https://riggscustom.com/.
@@ -265,7 +266,7 @@ Canonical name: **Riggs Custom Renovations LLC** · variants: Riggs Custom Renov
 - **[High] Location pages are one template with the city name swapped**: With city names normalised, 100% of body sentences match across all 8 location pages (0 unique sentences of 49 per page; 71% match even without normalising). Includes claims such as 'historic neighborhood' for every city. Pattern matches scaled/doorway content. Re-check 2: pages grew to 661-680 words but remain 100% identical once the city name is normalised.
   - *Fix:* Rebuild per the uniqueness plan in fixes/05; noindex or consolidate cities with no real project evidence. · *Effort:* High · *Surface:* Codebase/CMS
   - *Verify:* Each indexed city page has local project photos, a sourced review and at least 40% unique sentences.
-- **[High] Project photos on the live site carry GPS EXIF data**: 15 of 31 sampled home/gallery images served from vibe.filesafe.space contain EXIF GPS latitude (camera data: iPhone models, 2024-2026). This can disclose clients' home locations. Coordinates were not extracted into this report. Re-check 2026-12-29: still present, 16 of 44 live images carry GPS EXIF (coordinates not read). Re-check 2 (2026-12-29): still 16 of 44 live images. Re-check 3: the photos are now served as resized WebP through images.leadconnectorhq.com, but 17 of 43 served copies still carry GPS EXIF (the service keeps it), and the original files are unchanged and still public. Re-check 4: unchanged (17 of 43 served photos; same 49 files).
+- **[High] Project photos on the live site carry GPS EXIF data**: 15 of 31 sampled home/gallery images served from vibe.filesafe.space contain EXIF GPS latitude (camera data: iPhone models, 2024-2026). This can disclose clients' home locations. Coordinates were not extracted into this report. Re-check 2026-12-29: still present, 16 of 44 live images carry GPS EXIF (coordinates not read). Re-check 2 (2026-12-29): still 16 of 44 live images. Re-check 3: the photos are now served as resized WebP through images.leadconnectorhq.com, but 17 of 43 served copies still carry GPS EXIF (the service keeps it), and the original files are unchanged and still public. Re-check 4: unchanged (17 of 43 served photos; same 49 files). Re-check 5 (2026-12-30): all 17 photos were re-uploaded under new files (12 on the GoHighLevel media library with descriptive names such as bathroom-after-homepage.jpg, 5 on vibe.filesafe.space), but every new copy still carries GPS EXIF, so the location was not removed before upload. The 17 old original files still return HTTP 200 and are publicly reachable. Coordinates were not read.
   - *Fix:* Strip EXIF (keep orientation applied to pixels), re-upload, replace URLs, delete the originals from the media library; check other pages' images too. · *Effort:* Low · *Surface:* Codebase/CMS
   - *Verify:* exiftool -gps:all returns nothing for every live image.
 - **[High] Gallery and before/after sliders give weak or misleading project evidence**: Gallery has 224 words, 19 tiles, no captions, city, scope or date; all alts read '<Category> Remodel'. Tiles 25 and 26 in sampling are byte-identical files; several others repeat the same shower/room. 'Living Space Before' and 'After' both show finished plank flooring; 'Bathroom Before' shows a newly tiled shower without glass; 'Full Home After' shows unpainted drywall. These read as progress shots rather than before/after.
@@ -287,7 +288,7 @@ Canonical name: **Riggs Custom Renovations LLC** · variants: Riggs Custom Renov
   - *Fix:* Add process, timeline, cost-driver sections and 1 case study per service; drop 'leading'/'premier'. · *Effort:* High · *Surface:* Codebase/CMS
   - *Verify:* Each service page links to a case study and has a process section.
 
-### On-Page SEO (74/100)
+### On-Page SEO (75/100)
 
 **What works:** Every page now has its own title and description (no duplicates); Every page has exactly one H1; home and service H1s carry service + Chandler, AZ; Six service pages have unique titles (52-57 chars) and descriptions (143-152 chars); Every sitemap page is linked from all 22 others (header/footer); service and city anchors are descriptive in navigation and footer; All images have alt text; OG and Twitter card tags present on every page
 
@@ -297,9 +298,6 @@ Canonical name: **Riggs Custom Renovations LLC** · variants: Riggs Custom Renov
 - **[Medium] Metadata claims not matched by page content**: /testimonials description names Phoenix, but the 4 reviews shown are Gilbert, Chandler, Scottsdale and Mesa. /gallery description names commercial renovations, but filters and image alts show only Kitchens, Bathrooms, Full Home and Flooring. Testimonials page also says "hundreds of satisfied homeowners" (TO CONFIRM).
   - *Fix:* Use the CSV descriptions; substantiate or remove the "hundreds" claim. · *Effort:* Low · *Surface:* Codebase/CMS
   - *Verify:* Descriptions list only what the page shows
-- **[Low] Gallery image alt text is generic and repeated**: 15 gallery images share alt="Bathrooms Remodel".
-  - *Fix:* Describe each photo truthfully (room, work done, city only if known). · *Effort:* Medium · *Surface:* Codebase/CMS
-  - *Verify:* Alt values are distinct and descriptive
 - **[Low] Generic "Learn More" anchors on service cards**: 6 "Learn More" links on 17 pages (page_checks).
   - *Fix:* Use "Kitchen remodeling details" or similar, or make the card heading the link. · *Effort:* Low · *Surface:* Codebase/CMS
   - *Verify:* No generic-anchor-text finding
@@ -343,7 +341,7 @@ Canonical name: **Riggs Custom Renovations LLC** · variants: Riggs Custom Renov
 - **[Medium] Mobile LCP is borderline on three of four tested pages (lab)**: Re-check 3 LAB median of 3, mobile throttled (4x CPU, 150 ms RTT, 1.6 Mbps, 360x640): / 2.3 s, /services/kitchen-remodeling 3.0 s, /locations/mesa 2.9 s, /gallery 3.1 s (first audit: 5.9 s, 8.9 s, 9.8 s, 106.2 s). CLS 0. Page transfer 0.37-0.78 MB (first audit about 28 MB on /). Lab only; no field data.
   - *Fix:* Serve the hero at r_480/r_640 on phones (sizes=100vw at DPR 3 picks r_1600), keep fetchpriority=high, and defer the chat widget until interaction. · *Effort:* Medium · *Surface:* Codebase/CMS
   - *Verify:* Mobile LCP at or under 2.5 s in PSI lab and CrUX p75 once data exists
-- **[Medium] Oversized icons, logo, favicon and chat avatar**: Instagram icon 2000x2000 PNG 1.24 MB; favicon 4167x4167 PNG 952 KB; logo 4167x4167 PNG 571 KB; Google badge 2000x2000 PNG 283 KB; a 2.0 MB chat avatar PNG (assets.cdn.filesafe.space, referenced in prerendered HTML; widget blocked in lab). Re-check 3: content photos and icons now go through the image service; the favicon (4167px PNG via rel=icon) and a 2.0 MB PNG on assets.cdn.filesafe.space are still originals.
+- **[Medium] Oversized icons, logo, favicon and chat avatar**: Instagram icon 2000x2000 PNG 1.24 MB; favicon 4167x4167 PNG 952 KB; logo 4167x4167 PNG 571 KB; Google badge 2000x2000 PNG 283 KB; a 2.0 MB chat avatar PNG (assets.cdn.filesafe.space, referenced in prerendered HTML; widget blocked in lab). Re-check 3: content photos and icons now go through the image service; the favicon (4167px PNG via rel=icon) and a 2.0 MB PNG on assets.cdn.filesafe.space are still originals. Re-check 5: the favicon is now a 32px resized PNG and the 2.0 MB chat-avatar PNG is no longer in the page HTML.
   - *Fix:* Use SVG or PNG/WebP at about 2x display size (each a few KB to tens of KB); favicon 48-180 px; avatar 96 px. · *Effort:* Low · *Surface:* Codebase/CMS
   - *Verify:* Each icon/logo under 30 KB
 - **[Info] Third-party widgets not measured**: widgets.leadconnectorhq.com (chat/form, on tested pages) and links.riggscustom.com (review widget, /) were blocked by the sandbox proxy. Their main-thread, LCP, CLS and INP cost is excluded.
@@ -375,7 +373,7 @@ Canonical name: **Riggs Custom Renovations LLC** · variants: Riggs Custom Renov
 - **[Medium] Absolute and superlative claims**: 'guarantees your shower will never leak' (bathroom FAQ and JSON-LD) alongside a 2-year labor warranty; 'leading kitchen remodel contractor' and 'premier remodeling contractor' with no support.
   - *Fix:* Replace with verifiable statements (waterproofing system used, warranty terms). · *Effort:* Low · *Surface:* Codebase/CMS
   - *Verify:* No unqualified guarantee or unsupported ranking claim
-- **[Medium] [P1] Unknown URLs return HTTP 200 (soft 404)**: /zz-no-such-page-7f3a, /zz/deep/x, /about.md and /index.md return 200 text/html, 2887 bytes: the empty app shell with homepage title and canonical. Paths with .txt/.json return a real 404 (8619 bytes). Re-check 3: unchanged. Re-check 4 (2026-12-29): half fixed. In a browser the page now renders "Page not found" / "Thanks!" with <title> updated and meta robots "noindex, follow". But the prerendered HTML served to Googlebot and other crawlers is unchanged: homepage title, robots "index, follow", canonical to https://riggscustom.com/, HTTP 200. The prerender layer must output the same title and noindex (and ideally a 404 status).
+- **[Medium] [P1] Unknown URLs return HTTP 200 (soft 404)**: /zz-no-such-page-7f3a, /zz/deep/x, /about.md and /index.md return 200 text/html, 2887 bytes: the empty app shell with homepage title and canonical. Paths with .txt/.json return a real 404 (8619 bytes). Re-check 3: unchanged. Re-check 4 (2026-12-29): half fixed. In a browser the page now renders "Page not found" / "Thanks!" with <title> updated and meta robots "noindex, follow". But the prerendered HTML served to Googlebot and other crawlers is unchanged: homepage title, robots "index, follow", canonical to https://riggscustom.com/, HTTP 200. The prerender layer must output the same title and noindex (and ideally a 404 status). Re-check 5: prerendered HTML still unchanged.
   - *Fix:* Serve status 404 for unknown extensionless routes, keeping /thank-you and other real client routes working. · *Effort:* Medium · *Surface:* Hosting/DNS
   - *Verify:* curl -I a random path returns 404.
 - **[Low] No authorship or dates**: No datePublished/dateModified in any raw page; sitemap has no lastmod. The founder is named (Tanner Riggs), which is a strength. Person has no sameAs or job title.
@@ -400,19 +398,19 @@ Canonical name: **Riggs Custom Renovations LLC** · variants: Riggs Custom Renov
   - *Fix:* No action needed now. A WebMCP estimate-request tool is a later option only after the P0/P1 form items, with human confirmation before sending. · *Effort:* Medium · *Surface:* Codebase/CMS
   - *Verify:* Re-probe the paths.
 
-### Images (66/100)
+### Images (70/100)
 
-**What works:** Every content photo is served as resized WebP with srcset (480/828/1600), width/height and lazy loading below the fold; Hero image preloaded with fetchpriority=high; All 273 <img> instances in the rendered corpus have non-empty alt text.; Images served over HTTPS with cache-control public, max-age=31536000.; <img> tags are present in server HTML, so content images are crawlable.; og:image and twitter:card are set; real project and owner photos are used.
+**What works:** Gallery photos now have specific alt text; several photos have descriptive file names; Favicon now served as a small resized PNG; Every content photo is served as resized WebP with srcset (480/828/1600), width/height and lazy loading below the fold; Hero image preloaded with fetchpriority=high; All 273 <img> instances in the rendered corpus have non-empty alt text.; Images served over HTTPS with cache-control public, max-age=31536000.; <img> tags are present in server HTML, so content images are crawlable.; og:image and twitter:card are set; real project and owner photos are used.
 
-- **[High] Resized WebP copies still carry the photos' GPS location**: 17 of 43 photos served through images.leadconnectorhq.com (r_828 WebP) keep the GPS EXIF block of the original iPhone photo. The original files on vibe.filesafe.space are unchanged and still publicly reachable. Coordinates were not read. Re-check 4: unchanged (17 of 43 served photos; same 49 files).
+- **[High] Resized WebP copies still carry the photos' GPS location**: 17 of 43 photos served through images.leadconnectorhq.com (r_828 WebP) keep the GPS EXIF block of the original iPhone photo. The original files on vibe.filesafe.space are unchanged and still publicly reachable. Coordinates were not read. Re-check 4: unchanged (17 of 43 served photos; same 49 files). Re-check 5 (2026-12-30): all 17 photos were re-uploaded under new files (12 on the GoHighLevel media library with descriptive names such as bathroom-after-homepage.jpg, 5 on vibe.filesafe.space), but every new copy still carries GPS EXIF, so the location was not removed before upload. The 17 old original files still return HTTP 200 and are publicly reachable. Coordinates were not read.
   - *Fix:* Re-export the affected photos without location data, upload them, swap them in, and delete the originals from the media library. · *Effort:* Medium · *Surface:* Codebase/CMS
   - *Verify:* 0 served images with an EXIF GPS IFD
-- **[Medium] Alt text is keyword-stuffed or generic**: Service and home alts prefix search phrases with other cities, e.g. 'shower remodel gilbert az - Spacious modern bathroom design' and 'whole home remodel scottsdale az - ...' (the photo location is unverified). /gallery uses 'Bathrooms Remodel' 15 times.
-  - *Fix:* Describe what each photo shows; name a city only if the project was there (TO CONFIRM per photo). · *Effort:* Low · *Surface:* Codebase/CMS
-  - *Verify:* No 'keyword az -' prefixes; gallery alts unique.
-- **[Low] Icons and logo are vastly oversized PNGs**: Instagram icon 2000x2000, 1.24MB (on all 23 pages); logo 4167x4167, 571KB (rendered 112px); Google icon 2000x2000, 283KB; commercial PNG 1200x1200, 1.56MB. 240px WebP versions of Instagram and logo are 5KB and 11KB. Re-check 3: logo and social icons now served resized; the favicon and a 2.0 MB PNG (assets.cdn.filesafe.space) remain originals.
+- **[Low] Icons and logo are vastly oversized PNGs**: Instagram icon 2000x2000, 1.24MB (on all 23 pages); logo 4167x4167, 571KB (rendered 112px); Google icon 2000x2000, 283KB; commercial PNG 1200x1200, 1.56MB. 240px WebP versions of Instagram and logo are 5KB and 11KB. Re-check 3: logo and social icons now served resized; the favicon and a 2.0 MB PNG (assets.cdn.filesafe.space) remain originals. Re-check 5: the favicon is now a 32px resized PNG and the 2.0 MB chat-avatar PNG is no longer in the page HTML.
   - *Fix:* Use SVG for icons; export logo at about 240px. · *Effort:* Low · *Surface:* Codebase/CMS
   - *Verify:* Each icon/logo under 20KB.
+- **[Low] Alt text is keyword-stuffed or generic**: Service and home alts prefix search phrases with other cities, e.g. 'shower remodel gilbert az - Spacious modern bathroom design' and 'whole home remodel scottsdale az - ...' (the photo location is unverified). /gallery uses 'Bathrooms Remodel' 15 times. Re-check 5: gallery photos now have specific descriptions (24 unique of 27); decorative and background images still use empty alt.
+  - *Fix:* Describe what each photo shows; name a city only if the project was there (TO CONFIRM per photo). · *Effort:* Low · *Surface:* Codebase/CMS
+  - *Verify:* No 'keyword az -' prefixes; gallery alts unique.
 - **[Low] OG image is one portrait photo for every page**: og:image db854542 is 1536x2048 (3:4), 233KB; social cards crop to about 1.91:1. No og:image:width/height.
   - *Fix:* Create 1200x630 images, per service where possible. · *Effort:* Low · *Surface:* Codebase/CMS
   - *Verify:* og:image is 1200x630 and differs on service pages.

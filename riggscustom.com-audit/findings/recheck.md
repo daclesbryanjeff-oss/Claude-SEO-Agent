@@ -88,3 +88,22 @@ Performance was not re-measured, because the images are unchanged.
 - GPS: 17 of 43 served photos still carry GPS. All 49 photo files are the same as before.
 - City pages: still 100% identical once the city is normalised.
 - Trust badges: unchanged.
+
+# Re-check 5 (2026-12-30)
+
+**Score: 68 → 69** (Images: 66 → 70; On-Page: 74 → 75)
+
+## Fixed
+- Gallery alt text: 24 unique, specific descriptions across 27 images.
+- Favicon: now served as a resized 32px PNG.
+- The 2 MB chat-avatar PNG is no longer in the page HTML.
+
+## Done, but the problem remains
+- All 17 GPS photos were swapped for new files: 12 on the GHL media library with descriptive names, and 5 new files on vibe.filesafe.space.
+- But all 17 new copies still carry GPS EXIF.
+- The 17 old original files still return 200, so they are still public.
+
+## Not fixed
+- Prerendered HTML for /locations/zzz, /made-up-page and /thank-you (Googlebot UA): still homepage title, index,follow and canonical to /.
+- City pages: still 100% identical.
+- Trust badges: unchanged.
