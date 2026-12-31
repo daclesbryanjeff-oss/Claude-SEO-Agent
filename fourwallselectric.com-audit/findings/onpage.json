@@ -1,0 +1,61 @@
+{
+ "category": "On-Page SEO",
+ "score": 72,
+ "what_works": [
+  "All 30 sitemap pages have unique titles and meta descriptions",
+  "Every page has exactly one H1 naming the service or city",
+  "Every sitemap page self-canonicalises and has og:title, og:description, og:url and twitter:card",
+  "Descriptive, keyword-led URLs (e.g. /electrical-panel-upgrades/, /electrician-peoria-az/)",
+  "Service and city named in titles (e.g. 'Electrical Panel Upgrades in Glendale, AZ | Four Walls Electric')"
+ ],
+ "findings": [
+  {
+   "title": "Three pages compete for 'electrician Glendale AZ'",
+   "severity": "Medium",
+   "description": "The homepage ('Trusted Electrician in Glendale, AZ'), /electrician-glendale-az/ ('Electrician in Glendale, AZ') and /blog/trusted-electrician-glendale-az/ ('How to Find a Trusted Electrician in Glendale, AZ') all target the same query (titles and H1s in raw/crawl-summary.json). No GSC data to confirm which one ranks.",
+   "recommendation": "Keep the homepage as the main Glendale page; re-angle /electrician-glendale-az/ to Glendale neighbourhoods and local jobs, and make the blog post a how-to-choose guide that links to both.",
+   "effort": "Medium",
+   "surface": "Codebase/CMS",
+   "verify_check": "GSC Performance: one URL gets most impressions for 'electrician glendale az'"
+  },
+  {
+   "title": "Titles and meta descriptions are often too long",
+   "severity": "Low",
+   "description": "8 titles exceed 65 characters (e.g. /whole-home-surge-protection/ 78, /electrical-repair/ 77, /pool-spa-electrical/ 72) and 24 of 30 meta descriptions exceed 160 characters (up to 208 on /electrician-carefree-az/), so search results will cut them off.",
+   "recommendation": "Use fixes/04-titles-and-descriptions.csv: titles 50-60 characters, descriptions 140-155 characters.",
+   "effort": "Low",
+   "surface": "Codebase/CMS",
+   "verify_check": "No title over 60 characters and no description over 160 in a re-crawl"
+  },
+  {
+   "title": "Lighting and outlets pages are titled for only part of the service",
+   "severity": "Low",
+   "description": "/lighting-ceiling-fans/ is titled 'Ceiling Fan Installation in Glendale, AZ' and /outlets-switches/ 'GFCI Outlet Installation in Glendale, AZ', so lighting and switch work is missing from the title.",
+   "recommendation": "Retitle as 'Lighting & Ceiling Fan Installation in Glendale, AZ' and 'Outlet & Switch Installation and Repair in Glendale, AZ'.",
+   "effort": "Low",
+   "surface": "Codebase/CMS",
+   "verify_check": "Titles updated in prerendered HTML"
+  },
+  {
+   "title": "Weak internal links to Our Work and the blog",
+   "severity": "Low",
+   "description": "/our-work/ receives few contextual links, and the two blog posts are linked only from /blog/ (raw/crawl-summary.json links).",
+   "recommendation": "Link each service page to a matching project on /our-work/ and to a relevant blog post; link blog posts to the service pages.",
+   "effort": "Low",
+   "surface": "Codebase/CMS",
+   "verify_check": "Each service page links to /our-work/ and one post"
+  },
+  {
+   "title": "One social share image for every page",
+   "severity": "Low",
+   "description": "og:image is the same 4:3 WebP (assets.cdn.filesafe.space/.../6a8d54d4ad59e6cfed84a542.webp) on all pages.",
+   "recommendation": "Give service and city pages their own 1200x630 share image.",
+   "effort": "Low",
+   "surface": "Codebase/CMS",
+   "verify_check": "og:image differs per page type"
+  }
+ ],
+ "notes": [
+  "Scored by the orchestrator from raw/crawl-summary.json (titles, descriptions, H1, canonical, og, links)."
+ ]
+}

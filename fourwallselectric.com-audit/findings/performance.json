@@ -1,0 +1,72 @@
+{
+ "category": "Performance",
+ "score": 55,
+ "what_works": [
+  "Lab TTFB about 0.12-0.3 s; Cloudflare cache HIT on HTML",
+  "Hashed JS/CSS gzip with 1-year immutable caching; images cached 1 year",
+  "Small first-party JS (~150 KB) and CSS (~22 KB); mobile TBT <=16 ms",
+  "Lab CLS <=0.024 on all four pages",
+  "Desktop lab LCP 0.93-1.33 s"
+ ],
+ "findings": [
+  {
+   "title": "Unoptimised original images (PNG photos, 593 KB icon shown at 24 px)",
+   "severity": "Critical",
+   "description": "No srcset/picture observed. Home fetches 16.0 MB of images (desktop load). 37ddde95 png is 593 KB at 1200x1200 shown at 24-28 px; photos are 1.1-2.1 MB.",
+   "recommendation": "Re-upload resized WebP or use images.leadconnectorhq.com f_webp/q_80/r_<width> URLs with srcset/sizes; check visual quality.",
+   "effort": "Medium",
+   "surface": "Codebase/CMS",
+   "verify_check": "Re-measure: no image over about 200 KB; home image bytes well under 2 MB."
+  },
+  {
+   "title": "/our-work/ mobile lab LCP 15.25 s",
+   "severity": "High",
+   "description": "Hero PNG 833 KB downloads for 13.3 s while 6 gallery images are eager and a 595 KB icon loads.",
+   "recommendation": "Compress hero, add fetchpriority=high, set below-fold gallery images to lazy.",
+   "effort": "Low",
+   "surface": "Codebase/CMS",
+   "verify_check": "Mobile lab LCP <=2.5 s on /our-work/."
+  },
+  {
+   "title": "Browsers get a client-rendered shell; mobile LCP 2.5-3.0 s",
+   "severity": "High",
+   "description": "LCP is text and equals FCP. Chain: shell, main JS (1.07 s), about 17 chunks (to 1.95 s), H1 at 2.73 s (one run of /). Desktop hero images have 0.7-0.85 s load delay.",
+   "recommendation": "Serve prerendered HTML to browsers; otherwise modulepreload or merge chunks and preload hero images. May need GoHighLevel support.",
+   "effort": "High",
+   "surface": "Codebase/CMS",
+   "verify_check": "curl with Sec-Fetch-Dest: document returns HTML containing the H1; mobile lab LCP <=2.5 s."
+  },
+  {
+   "title": "Lazy loading does not limit initial image downloads",
+   "severity": "Medium",
+   "description": "Home fetches 7.3 MB (mobile) and 16.0 MB (desktop) of images before scrolling; cause not verified.",
+   "recommendation": "Compress first, then re-measure and check container dimensions before render.",
+   "effort": "Medium",
+   "surface": "Codebase/CMS",
+   "verify_check": "Image bytes at load compared with after scroll."
+  },
+  {
+   "title": "Third-party scripts and embeds unmeasured",
+   "severity": "Low",
+   "description": "gtag, leadmastermedia lead form and Google Maps embed were blocked in the sandbox.",
+   "recommendation": "Load form and map near viewport or on interaction; run PSI with a key.",
+   "effort": "Medium",
+   "surface": "Codebase/CMS",
+   "verify_check": "PSI third-party insight and field INP."
+  },
+  {
+   "title": "Images lack width/height; DOM over 1,500 elements",
+   "severity": "Low",
+   "description": "DOM 1,919 on /, 1,871 panel, 1,756 Glendale; CLS currently low.",
+   "recommendation": "Add dimensions when replacing images; trim repeated nav markup.",
+   "effort": "Medium",
+   "surface": "Codebase/CMS",
+   "verify_check": "CLS stays <=0.1; DOM count."
+  }
+ ],
+ "notes": [
+  "LAB data only; no field data. PSI returned 429. INP not measured.",
+  "Proxy used HTTP/1.1; 150 ms latency not visibly reflected in TTFB; third parties blocked; Chromium ran without sandbox; 4 pages tested.",
+  "Raw data: raw/lab-cwv.json"
+ ]
+}

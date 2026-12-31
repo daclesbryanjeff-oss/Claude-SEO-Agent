@@ -1,0 +1,1400 @@
+{
+  "data_source": "unmeasured_discovery",
+  "note": "Free discovery (on-site n-grams + optional autocomplete). Search volume and difficulty are unmeasured; connect GSC, DataForSEO, or Ahrefs for measured metrics.",
+  "autocomplete_status": "disabled",
+  "keywords": [
+    {
+      "keyword": "four walls electric",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 27,
+      "doc_frequency": 20,
+      "relevance_score": 341.55,
+      "cluster": "walls",
+      "urls": [
+        "https://fourwallselectric.com/",
+        "https://fourwallselectric.com/about/",
+        "https://fourwallselectric.com/ai-info/",
+        "https://fourwallselectric.com/blog/",
+        "https://fourwallselectric.com/blog/electrician-sun-city-az/",
+        "https://fourwallselectric.com/blog/trusted-electrician-glendale-az/",
+        "https://fourwallselectric.com/contact/",
+        "https://fourwallselectric.com/dedicated-circuits/",
+        "https://fourwallselectric.com/electrical-panel-upgrades/",
+        "https://fourwallselectric.com/electrician-glendale-az/",
+        "https://fourwallselectric.com/ev-charger-installation/",
+        "https://fourwallselectric.com/lighting-ceiling-fans/",
+        "https://fourwallselectric.com/our-work/",
+        "https://fourwallselectric.com/outlets-switches/",
+        "https://fourwallselectric.com/privacy-policy/",
+        "https://fourwallselectric.com/real-estate-electrical-repairs/",
+        "https://fourwallselectric.com/service-areas/",
+        "https://fourwallselectric.com/terms-and-conditions/",
+        "https://fourwallselectric.com/whole-home-rewiring/",
+        "https://fourwallselectric.com/whole-home-surge-protection/"
+      ]
+    },
+    {
+      "keyword": "four walls",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 27,
+      "doc_frequency": 20,
+      "relevance_score": 297.0,
+      "cluster": "walls",
+      "urls": [
+        "https://fourwallselectric.com/",
+        "https://fourwallselectric.com/about/",
+        "https://fourwallselectric.com/ai-info/",
+        "https://fourwallselectric.com/blog/",
+        "https://fourwallselectric.com/blog/electrician-sun-city-az/",
+        "https://fourwallselectric.com/blog/trusted-electrician-glendale-az/",
+        "https://fourwallselectric.com/contact/",
+        "https://fourwallselectric.com/dedicated-circuits/",
+        "https://fourwallselectric.com/electrical-panel-upgrades/",
+        "https://fourwallselectric.com/electrician-glendale-az/",
+        "https://fourwallselectric.com/ev-charger-installation/",
+        "https://fourwallselectric.com/lighting-ceiling-fans/",
+        "https://fourwallselectric.com/our-work/",
+        "https://fourwallselectric.com/outlets-switches/",
+        "https://fourwallselectric.com/privacy-policy/",
+        "https://fourwallselectric.com/real-estate-electrical-repairs/",
+        "https://fourwallselectric.com/service-areas/",
+        "https://fourwallselectric.com/terms-and-conditions/",
+        "https://fourwallselectric.com/whole-home-rewiring/",
+        "https://fourwallselectric.com/whole-home-surge-protection/"
+      ]
+    },
+    {
+      "keyword": "walls electric",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 27,
+      "doc_frequency": 20,
+      "relevance_score": 297.0,
+      "cluster": "walls",
+      "urls": [
+        "https://fourwallselectric.com/",
+        "https://fourwallselectric.com/about/",
+        "https://fourwallselectric.com/ai-info/",
+        "https://fourwallselectric.com/blog/",
+        "https://fourwallselectric.com/blog/electrician-sun-city-az/",
+        "https://fourwallselectric.com/blog/trusted-electrician-glendale-az/",
+        "https://fourwallselectric.com/contact/",
+        "https://fourwallselectric.com/dedicated-circuits/",
+        "https://fourwallselectric.com/electrical-panel-upgrades/",
+        "https://fourwallselectric.com/electrician-glendale-az/",
+        "https://fourwallselectric.com/ev-charger-installation/",
+        "https://fourwallselectric.com/lighting-ceiling-fans/",
+        "https://fourwallselectric.com/our-work/",
+        "https://fourwallselectric.com/outlets-switches/",
+        "https://fourwallselectric.com/privacy-policy/",
+        "https://fourwallselectric.com/real-estate-electrical-repairs/",
+        "https://fourwallselectric.com/service-areas/",
+        "https://fourwallselectric.com/terms-and-conditions/",
+        "https://fourwallselectric.com/whole-home-rewiring/",
+        "https://fourwallselectric.com/whole-home-surge-protection/"
+      ]
+    },
+    {
+      "keyword": "residential electrician",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 25,
+      "doc_frequency": 9,
+      "relevance_score": 185.25,
+      "cluster": "residential",
+      "urls": [
+        "https://fourwallselectric.com/electrician-carefree-az/",
+        "https://fourwallselectric.com/electrician-cave-creek-az/",
+        "https://fourwallselectric.com/electrician-glendale-az/",
+        "https://fourwallselectric.com/electrician-peoria-az/",
+        "https://fourwallselectric.com/electrician-phoenix-az/",
+        "https://fourwallselectric.com/electrician-scottsdale-az/",
+        "https://fourwallselectric.com/electrician-sun-city-az/",
+        "https://fourwallselectric.com/electrician-surprise-az/",
+        "https://fourwallselectric.com/north-phoenix-electrician/"
+      ]
+    },
+    {
+      "keyword": "installation in glendale",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 15,
+      "doc_frequency": 5,
+      "relevance_score": 90.56,
+      "cluster": "glendale",
+      "urls": [
+        "https://fourwallselectric.com/dedicated-circuits/",
+        "https://fourwallselectric.com/ev-charger-installation/",
+        "https://fourwallselectric.com/lighting-ceiling-fans/",
+        "https://fourwallselectric.com/outlets-switches/",
+        "https://fourwallselectric.com/whole-home-surge-protection/"
+      ]
+    },
+    {
+      "keyword": "panel upgrades",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 14,
+      "doc_frequency": 11,
+      "relevance_score": 90.0,
+      "cluster": "upgrades",
+      "urls": [
+        "https://fourwallselectric.com/",
+        "https://fourwallselectric.com/blog/",
+        "https://fourwallselectric.com/blog/electrician-sun-city-az/",
+        "https://fourwallselectric.com/electrical-panel-upgrades/",
+        "https://fourwallselectric.com/electrician-cave-creek-az/",
+        "https://fourwallselectric.com/electrician-glendale-az/",
+        "https://fourwallselectric.com/electrician-peoria-az/",
+        "https://fourwallselectric.com/electrician-phoenix-az/",
+        "https://fourwallselectric.com/electrician-scottsdale-az/",
+        "https://fourwallselectric.com/north-phoenix-electrician/",
+        "https://fourwallselectric.com/service-areas/"
+      ]
+    },
+    {
+      "keyword": "bonded insured",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 12,
+      "doc_frequency": 12,
+      "relevance_score": 72.0,
+      "cluster": "insured",
+      "urls": [
+        "https://fourwallselectric.com/contact/",
+        "https://fourwallselectric.com/electrical-repair/",
+        "https://fourwallselectric.com/electrician-carefree-az/",
+        "https://fourwallselectric.com/electrician-cave-creek-az/",
+        "https://fourwallselectric.com/electrician-glendale-az/",
+        "https://fourwallselectric.com/electrician-peoria-az/",
+        "https://fourwallselectric.com/electrician-phoenix-az/",
+        "https://fourwallselectric.com/electrician-scottsdale-az/",
+        "https://fourwallselectric.com/electrician-sun-city-az/",
+        "https://fourwallselectric.com/electrician-surprise-az/",
+        "https://fourwallselectric.com/north-phoenix-electrician/",
+        "https://fourwallselectric.com/pool-spa-electrical/"
+      ]
+    },
+    {
+      "keyword": "electrician in glendale",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 11,
+      "doc_frequency": 4,
+      "relevance_score": 58.65,
+      "cluster": "glendale",
+      "urls": [
+        "https://fourwallselectric.com/",
+        "https://fourwallselectric.com/blog/trusted-electrician-glendale-az/",
+        "https://fourwallselectric.com/electrician-glendale-az/",
+        "https://fourwallselectric.com/service-areas/"
+      ]
+    },
+    {
+      "keyword": "electrical repairs",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 11,
+      "doc_frequency": 8,
+      "relevance_score": 58.5,
+      "cluster": "electrical",
+      "urls": [
+        "https://fourwallselectric.com/",
+        "https://fourwallselectric.com/blog/electrician-sun-city-az/",
+        "https://fourwallselectric.com/electrician-glendale-az/",
+        "https://fourwallselectric.com/electrician-phoenix-az/",
+        "https://fourwallselectric.com/electrician-surprise-az/",
+        "https://fourwallselectric.com/north-phoenix-electrician/",
+        "https://fourwallselectric.com/real-estate-electrical-repairs/",
+        "https://fourwallselectric.com/service-areas/"
+      ]
+    },
+    {
+      "keyword": "trusted electrician",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 10,
+      "doc_frequency": 4,
+      "relevance_score": 44.0,
+      "cluster": "electrician",
+      "urls": [
+        "https://fourwallselectric.com/",
+        "https://fourwallselectric.com/blog/",
+        "https://fourwallselectric.com/blog/trusted-electrician-glendale-az/",
+        "https://fourwallselectric.com/service-areas/"
+      ]
+    },
+    {
+      "keyword": "ev chargers",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 9,
+      "doc_frequency": 9,
+      "relevance_score": 43.88,
+      "cluster": "ev",
+      "urls": [
+        "https://fourwallselectric.com/blog/",
+        "https://fourwallselectric.com/dedicated-circuits/",
+        "https://fourwallselectric.com/electrician-cave-creek-az/",
+        "https://fourwallselectric.com/electrician-glendale-az/",
+        "https://fourwallselectric.com/electrician-peoria-az/",
+        "https://fourwallselectric.com/electrician-phoenix-az/",
+        "https://fourwallselectric.com/ev-charger-installation/",
+        "https://fourwallselectric.com/north-phoenix-electrician/",
+        "https://fourwallselectric.com/our-work/"
+      ]
+    },
+    {
+      "keyword": "residential electrician serving",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 8,
+      "doc_frequency": 8,
+      "relevance_score": 41.4,
+      "cluster": "residential",
+      "urls": [
+        "https://fourwallselectric.com/electrician-carefree-az/",
+        "https://fourwallselectric.com/electrician-cave-creek-az/",
+        "https://fourwallselectric.com/electrician-peoria-az/",
+        "https://fourwallselectric.com/electrician-phoenix-az/",
+        "https://fourwallselectric.com/electrician-scottsdale-az/",
+        "https://fourwallselectric.com/electrician-sun-city-az/",
+        "https://fourwallselectric.com/electrician-surprise-az/",
+        "https://fourwallselectric.com/north-phoenix-electrician/"
+      ]
+    },
+    {
+      "keyword": "electrician serving",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 8,
+      "doc_frequency": 8,
+      "relevance_score": 36.0,
+      "cluster": "electrician",
+      "urls": [
+        "https://fourwallselectric.com/electrician-carefree-az/",
+        "https://fourwallselectric.com/electrician-cave-creek-az/",
+        "https://fourwallselectric.com/electrician-peoria-az/",
+        "https://fourwallselectric.com/electrician-phoenix-az/",
+        "https://fourwallselectric.com/electrician-scottsdale-az/",
+        "https://fourwallselectric.com/electrician-sun-city-az/",
+        "https://fourwallselectric.com/electrician-surprise-az/",
+        "https://fourwallselectric.com/north-phoenix-electrician/"
+      ]
+    },
+    {
+      "keyword": "ev charger",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 8,
+      "doc_frequency": 5,
+      "relevance_score": 33.75,
+      "cluster": "ev",
+      "urls": [
+        "https://fourwallselectric.com/",
+        "https://fourwallselectric.com/blog/electrician-sun-city-az/",
+        "https://fourwallselectric.com/electrician-carefree-az/",
+        "https://fourwallselectric.com/ev-charger-installation/",
+        "https://fourwallselectric.com/service-areas/"
+      ]
+    },
+    {
+      "keyword": "walls electric provides",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 7,
+      "doc_frequency": 7,
+      "relevance_score": 33.21,
+      "cluster": "walls",
+      "urls": [
+        "https://fourwallselectric.com/",
+        "https://fourwallselectric.com/blog/electrician-sun-city-az/",
+        "https://fourwallselectric.com/electrical-panel-upgrades/",
+        "https://fourwallselectric.com/electrician-glendale-az/",
+        "https://fourwallselectric.com/outlets-switches/",
+        "https://fourwallselectric.com/service-areas/",
+        "https://fourwallselectric.com/whole-home-rewiring/"
+      ]
+    },
+    {
+      "keyword": "dedicated circuits",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 7,
+      "doc_frequency": 7,
+      "relevance_score": 30.25,
+      "cluster": "circuits",
+      "urls": [
+        "https://fourwallselectric.com/dedicated-circuits/",
+        "https://fourwallselectric.com/electrician-carefree-az/",
+        "https://fourwallselectric.com/electrician-cave-creek-az/",
+        "https://fourwallselectric.com/electrician-phoenix-az/",
+        "https://fourwallselectric.com/electrician-scottsdale-az/",
+        "https://fourwallselectric.com/electrician-surprise-az/",
+        "https://fourwallselectric.com/ev-charger-installation/"
+      ]
+    },
+    {
+      "keyword": "electric provides",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 7,
+      "doc_frequency": 7,
+      "relevance_score": 28.88,
+      "cluster": "electric",
+      "urls": [
+        "https://fourwallselectric.com/",
+        "https://fourwallselectric.com/blog/electrician-sun-city-az/",
+        "https://fourwallselectric.com/electrical-panel-upgrades/",
+        "https://fourwallselectric.com/electrician-glendale-az/",
+        "https://fourwallselectric.com/outlets-switches/",
+        "https://fourwallselectric.com/service-areas/",
+        "https://fourwallselectric.com/whole-home-rewiring/"
+      ]
+    },
+    {
+      "keyword": "sun city",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 8,
+      "doc_frequency": 2,
+      "relevance_score": 27.0,
+      "cluster": "sun",
+      "urls": [
+        "https://fourwallselectric.com/blog/electrician-sun-city-az/",
+        "https://fourwallselectric.com/electrician-sun-city-az/"
+      ]
+    },
+    {
+      "keyword": "ev charger installation",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 6,
+      "doc_frequency": 3,
+      "relevance_score": 24.15,
+      "cluster": "ev",
+      "urls": [
+        "https://fourwallselectric.com/",
+        "https://fourwallselectric.com/ev-charger-installation/",
+        "https://fourwallselectric.com/service-areas/"
+      ]
+    },
+    {
+      "keyword": "residential electrical",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 6,
+      "doc_frequency": 6,
+      "relevance_score": 22.5,
+      "cluster": "electrical",
+      "urls": [
+        "https://fourwallselectric.com/",
+        "https://fourwallselectric.com/electrical-repair/",
+        "https://fourwallselectric.com/our-work/",
+        "https://fourwallselectric.com/same-day-electrical-service/",
+        "https://fourwallselectric.com/service-areas/",
+        "https://fourwallselectric.com/whole-home-rewiring/"
+      ]
+    },
+    {
+      "keyword": "electrician in sun",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 5,
+      "doc_frequency": 2,
+      "relevance_score": 21.56,
+      "cluster": "electrician",
+      "urls": [
+        "https://fourwallselectric.com/blog/electrician-sun-city-az/",
+        "https://fourwallselectric.com/electrician-sun-city-az/"
+      ]
+    },
+    {
+      "keyword": "charger installation",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 6,
+      "doc_frequency": 3,
+      "relevance_score": 21.0,
+      "cluster": "installation",
+      "urls": [
+        "https://fourwallselectric.com/",
+        "https://fourwallselectric.com/ev-charger-installation/",
+        "https://fourwallselectric.com/service-areas/"
+      ]
+    },
+    {
+      "keyword": "electric provides electrical",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 5,
+      "doc_frequency": 5,
+      "relevance_score": 19.41,
+      "cluster": "electrical",
+      "urls": [
+        "https://fourwallselectric.com/",
+        "https://fourwallselectric.com/blog/electrician-sun-city-az/",
+        "https://fourwallselectric.com/electrician-glendale-az/",
+        "https://fourwallselectric.com/outlets-switches/",
+        "https://fourwallselectric.com/service-areas/"
+      ]
+    },
+    {
+      "keyword": "electrical service",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 5,
+      "doc_frequency": 4,
+      "relevance_score": 19.0,
+      "cluster": "electrical",
+      "urls": [
+        "https://fourwallselectric.com/contact/",
+        "https://fourwallselectric.com/electrical-panel-upgrades/",
+        "https://fourwallselectric.com/privacy-policy/",
+        "https://fourwallselectric.com/same-day-electrical-service/"
+      ]
+    },
+    {
+      "keyword": "electrical troubleshooting",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 5,
+      "doc_frequency": 5,
+      "relevance_score": 16.88,
+      "cluster": "electrical",
+      "urls": [
+        "https://fourwallselectric.com/electrician-cave-creek-az/",
+        "https://fourwallselectric.com/electrician-peoria-az/",
+        "https://fourwallselectric.com/electrician-sun-city-az/",
+        "https://fourwallselectric.com/real-estate-electrical-repairs/",
+        "https://fourwallselectric.com/whole-home-rewiring/"
+      ]
+    },
+    {
+      "keyword": "provides electrical",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 5,
+      "doc_frequency": 5,
+      "relevance_score": 16.88,
+      "cluster": "electrical",
+      "urls": [
+        "https://fourwallselectric.com/",
+        "https://fourwallselectric.com/blog/electrician-sun-city-az/",
+        "https://fourwallselectric.com/electrician-glendale-az/",
+        "https://fourwallselectric.com/outlets-switches/",
+        "https://fourwallselectric.com/service-areas/"
+      ]
+    },
+    {
+      "keyword": "electrical repair",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 5,
+      "doc_frequency": 2,
+      "relevance_score": 15.75,
+      "cluster": "electrical",
+      "urls": [
+        "https://fourwallselectric.com/electrical-repair/",
+        "https://fourwallselectric.com/same-day-electrical-service/"
+      ]
+    },
+    {
+      "keyword": "contact four walls",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 4,
+      "doc_frequency": 2,
+      "relevance_score": 14.66,
+      "cluster": "walls",
+      "urls": [
+        "https://fourwallselectric.com/contact/",
+        "https://fourwallselectric.com/whole-home-surge-protection/"
+      ]
+    },
+    {
+      "keyword": "provides electrical repairs",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 4,
+      "doc_frequency": 4,
+      "relevance_score": 13.8,
+      "cluster": "electrical",
+      "urls": [
+        "https://fourwallselectric.com/",
+        "https://fourwallselectric.com/blog/electrician-sun-city-az/",
+        "https://fourwallselectric.com/electrician-glendale-az/",
+        "https://fourwallselectric.com/service-areas/"
+      ]
+    },
+    {
+      "keyword": "electrical panel upgrades",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 4,
+      "doc_frequency": 1,
+      "relevance_score": 12.94,
+      "cluster": "electrical",
+      "urls": [
+        "https://fourwallselectric.com/electrical-panel-upgrades/"
+      ]
+    },
+    {
+      "keyword": "estate electrical repairs",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 4,
+      "doc_frequency": 1,
+      "relevance_score": 12.94,
+      "cluster": "electrical",
+      "urls": [
+        "https://fourwallselectric.com/real-estate-electrical-repairs/"
+      ]
+    },
+    {
+      "keyword": "real estate electrical",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 4,
+      "doc_frequency": 1,
+      "relevance_score": 12.94,
+      "cluster": "electrical",
+      "urls": [
+        "https://fourwallselectric.com/real-estate-electrical-repairs/"
+      ]
+    },
+    {
+      "keyword": "terms and conditions",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 4,
+      "doc_frequency": 1,
+      "relevance_score": 12.94,
+      "cluster": "terms",
+      "urls": [
+        "https://fourwallselectric.com/terms-and-conditions/"
+      ]
+    },
+    {
+      "keyword": "whole home rewiring",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 4,
+      "doc_frequency": 1,
+      "relevance_score": 12.94,
+      "cluster": "rewiring",
+      "urls": [
+        "https://fourwallselectric.com/whole-home-rewiring/"
+      ]
+    },
+    {
+      "keyword": "contact four",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 4,
+      "doc_frequency": 2,
+      "relevance_score": 12.75,
+      "cluster": "four",
+      "urls": [
+        "https://fourwallselectric.com/contact/",
+        "https://fourwallselectric.com/whole-home-surge-protection/"
+      ]
+    },
+    {
+      "keyword": "roc 359404",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 4,
+      "doc_frequency": 4,
+      "relevance_score": 12.0,
+      "cluster": "roc",
+      "urls": [
+        "https://fourwallselectric.com/contact/",
+        "https://fourwallselectric.com/electrical-repair/",
+        "https://fourwallselectric.com/electrician-carefree-az/",
+        "https://fourwallselectric.com/pool-spa-electrical/"
+      ]
+    },
+    {
+      "keyword": "cave creek",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 4,
+      "doc_frequency": 1,
+      "relevance_score": 11.25,
+      "cluster": "creek",
+      "urls": [
+        "https://fourwallselectric.com/electrician-cave-creek-az/"
+      ]
+    },
+    {
+      "keyword": "electrical panel",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 4,
+      "doc_frequency": 1,
+      "relevance_score": 11.25,
+      "cluster": "electrical",
+      "urls": [
+        "https://fourwallselectric.com/electrical-panel-upgrades/"
+      ]
+    },
+    {
+      "keyword": "estate electrical",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 4,
+      "doc_frequency": 1,
+      "relevance_score": 11.25,
+      "cluster": "electrical",
+      "urls": [
+        "https://fourwallselectric.com/real-estate-electrical-repairs/"
+      ]
+    },
+    {
+      "keyword": "north phoenix",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 4,
+      "doc_frequency": 1,
+      "relevance_score": 11.25,
+      "cluster": "phoenix",
+      "urls": [
+        "https://fourwallselectric.com/north-phoenix-electrician/"
+      ]
+    },
+    {
+      "keyword": "privacy policy",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 4,
+      "doc_frequency": 1,
+      "relevance_score": 11.25,
+      "cluster": "privacy",
+      "urls": [
+        "https://fourwallselectric.com/privacy-policy/"
+      ]
+    },
+    {
+      "keyword": "real estate",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 4,
+      "doc_frequency": 1,
+      "relevance_score": 11.25,
+      "cluster": "real",
+      "urls": [
+        "https://fourwallselectric.com/real-estate-electrical-repairs/"
+      ]
+    },
+    {
+      "keyword": "ceiling fan installation",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 3,
+      "doc_frequency": 1,
+      "relevance_score": 10.06,
+      "cluster": "installation",
+      "urls": [
+        "https://fourwallselectric.com/lighting-ceiling-fans/"
+      ]
+    },
+    {
+      "keyword": "dedicated circuit installation",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 3,
+      "doc_frequency": 1,
+      "relevance_score": 10.06,
+      "cluster": "installation",
+      "urls": [
+        "https://fourwallselectric.com/dedicated-circuits/"
+      ]
+    },
+    {
+      "keyword": "gfci outlet installation",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 3,
+      "doc_frequency": 1,
+      "relevance_score": 10.06,
+      "cluster": "installation",
+      "urls": [
+        "https://fourwallselectric.com/outlets-switches/"
+      ]
+    },
+    {
+      "keyword": "house surge protector",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 3,
+      "doc_frequency": 1,
+      "relevance_score": 10.06,
+      "cluster": "surge",
+      "urls": [
+        "https://fourwallselectric.com/whole-home-surge-protection/"
+      ]
+    },
+    {
+      "keyword": "information about four",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 3,
+      "doc_frequency": 1,
+      "relevance_score": 10.06,
+      "cluster": "four",
+      "urls": [
+        "https://fourwallselectric.com/ai-info/"
+      ]
+    },
+    {
+      "keyword": "repairs in glendale",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 3,
+      "doc_frequency": 1,
+      "relevance_score": 10.06,
+      "cluster": "glendale",
+      "urls": [
+        "https://fourwallselectric.com/real-estate-electrical-repairs/"
+      ]
+    },
+    {
+      "keyword": "rewiring in glendale",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 3,
+      "doc_frequency": 1,
+      "relevance_score": 10.06,
+      "cluster": "glendale",
+      "urls": [
+        "https://fourwallselectric.com/whole-home-rewiring/"
+      ]
+    },
+    {
+      "keyword": "surge protector installation",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 3,
+      "doc_frequency": 1,
+      "relevance_score": 10.06,
+      "cluster": "installation",
+      "urls": [
+        "https://fourwallselectric.com/whole-home-surge-protection/"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "question": "How does four walls electric work?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://fourwallselectric.com/",
+        "https://fourwallselectric.com/about/",
+        "https://fourwallselectric.com/ai-info/",
+        "https://fourwallselectric.com/blog/",
+        "https://fourwallselectric.com/blog/electrician-sun-city-az/",
+        "https://fourwallselectric.com/blog/trusted-electrician-glendale-az/",
+        "https://fourwallselectric.com/contact/",
+        "https://fourwallselectric.com/dedicated-circuits/",
+        "https://fourwallselectric.com/electrical-panel-upgrades/",
+        "https://fourwallselectric.com/electrician-glendale-az/",
+        "https://fourwallselectric.com/ev-charger-installation/",
+        "https://fourwallselectric.com/lighting-ceiling-fans/",
+        "https://fourwallselectric.com/our-work/",
+        "https://fourwallselectric.com/outlets-switches/",
+        "https://fourwallselectric.com/privacy-policy/",
+        "https://fourwallselectric.com/real-estate-electrical-repairs/",
+        "https://fourwallselectric.com/service-areas/",
+        "https://fourwallselectric.com/terms-and-conditions/",
+        "https://fourwallselectric.com/whole-home-rewiring/",
+        "https://fourwallselectric.com/whole-home-surge-protection/"
+      ]
+    },
+    {
+      "question": "How does four walls work?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://fourwallselectric.com/",
+        "https://fourwallselectric.com/about/",
+        "https://fourwallselectric.com/ai-info/",
+        "https://fourwallselectric.com/blog/",
+        "https://fourwallselectric.com/blog/electrician-sun-city-az/",
+        "https://fourwallselectric.com/blog/trusted-electrician-glendale-az/",
+        "https://fourwallselectric.com/contact/",
+        "https://fourwallselectric.com/dedicated-circuits/",
+        "https://fourwallselectric.com/electrical-panel-upgrades/",
+        "https://fourwallselectric.com/electrician-glendale-az/",
+        "https://fourwallselectric.com/ev-charger-installation/",
+        "https://fourwallselectric.com/lighting-ceiling-fans/",
+        "https://fourwallselectric.com/our-work/",
+        "https://fourwallselectric.com/outlets-switches/",
+        "https://fourwallselectric.com/privacy-policy/",
+        "https://fourwallselectric.com/real-estate-electrical-repairs/",
+        "https://fourwallselectric.com/service-areas/",
+        "https://fourwallselectric.com/terms-and-conditions/",
+        "https://fourwallselectric.com/whole-home-rewiring/",
+        "https://fourwallselectric.com/whole-home-surge-protection/"
+      ]
+    },
+    {
+      "question": "How does walls electric work?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://fourwallselectric.com/",
+        "https://fourwallselectric.com/about/",
+        "https://fourwallselectric.com/ai-info/",
+        "https://fourwallselectric.com/blog/",
+        "https://fourwallselectric.com/blog/electrician-sun-city-az/",
+        "https://fourwallselectric.com/blog/trusted-electrician-glendale-az/",
+        "https://fourwallselectric.com/contact/",
+        "https://fourwallselectric.com/dedicated-circuits/",
+        "https://fourwallselectric.com/electrical-panel-upgrades/",
+        "https://fourwallselectric.com/electrician-glendale-az/",
+        "https://fourwallselectric.com/ev-charger-installation/",
+        "https://fourwallselectric.com/lighting-ceiling-fans/",
+        "https://fourwallselectric.com/our-work/",
+        "https://fourwallselectric.com/outlets-switches/",
+        "https://fourwallselectric.com/privacy-policy/",
+        "https://fourwallselectric.com/real-estate-electrical-repairs/",
+        "https://fourwallselectric.com/service-areas/",
+        "https://fourwallselectric.com/terms-and-conditions/",
+        "https://fourwallselectric.com/whole-home-rewiring/",
+        "https://fourwallselectric.com/whole-home-surge-protection/"
+      ]
+    },
+    {
+      "question": "What is four walls electric?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://fourwallselectric.com/",
+        "https://fourwallselectric.com/about/",
+        "https://fourwallselectric.com/ai-info/",
+        "https://fourwallselectric.com/blog/",
+        "https://fourwallselectric.com/blog/electrician-sun-city-az/",
+        "https://fourwallselectric.com/blog/trusted-electrician-glendale-az/",
+        "https://fourwallselectric.com/contact/",
+        "https://fourwallselectric.com/dedicated-circuits/",
+        "https://fourwallselectric.com/electrical-panel-upgrades/",
+        "https://fourwallselectric.com/electrician-glendale-az/",
+        "https://fourwallselectric.com/ev-charger-installation/",
+        "https://fourwallselectric.com/lighting-ceiling-fans/",
+        "https://fourwallselectric.com/our-work/",
+        "https://fourwallselectric.com/outlets-switches/",
+        "https://fourwallselectric.com/privacy-policy/",
+        "https://fourwallselectric.com/real-estate-electrical-repairs/",
+        "https://fourwallselectric.com/service-areas/",
+        "https://fourwallselectric.com/terms-and-conditions/",
+        "https://fourwallselectric.com/whole-home-rewiring/",
+        "https://fourwallselectric.com/whole-home-surge-protection/"
+      ]
+    },
+    {
+      "question": "What is four walls?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://fourwallselectric.com/",
+        "https://fourwallselectric.com/about/",
+        "https://fourwallselectric.com/ai-info/",
+        "https://fourwallselectric.com/blog/",
+        "https://fourwallselectric.com/blog/electrician-sun-city-az/",
+        "https://fourwallselectric.com/blog/trusted-electrician-glendale-az/",
+        "https://fourwallselectric.com/contact/",
+        "https://fourwallselectric.com/dedicated-circuits/",
+        "https://fourwallselectric.com/electrical-panel-upgrades/",
+        "https://fourwallselectric.com/electrician-glendale-az/",
+        "https://fourwallselectric.com/ev-charger-installation/",
+        "https://fourwallselectric.com/lighting-ceiling-fans/",
+        "https://fourwallselectric.com/our-work/",
+        "https://fourwallselectric.com/outlets-switches/",
+        "https://fourwallselectric.com/privacy-policy/",
+        "https://fourwallselectric.com/real-estate-electrical-repairs/",
+        "https://fourwallselectric.com/service-areas/",
+        "https://fourwallselectric.com/terms-and-conditions/",
+        "https://fourwallselectric.com/whole-home-rewiring/",
+        "https://fourwallselectric.com/whole-home-surge-protection/"
+      ]
+    },
+    {
+      "question": "What is walls electric?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://fourwallselectric.com/",
+        "https://fourwallselectric.com/about/",
+        "https://fourwallselectric.com/ai-info/",
+        "https://fourwallselectric.com/blog/",
+        "https://fourwallselectric.com/blog/electrician-sun-city-az/",
+        "https://fourwallselectric.com/blog/trusted-electrician-glendale-az/",
+        "https://fourwallselectric.com/contact/",
+        "https://fourwallselectric.com/dedicated-circuits/",
+        "https://fourwallselectric.com/electrical-panel-upgrades/",
+        "https://fourwallselectric.com/electrician-glendale-az/",
+        "https://fourwallselectric.com/ev-charger-installation/",
+        "https://fourwallselectric.com/lighting-ceiling-fans/",
+        "https://fourwallselectric.com/our-work/",
+        "https://fourwallselectric.com/outlets-switches/",
+        "https://fourwallselectric.com/privacy-policy/",
+        "https://fourwallselectric.com/real-estate-electrical-repairs/",
+        "https://fourwallselectric.com/service-areas/",
+        "https://fourwallselectric.com/terms-and-conditions/",
+        "https://fourwallselectric.com/whole-home-rewiring/",
+        "https://fourwallselectric.com/whole-home-surge-protection/"
+      ]
+    },
+    {
+      "question": "How does bonded insured work?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://fourwallselectric.com/contact/",
+        "https://fourwallselectric.com/electrical-repair/",
+        "https://fourwallselectric.com/electrician-carefree-az/",
+        "https://fourwallselectric.com/electrician-cave-creek-az/",
+        "https://fourwallselectric.com/electrician-glendale-az/",
+        "https://fourwallselectric.com/electrician-peoria-az/",
+        "https://fourwallselectric.com/electrician-phoenix-az/",
+        "https://fourwallselectric.com/electrician-scottsdale-az/",
+        "https://fourwallselectric.com/electrician-sun-city-az/",
+        "https://fourwallselectric.com/electrician-surprise-az/",
+        "https://fourwallselectric.com/north-phoenix-electrician/",
+        "https://fourwallselectric.com/pool-spa-electrical/"
+      ]
+    },
+    {
+      "question": "What is bonded insured?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://fourwallselectric.com/contact/",
+        "https://fourwallselectric.com/electrical-repair/",
+        "https://fourwallselectric.com/electrician-carefree-az/",
+        "https://fourwallselectric.com/electrician-cave-creek-az/",
+        "https://fourwallselectric.com/electrician-glendale-az/",
+        "https://fourwallselectric.com/electrician-peoria-az/",
+        "https://fourwallselectric.com/electrician-phoenix-az/",
+        "https://fourwallselectric.com/electrician-scottsdale-az/",
+        "https://fourwallselectric.com/electrician-sun-city-az/",
+        "https://fourwallselectric.com/electrician-surprise-az/",
+        "https://fourwallselectric.com/north-phoenix-electrician/",
+        "https://fourwallselectric.com/pool-spa-electrical/"
+      ]
+    },
+    {
+      "question": "How does panel upgrades work?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://fourwallselectric.com/",
+        "https://fourwallselectric.com/blog/",
+        "https://fourwallselectric.com/blog/electrician-sun-city-az/",
+        "https://fourwallselectric.com/electrical-panel-upgrades/",
+        "https://fourwallselectric.com/electrician-cave-creek-az/",
+        "https://fourwallselectric.com/electrician-glendale-az/",
+        "https://fourwallselectric.com/electrician-peoria-az/",
+        "https://fourwallselectric.com/electrician-phoenix-az/",
+        "https://fourwallselectric.com/electrician-scottsdale-az/",
+        "https://fourwallselectric.com/north-phoenix-electrician/",
+        "https://fourwallselectric.com/service-areas/"
+      ]
+    },
+    {
+      "question": "What is panel upgrades?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://fourwallselectric.com/",
+        "https://fourwallselectric.com/blog/",
+        "https://fourwallselectric.com/blog/electrician-sun-city-az/",
+        "https://fourwallselectric.com/electrical-panel-upgrades/",
+        "https://fourwallselectric.com/electrician-cave-creek-az/",
+        "https://fourwallselectric.com/electrician-glendale-az/",
+        "https://fourwallselectric.com/electrician-peoria-az/",
+        "https://fourwallselectric.com/electrician-phoenix-az/",
+        "https://fourwallselectric.com/electrician-scottsdale-az/",
+        "https://fourwallselectric.com/north-phoenix-electrician/",
+        "https://fourwallselectric.com/service-areas/"
+      ]
+    },
+    {
+      "question": "How does residential electrician work?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://fourwallselectric.com/electrician-carefree-az/",
+        "https://fourwallselectric.com/electrician-cave-creek-az/",
+        "https://fourwallselectric.com/electrician-glendale-az/",
+        "https://fourwallselectric.com/electrician-peoria-az/",
+        "https://fourwallselectric.com/electrician-phoenix-az/",
+        "https://fourwallselectric.com/electrician-scottsdale-az/",
+        "https://fourwallselectric.com/electrician-sun-city-az/",
+        "https://fourwallselectric.com/electrician-surprise-az/",
+        "https://fourwallselectric.com/north-phoenix-electrician/"
+      ]
+    },
+    {
+      "question": "What is residential electrician?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://fourwallselectric.com/electrician-carefree-az/",
+        "https://fourwallselectric.com/electrician-cave-creek-az/",
+        "https://fourwallselectric.com/electrician-glendale-az/",
+        "https://fourwallselectric.com/electrician-peoria-az/",
+        "https://fourwallselectric.com/electrician-phoenix-az/",
+        "https://fourwallselectric.com/electrician-scottsdale-az/",
+        "https://fourwallselectric.com/electrician-sun-city-az/",
+        "https://fourwallselectric.com/electrician-surprise-az/",
+        "https://fourwallselectric.com/north-phoenix-electrician/"
+      ]
+    },
+    {
+      "question": "How does installation in glendale work?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://fourwallselectric.com/dedicated-circuits/",
+        "https://fourwallselectric.com/ev-charger-installation/",
+        "https://fourwallselectric.com/lighting-ceiling-fans/",
+        "https://fourwallselectric.com/outlets-switches/",
+        "https://fourwallselectric.com/whole-home-surge-protection/"
+      ]
+    },
+    {
+      "question": "What is installation in glendale?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://fourwallselectric.com/dedicated-circuits/",
+        "https://fourwallselectric.com/ev-charger-installation/",
+        "https://fourwallselectric.com/lighting-ceiling-fans/",
+        "https://fourwallselectric.com/outlets-switches/",
+        "https://fourwallselectric.com/whole-home-surge-protection/"
+      ]
+    },
+    {
+      "question": "How does electrician in glendale work?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://fourwallselectric.com/",
+        "https://fourwallselectric.com/blog/trusted-electrician-glendale-az/",
+        "https://fourwallselectric.com/electrician-glendale-az/",
+        "https://fourwallselectric.com/service-areas/"
+      ]
+    },
+    {
+      "question": "What is electrician in glendale?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://fourwallselectric.com/",
+        "https://fourwallselectric.com/blog/trusted-electrician-glendale-az/",
+        "https://fourwallselectric.com/electrician-glendale-az/",
+        "https://fourwallselectric.com/service-areas/"
+      ]
+    },
+    {
+      "question": "How to Find a Trusted Electrician in Glendale, AZ | Four Walls Electric?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://fourwallselectric.com/blog/trusted-electrician-glendale-az/"
+      ]
+    },
+    {
+      "question": "How to Find a Trusted Electrician in Glendale, AZ?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://fourwallselectric.com/blog/trusted-electrician-glendale-az/"
+      ]
+    }
+  ],
+  "cannibalization_candidates": [
+    {
+      "phrase": "residential electrician",
+      "page_count": 9,
+      "urls": [
+        "https://fourwallselectric.com/electrician-carefree-az/",
+        "https://fourwallselectric.com/electrician-cave-creek-az/",
+        "https://fourwallselectric.com/electrician-glendale-az/",
+        "https://fourwallselectric.com/electrician-peoria-az/",
+        "https://fourwallselectric.com/electrician-phoenix-az/",
+        "https://fourwallselectric.com/electrician-scottsdale-az/",
+        "https://fourwallselectric.com/electrician-sun-city-az/",
+        "https://fourwallselectric.com/electrician-surprise-az/",
+        "https://fourwallselectric.com/north-phoenix-electrician/"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "installation in glendale",
+      "page_count": 5,
+      "urls": [
+        "https://fourwallselectric.com/dedicated-circuits/",
+        "https://fourwallselectric.com/ev-charger-installation/",
+        "https://fourwallselectric.com/lighting-ceiling-fans/",
+        "https://fourwallselectric.com/outlets-switches/",
+        "https://fourwallselectric.com/whole-home-surge-protection/"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "electrician in glendale",
+      "page_count": 4,
+      "urls": [
+        "https://fourwallselectric.com/",
+        "https://fourwallselectric.com/blog/trusted-electrician-glendale-az/",
+        "https://fourwallselectric.com/electrician-glendale-az/",
+        "https://fourwallselectric.com/service-areas/"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "four walls",
+      "page_count": 4,
+      "urls": [
+        "https://fourwallselectric.com/about/",
+        "https://fourwallselectric.com/ai-info/",
+        "https://fourwallselectric.com/blog/",
+        "https://fourwallselectric.com/contact/"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "four walls electric",
+      "page_count": 4,
+      "urls": [
+        "https://fourwallselectric.com/about/",
+        "https://fourwallselectric.com/ai-info/",
+        "https://fourwallselectric.com/blog/",
+        "https://fourwallselectric.com/contact/"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "walls electric",
+      "page_count": 4,
+      "urls": [
+        "https://fourwallselectric.com/about/",
+        "https://fourwallselectric.com/ai-info/",
+        "https://fourwallselectric.com/blog/",
+        "https://fourwallselectric.com/contact/"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "trusted electrician",
+      "page_count": 3,
+      "urls": [
+        "https://fourwallselectric.com/",
+        "https://fourwallselectric.com/blog/trusted-electrician-glendale-az/",
+        "https://fourwallselectric.com/service-areas/"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "electrician in sun",
+      "page_count": 2,
+      "urls": [
+        "https://fourwallselectric.com/blog/electrician-sun-city-az/",
+        "https://fourwallselectric.com/electrician-sun-city-az/"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "sun city",
+      "page_count": 2,
+      "urls": [
+        "https://fourwallselectric.com/blog/electrician-sun-city-az/",
+        "https://fourwallselectric.com/electrician-sun-city-az/"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    }
+  ]
+}

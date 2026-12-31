@@ -1,0 +1,263 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Electrician",
+      "@id": "https://fourwallselectric.com/#business",
+      "name": "Four Walls Electric LLC",
+      "legalName": "Four Walls Electric LLC",
+      "alternateName": "Four Walls Electric",
+      "url": "https://fourwallselectric.com/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://vibe.filesafe.space/1787412430466055180/attachments/7b585e1b-8764-48ed-969a-f7fc00b8b876.png",
+        "width": 871,
+        "height": 335
+      },
+      "image": [
+        "https://assets.cdn.filesafe.space/XmYFG5WzVUuLl9XXPfG4/media/6a8bed9167bb7ac3517b2e24.png",
+        "https://vibe.filesafe.space/1787412430466055180/attachments/7b585e1b-8764-48ed-969a-f7fc00b8b876.png"
+      ],
+      "description": "Residential electrical contractor in Glendale, Arizona. Licensed, bonded, and insured. Arizona ROC #359404 (CR-11).",
+      "telephone": "+16026539173",
+      "email": "info@fourwallselectric.com",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Glendale",
+        "addressRegion": "AZ",
+        "postalCode": "85310",
+        "addressCountry": "US"
+      },
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Glendale",
+          "containedInPlace": {
+            "@type": "State",
+            "name": "Arizona"
+          }
+        },
+        {
+          "@type": "Place",
+          "name": "North Phoenix, AZ"
+        },
+        {
+          "@type": "City",
+          "name": "Phoenix",
+          "containedInPlace": {
+            "@type": "State",
+            "name": "Arizona"
+          }
+        },
+        {
+          "@type": "City",
+          "name": "Peoria",
+          "containedInPlace": {
+            "@type": "State",
+            "name": "Arizona"
+          }
+        },
+        {
+          "@type": "City",
+          "name": "Surprise",
+          "containedInPlace": {
+            "@type": "State",
+            "name": "Arizona"
+          }
+        },
+        {
+          "@type": "City",
+          "name": "Sun City",
+          "containedInPlace": {
+            "@type": "State",
+            "name": "Arizona"
+          }
+        },
+        {
+          "@type": "City",
+          "name": "Scottsdale",
+          "containedInPlace": {
+            "@type": "State",
+            "name": "Arizona"
+          }
+        },
+        {
+          "@type": "City",
+          "name": "Cave Creek",
+          "containedInPlace": {
+            "@type": "State",
+            "name": "Arizona"
+          }
+        },
+        {
+          "@type": "City",
+          "name": "Carefree",
+          "containedInPlace": {
+            "@type": "State",
+            "name": "Arizona"
+          }
+        }
+      ],
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday"
+          ],
+          "opens": "07:00",
+          "closes": "17:00"
+        }
+      ],
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "AZ ROC License",
+        "value": "359404"
+      },
+      "founder": {
+        "@id": "https://fourwallselectric.com/about/#jason-walls"
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer service",
+        "telephone": "+16026539173",
+        "email": "info@fourwallselectric.com",
+        "availableLanguage": "en"
+      },
+      "sameAs": [
+        "https://www.facebook.com/profile.php?id=61577646056153",
+        "https://www.instagram.com/fourwallselectric/",
+        "https://share.google/irUPjsYdrE3FLVvr5"
+      ],
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Residential Electrical Services",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "@id": "https://fourwallselectric.com/electrical-repair/#service",
+              "name": "Electrical Repair & Troubleshooting",
+              "url": "https://fourwallselectric.com/electrical-repair/"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "@id": "https://fourwallselectric.com/electrical-panel-upgrades/#service",
+              "name": "Electrical Panel Upgrades",
+              "url": "https://fourwallselectric.com/electrical-panel-upgrades/"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "@id": "https://fourwallselectric.com/ev-charger-installation/#service",
+              "name": "EV Charger Installation",
+              "url": "https://fourwallselectric.com/ev-charger-installation/"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "@id": "https://fourwallselectric.com/whole-home-rewiring/#service",
+              "name": "Whole-Home Rewiring",
+              "url": "https://fourwallselectric.com/whole-home-rewiring/"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "@id": "https://fourwallselectric.com/lighting-ceiling-fans/#service",
+              "name": "Lighting & Ceiling Fans",
+              "url": "https://fourwallselectric.com/lighting-ceiling-fans/"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "@id": "https://fourwallselectric.com/outlets-switches/#service",
+              "name": "Outlets, GFCIs & Switches",
+              "url": "https://fourwallselectric.com/outlets-switches/"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "@id": "https://fourwallselectric.com/dedicated-circuits/#service",
+              "name": "Dedicated Circuits",
+              "url": "https://fourwallselectric.com/dedicated-circuits/"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "@id": "https://fourwallselectric.com/whole-home-surge-protection/#service",
+              "name": "Whole-Home Surge Protection",
+              "url": "https://fourwallselectric.com/whole-home-surge-protection/"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "@id": "https://fourwallselectric.com/pool-spa-electrical/#service",
+              "name": "Pool, Spa & Hot Tub Electrical",
+              "url": "https://fourwallselectric.com/pool-spa-electrical/"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "@id": "https://fourwallselectric.com/real-estate-electrical-repairs/#service",
+              "name": "Real Estate Electrical Repairs",
+              "url": "https://fourwallselectric.com/real-estate-electrical-repairs/"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "@id": "https://fourwallselectric.com/same-day-electrical-service/#service",
+              "name": "Same-Day Electrical Service",
+              "url": "https://fourwallselectric.com/same-day-electrical-service/"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://fourwallselectric.com/about/#jason-walls",
+      "name": "Jason Walls",
+      "jobTitle": "Owner & Licensed Contractor",
+      "image": "https://assets.cdn.filesafe.space/XmYFG5WzVUuLl9XXPfG4/media/6a8bed9167bb7ac3517b2e24.png",
+      "url": "https://fourwallselectric.com/about/",
+      "worksFor": {
+        "@id": "https://fourwallselectric.com/#business"
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://fourwallselectric.com/#website",
+      "url": "https://fourwallselectric.com/",
+      "name": "Four Walls Electric",
+      "publisher": {
+        "@id": "https://fourwallselectric.com/#business"
+      },
+      "inLanguage": "en-US"
+    }
+  ]
+}

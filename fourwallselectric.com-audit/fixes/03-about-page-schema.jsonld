@@ -1,0 +1,41 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "AboutPage",
+      "@id": "https://fourwallselectric.com/about/#webpage",
+      "url": "https://fourwallselectric.com/about/",
+      "name": "About Four Walls Electric",
+      "isPartOf": {
+        "@id": "https://fourwallselectric.com/#website"
+      },
+      "about": {
+        "@id": "https://fourwallselectric.com/#business"
+      },
+      "mainEntity": {
+        "@id": "https://fourwallselectric.com/#business"
+      },
+      "breadcrumb": {
+        "@id": "https://fourwallselectric.com/about/#breadcrumb"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://fourwallselectric.com/about/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://fourwallselectric.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "About",
+          "item": "https://fourwallselectric.com/about/"
+        }
+      ]
+    }
+  ]
+}

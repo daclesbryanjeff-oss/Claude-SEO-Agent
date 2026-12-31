@@ -1,0 +1,57 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://fourwallselectric.com/electrician-peoria-az/#webpage",
+      "url": "https://fourwallselectric.com/electrician-peoria-az/",
+      "name": "Residential Electrician in Peoria, AZ",
+      "isPartOf": {
+        "@id": "https://fourwallselectric.com/#website"
+      },
+      "about": {
+        "@id": "https://fourwallselectric.com/electrician-peoria-az/#service"
+      },
+      "breadcrumb": {
+        "@id": "https://fourwallselectric.com/electrician-peoria-az/#breadcrumb"
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://fourwallselectric.com/electrician-peoria-az/#service",
+      "name": "Residential Electrical Service in Peoria, AZ",
+      "serviceType": "Residential electrical service",
+      "description": "Residential electrical troubleshooting, repairs, and upgrades for Peoria homeowners.",
+      "url": "https://fourwallselectric.com/electrician-peoria-az/",
+      "provider": {
+        "@id": "https://fourwallselectric.com/#business"
+      },
+      "areaServed": {
+        "@type": "City",
+        "name": "Peoria",
+        "containedInPlace": {
+          "@type": "State",
+          "name": "Arizona"
+        }
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://fourwallselectric.com/electrician-peoria-az/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://fourwallselectric.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Peoria, AZ",
+          "item": "https://fourwallselectric.com/electrician-peoria-az/"
+        }
+      ]
+    }
+  ]
+}

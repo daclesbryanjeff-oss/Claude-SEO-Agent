@@ -1,0 +1,115 @@
+{
+ "category": "Agent Readiness (AI Search Readiness)",
+ "score": null,
+ "what_works": [
+  "robots.txt returns 200, explicitly allows training, search and user-triggered AI agents, and lists the sitemap",
+  "llms.txt (H1, links) and llms-full.txt (6.4 KB) return 200 and are linked from the shell; facts seen match the site (phone, email, ROC #359404, hours, $189, 2-year warranty)",
+  "No visible interactive element without a name on /, /contact/, /electrical-repair/ (desktop and mobile); no focusable content inside aria-hidden",
+  "header, nav and main landmarks; named cookie dialog; FAQ buttons expose aria-expanded; phone numbers are tel: links",
+  "Full prerendered HTML is served to non-browser fetchers",
+  "/ai-info/: no AI-directed instructions or inline-hidden text found by pattern search",
+  "Missing dotted paths return a real 404"
+ ],
+ "findings": [
+  {
+   "title": "Unknown URLs return 200, and a linked /service-areas/ page does not exist",
+   "severity": "High",
+   "description": "/this-page-does-not-exist/ and /service-areas/ return 200 to every user agent tried; the rendered page shows H1 '404' with robots 'index, follow', canonical '/' and the homepage title. 21 rendered pages link to /service-areas/. Dotted paths (/zzz.txt, /zzz.json) return a real 404. Agents that trust status codes treat these as valid pages.",
+   "recommendation": "Publish a real /service-areas/ page (or repoint the links) and have unknown routes return HTTP 404 with noindex; if the builder cannot, raise it with GoHighLevel support.",
+   "effort": "Medium",
+   "surface": "Codebase/CMS",
+   "verify_check": "curl -s -o /dev/null -w '%{http_code}' https://fourwallselectric.com/this-page-does-not-exist/ returns 404; /service-areas/ returns 200 with its own H1."
+  },
+  {
+   "title": "Lab layout shift on mobile is above 0.1, mostly from the cookie banner",
+   "severity": "Medium",
+   "description": "Playwright Pixel 7 emulation: layout shift 0.117 on / (both runs), 0.147 on /contact/ (1 of 2 runs; 0.001 on the other), 0.111 on /electrical-repair/; desktop 0.004-0.007. The main shift source is the fixed bottom cookie banner moving 23px at about 1-1.7s. Fonts and third-party hosts are blocked in this sandbox, so this is indicative only; no field data.",
+   "recommendation": "Reserve the banner's final size before it shows, or animate it with transform only. Confirm with PageSpeed Insights first.",
+   "effort": "Low",
+   "surface": "Codebase/CMS",
+   "verify_check": "PSI mobile cumulative-layout-shift is 0.1 or lower."
+  },
+  {
+   "title": "Quote form is a third-party iframe and could not be tested",
+   "severity": "Medium",
+   "description": "/ and /contact/ embed https://link.leadmastermedia.com/widget/form/3bdg5v3JsczAhBcGL5NP (iframe has a title). The host is blocked here, so field labels, submit behaviour, success/error states and consent fields are unverified. The site bundle (/assets/index-CdohBW5f.js) contains no form submission code, so there is no site-side response.ok check to review. The prerendered contact.raw.html contains no iframe tag.",
+   "recommendation": "Test the form manually with a keyboard and accessibility inspector: every field labelled, a visible persistent success and error message, consent checkboxes unchecked by default and recorded in the CRM.",
+   "effort": "Low",
+   "surface": "Off-Site Accounts",
+   "verify_check": "A test submission arrives in the CRM with its consent values; DevTools accessibility tree shows a name for each field."
+  },
+  {
+   "title": "Menu buttons do not expose expanded state",
+   "severity": "Low",
+   "description": "'Services', 'Service Areas' (desktop) and 'Toggle menu' (mobile) have no aria-expanded or aria-haspopup. Enter on 'Services' did reveal links, so the menu works by keyboard; an agent cannot read whether it is open.",
+   "recommendation": "Set aria-expanded (true/false) and aria-controls on the three toggle buttons.",
+   "effort": "Low",
+   "surface": "Codebase/CMS",
+   "verify_check": "aria-expanded changes when each button is activated."
+  },
+  {
+   "title": "Browser-style requests receive an empty client-rendered shell",
+   "severity": "Low",
+   "description": "With Sec-Fetch-Dest: document the response is about 7.5 KB with an empty #root and a noscript summary (H1, two paragraphs, 11 links). curl, python-requests and Googlebot UAs got the 49 KB prerendered home. Agents that run JavaScript see the full page; a non-rendering fetcher that sends browser headers sees only the summary.",
+   "recommendation": "If the platform allows, serve the prerendered HTML to all requests.",
+   "effort": "High",
+   "surface": "Hosting/DNS",
+   "verify_check": "curl with 'Sec-Fetch-Dest: document' returns the same main content as plain curl."
+  },
+  {
+   "title": "Booking flow on Housecall Pro not verified",
+   "severity": "Info",
+   "description": "Booking links (book.housecallpro.com) are named real anchors opening in a new tab, and the URL is also in llms.txt. The host is blocked here, so the booking steps were not tested.",
+   "recommendation": "Complete a test booking manually, checking field labels, any CAPTCHA and the confirmation screen.",
+   "effort": "Low",
+   "surface": "Off-Site Accounts",
+   "verify_check": "Manual booking reaches a clear confirmation."
+  },
+  {
+   "title": "No Markdown delivery",
+   "severity": "Info",
+   "description": ".md URLs (/index.md, /about.md) return the 200 HTML shell, and Accept: text/markdown returns HTML with no Vary: Accept. An opportunity, not a defect.",
+   "recommendation": "Optional; do not add unless the platform supports it. The 404 fix should also cover .md URLs.",
+   "effort": "High",
+   "surface": "Hosting/DNS",
+   "verify_check": "curl -H 'Accept: text/markdown' returns text/markdown."
+  },
+  {
+   "title": "No Content-Signal in robots.txt",
+   "severity": "Info",
+   "description": "robots.txt allows all agents and states no Content-Signal preference. Content-Signal is a proposal (IETF individual draft expired 2026-04-04; checked 2026-09-23).",
+   "recommendation": "Only if the owner wants to state a policy: decide ai-train yes/no, then add the line inside every group, not only '*'.",
+   "effort": "Low",
+   "surface": "Codebase/CMS",
+   "verify_check": "Each robots.txt group contains the chosen Content-Signal."
+  },
+  {
+   "title": "llms-full.txt has a claim to confirm",
+   "severity": "Info",
+   "description": "llms-full.txt states 'Google Business Profile: Verified Local Business Profile' and that real estate repairs come with 'certified completion invoices'. Neither was verified in this audit.",
+   "recommendation": "Owner to confirm both (TO CONFIRM) and remove any that cannot be supported.",
+   "effort": "Low",
+   "surface": "Codebase/CMS",
+   "verify_check": "Owner confirmation recorded."
+  },
+  {
+   "title": "No ai-catalog.json, WebMCP or other agent discovery files",
+   "severity": "Info",
+   "description": "/.well-known/ai-catalog.json, security.txt, api-catalog, agent-card.json, mcp.json, ucp and OAuth metadata all return 404; no WebMCP registration found in the bundle or rendered DOM. These are drafts or proposals (checked 2026-09-23) and the site runs no API.",
+   "recommendation": "No action needed.",
+   "effort": "Low",
+   "surface": "Codebase/CMS",
+   "verify_check": "n/a"
+  }
+ ],
+ "notes": [
+  "Lighthouse 13.x Agentic Browsing was NOT run. Estimate from own checks: mobile 2/3, desktop 3/3 (accessibility tree estimated pass without axe; CLS fail mobile/pass desktop; llms-txt pass; ard-schema and WebMCP N/A). If lab CLS is under 0.1 in PSI, mobile would be 3/3.",
+  "Agent-UX 0-100 heuristic unavailable: agent_ux_check.py and agentic_check.py cannot resolve DNS here.",
+  "WAF treatment of agent user agents not tested (no authorization; only generic UAs compared). Edge is Cloudflare; review its logs and AI bot settings.",
+  "Access policy - training: GPTBot, ClaudeBot, Google-Extended, Applebot-Extended, CCBot, Bytespider allowed.",
+  "Access policy - search: Googlebot, Bingbot, PerplexityBot, Applebot allowed; OAI-SearchBot and Claude-SearchBot fall under '*' (allowed).",
+  "Access policy - user-triggered: ChatGPT-User allowed; Claude-User and Perplexity-User fall under '*' (allowed).",
+  "Standards: WebMCP (Chrome origin trial M149-M156), Content-Signal, ai-catalog.json/ARD and Web Bot Auth are drafts or proposals, checked 2026-09-23 (99 days old; refresh advised).",
+  "No llms.txt or robots.txt change is required, so no fix file was written."
+ ]
+}

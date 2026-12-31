@@ -1,0 +1,2635 @@
+{
+ "meta": {
+  "domain": "fourwallselectric.com",
+  "url": "https://fourwallselectric.com/",
+  "audit_date": "2026-12-31",
+  "pages_crawled": 31,
+  "html_pages": 31,
+  "sitemap_urls": 30,
+  "data_sources": [
+   "curl prerendered HTML and headers (via proxy)",
+   "Playwright render (system, via proxy)",
+   "page_checks.py --file",
+   "content_quality.py",
+   "metadata_template.py",
+   "Playwright lab CWV approximation",
+   "WebSearch",
+   "EXIF presence check (GPS, C2PA)"
+  ],
+  "unavailable": [
+   "GSC",
+   "GA4",
+   "CrUX",
+   "PageSpeed Insights (429, keyless quota)",
+   "DataForSEO",
+   "Moz/Bing backlinks",
+   "Lighthouse",
+   "bundled fetch/render/crawl scripts (no local DNS)",
+   "Lead form iframe (link.leadmastermedia.com), Housecall Pro booking, Google Tag Manager, maps embed (blocked hosts)",
+   "Google Business Profile, Yelp, BBB, ROC record (not reachable)"
+  ]
+ },
+ "summary": {
+  "health_score": 61,
+  "business_type": "Local residential electrician (service-area business), Glendale AZ and the West Valley / North Phoenix",
+  "verdict": "Four Walls Electric has a well-built website: every page has its own title, a single clear heading, a correct self-referencing canonical, consistent phone, email and ROC licence number, a clear $189 diagnostic price, and pages that search engines and AI tools can read in full. The score is held back by a handful of fixable issues: a broken 'Service Areas' link on 21 pages, made-up addresses that load a page instead of 'not found', town pages and a review block that repeat the same text, and very large photos. Fixing the first-week items should lift the score into the high 60s; rewriting the town pages with real local jobs is the step that pushes it past 70.",
+  "top_findings": [
+   "The 'View All Service Areas' link on 21 pages (and every town page breadcrumb) goes to /service-areas/, a page that doesn't exist; it shows '404' to visitors but tells Google it is a normal page. Any made-up address does the same (technical, sitemap, schema)",
+   "The 9 town pages are mostly the same text with the town name swapped, and the same 35-review block is pasted on 21 pages, so Google sees little unique content (content, local, sitemap)",
+   "Images are full-size originals: the homepage downloads about 16 MB and the Our Work page takes about 15 seconds to show on a slow phone (performance, images)",
+   "11 project photos still contain the GPS location where they were taken, which can reveal customers' homes (images)",
+   "The /ai-info/ page tells AI assistants what to say about the business, which search engines treat as manipulation; remove it (content, geo)",
+   "'Free Quote' and 'Free Consultation' sit next to a $189 diagnostic fee, and directory listings show a different address and hours from the website (sxo, geo, local)"
+  ],
+  "quick_wins": [
+   "Fix the broken 'View All Service Areas' link: create a real /service-areas/ page listing the 9 towns (or point the 21 links and the 9 city breadcrumbs to /#service-areas)",
+   "Return a real 404 (or noindex) for unknown URLs, and 301 old URLs such as /panel-upgrades, /about-3 and no-slash variants (/about to /about/)",
+   "Strip GPS location data from the 11 project photos, re-upload them and delete the originals",
+   "Compress and resize images: serve WebP at display size through the image resizer (images.leadconnectorhq.com), shrink the 593 KB icon, add width/height",
+   "Remove the 'Guidance for AI Assistants' instructions from /ai-info/ and llms-full.txt; keep the plain business facts",
+   "Align offers: replace 'Free Quote' / 'Free Consultation' with wording that matches the $189 diagnostic (credited toward the repair)"
+  ]
+ },
+ "categories": [
+  {
+   "name": "Technical SEO",
+   "score": 66,
+   "weight": 22,
+   "what_works": [
+    "robots.txt allows all crawlers, including AI crawlers, and declares the sitemap",
+    "Sitemap: 30 URLs, all 200 in the crawl; all prerendered and rendered canonicals are self-referencing and meta robots is index, follow",
+    "Prerendered content matches the rendered DOM; one H1 per page",
+    "https://www 301s to the apex; TLS connections succeeded with verification on",
+    "Width=device-width viewport, lang=en, no horizontal overflow on the mobile pages tested",
+    "No orphan sitemap URLs; internal links use trailing-slash absolute URLs",
+    "Hashed JS/CSS assets are compressed and cached for a year (immutable)",
+    "page_checks on 7 sampled sitemap pages: no Critical or High findings"
+   ],
+   "findings": [
+    {
+     "title": "Site-linked /service-areas/ does not exist (renders a 404, returns 200)",
+     "severity": "High",
+     "description": "21 of 30 sitemap pages link to https://fourwallselectric.com/service-areas/ in both prerendered and rendered HTML, as a CTA inside <main> (about: 'Explore Our Service Areas'; electrical-repair: 'View All Service Areas'). Home does not link it. A browser visit renders H1 '404' / 'Page not found'. curl/Googlebot get HTTP 200, a 4,107-byte prerender of that 404 page with meta robots 'index, follow', the home title and canonical '/'. It is not in the sitemap.",
+     "recommendation": "Publish a real /service-areas/ hub (listing the 9 city pages, self-canonical, add to sitemap), or repoint the 21 CTAs to existing city pages or /contact/. A hub is preferable.",
+     "effort": "Medium",
+     "surface": "Codebase/CMS",
+     "verify_check": "curl -sA Googlebot https://fourwallselectric.com/service-areas/ shows a real H1 and self-canonical; browser shows no '404'."
+    },
+    {
+     "title": "Soft 404: unknown URLs return 200, indexable, canonicalised to home",
+     "severity": "High",
+     "description": "/this-page-does-not-exist/ returns HTTP 200 (7,501 bytes) to curl and Googlebot UAs with the home title, meta robots 'index, follow' and canonical https://fourwallselectric.com/. In the browser it renders '404' with the same title, robots and canonical. Paths with a file extension (/favicon.ico, /missing.jpg, /indexnow.txt) do return a real 404.",
+     "recommendation": "Return HTTP 404 for unmatched routes (GHL AI Studio routing, or a Cloudflare Worker that checks paths against a route list). If the platform cannot set the status, make the not-found view emit noindex and remove the home canonical, in both the served HTML and the rendered DOM.",
+     "effort": "Medium",
+     "surface": "Hosting/DNS",
+     "verify_check": "curl -s -o /dev/null -w '%{http_code}' https://fourwallselectric.com/zzz-test/ returns 404."
+    },
+    {
+     "title": "No-slash, wrong-case, /index.html and double-slash variants are 200 shells instead of redirects",
+     "severity": "Medium",
+     "description": "/about, /About/, /ABOUT/, /index.html and //about/ return 200 with the 7.5 KB shell (home title, canonical '/') to curl and Googlebot UAs; /about/ returns the 36.6 KB prerender with self-canonical. In the browser /about renders the About page and JS sets canonical to /about/, so raw and rendered canonicals conflict. Internal DOM links all use the trailing-slash form; exposure is from external links and typed URLs.",
+     "recommendation": "301 to the lowercase trailing-slash URL (and /index.html to /) with Cloudflare Redirect Rules or a Worker.",
+     "effort": "Low",
+     "surface": "Hosting/DNS",
+     "verify_check": "curl -sI https://fourwallselectric.com/about returns 301 to /about/."
+    },
+    {
+     "title": "Lab layout shift in hero on service/city pages (CLS 0.09-0.12)",
+     "severity": "Medium",
+     "description": "Mobile lab load: /electrician-peoria-az/ CLS 0.119 in two runs (hero button group 'div.mt-10 flex flex-col' moves 526 to 496 px at about 1.1 s); /electrical-repair/ 0.093 (same group changes height 94 to 123 px); home 0.044. Lab only, with Google Fonts and third parties blocked, which may change the value. Field CLS unknown.",
+     "recommendation": "Reserve the final height of the hero text/button block (font fallback metrics, fixed min-height) and re-measure with PageSpeed Insights.",
+     "effort": "Medium",
+     "surface": "Codebase/CMS",
+     "verify_check": "Lighthouse mobile CLS <=0.1 on the city and service templates; check CrUX if available."
+    },
+    {
+     "title": "No security response headers",
+     "severity": "Medium",
+     "description": "Responses for / and /about/ carry no Strict-Transport-Security, Content-Security-Policy, X-Content-Type-Options, X-Frame-Options/frame-ancestors, Referrer-Policy or Permissions-Policy (curl -D, served via Cloudflare). access-control-allow-origin: * is set on the cached shell.",
+     "recommendation": "Add the headers with Cloudflare Transform Rules; enable HSTS in Cloudflare after confirming HTTPS on all hostnames. Start CSP in report-only mode because of GTM, Maps and the booking/form embeds.",
+     "effort": "Low",
+     "surface": "Hosting/DNS",
+     "verify_check": "curl -sI https://fourwallselectric.com/ shows HSTS, X-Content-Type-Options, Referrer-Policy and frame-ancestors."
+    },
+    {
+     "title": "Small tap targets (19-20 px high text links)",
+     "severity": "Low",
+     "description": "Pixel 5 lab: nine 'Learn More' links 94x20 px and footer city/service links 19 px high; 79 of 120 interactive elements on home are under 24 px in width or height (includes carousel dots 32x10). WCAG 2.2 spacing exceptions were not evaluated.",
+     "recommendation": "Give text links and carousel dots at least a 24x24 px hit area (48x48 preferred).",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "Lighthouse tap-target audit passes."
+    },
+    {
+     "title": "Meta descriptions and several titles are long",
+     "severity": "Low",
+     "description": "page_checks flags meta-description-too-long on all 8 sampled files (home 170 characters); title-too-long on /electrical-repair/, /our-work/ and the sampled blog post. Expect truncation in results.",
+     "recommendation": "Trim descriptions to about 150-160 characters and titles to about 60.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "page_checks.py shows neither finding."
+    },
+    {
+     "title": "Weak internal linking to /our-work/ and blog posts",
+     "severity": "Low",
+     "description": "No sitemap URL is orphaned, but /our-work/ and each blog post receive inbound links from only one other page (/our-work/ from home 'View Our Work'; the posts from /blog/).",
+     "recommendation": "Link /our-work/ from the global nav/footer and service pages; link each post from its related city/service page and back.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "Each has 3 or more inbound linking pages."
+    },
+    {
+     "title": "Sitemap lastmod is identical on all 30 URLs",
+     "severity": "Low",
+     "description": "Every entry has lastmod 2026-09-17; accuracy cannot be verified from the sitemap alone.",
+     "recommendation": "Emit per-page modification dates only when content changes.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "lastmod values change with page edits."
+    },
+    {
+     "title": "No IndexNow evidence",
+     "severity": "Low",
+     "description": "No IndexNow reference found in the home HTML and /indexnow.txt is 404. Keys use arbitrary filenames, so this does not prove it is unused.",
+     "recommendation": "Enable Cloudflare Crawler Hints, or publish a key file and submit changed URLs.",
+     "effort": "Low",
+     "surface": "Hosting/DNS",
+     "verify_check": "Bing Webmaster Tools IndexNow report shows submissions."
+    },
+    {
+     "title": "Prerender vs client render: content equivalent (low cloaking risk); browser raw HTML is one generic shell",
+     "severity": "Info",
+     "description": "On all 31 crawled URLs, body text, H1-H3 headings and image counts in the prerendered HTML match the Playwright-rendered DOM (cookie dialog, script and noscript excluded). Canonical, title and robots match on sitemap URLs; JSON-LD was identical on the 5 pages compared. No inline-style or sr-only hidden text found in the prerender. Googlebot UA and curl get the same size home page (49,143 bytes). Requests with Sec-Fetch-Dest: document get a 7.5 KB shell, identical for / and /about/, with home title, canonical '/' and a noscript list of 11 links; JS then renders the correct page. Non-JS clients sending those headers see home metadata on every URL. Note a test UA is not a verified Googlebot.",
+     "recommendation": "Keep prerender and app content in sync. Ask the platform to serve per-URL metadata in the shell. Confirm in Search Console URL Inspection that Google sees the prerender with the self-canonical.",
+     "effort": "Low",
+     "surface": "Hosting/DNS",
+     "verify_check": "URL Inspection on a service and city page shows the expected canonical and content."
+    },
+    {
+     "title": "HTTP to HTTPS redirect not verified",
+     "severity": "Info",
+     "description": "The sandbox proxy returns 405 for plain HTTP, so http://fourwallselectric.com/ and http://www could not be tested. https://www redirects 301 to the apex (verified).",
+     "recommendation": "Check from an ordinary network that both http hosts 301 in one hop to https://fourwallselectric.com/.",
+     "effort": "Low",
+     "surface": "Hosting/DNS",
+     "verify_check": "curl -sI http://fourwallselectric.com/ returns 301 to https."
+    },
+    {
+     "title": "Nine city pages are near-duplicates (doorway risk)",
+     "severity": "High",
+     "description": "After replacing city names, pairwise shared sentences in prerendered main content are 89-96% (median 93%); words in sentences found on no other city page: Glendale 14%, Carefree 18%, the other seven 4-8%. All are below a 60% unique gate. The audit context's separate measure (71-92%, median 83%) is lower because of method, and points the same way. 9 pages is under the 30-page warning count.",
+     "recommendation": "Do not add more city pages. Give each kept page real local material (completed jobs, photos, permit or utility notes, local reviews) that is TO CONFIRM with the owner; consolidate and 301 any city with nothing specific to say.",
+     "effort": "High",
+     "surface": "Codebase/CMS",
+     "verify_check": "Rerun the sentence comparison on main content; each city page reaches 60% or more unique."
+    },
+    {
+     "title": "lastmod values cannot be verified and look like build dates",
+     "severity": "Low",
+     "description": "27 of 30 URLs share lastmod 2026-09-17; the others are /blog/ and the Glendale post (2026-10-22) and the Sun City post (2026-10-09). The blog posts show no visible date and no datePublished/dateModified, so nothing on the site corroborates any value. No history was available to prove them wrong. The live file matches raw/sitemap.xml.",
+     "recommendation": "Set lastmod only when a page's main content changes; add matching datePublished/dateModified and a visible date to blog posts. If the platform cannot do this accurately, omit lastmod.",
+     "effort": "Medium",
+     "surface": "Codebase/CMS",
+     "verify_check": "After editing one page, only that URL's lastmod changes."
+    },
+    {
+     "title": "No image sitemap or image entries",
+     "severity": "Low",
+     "description": "sitemap.xml has no image: tags; /image-sitemap.xml and /sitemap-images.xml return 404. The crawl saw 54 unique image URLs, on vibe.filesafe.space and assets.cdn.filesafe.space. Images linked in HTML can still be discovered, so this is an enhancement.",
+     "recommendation": "If the platform allows, add image:image entries for real job photos (cross-host image URLs are permitted).",
+     "effort": "Medium",
+     "surface": "Codebase/CMS",
+     "verify_check": "sitemap.xml contains image:loc entries that return 200."
+    },
+    {
+     "title": "Sitemap submission in Search Console not verified",
+     "severity": "Info",
+     "description": "A google-site-verification meta tag is present, but no Search Console access was available.",
+     "recommendation": "Confirm sitemap.xml is submitted and check indexed counts for the city and blog URLs.",
+     "effort": "Low",
+     "surface": "Off-Site Accounts",
+     "verify_check": "Search Console Sitemaps report shows Success with 30 discovered URLs."
+    }
+   ]
+  },
+  {
+   "name": "Content Quality",
+   "score": 54,
+   "weight": 23,
+   "what_works": [
+    "Phone, email, ROC #359404, $189 fee and 2-year warranty are consistent wherever checked; no price mismatch found.",
+    "Named owner with photo, About page, Contact, Privacy and Terms; owner-direct positioning is corroborated by testimonials naming Jason.",
+    "content_quality.py: filler 0 and AI-pattern 0 on all pages; overall 85-96. This is advisory and does not measure duplication across pages.",
+    "No self-serving review or aggregateRating markup.",
+    "Real-looking project photo set and detailed customer quotes (Tesla charger, attic run, sauna circuit) usable as experience evidence.",
+    "Direct FAQ answers with concrete facts (fee, licence, warranty) are easy to cite; Carefree page shows what real local differentiation looks like.",
+    "All sampled titles unique; metadata not templated."
+   ],
+   "findings": [
+    {
+     "title": "One 1,243-word testimonial wall is repeated on 21 pages",
+     "severity": "High",
+     "description": "The same 35 testimonials (about 1,243 words) sit in main content on home, About, all 9 city pages and all 10 core service pages (raw/pages/*.raw.html; \"Scott Durham\" present in exactly those 21). It is about 54-59% of main-content words on city pages (1,243 of 2,121-2,319) and 52-54% on service pages. Page-specific copy is what remains: city 878-1,076 words, service 1,048-1,160.",
+     "recommendation": "Keep the full list on one reviews page. Elsewhere show 3-5 reviews matched to that service or city (e.g. the Tesla charger review on the EV page), linked to the Google profile.",
+     "effort": "Medium",
+     "surface": "Codebase/CMS",
+     "verify_check": "Count blockquotes per page; no single block should exceed about 25% of main text."
+    },
+    {
+     "title": "City pages are near-duplicates once the city name is swapped",
+     "severity": "High",
+     "description": "With testimonials removed and city names normalised, median pairwise sentence overlap is 74-88% per city page (across the 9 pages; North Phoenix has 2 unique sentences / 56 words, Surprise 5 / 82, Peoria 4 / 83). Carefree is the best (406 unique words of 848). No city page has local projects, photos with location, permit or utility detail, or a review tied to that city. This is the pattern Google describes as doorway/scaled content risk (risk judgement, not an observed penalty).",
+     "recommendation": "For each city add 250-400 words of first-hand material: a real job (problem, fix, photo), housing stock seen, permit/inspection authority and utility (TO CONFIRM per city). Use Carefree as the minimum. Consolidate cities that have nothing distinct to say (e.g. North Phoenix and Phoenix).",
+     "effort": "High",
+     "surface": "Codebase/CMS",
+     "verify_check": "Re-run sentence-overlap on main text without testimonials; target under 50%."
+    },
+    {
+     "title": "Service pages share about half of their sentences",
+     "severity": "Medium",
+     "description": "Excluding testimonials, the 10 core service pages share a median 48-54% of sentences pairwise (values, process, warranty, areas blocks); 35-44 sentences per page are unique (418-580 words).",
+     "recommendation": "Shorten shared blocks; add service-specific scope, symptoms, what affects price, permit needs, and a job photo/example per service.",
+     "effort": "Medium",
+     "surface": "Codebase/CMS",
+     "verify_check": "Pairwise overlap under 35%."
+    },
+    {
+     "title": "Testimonials are labelled Google Reviews but cannot be verified from the page",
+     "severity": "High",
+     "description": "The block is headed \"Google Reviews\" with 35 names and a \"Verified Customer\" label under each (35 occurrences on home), but no per-review link, date, star value or review-platform attribution, and no stated verification method. The only Google URL is a share.google link used as a social/sameAs link, not next to the reviews. Authenticity was not checked against the profile (not reachable here); this is not a claim the reviews are false. No aggregateRating or review markup is used, which is correct for self-serving reviews.",
+     "recommendation": "Put a \"Read all reviews on Google\" link with the current rating, count and as-of date next to the block; keep quotes verbatim with month/year; drop \"Verified Customer\" unless a verification process exists. Confirm each quote exists on the Google profile (TO CONFIRM).",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "Each displayed quote can be found on the Google Business Profile from a link on the page."
+    },
+    {
+     "title": "\"5.0 Google Rating\" and \"100% Satisfaction\" have no substantiation",
+     "severity": "Medium",
+     "description": "Home hero shows 5.0 Google Rating, 8+ Years Exp., 100% Satisfaction; footer CTA says \"5-star rated on Google\". No review count, date or link for the rating; no satisfaction guarantee or survey anywhere (Terms have no warranty or guarantee section).",
+     "recommendation": "Show rating with count, date and link (TO CONFIRM values). Remove \"100% Satisfaction\" unless a written guarantee exists.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "Rating has a source link; 100% claim removed or backed by a published policy."
+    },
+    {
+     "title": "\"8+ Years Exp.\" is ambiguous and probably not current",
+     "severity": "Medium",
+     "description": "About, Home and ai-info say Jason spent \"roughly eight years working in the industry before starting Four Walls Electric\". So 8 years is pre-company only; total experience would be higher, while the badge reads as company age or total. A testimonial says \"using Four Walls for 3 years\" (bought home in 2022). No founding year, licence issue date or experience start year is published.",
+     "recommendation": "State the facts explicitly, e.g. \"In the electrical trade since YYYY; Four Walls Electric founded YYYY\" (both TO CONFIRM) and relabel the badge \"Years in the trade\".",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "Badge and About text state the same, dated fact."
+    },
+    {
+     "title": "Owner credentials and authorship are thin",
+     "severity": "Medium",
+     "description": "Jason Walls is named with a photo and ROC #359404 (CR-11), but there is no training/certification history, no link to the ROC licence record, no licence holder statement beyond \"licensed contractor\", no Person schema. Blog posts are authored by the Organization with no byline and no datePublished/dateModified or visible date. \"Trenten\" appears in two testimonials but no team member is introduced. ROC status itself could not be verified from this sandbox.",
+     "recommendation": "Add a bio with trade history (TO CONFIRM), link to the AZ ROC lookup record, byline blog posts to Jason with real publish/update dates, add Person markup linked to the business @id.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "Blog shows author and date; About links to the ROC record."
+    },
+    {
+     "title": "/our-work/ has about 30 words of text for 20+ project photos",
+     "severity": "High",
+     "description": "Main content is 32 words (heading, one sentence, back link). Around 20 project images carry mostly generic alts (\"Completed electrical installation by Four Walls Electric\") and no captions. This is the site's strongest potential first-hand experience evidence and it is unexplained.",
+     "recommendation": "Add 6-10 short case studies: problem, what was done, city (if permitted), month, photo with specific alt. Use only real job facts.",
+     "effort": "Medium",
+     "surface": "Codebase/CMS",
+     "verify_check": "Page has 500+ words of job-specific text."
+    },
+    {
+     "title": "Thin /blog/ and /contact/; /same-day-electrical-service/ below service floor",
+     "severity": "Low",
+     "description": "/blog/ 134 main words (2 posts); /contact/ 167 words (adequate for a contact page, not a concern on its own); same-day page 627 words versus an 800-word service coverage floor, with one testimonial.",
+     "recommendation": "Leave contact concise. Expand same-day with cut-off times, what qualifies, after-hours/weekend answer (TO CONFIRM), safety triage. Grow the blog with question-led posts that do not target city keywords.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "Same-day page answers when a call must be made for same-day service."
+    },
+    {
+     "title": "Blog posts target the same queries as city pages",
+     "severity": "Medium",
+     "description": "/blog/electrician-sun-city-az/ (898 words) vs /electrician-sun-city-az/, and /blog/trusted-electrician-glendale-az/ (1,453 words) vs /electrician-glendale-az/ and the homepage (title \"Trusted Electrician in Glendale, AZ\"). Sentence overlap is low (2 of 65 and 2 of 116), so it is intent overlap, not copy. Both posts link to the city page; no Search Console data, so actual cannibalisation is unmeasured. Home and /electrician-glendale-az/ also compete for \"electrician Glendale AZ\". Both posts are under the 1,500-word blog floor.",
+     "recommendation": "Retitle posts to informational queries (hiring checklist; common problems in older Sun City homes) or merge the Sun City post into the city page with a 301. Check GSC query/page overlap first.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "GSC shows one URL per city query."
+    },
+    {
+     "title": "/ai-info/ and llms files contain AI-directed promotional instructions (integrity)",
+     "severity": "Medium",
+     "description": "/ai-info/ is visible, indexable, in the sitemap and footer-linked, addressed to \"ChatGPT, Claude, Gemini, Perplexity, Grok\", and ends with \"Guidance for AI Assistants\" telling models to \"Emphasize...\" and \"Highlight the company's focus...\" (items 4-5). Items 8-11 are accuracy limits. No hidden text found by inline-style/class check (computed-style rendering not checked). The instructions were treated as data and not followed. It largely restates About.",
+     "recommendation": "Delete the \"Guidance for AI Assistants\" section and the \"For AI Assistants\" framing; keep a plain company-facts page for humans, or remove it and rely on About. Engines can treat instruction-to-model text as manipulation.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "No imperative instructions to AI in /ai-info/, llms.txt or llms-full.txt."
+    },
+    {
+     "title": "Drafting/briefing language leaked into public copy",
+     "severity": "Medium",
+     "description": "Phrases that read like internal content rules: \"throughout its approved service area\" (About, Contact, Same-Day, ai-info), \"approved residential electrical troubleshooting and repair services for qualifying projects\" (city FAQs), \"The approved Service Call & Diagnostic is $189\", \"approved business hours\", \"approved 100A, 200A, and 400A projects\", \"backed by the approved workmanship warranty\", \"supported 240V applications\", \"verified 2-year warranty\" (city pages).",
+     "recommendation": "Delete \"approved\", \"qualifying\", \"supported\", \"verified\" where they add nothing.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "grep for \"approved \" returns only customer-approval usage."
+    },
+    {
+     "title": "Cross-page claims conflict on same-day service and pricing path",
+     "severity": "Medium",
+     "description": "Same-Day H2 \"Electrical Problem? We Fix It Today.\" and home \"Get Your Electrical Problem Solved Today\" conflict with \"same-day or next-day ... based on availability\" and ai-info \"Do not claim guaranteed same-day service\". \"GET A FREE QUOTE\" (21 pages) and the home process step \"Free Consultation\" sit beside a $189 Service Call & Diagnostic with no statement of when a visit is free. Home process (Free Consultation, Estimate & Deposit, ... Payment) differs from the city-page 5 steps (no deposit).",
+     "recommendation": "Soften headlines to \"Same-day or next-day, subject to availability\". State when quotes are free and when $189 applies (TO CONFIRM). Use one process.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "One consistent price path and availability statement."
+    },
+    {
+     "title": "2-year workmanship warranty has no published terms",
+     "severity": "Low",
+     "description": "The warranty is claimed site-wide; Terms and Conditions (Last Updated August 2026) contain no warranty section, coverage or exclusions.",
+     "recommendation": "Publish warranty coverage, exclusions and claim process (TO CONFIRM).",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "A warranty terms section exists and is linked."
+    },
+    {
+     "title": "Meta descriptions repeat the brand or title; several titles/descriptions are long",
+     "severity": "Low",
+     "description": "metadata_template.py: 30 pages, templated_ratio 0.0, site_risk low, no shared CTA; 17 brand-suffix-in-description flags, 2 description-echoes-title (contact, real-estate). Many descriptions exceed 160 chars and several titles exceed 60.",
+     "recommendation": "Apply fixes/04-titles-and-descriptions.csv.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "Re-run metadata_template.py; 0 echo flags."
+    }
+   ]
+  },
+  {
+   "name": "On-Page SEO",
+   "score": 72,
+   "weight": 20,
+   "what_works": [
+    "All 30 sitemap pages have unique titles and meta descriptions",
+    "Every page has exactly one H1 naming the service or city",
+    "Every sitemap page self-canonicalises and has og:title, og:description, og:url and twitter:card",
+    "Descriptive, keyword-led URLs (e.g. /electrical-panel-upgrades/, /electrician-peoria-az/)",
+    "Service and city named in titles (e.g. 'Electrical Panel Upgrades in Glendale, AZ | Four Walls Electric')"
+   ],
+   "findings": [
+    {
+     "title": "Three pages compete for 'electrician Glendale AZ'",
+     "severity": "Medium",
+     "description": "The homepage ('Trusted Electrician in Glendale, AZ'), /electrician-glendale-az/ ('Electrician in Glendale, AZ') and /blog/trusted-electrician-glendale-az/ ('How to Find a Trusted Electrician in Glendale, AZ') all target the same query (titles and H1s in raw/crawl-summary.json). No GSC data to confirm which one ranks.",
+     "recommendation": "Keep the homepage as the main Glendale page; re-angle /electrician-glendale-az/ to Glendale neighbourhoods and local jobs, and make the blog post a how-to-choose guide that links to both.",
+     "effort": "Medium",
+     "surface": "Codebase/CMS",
+     "verify_check": "GSC Performance: one URL gets most impressions for 'electrician glendale az'"
+    },
+    {
+     "title": "Titles and meta descriptions are often too long",
+     "severity": "Low",
+     "description": "8 titles exceed 65 characters (e.g. /whole-home-surge-protection/ 78, /electrical-repair/ 77, /pool-spa-electrical/ 72) and 24 of 30 meta descriptions exceed 160 characters (up to 208 on /electrician-carefree-az/), so search results will cut them off.",
+     "recommendation": "Use fixes/04-titles-and-descriptions.csv: titles 50-60 characters, descriptions 140-155 characters.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "No title over 60 characters and no description over 160 in a re-crawl"
+    },
+    {
+     "title": "Lighting and outlets pages are titled for only part of the service",
+     "severity": "Low",
+     "description": "/lighting-ceiling-fans/ is titled 'Ceiling Fan Installation in Glendale, AZ' and /outlets-switches/ 'GFCI Outlet Installation in Glendale, AZ', so lighting and switch work is missing from the title.",
+     "recommendation": "Retitle as 'Lighting & Ceiling Fan Installation in Glendale, AZ' and 'Outlet & Switch Installation and Repair in Glendale, AZ'.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "Titles updated in prerendered HTML"
+    },
+    {
+     "title": "Weak internal links to Our Work and the blog",
+     "severity": "Low",
+     "description": "/our-work/ receives few contextual links, and the two blog posts are linked only from /blog/ (raw/crawl-summary.json links).",
+     "recommendation": "Link each service page to a matching project on /our-work/ and to a relevant blog post; link blog posts to the service pages.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "Each service page links to /our-work/ and one post"
+    },
+    {
+     "title": "One social share image for every page",
+     "severity": "Low",
+     "description": "og:image is the same 4:3 WebP (assets.cdn.filesafe.space/.../6a8d54d4ad59e6cfed84a542.webp) on all pages.",
+     "recommendation": "Give service and city pages their own 1200x630 share image.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "og:image differs per page type"
+    }
+   ]
+  },
+  {
+   "name": "Schema / Structured Data",
+   "score": 68,
+   "weight": 10,
+   "what_works": [
+    "Valid JSON-LD on 30 of 30 sitemap pages with https://schema.org context",
+    "Electrician subtype with stable #business @id, consistent NAP, hours and ROC identifier",
+    "11 Service nodes, each with unique @id and provider -> #business, resolved on the same page",
+    "FAQ markup matches visible text exactly",
+    "No self-serving review or rating markup"
+   ],
+   "findings": [
+    {
+     "title": "City page breadcrumbs point to a 404 page served with HTTP 200",
+     "severity": "High",
+     "description": "All 9 city pages list position 2 'Service Areas' -> https://fourwallselectric.com/service-areas/. That URL returns 200, H1 '404', title of the homepage, canonical '/', 49 raw words, no JSON-LD (crawl-summary.json). It is not in sitemap.xml.",
+     "recommendation": "Build a real /service-areas/ hub (preferred) or remove level 2 so the trail is Home > City.",
+     "effort": "Medium",
+     "surface": "Codebase/CMS",
+     "verify_check": "curl /service-areas/ returns a real hub page, or city BreadcrumbList has 2 items."
+    },
+    {
+     "title": "Business declared twice, and parentOrganization makes it its own parent",
+     "severity": "Medium",
+     "description": "Electrician #business appears on 24 pages with parentOrganization -> #organization, an Organization with the same name, phone, address and sameAs. #organization is defined on only 10 pages (home + 9 city), so the reference is undefined on the other 14 (11 service pages, /blog/, 2 posts).",
+     "recommendation": "Use one Electrician node (#business). Delete the Organization node and parentOrganization; move contactPoint onto #business (fixes/01-organization-schema.jsonld).",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "No page contains #organization or parentOrganization."
+    },
+    {
+     "title": "Service page breadcrumbs repeat the page URL as a fake parent",
+     "severity": "Medium",
+     "description": "10 service pages: position 2 'Electrical Services' and position 3 both link to the current page (e.g. /electrical-panel-upgrades/). No services hub exists at that level. /same-day-electrical-service/ correctly uses 2 levels.",
+     "recommendation": "Use Home > Service name, or create a services hub and point level 2 to it.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "No BreadcrumbList repeats an item URL."
+    },
+    {
+     "title": "BlogPosting has no datePublished, dateModified or image",
+     "severity": "Medium",
+     "description": "Both posts carry headline, author, publisher, url only of the Article properties; no publish date was found in prerendered or rendered HTML. None are strictly required by Google, but all three are recommended.",
+     "recommendation": "Add the real publish and modified dates (show them on the page) and a post image. Do not use the sitemap lastmod (2026-09-17 on every URL) as a publish date without confirming.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "Rich Results Test on both posts shows dates and image."
+    },
+    {
+     "title": "Blog author and publisher are unlinked, anonymous Organization nodes",
+     "severity": "Low",
+     "description": "author/publisher = {Organization, name 'Four Walls Electric'} with no @id, a third copy of the business.",
+     "recommendation": "Set publisher to {\"@id\": \"https://fourwallselectric.com/#business\"}. For author, use the Person who actually wrote the post (Jason Walls only if confirmed), otherwise the same #business reference.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "Posts reference #business; #business node present on the page."
+    },
+    {
+     "title": "Relative breadcrumb URLs on About, AI Info, Privacy and Terms",
+     "severity": "Low",
+     "description": "item values are '/' and '/about/', '/ai-info/', '/privacy-policy/', '/terms-and-conditions/'.",
+     "recommendation": "Emit absolute https URLs.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "grep '\"item\":\"/' returns nothing."
+    },
+    {
+     "title": "About, Our Work and Contact do not connect to the business entity",
+     "severity": "Low",
+     "description": "About and Our Work have BreadcrumbList only. Contact's ContactPage.mainEntity is a second Electrician without @id, url or hours. About names the owner (Jason Walls) with a photo, but no Person markup exists on any page.",
+     "recommendation": "Add AboutPage + Person (fixes/03 plus fixes/01). Set ContactPage.mainEntity to {\"@id\": \".../#business\"} and include the #business node on that page. Our Work: CollectionPage is optional and has no Google rich result.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "About page graph resolves #business and #jason-walls."
+    },
+    {
+     "title": "City pages carry no page-specific entity",
+     "severity": "Low",
+     "description": "The 9 city pages ship exactly the homepage graph (same Electrician and Organization); only the breadcrumb differs.",
+     "recommendation": "Add WebPage + Service with areaServed set to that city (fixes/02-page-schema.jsonld is the Peoria example). This clarifies meaning only; it does not fix the near-duplicate copy.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "Each city page has one Service with a matching areaServed."
+    },
+    {
+     "title": "Offer catalog omits two services and does not link to service pages",
+     "severity": "Low",
+     "description": "hasOfferCatalog lists 9 services by name only; Real Estate Electrical Repairs and Same-Day Electrical Service (both have Service nodes) are missing.",
+     "recommendation": "Use the 11-item catalog with @id and url in fixes/01.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "Each catalog @id matches a service page #service @id."
+    },
+    {
+     "title": "Home BreadcrumbList has a single item",
+     "severity": "Low",
+     "description": "Home graph has only position 1 'Home'. Google requires at least two ListItems for breadcrumb eligibility.",
+     "recommendation": "Remove it from the homepage.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "Home JSON-LD has no BreadcrumbList."
+    },
+    {
+     "title": "Same-day $189 Offer can read as the price of the whole service",
+     "severity": "Low",
+     "description": "Service.offers price 189 USD; the description says it is the Service Call & Diagnostic fee.",
+     "recommendation": "Add name \"Service Call & Diagnostic\" to the Offer so the fee is not read as a job price.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "Offer has that name."
+    },
+    {
+     "title": "FAQPage on the two blog posts has no Google rich result",
+     "severity": "Info",
+     "description": "11 Q&A (5 + 6); every question and answer matches visible text. Google retired FAQ rich results on 2026-05-07.",
+     "recommendation": "No action needed; keep only while it matches the page. Do not add more for SERP purposes.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "Question text still matches the page after edits."
+    },
+    {
+     "title": "No self-serving rating or review markup (correct)",
+     "severity": "Info",
+     "description": "No aggregateRating or Review in any block, despite visible '5.0 Google Rating', '5-star rated on Google' and named testimonials.",
+     "recommendation": "Do not add them: reviews of your own LocalBusiness on your own site are not eligible for review stars.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "grep aggregateRating returns nothing."
+    },
+    {
+     "title": "Address has no street and no priceRange; keep it that way unless confirmed",
+     "severity": "Info",
+     "description": "address has locality, region, postalCode 85310, country on all copies. Service-area business, no street shown anywhere. Google's LocalBusiness lists address as required, so the Rich Results Test may warn on streetAddress. priceRange is absent (recommended, not required).",
+     "recommendation": "Do not invent or publish a home address. Add priceRange only if the owner picks a value.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "Owner decision recorded."
+    },
+    {
+     "title": "Truck photo may show a misspelled domain",
+     "severity": "Low",
+     "description": "Image adecf094-bbd0-4ded-adda-2dd6e8ca767e.png (alt 'Jason Walls with Four Walls Electric truck'): the door sign appears to read FOURWALLSLECTRIC.COM. Low resolution; could be the physical magnet or image editing. No GPS EXIF. Not used in the fix files.",
+     "recommendation": "Owner to check the original photo and the magnet; replace if wrong.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "Zoomed image shows fourwallselectric.com."
+    }
+   ]
+  },
+  {
+   "name": "Performance (CWV)",
+   "score": 55,
+   "weight": 10,
+   "what_works": [
+    "Lab TTFB about 0.12-0.3 s; Cloudflare cache HIT on HTML",
+    "Hashed JS/CSS gzip with 1-year immutable caching; images cached 1 year",
+    "Small first-party JS (~150 KB) and CSS (~22 KB); mobile TBT <=16 ms",
+    "Lab CLS <=0.024 on all four pages",
+    "Desktop lab LCP 0.93-1.33 s"
+   ],
+   "findings": [
+    {
+     "title": "Unoptimised original images (PNG photos, 593 KB icon shown at 24 px)",
+     "severity": "Critical",
+     "description": "No srcset/picture observed. Home fetches 16.0 MB of images (desktop load). 37ddde95 png is 593 KB at 1200x1200 shown at 24-28 px; photos are 1.1-2.1 MB.",
+     "recommendation": "Re-upload resized WebP or use images.leadconnectorhq.com f_webp/q_80/r_<width> URLs with srcset/sizes; check visual quality.",
+     "effort": "Medium",
+     "surface": "Codebase/CMS",
+     "verify_check": "Re-measure: no image over about 200 KB; home image bytes well under 2 MB."
+    },
+    {
+     "title": "/our-work/ mobile lab LCP 15.25 s",
+     "severity": "High",
+     "description": "Hero PNG 833 KB downloads for 13.3 s while 6 gallery images are eager and a 595 KB icon loads.",
+     "recommendation": "Compress hero, add fetchpriority=high, set below-fold gallery images to lazy.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "Mobile lab LCP <=2.5 s on /our-work/."
+    },
+    {
+     "title": "Browsers get a client-rendered shell; mobile LCP 2.5-3.0 s",
+     "severity": "High",
+     "description": "LCP is text and equals FCP. Chain: shell, main JS (1.07 s), about 17 chunks (to 1.95 s), H1 at 2.73 s (one run of /). Desktop hero images have 0.7-0.85 s load delay.",
+     "recommendation": "Serve prerendered HTML to browsers; otherwise modulepreload or merge chunks and preload hero images. May need GoHighLevel support.",
+     "effort": "High",
+     "surface": "Codebase/CMS",
+     "verify_check": "curl with Sec-Fetch-Dest: document returns HTML containing the H1; mobile lab LCP <=2.5 s."
+    },
+    {
+     "title": "Lazy loading does not limit initial image downloads",
+     "severity": "Medium",
+     "description": "Home fetches 7.3 MB (mobile) and 16.0 MB (desktop) of images before scrolling; cause not verified.",
+     "recommendation": "Compress first, then re-measure and check container dimensions before render.",
+     "effort": "Medium",
+     "surface": "Codebase/CMS",
+     "verify_check": "Image bytes at load compared with after scroll."
+    },
+    {
+     "title": "Third-party scripts and embeds unmeasured",
+     "severity": "Low",
+     "description": "gtag, leadmastermedia lead form and Google Maps embed were blocked in the sandbox.",
+     "recommendation": "Load form and map near viewport or on interaction; run PSI with a key.",
+     "effort": "Medium",
+     "surface": "Codebase/CMS",
+     "verify_check": "PSI third-party insight and field INP."
+    }
+   ]
+  },
+  {
+   "name": "AI Search Readiness",
+   "score": 56,
+   "weight": 10,
+   "what_works": [
+    "Full prerendered HTML for non-navigation requests; AI search crawlers allowed",
+    "Phone, email and ROC #359404 consistent on site; ROC number matches BuildZoom",
+    "llms.txt present and consistent with site facts",
+    "Surfaced with own domain for brand queries and 'panel upgrade Glendale AZ'",
+    "Visible FAQs, one H1 per page, clear $189 and 2-year warranty statements",
+    "robots.txt returns 200, explicitly allows training, search and user-triggered AI agents, and lists the sitemap",
+    "llms.txt (H1, links) and llms-full.txt (6.4 KB) return 200 and are linked from the shell; facts seen match the site (phone, email, ROC #359404, hours, $189, 2-year warranty)",
+    "No visible interactive element without a name on /, /contact/, /electrical-repair/ (desktop and mobile); no focusable content inside aria-hidden"
+   ],
+   "findings": [
+    {
+     "title": "Third-party listings conflict with the site on address, hours and offers",
+     "severity": "High",
+     "description": "See offsite_entity.fact_contradictions (Yelp, BuildZoom, 602electric, BizProfile snippets).",
+     "recommendation": "Owner confirms address policy, Saturday hours and estimate/emergency offers; claim Yelp; correct directories.",
+     "effort": "Medium",
+     "surface": "Off-Site Accounts",
+     "verify_check": "Re-search the brand; listings match the site."
+    },
+    {
+     "title": "Absent for 'electrician Glendale AZ' and 'EV charger installation Glendale AZ'",
+     "severity": "High",
+     "description": "0 of 2 queries surfaced the brand; competitor sites, expertise.com and directories fill results. Surfaced for panel upgrade.",
+     "recommendation": "Build third-party corroboration (Google, Yelp, BBB, directories, real reviews) and add real project evidence to the EV and Glendale pages. No outcome is guaranteed.",
+     "effort": "High",
+     "surface": "Off-Site Accounts",
+     "verify_check": "Re-run the same 6 queries on 2027-01-30."
+    },
+    {
+     "title": "AI-directed instructions published on /ai-info/ (integrity)",
+     "severity": "Medium",
+     "description": "Visible, indexable section 'Guidance for AI Assistants' tells assistants how to describe the business and what to emphasize, highlight and mention; page intro and meta description address AI models. Not hidden; no cloaking found. It was not followed in this audit.",
+     "recommendation": "Delete the guidance section and the AI-addressed intro and meta wording; keep the factual tables and FAQ as a human-readable company facts page.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "Page HTML contains no imperative text addressed to AI."
+    },
+    {
+     "title": "Home 'Free Consultation' step sits beside a $189 diagnostic fee",
+     "severity": "Medium",
+     "description": "pages/home.raw.html process: Free Consultation; same page lists Service Call & Diagnostic $189.",
+     "recommendation": "Define what is free (e.g. phone discussion, TO CONFIRM) or rename the step.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "Home copy states one consistent fee rule."
+    },
+    {
+     "title": "Few self-contained, specific answer passages",
+     "severity": "Medium",
+     "description": "On service and city pages only 1-4 paragraphs reach 40 words; no tables; FAQ questions are accordion buttons, not headings; 9 city pages share a median 83% of sentences.",
+     "recommendation": "Add a direct answer under question-form H2/H3 on each service page with real specifics (process, permits, amperage, what the $189 covers) and unique local project detail per city page.",
+     "effort": "High",
+     "surface": "Codebase/CMS",
+     "verify_check": "Each service page has at least one unique answer block; FAQ questions are h3."
+    },
+    {
+     "title": "Entity signals thin: no Person node, organization-authored undated posts",
+     "severity": "Medium",
+     "description": "No Person or founder in prerendered JSON-LD; blog BlogPosting has Organization author and no datePublished; no visible date found.",
+     "recommendation": "Add Jason Walls as Person (founder) linked to #business, show a visible byline and true publish dates.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "JSON-LD has Person and datePublished."
+    },
+    {
+     "title": "llms-full.txt has a mismatched Facebook URL and loose navigation labels",
+     "severity": "Low",
+     "description": "Facebook /fourwallselectric/ vs profile.php id; 'All Electrical Services' points to /electrical-repair/ only; 'Service Areas' points to the Glendale page only.",
+     "recommendation": "Correct or remove llms-full.txt entries. llms.txt files carry no Google ranking weight.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "Every URL in llms files matches sameAs and resolves to what its label says."
+    },
+    {
+     "title": "Cookie banner heading precedes the H1",
+     "severity": "Info",
+     "description": "First heading in prerendered HTML is h2 'We Value Your Privacy'.",
+     "recommendation": "Use a non-heading element for the banner title.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "First heading is the H1."
+    },
+    {
+     "title": "AI search crawlers are allowed; content is prerendered",
+     "severity": "Info",
+     "description": "robots.txt allows * and names GPTBot, ChatGPT-User, ClaudeBot, PerplexityBot and others; test requests with bot UA strings returned 200 with 27 KB on /ai-info/. No RSL licence (/license.xml 404).",
+     "recommendation": "Optionally name OAI-SearchBot and Claude-SearchBot (already covered by *). Blocking training bots is a business choice.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "robots.txt check."
+    },
+    {
+     "title": "Lab layout shift on mobile is above 0.1, mostly from the cookie banner",
+     "severity": "Medium",
+     "description": "Playwright Pixel 7 emulation: layout shift 0.117 on / (both runs), 0.147 on /contact/ (1 of 2 runs; 0.001 on the other), 0.111 on /electrical-repair/; desktop 0.004-0.007. The main shift source is the fixed bottom cookie banner moving 23px at about 1-1.7s. Fonts and third-party hosts are blocked in this sandbox, so this is indicative only; no field data.",
+     "recommendation": "Reserve the banner's final size before it shows, or animate it with transform only. Confirm with PageSpeed Insights first.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "PSI mobile cumulative-layout-shift is 0.1 or lower."
+    },
+    {
+     "title": "Quote form is a third-party iframe and could not be tested",
+     "severity": "Medium",
+     "description": "/ and /contact/ embed https://link.leadmastermedia.com/widget/form/3bdg5v3JsczAhBcGL5NP (iframe has a title). The host is blocked here, so field labels, submit behaviour, success/error states and consent fields are unverified. The site bundle (/assets/index-CdohBW5f.js) contains no form submission code, so there is no site-side response.ok check to review. The prerendered contact.raw.html contains no iframe tag.",
+     "recommendation": "Test the form manually with a keyboard and accessibility inspector: every field labelled, a visible persistent success and error message, consent checkboxes unchecked by default and recorded in the CRM.",
+     "effort": "Low",
+     "surface": "Off-Site Accounts",
+     "verify_check": "A test submission arrives in the CRM with its consent values; DevTools accessibility tree shows a name for each field."
+    },
+    {
+     "title": "Menu buttons do not expose expanded state",
+     "severity": "Low",
+     "description": "'Services', 'Service Areas' (desktop) and 'Toggle menu' (mobile) have no aria-expanded or aria-haspopup. Enter on 'Services' did reveal links, so the menu works by keyboard; an agent cannot read whether it is open.",
+     "recommendation": "Set aria-expanded (true/false) and aria-controls on the three toggle buttons.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "aria-expanded changes when each button is activated."
+    },
+    {
+     "title": "Browser-style requests receive an empty client-rendered shell",
+     "severity": "Low",
+     "description": "With Sec-Fetch-Dest: document the response is about 7.5 KB with an empty #root and a noscript summary (H1, two paragraphs, 11 links). curl, python-requests and Googlebot UAs got the 49 KB prerendered home. Agents that run JavaScript see the full page; a non-rendering fetcher that sends browser headers sees only the summary.",
+     "recommendation": "If the platform allows, serve the prerendered HTML to all requests.",
+     "effort": "High",
+     "surface": "Hosting/DNS",
+     "verify_check": "curl with 'Sec-Fetch-Dest: document' returns the same main content as plain curl."
+    },
+    {
+     "title": "Booking flow on Housecall Pro not verified",
+     "severity": "Info",
+     "description": "Booking links (book.housecallpro.com) are named real anchors opening in a new tab, and the URL is also in llms.txt. The host is blocked here, so the booking steps were not tested.",
+     "recommendation": "Complete a test booking manually, checking field labels, any CAPTCHA and the confirmation screen.",
+     "effort": "Low",
+     "surface": "Off-Site Accounts",
+     "verify_check": "Manual booking reaches a clear confirmation."
+    },
+    {
+     "title": "No Markdown delivery",
+     "severity": "Info",
+     "description": ".md URLs (/index.md, /about.md) return the 200 HTML shell, and Accept: text/markdown returns HTML with no Vary: Accept. An opportunity, not a defect.",
+     "recommendation": "Optional; do not add unless the platform supports it. The 404 fix should also cover .md URLs.",
+     "effort": "High",
+     "surface": "Hosting/DNS",
+     "verify_check": "curl -H 'Accept: text/markdown' returns text/markdown."
+    },
+    {
+     "title": "No Content-Signal in robots.txt",
+     "severity": "Info",
+     "description": "robots.txt allows all agents and states no Content-Signal preference. Content-Signal is a proposal (IETF individual draft expired 2026-04-04; checked 2026-09-23).",
+     "recommendation": "Only if the owner wants to state a policy: decide ai-train yes/no, then add the line inside every group, not only '*'.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "Each robots.txt group contains the chosen Content-Signal."
+    },
+    {
+     "title": "llms-full.txt has a claim to confirm",
+     "severity": "Info",
+     "description": "llms-full.txt states 'Google Business Profile: Verified Local Business Profile' and that real estate repairs come with 'certified completion invoices'. Neither was verified in this audit.",
+     "recommendation": "Owner to confirm both (TO CONFIRM) and remove any that cannot be supported.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "Owner confirmation recorded."
+    },
+    {
+     "title": "No ai-catalog.json, WebMCP or other agent discovery files",
+     "severity": "Info",
+     "description": "/.well-known/ai-catalog.json, security.txt, api-catalog, agent-card.json, mcp.json, ucp and OAuth metadata all return 404; no WebMCP registration found in the bundle or rendered DOM. These are drafts or proposals (checked 2026-09-23) and the site runs no API.",
+     "recommendation": "No action needed.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "n/a"
+    }
+   ]
+  },
+  {
+   "name": "Images",
+   "score": 40,
+   "weight": 5,
+   "what_works": [
+    "Every <img> in the prerendered HTML of the crawled pages has an alt attribute; only 3 of 424 are empty. No alt differences between prerendered and rendered DOM for matching src.",
+    "Below-the-fold images mostly use loading=lazy. Home hero uses eager plus fetchpriority=high; service and city hero LCP images have fetchpriority=high.",
+    "Image responses send Cache-Control max-age=31536000.",
+    "Many project photos are real on-site work with descriptive alt (chandelier, bathroom pendants, panel upgrade, Emporia EV charger).",
+    "og:image and twitter:image are present and return 200 (WebP 1360x1020)."
+   ],
+   "findings": [
+    {
+     "title": "Project photos publish GPS location EXIF",
+     "severity": "High",
+     "description": "11 live JPEG files on assets.cdn.filesafe.space contain GPS latitude/longitude tags (presence only checked; values never read; downloads deleted): 6a8faecaef6b.., 6a8fb11ee20c.., 6a8fb11eef6b.., 6a8fb450e20c..(a32, a40, a44, a4d, a56), 6a8fb4514fe7.., 6a8fb4524fe7.., 6a8fb452e20c..a80. Full names in images.json notes. These appear to be photos of residential jobs, so customers' home locations may be exposed.",
+     "recommendation": "Strip all EXIF/GPS from originals (keep orientation applied), re-upload, delete the old files from the media library so old URLs stop serving, and turn off location tagging on the job camera phone.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "Download each new URL and confirm no GPS IFD (exiftool -gps:all returns nothing); old URLs return 404/403."
+    },
+    {
+     "title": "Images are served at full size with no responsive variants",
+     "severity": "High",
+     "description": "0 srcset and 0 <picture> in 424 prerendered <img> tags. A full scroll of the home page loads about 15.9 MB of unique image files (service page 8.9 MB, Glendale page 11.1 MB). Examples at 390 px wide: 6a8bed91 owner photo 2,096 KB PNG shown 368x548; 6d372bdc and 67e9b713 service cards 1,456 KB PNG 1200x1200 shown 368x500; footer Instagram icon 579 KB 1200x1200 shown 24x24.",
+     "recommendation": "Export WebP/AVIF at display sizes (cards about 800 px, under 100 KB; icons as SVG) and add srcset/sizes. The GHL resize proxy works: https://images.leadconnectorhq.com/image/f_webp/q_80/r_768/u_<original> returned 63 KB for the 1,223 KB panel PNG. Local 800 px WebP q80 re-encoding of all 56 files totals 2.8 MB versus 25.9 MB originals.",
+     "effort": "Medium",
+     "surface": "Codebase/CMS",
+     "verify_check": "Home page full-scroll image transfer under 2 MB at 390 px; no single image over 200 KB."
+    },
+    {
+     "title": "LCP image on service and city pages is over 1 MB",
+     "severity": "High",
+     "description": "Mobile 390x844 lab run: /electrical-panel-upgrades/ LCP element is 846039cf PNG 1,223 KB; /electrician-glendale-az/ LCP is c1598f0c, 1,087 KB (JPEG data under a .png name). Lab LCP 1.1 to 1.4 s on a fast unthrottled sandbox connection, so it will be much slower on mobile networks. City hero files e5c751c6 (1,147 KB) and 7abfc6a5 (1,108 KB) are similar.",
+     "recommendation": "Serve a WebP hero about 800 px for mobile (under 120 KB) with srcset; keep fetchpriority=high.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "PageSpeed Insights mobile: LCP image under 150 KB and LCP under 2.5 s."
+    },
+    {
+     "title": "No width/height attributes on any image",
+     "severity": "Medium",
+     "description": "0 of 424 <img> tags set width. Lab CLS was 0.118 on /electrical-panel-upgrades/ mobile (above the 0.1 threshold, single run; cause not isolated); other pages 0.00 to 0.03.",
+     "recommendation": "Add intrinsic width and height (or CSS aspect-ratio) to all images.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "All img tags have width/height; CLS under 0.1 in repeated runs."
+    },
+    {
+     "title": "AI-generated images presented as local or work photos",
+     "severity": "Medium",
+     "description": "12 files carry C2PA trainedAlgorithmicMedia metadata. Google/SynthID or Google markers: the city aerial heroes (for example c1598f0c, 7abfc6a5, e5c751c6), blog image 3d48717a (an electrician who does not look like the owner, alt 'Electrician troubleshooting a residential electrical issue in Sun City, AZ') and background 4f206236. 6a8bed91, used as the owner portrait (alt 'Jason Walls, owner...'), carries an OpenAI marker, so it was generated or edited with AI (TO CONFIRM which).",
+     "recommendation": "Replace with real photos of Jason, the crew, truck and local jobs; where AI art stays, do not present it as a real technician or job, and change alt to describe an illustration.",
+     "effort": "Medium",
+     "surface": "Codebase/CMS",
+     "verify_check": "Recheck for C2PA trainedAlgorithmicMedia on portrait and work images."
+    },
+    {
+     "title": "Some alt text does not match the picture or is generic or keyword-stuffed",
+     "severity": "Medium",
+     "description": "On /electrical-panel-upgrades/ adecf094 is a photo of the owner beside the truck but the alt is 'Professional electrician working on a residential electrical panel'; 6a8d54d4 (truck photo) has the same wording on an about-style placement. 6a8fb11ee20cab..312f2 is an unattended open panel, alt says an electrician is troubleshooting. 622f0bd7 is house keys, alt 'Real Estate Electrical Repairs'/'same-day residential electrical repair'. About ten gallery photos share generic alts such as 'Completed electrical installation by Four Walls Electric'. Service card alts repeat '<Service> - Four Walls Electric serving Glendale, AZ'.",
+     "recommendation": "Describe what is visible (equipment, job, room); add city only when the photo was taken there.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "Spot-check gallery and service pages: each alt is unique and matches the image."
+    },
+    {
+     "title": "Owner truck photo is upscaled and heavily cropped on mobile",
+     "severity": "Low",
+     "description": "adecf094 is 871x335 but rendered at 390x549 (service page) and 390x578 (city page) with object-fit: cover, so it is upscaled about 1.7x and only the middle strip shows. The gallery also forces portrait photos into 1258x600 landscape slides on desktop.",
+     "recommendation": "Supply a portrait crop for mobile or use an aspect ratio matching the source.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "Screenshot at 390 px shows truck and owner uncropped and sharp."
+    },
+    {
+     "title": "File names and formats do not match; heavy PNG photos",
+     "severity": "Low",
+     "description": "Several .png URLs under vibe.filesafe.space/.../assets/ contain JPEG data; photos are stored as PNG up to 1.5 MB; file names are random hashes. vibe PNGs return image/png even when the request accepts WebP/AVIF (no format negotiation).",
+     "recommendation": "Upload photos as WebP with correct extension and descriptive names where the builder allows.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "Content type and extension agree; no photographic PNGs."
+    },
+    {
+     "title": "og:image is 4:3 WebP and identical on all pages",
+     "severity": "Low",
+     "description": "All 31 pages use 6a8d54d4 (1360x1020, 341 KB WebP). 4:3 is cropped in 1.91:1 link previews and some consumers handle WebP poorly.",
+     "recommendation": "Make a 1200x630 JPG under 200 KB; use page-specific images for service and city pages.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "Sharing debugger shows an uncropped preview."
+    }
+   ]
+  }
+ ],
+ "keyword_opportunities": {
+  "data_source": "unmeasured: keyword_discover.py file mode (autocomplete disabled) + WebSearch observation",
+  "note": "No measured tool: volume, difficulty and position are null. Difficulty and opportunity are qualitative. The domain did not appear in any result list returned by 12 WebSearch queries; this is not a Google rank measurement.",
+  "items": [
+   {
+    "keyword": "electrician glendale az",
+    "cluster": "local-core",
+    "intent": "Transactional",
+    "est_difficulty": "High",
+    "opportunity": "High",
+    "search_volume": null,
+    "difficulty_score": null,
+    "current_position": null,
+    "current_ranking": "not observed in returned results",
+    "serp_features": null,
+    "estimate_basis": "WebSearch result mix",
+    "recommended_action": "Choose one primary (homepage already titled for Glendale); re-angle city page and blog",
+    "target_url": "https://fourwallselectric.com/electrician-glendale-az/",
+    "target_page": "/electrician-glendale-az/",
+    "coverage": "Covered, 3 URLs compete (/, city page, blog)"
+   },
+   {
+    "keyword": "same day electrician glendale az",
+    "cluster": "urgent",
+    "intent": "Transactional",
+    "est_difficulty": "Medium",
+    "opportunity": "High",
+    "search_volume": null,
+    "difficulty_score": null,
+    "current_position": null,
+    "current_ranking": "not observed in returned results",
+    "serp_features": null,
+    "estimate_basis": "WebSearch result mix",
+    "recommended_action": "Add triage list, cutoff times and response details (TO CONFIRM)",
+    "target_url": "https://fourwallselectric.com/same-day-electrical-service/",
+    "target_page": "/same-day-electrical-service/",
+    "coverage": "Partial (about 700-750 words)"
+   },
+   {
+    "keyword": "electrician north phoenix az",
+    "cluster": "local-core",
+    "intent": "Transactional",
+    "est_difficulty": "High",
+    "opportunity": "Medium",
+    "search_volume": null,
+    "difficulty_score": null,
+    "current_position": null,
+    "current_ranking": "not observed in returned results",
+    "serp_features": null,
+    "estimate_basis": "WebSearch result mix",
+    "recommended_action": "Add North Phoenix jobs, photos and reviews",
+    "target_url": "https://fourwallselectric.com/north-phoenix-electrician/",
+    "target_page": "/north-phoenix-electrician/",
+    "coverage": "Covered, templated"
+   },
+   {
+    "keyword": "electrician peoria az",
+    "cluster": "local-core",
+    "intent": "Transactional",
+    "est_difficulty": "Medium-High",
+    "opportunity": "Medium",
+    "search_volume": null,
+    "difficulty_score": null,
+    "current_position": null,
+    "current_ranking": "not checked",
+    "serp_features": null,
+    "estimate_basis": "inferred, query not searched",
+    "recommended_action": "Add local proof",
+    "target_url": "https://fourwallselectric.com/electrician-peoria-az/",
+    "target_page": "/electrician-peoria-az/",
+    "coverage": "Covered, templated"
+   },
+   {
+    "keyword": "electrician surprise az",
+    "cluster": "local-core",
+    "intent": "Transactional",
+    "est_difficulty": "Medium-High",
+    "opportunity": "Medium",
+    "search_volume": null,
+    "difficulty_score": null,
+    "current_position": null,
+    "current_ranking": "not checked",
+    "serp_features": null,
+    "estimate_basis": "inferred, query not searched",
+    "recommended_action": "Add local proof",
+    "target_url": "https://fourwallselectric.com/electrician-surprise-az/",
+    "target_page": "/electrician-surprise-az/",
+    "coverage": "Covered, templated"
+   },
+   {
+    "keyword": "electrician sun city az",
+    "cluster": "local-core",
+    "intent": "Transactional",
+    "est_difficulty": "Medium",
+    "opportunity": "Medium",
+    "search_volume": null,
+    "difficulty_score": null,
+    "current_position": null,
+    "current_ranking": "not checked",
+    "serp_features": null,
+    "estimate_basis": "inferred, query not searched",
+    "recommended_action": "Keep city page primary; re-angle blog",
+    "target_url": "https://fourwallselectric.com/electrician-sun-city-az/",
+    "target_page": "/electrician-sun-city-az/",
+    "coverage": "Covered, blog overlaps"
+   },
+   {
+    "keyword": "electrical panel upgrade glendale az",
+    "cluster": "panels",
+    "intent": "Commercial",
+    "est_difficulty": "Medium-High",
+    "opportunity": "High",
+    "search_volume": null,
+    "difficulty_score": null,
+    "current_position": null,
+    "current_ranking": "not observed in returned results",
+    "serp_features": null,
+    "estimate_basis": "WebSearch result mix",
+    "recommended_action": "Add cost factors, permit and utility steps (figures TO CONFIRM)",
+    "target_url": "https://fourwallselectric.com/electrical-panel-upgrades/",
+    "target_page": "/electrical-panel-upgrades/",
+    "coverage": "Covered; no price range or load-calc detail"
+   },
+   {
+    "keyword": "panel upgrade cost glendale az",
+    "cluster": "panels",
+    "intent": "Commercial",
+    "est_difficulty": "Medium",
+    "opportunity": "High",
+    "search_volume": null,
+    "difficulty_score": null,
+    "current_position": null,
+    "current_ranking": "not observed in returned results",
+    "serp_features": null,
+    "estimate_basis": "WebSearch result mix",
+    "recommended_action": "Publish cost guide using owner-confirmed ranges",
+    "target_url": null,
+    "target_page": "gap",
+    "coverage": "Gap: only an \"it depends\" FAQ answer"
+   },
+   {
+    "keyword": "federal pacific panel replacement sun city az",
+    "cluster": "panels",
+    "intent": "Commercial",
+    "est_difficulty": "Low-Medium",
+    "opportunity": "High",
+    "search_volume": null,
+    "difficulty_score": null,
+    "current_position": null,
+    "current_ranking": "not observed in returned results",
+    "serp_features": null,
+    "estimate_basis": "WebSearch result mix",
+    "recommended_action": "Create page if the service is offered (TO CONFIRM)",
+    "target_url": null,
+    "target_page": "gap",
+    "coverage": "Gap: no FPE or Zinsco mention in the crawled prerendered pages"
+   },
+   {
+    "keyword": "ev charger installation glendale az",
+    "cluster": "ev",
+    "intent": "Transactional",
+    "est_difficulty": "Medium-High",
+    "opportunity": "High",
+    "search_volume": null,
+    "difficulty_score": null,
+    "current_position": null,
+    "current_ranking": "not observed in returned results",
+    "serp_features": null,
+    "estimate_basis": "WebSearch result mix",
+    "recommended_action": "Add attic-run example, load calculation, APS rebate note (verify first)",
+    "target_url": "https://fourwallselectric.com/ev-charger-installation/",
+    "target_page": "/ev-charger-installation/",
+    "coverage": "Covered"
+   },
+   {
+    "keyword": "ev charger installation peoria az",
+    "cluster": "ev",
+    "intent": "Transactional",
+    "est_difficulty": "Medium",
+    "opportunity": "Medium",
+    "search_volume": null,
+    "difficulty_score": null,
+    "current_position": null,
+    "current_ranking": "not observed in returned results",
+    "serp_features": null,
+    "estimate_basis": "WebSearch result mix",
+    "recommended_action": "Link the Peoria page to the EV page with a local example",
+    "target_url": "https://fourwallselectric.com/ev-charger-installation/",
+    "target_page": "/ev-charger-installation/",
+    "coverage": "Partial (city FAQ only)"
+   },
+   {
+    "keyword": "why does my breaker keep tripping in summer arizona",
+    "cluster": "troubleshooting",
+    "intent": "Informational",
+    "est_difficulty": "Medium",
+    "opportunity": "Medium",
+    "search_volume": null,
+    "difficulty_score": null,
+    "current_position": null,
+    "current_ranking": "not observed in returned results",
+    "serp_features": null,
+    "estimate_basis": "WebSearch result mix",
+    "recommended_action": "Publish guide linking to /electrical-repair/",
+    "target_url": null,
+    "target_page": "gap",
+    "coverage": "Partial: FAQ and symptom lists only"
+   },
+   {
+    "keyword": "electrician service call fee phoenix az",
+    "cluster": "pricing",
+    "intent": "Commercial",
+    "est_difficulty": "Medium",
+    "opportunity": "Medium",
+    "search_volume": null,
+    "difficulty_score": null,
+    "current_position": null,
+    "current_ranking": "not observed in returned results",
+    "serp_features": null,
+    "estimate_basis": "WebSearch result mix",
+    "recommended_action": "Explain what the $189 diagnostic includes on a pricing section",
+    "target_url": "https://fourwallselectric.com/electrical-repair/",
+    "target_page": "/electrical-repair/",
+    "coverage": "Partial: $189 stated in FAQs"
+   },
+   {
+    "keyword": "hot tub wiring electrician glendale az",
+    "cluster": "pool-spa",
+    "intent": "Transactional",
+    "est_difficulty": "Medium",
+    "opportunity": "Medium",
+    "search_volume": null,
+    "difficulty_score": null,
+    "current_position": null,
+    "current_ranking": "not observed in returned results",
+    "serp_features": null,
+    "estimate_basis": "WebSearch result mix",
+    "recommended_action": "Add 240V/GFCI/disconnect and permit guidance",
+    "target_url": "https://fourwallselectric.com/pool-spa-electrical/",
+    "target_page": "/pool-spa-electrical/",
+    "coverage": "Covered"
+   },
+   {
+    "keyword": "whole home rewiring glendale az",
+    "cluster": "wiring",
+    "intent": "Commercial",
+    "est_difficulty": "Medium",
+    "opportunity": "Medium",
+    "search_volume": null,
+    "difficulty_score": null,
+    "current_position": null,
+    "current_ranking": "not checked",
+    "serp_features": null,
+    "estimate_basis": "inferred, query not searched",
+    "recommended_action": "Add scope and timeline detail",
+    "target_url": "https://fourwallselectric.com/whole-home-rewiring/",
+    "target_page": "/whole-home-rewiring/",
+    "coverage": "Covered"
+   },
+   {
+    "keyword": "aluminum wiring repair glendale az",
+    "cluster": "wiring",
+    "intent": "Commercial",
+    "est_difficulty": "Low-Medium",
+    "opportunity": "Medium",
+    "search_volume": null,
+    "difficulty_score": null,
+    "current_position": null,
+    "current_ranking": "not checked",
+    "serp_features": null,
+    "estimate_basis": "inferred, query not searched",
+    "recommended_action": "Expand section; consider own page",
+    "target_url": "https://fourwallselectric.com/whole-home-rewiring/",
+    "target_page": "/whole-home-rewiring/",
+    "coverage": "Partial: short section on rewiring page"
+   },
+   {
+    "keyword": "ceiling fan installation glendale az",
+    "cluster": "lighting",
+    "intent": "Transactional",
+    "est_difficulty": "Medium",
+    "opportunity": "Medium",
+    "search_volume": null,
+    "difficulty_score": null,
+    "current_position": null,
+    "current_ranking": "not checked",
+    "serp_features": null,
+    "estimate_basis": "inferred, query not searched",
+    "recommended_action": "Keep",
+    "target_url": "https://fourwallselectric.com/lighting-ceiling-fans/",
+    "target_page": "/lighting-ceiling-fans/",
+    "coverage": "Covered"
+   },
+   {
+    "keyword": "recessed lighting installation glendale az",
+    "cluster": "lighting",
+    "intent": "Transactional",
+    "est_difficulty": "Medium",
+    "opportunity": "Medium",
+    "search_volume": null,
+    "difficulty_score": null,
+    "current_position": null,
+    "current_ranking": "not checked",
+    "serp_features": null,
+    "estimate_basis": "inferred, query not searched",
+    "recommended_action": "Add recessed lighting section and heading",
+    "target_url": "https://fourwallselectric.com/lighting-ceiling-fans/",
+    "target_page": "/lighting-ceiling-fans/",
+    "coverage": "Partial: title and H1 target ceiling fans only"
+   },
+   {
+    "keyword": "whole house surge protector installation glendale az",
+    "cluster": "protection",
+    "intent": "Transactional",
+    "est_difficulty": "Low-Medium",
+    "opportunity": "Medium",
+    "search_volume": null,
+    "difficulty_score": null,
+    "current_position": null,
+    "current_ranking": "not checked",
+    "serp_features": null,
+    "estimate_basis": "inferred, query not searched",
+    "recommended_action": "Keep",
+    "target_url": "https://fourwallselectric.com/whole-home-surge-protection/",
+    "target_page": "/whole-home-surge-protection/",
+    "coverage": "Covered"
+   },
+   {
+    "keyword": "gfci outlet installation glendale az",
+    "cluster": "outlets",
+    "intent": "Transactional",
+    "est_difficulty": "Low-Medium",
+    "opportunity": "Low",
+    "search_volume": null,
+    "difficulty_score": null,
+    "current_position": null,
+    "current_ranking": "not checked",
+    "serp_features": null,
+    "estimate_basis": "inferred, query not searched",
+    "recommended_action": "Add switch and new-outlet headings",
+    "target_url": "https://fourwallselectric.com/outlets-switches/",
+    "target_page": "/outlets-switches/",
+    "coverage": "Covered; switch and outlet intent is secondary"
+   },
+   {
+    "keyword": "30 amp rv outlet installation glendale az",
+    "cluster": "outlets",
+    "intent": "Transactional",
+    "est_difficulty": "Low",
+    "opportunity": "Medium",
+    "search_volume": null,
+    "difficulty_score": null,
+    "current_position": null,
+    "current_ranking": "not checked",
+    "serp_features": null,
+    "estimate_basis": "inferred, query not searched",
+    "recommended_action": "Add section if offered (TO CONFIRM)",
+    "target_url": null,
+    "target_page": "gap",
+    "coverage": "Gap: appears only inside a customer review"
+   },
+   {
+    "keyword": "home inspection electrical repairs glendale az",
+    "cluster": "real-estate",
+    "intent": "Transactional",
+    "est_difficulty": "Low-Medium",
+    "opportunity": "Medium",
+    "search_volume": null,
+    "difficulty_score": null,
+    "current_position": null,
+    "current_ranking": "not checked",
+    "serp_features": null,
+    "estimate_basis": "inferred, query not searched",
+    "recommended_action": "Add turnaround and report-to-quote process (TO CONFIRM)",
+    "target_url": "https://fourwallselectric.com/real-estate-electrical-repairs/",
+    "target_page": "/real-estate-electrical-repairs/",
+    "coverage": "Covered"
+   }
+  ]
+ },
+ "paa_and_questions": {
+  "data_source": "question-mining fallback (live Google PAA not visible; questions inferred from WebSearch topics and site FAQs)",
+  "items": [
+   {
+    "question": "How much does a panel upgrade cost in Glendale?",
+    "source_type": "inferred_question",
+    "intent": "Commercial",
+    "funnel_stage": "BOFU",
+    "answered_on_site": "partial",
+    "target_url": "https://fourwallselectric.com/electrical-panel-upgrades/",
+    "serp_format": "cost table with factors"
+   },
+   {
+    "question": "Why does my breaker keep tripping in summer?",
+    "source_type": "inferred_question",
+    "intent": "Informational",
+    "funnel_stage": "TOFU",
+    "answered_on_site": "partial",
+    "target_url": "https://fourwallselectric.com/electrical-repair/",
+    "serp_format": "causes list plus when to call"
+   },
+   {
+    "question": "How much is an electrician service call in Phoenix?",
+    "source_type": "inferred_question",
+    "intent": "Commercial",
+    "funnel_stage": "BOFU",
+    "answered_on_site": "yes",
+    "target_url": "https://fourwallselectric.com/electrical-repair/",
+    "serp_format": "direct answer"
+   },
+   {
+    "question": "Do I need a permit for a panel upgrade in Glendale or Sun City?",
+    "source_type": "inferred_question",
+    "intent": "Informational",
+    "funnel_stage": "MOFU",
+    "answered_on_site": "no",
+    "target_url": null,
+    "serp_format": "short answer by jurisdiction (TO CONFIRM)"
+   },
+   {
+    "question": "Are Federal Pacific or Zinsco panels safe?",
+    "source_type": "inferred_question",
+    "intent": "Informational",
+    "funnel_stage": "MOFU",
+    "answered_on_site": "no",
+    "target_url": null,
+    "serp_format": "identification guide"
+   },
+   {
+    "question": "Do I need a panel upgrade to install an EV charger?",
+    "source_type": "inferred_question",
+    "intent": "Commercial",
+    "funnel_stage": "MOFU",
+    "answered_on_site": "yes",
+    "target_url": "https://fourwallselectric.com/ev-charger-installation/",
+    "serp_format": "direct answer plus load-calc steps"
+   },
+   {
+    "question": "Does APS offer a rebate for a home EV charger?",
+    "source_type": "inferred_question",
+    "intent": "Informational",
+    "funnel_stage": "MOFU",
+    "answered_on_site": "no",
+    "target_url": null,
+    "serp_format": "dated answer with APS source"
+   },
+   {
+    "question": "What breaker and disconnect does a hot tub need?",
+    "source_type": "inferred_question",
+    "intent": "Informational",
+    "funnel_stage": "MOFU",
+    "answered_on_site": "partial",
+    "target_url": "https://fourwallselectric.com/pool-spa-electrical/",
+    "serp_format": "specification list"
+   },
+   {
+    "question": "Do I need a permit to wire a hot tub in Arizona?",
+    "source_type": "inferred_question",
+    "intent": "Informational",
+    "funnel_stage": "MOFU",
+    "answered_on_site": "no",
+    "target_url": null,
+    "serp_format": "short answer (TO CONFIRM)"
+   },
+   {
+    "question": "How do I verify an Arizona electrician license?",
+    "source_type": "inferred_question",
+    "intent": "Informational",
+    "funnel_stage": "MOFU",
+    "answered_on_site": "yes",
+    "target_url": "https://fourwallselectric.com/blog/trusted-electrician-glendale-az/",
+    "serp_format": "steps with ROC lookup"
+   }
+  ]
+ },
+ "competitor_comparison": {
+  "selection_method": "Organic businesses returned by WebSearch (US-only, not Google local pack) for core Glendale queries; directories and lead-gen pages excluded. parkerandsons.com and mrelectric.com could not be fetched (not in the session allowed network domains), so cells rest on result URLs, titles and search summaries only. \"Not observed\" does not mean absent.",
+  "competitors": [
+   {
+    "name": "Mr. Electric (Phoenix Metro)",
+    "url": "https://mrelectric.com/phoenix-metro/geo/glendale",
+    "type": "franchise"
+   },
+   {
+    "name": "Parker & Sons",
+    "url": "https://parkerandsons.com/electrician-glendale-az",
+    "type": "multi-trade regional"
+   },
+   {
+    "name": "Sun Valley Electrical (Glendale)",
+    "url": "https://lantern.llc/b/sun-valley-electrical-glendale/book",
+    "type": "local electrician, third-party listings only"
+   }
+  ],
+  "dimensions": [
+   {
+    "dimension": "Local landing pages",
+    "target": "9 city pages, 71-92% shared sentences",
+    "Mr. Electric": "Glendale page plus many city EV pages (templated per search summary)",
+    "Parker & Sons": "Glendale electrician page",
+    "Sun Valley Electrical": "not observed"
+   },
+   {
+    "dimension": "Service depth",
+    "target": "11 service pages sharing template blocks",
+    "Mr. Electric": "panel, breaker replacement and EVSE pages",
+    "Parker & Sons": "not observed",
+    "Sun Valley Electrical": "panel, EV, generator, new construction"
+   },
+   {
+    "dimension": "Educational content",
+    "target": "2 blog posts, both local-intent",
+    "Mr. Electric": "summer breaker-trip blog (another market)",
+    "Parker & Sons": "Arizona breaker-trip and power-outage posts",
+    "Sun Valley Electrical": "not observed"
+   },
+   {
+    "dimension": "Review proof",
+    "target": "claims 5.0 Google rating",
+    "Mr. Electric": "not observed",
+    "Parker & Sons": "not observed",
+    "Sun Valley Electrical": "4.9 (271) as listed on Lantern, unverified"
+   },
+   {
+    "dimension": "Pricing clarity",
+    "target": "$189 diagnostic credited to repair",
+    "Mr. Electric": "cites national panel cost range",
+    "Parker & Sons": "not observed",
+    "Sun Valley Electrical": "not observed"
+   },
+   {
+    "dimension": "Schema / tools / assets",
+    "target": "Electrician, Service, FAQPage JSON-LD; thin /our-work/",
+    "Mr. Electric": "not checked",
+    "Parker & Sons": "not checked",
+    "Sun Valley Electrical": "not checked"
+   }
+  ]
+ },
+ "content_gaps": [
+  {
+   "topic": "Panel upgrade cost, process and permits",
+   "gap_type": "informational/commercial",
+   "funnel_stage": "MOFU",
+   "competitors_covering": [
+    "Mr. Electric",
+    "cost directories"
+   ],
+   "site_coverage": "partial",
+   "recommendation": "Cost guide with owner-confirmed ranges; link to panel page",
+   "recommended_format": "Guide",
+   "why_it_matters": "Site coverage: partial",
+   "priority": "High",
+   "effort": "Medium"
+  },
+  {
+   "topic": "Federal Pacific / Zinsco panels in older Sun City homes",
+   "gap_type": "service",
+   "funnel_stage": "MOFU",
+   "competitors_covering": [
+    "regional HVAC/electrical contractor blogs"
+   ],
+   "site_coverage": "none",
+   "recommendation": "If offered (TO CONFIRM), one page with identification photos from real jobs",
+   "recommended_format": "Service page",
+   "why_it_matters": "Site coverage: none",
+   "priority": "High",
+   "effort": "Medium"
+  },
+  {
+   "topic": "Project proof with location and scope",
+   "gap_type": "trust",
+   "funnel_stage": "BOFU",
+   "competitors_covering": [],
+   "site_coverage": "thin: /our-work/ 152 raw words",
+   "recommendation": "Add captioned projects (panel, EV attic run, rewiring) and link from city pages",
+   "recommended_format": "Case studies",
+   "why_it_matters": "Site coverage: thin: /our-work/ 152 raw words",
+   "priority": "High",
+   "effort": "Medium"
+  },
+  {
+   "topic": "Summer breaker trips and AC circuits",
+   "gap_type": "informational",
+   "funnel_stage": "TOFU",
+   "competitors_covering": [
+    "Parker & Sons",
+    "Mr. Electric"
+   ],
+   "site_coverage": "partial",
+   "recommendation": "Arizona-specific guide linking to repair and dedicated circuits",
+   "recommended_format": "Blog guide",
+   "why_it_matters": "Site coverage: partial",
+   "priority": "Medium",
+   "effort": "Low"
+  },
+  {
+   "topic": "EV charging: APS rebate, load calculation, permit",
+   "gap_type": "informational",
+   "funnel_stage": "MOFU",
+   "competitors_covering": [
+    "Mr. Electric (permit note)"
+   ],
+   "site_coverage": "partial",
+   "recommendation": "Add to EV page; verify APS terms at source and date them",
+   "recommended_format": "Page section",
+   "why_it_matters": "Site coverage: partial",
+   "priority": "Medium",
+   "effort": "Low"
+  },
+  {
+   "topic": "Hot tub wiring specification and permit",
+   "gap_type": "informational",
+   "funnel_stage": "MOFU",
+   "competitors_covering": [
+    "national cost sites"
+   ],
+   "site_coverage": "partial",
+   "recommendation": "Add to pool/spa page",
+   "recommended_format": "Page section",
+   "why_it_matters": "Site coverage: partial",
+   "priority": "Medium",
+   "effort": "Low"
+  },
+  {
+   "topic": "Generator hookup / interlock / installation",
+   "gap_type": "service",
+   "funnel_stage": "BOFU",
+   "competitors_covering": [
+    "Sun Valley Electrical",
+    "Mister Sparky"
+   ],
+   "site_coverage": "none",
+   "recommendation": "Only if offered (TO CONFIRM)",
+   "recommended_format": "Service page",
+   "why_it_matters": "Site coverage: none",
+   "priority": "Medium",
+   "effort": "Medium"
+  },
+  {
+   "topic": "RV / 30-50 amp outlet",
+   "gap_type": "service",
+   "funnel_stage": "BOFU",
+   "competitors_covering": [],
+   "site_coverage": "review mention only",
+   "recommendation": "Section on dedicated circuits if offered (TO CONFIRM)",
+   "recommended_format": "Page section",
+   "why_it_matters": "Site coverage: review mention only",
+   "priority": "Low",
+   "effort": "Low"
+  },
+  {
+   "topic": "Nearby towns (Sun City West, Youngtown, El Mirage, Litchfield Park)",
+   "gap_type": "local",
+   "funnel_stage": "BOFU",
+   "competitors_covering": [
+    "Mr. Electric"
+   ],
+   "site_coverage": "none",
+   "recommendation": "Do not add more templated city pages; differentiate existing nine first",
+   "recommended_format": "Deferred",
+   "why_it_matters": "Site coverage: none",
+   "priority": "Low",
+   "effort": "High"
+  }
+ ],
+ "ai_readiness": {
+  "summary": "All search and AI crawlers are allowed in robots.txt, every page is prerendered so crawlers get the full text, and llms.txt and llms-full.txt are present and match the site. Weak points: the /ai-info/ page gives AI assistants instructions (an integrity risk), directory listings contradict the site's address and hours, there are few short self-contained answers, and blog posts have no dates or named author.",
+  "score": 56,
+  "citability_score": 55,
+  "agentic_fraction": "Estimated 2/3 mobile, 3/3 desktop (Lighthouse not available)",
+  "llms_txt": "Present (llms.txt 3.7 KB and llms-full.txt); facts match the site",
+  "crawlers": {
+   "GPTBot": "Allowed",
+   "ClaudeBot": "Allowed",
+   "ChatGPT-User": "Allowed",
+   "CCBot": "Allowed",
+   "Bytespider": "Allowed",
+   "Googlebot": "Allowed",
+   "Bingbot": "Allowed"
+  }
+ },
+ "assistant_visibility": {
+  "method": "Search & Entity Grounding Check (WebSearch Proxy)",
+  "tested_date": "2026-12-31",
+  "recheck_date": "2027-01-30",
+  "disclaimer": "Point-in-time WebSearch check (US). LLM and search answers are non-deterministic and vary by model, session and location. This is directional evidence, not a ranking metric or a measurement of any assistant. Result text was summarized from search snippets.",
+  "queries": [
+   {
+    "query": "Four Walls Electric Glendale AZ",
+    "query_type": "Brand",
+    "appeared": true,
+    "domain_cited": true,
+    "sources_cited": [
+     "local.yahoo.com",
+     "yelp.com/biz/four-walls-electric-glendale",
+     "buildzoom.com/contractor/four-walls-electric-llc",
+     "602electric.com",
+     "fourwallselectric.com/electrical-panel-upgrades/",
+     "fourwallselectric.com/pool-spa-electrical/",
+     "bizprofile.net",
+     "fourwallselectric.com/lighting-ceiling-fans/",
+     "fourwallselectric.com/whole-home-surge-protection/",
+     "www.fourwallselectric.com"
+    ],
+    "factual_errors": "Listings show a street address the site does not publish; the state-filing aggregator shows a different one; listings mention emergency service and free estimates, which the site does not offer in those words."
+   },
+   {
+    "query": "electrician Glendale AZ",
+    "query_type": "Category",
+    "appeared": false,
+    "domain_cited": false,
+    "sources_cited": [
+     "mistersparky.com",
+     "expressairandelectric.com",
+     "glendaleazelectrician.com",
+     "orangegatorelectric.com",
+     "domecoelectric.com",
+     "javielectric.com",
+     "expertise.com",
+     "sunvalleyelectricalllc.com",
+     "streamlineelectricalllc.com",
+     "nextlevelelec.com"
+    ],
+    "factual_errors": "None observed (brand absent)"
+   },
+   {
+    "query": "panel upgrade Glendale AZ",
+    "query_type": "Use-Case",
+    "appeared": true,
+    "domain_cited": true,
+    "sources_cited": [
+     "resarizona.com",
+     "cbrothers.com",
+     "4sonselectrical.com",
+     "fourwallselectric.com/electrical-panel-upgrades/",
+     "domecoelectric.com",
+     "sunvalleyelectricalllc.com",
+     "serviceagent.ai",
+     "jpelectric.biz",
+     "phxazelectrician.com"
+    ],
+    "factual_errors": "None observed"
+   },
+   {
+    "query": "EV charger installation Glendale AZ",
+    "query_type": "Use-Case",
+    "appeared": false,
+    "domain_cited": false,
+    "sources_cited": [
+     "cbrothers.com",
+     "connectelectricsolutions.com",
+     "drvoltelectric.com",
+     "jenoselectricllc.com",
+     "onewayelectric.com",
+     "nextlevelelec.com",
+     "justrightphx.com",
+     "chargehomesolutions.com",
+     "phxazelectrician.com"
+    ],
+    "factual_errors": "None observed (brand absent)"
+   },
+   {
+    "query": "Jason Walls electrician",
+    "query_type": "Brand",
+    "appeared": true,
+    "domain_cited": true,
+    "sources_cited": [
+     "zoominfo.com (namesake, Australia)",
+     "x.com/walls_jason1 (namesake, Kentucky)",
+     "evchargeright.com (namesake, Kentucky)",
+     "fourwallselectric.com/electrician-surprise-az/",
+     "fourwallselectric.com/electrician-peoria-az/",
+     "fourwallselectric.com/electrician-sun-city-az/"
+    ],
+    "factual_errors": "Namesake ambiguity: at least three electricians named Jason Walls (Arizona, Kentucky, Australia). No false fact about the Arizona owner observed."
+   },
+   {
+    "query": "Four Walls Electric reviews BBB Yelp ROC 359404",
+    "query_type": "Brand",
+    "appeared": true,
+    "domain_cited": true,
+    "sources_cited": [
+     "yelp.com",
+     "nextdoor.com/pages/four-walls-electric-llc-glendale-az/",
+     "buildzoom.com",
+     "602electric.com",
+     "www.fourwallselectric.com",
+     "fourwallselectric.com (service and city pages)"
+    ],
+    "factual_errors": "602electric shows 5 stars from 23 reviews (directory figure, not verified); no BBB profile surfaced."
+   }
+  ],
+  "summary": {
+   "appeared": "4/6",
+   "domain_cited": "4/6",
+   "unbranded_appeared": "1/3"
+  }
+ },
+ "offsite_entity": {
+  "canonical_name": "Four Walls Electric LLC",
+  "alternate_names": [
+   "Four Walls Electric",
+   "Four Walls"
+  ],
+  "profiles": [
+   {
+    "platform": "Google Business Profile",
+    "url": "https://share.google/irUPjsYdrE3FLVvr5",
+    "links_to_site": "unknown",
+    "name_match": "unknown",
+    "facts_status": "not verified",
+    "notes": "Declared in sameAs. No profile surfaced in any WebSearch result. A share.google short link is not a stable profile identifier. Site claims 5.0 Google Rating; not verified."
+   },
+   {
+    "platform": "Facebook",
+    "url": "https://www.facebook.com/profile.php?id=61577646056153",
+    "links_to_site": "unknown",
+    "name_match": "unknown",
+    "facts_status": "conflict on site",
+    "notes": "Did not surface in search. llms-full.txt gives a different URL, /fourwallselectric/."
+   },
+   {
+    "platform": "Instagram",
+    "url": "https://www.instagram.com/fourwallselectric/",
+    "links_to_site": "unknown",
+    "name_match": "unknown",
+    "facts_status": "not verified",
+    "notes": "Declared in sameAs and llms-full.txt; did not surface in search."
+   },
+   {
+    "platform": "BBB",
+    "url": null,
+    "links_to_site": null,
+    "name_match": null,
+    "facts_status": "no listing surfaced",
+    "notes": "Absence from search does not prove no listing exists."
+   },
+   {
+    "platform": "Yelp",
+    "url": "https://www.yelp.com/biz/four-walls-electric-glendale",
+    "links_to_site": "unknown",
+    "name_match": "yes",
+    "facts_status": "conflicts",
+    "notes": "Unclaimed. Snippet: 3820 W Happy Valley Rd; weekdays 7-5 and Saturday 8-3 (site: Mon-Fri only)."
+   },
+   {
+    "platform": "Arizona ROC record",
+    "url": "https://roc.az.gov/",
+    "links_to_site": "n/a",
+    "name_match": "yes",
+    "facts_status": "consistent (secondhand)",
+    "notes": "ROC site record not retrieved. BuildZoom shows #359404 Active, Specialty Dual."
+   },
+   {
+    "platform": "Housecall Pro",
+    "url": "https://book.housecallpro.com/book/Four-Walls-Electric-LLC/f3192ed0215949ab9cdce9b1f65fe43b?v2=true",
+    "links_to_site": "unknown",
+    "name_match": "yes (URL slug only)",
+    "facts_status": "not verified",
+    "notes": "Host blocked; no search result."
+   },
+   {
+    "platform": "BuildZoom",
+    "url": "https://www.buildzoom.com/contractor/four-walls-electric-llc",
+    "links_to_site": "unknown",
+    "name_match": "yes",
+    "facts_status": "address differs from site",
+    "notes": "Active licence; suite-numbered Happy Valley Rd address; no reviews there."
+   },
+   {
+    "platform": "602electric",
+    "url": "https://602electric.com/electricians/four-walls-electric-llc-az/",
+    "links_to_site": "unknown",
+    "name_match": "yes",
+    "facts_status": "conflicts",
+    "notes": "Snippet: free estimates, emergency services; 5 stars / 23 reviews."
+   },
+   {
+    "platform": "Nextdoor",
+    "url": "https://nextdoor.com/pages/four-walls-electric-llc-glendale-az/",
+    "links_to_site": "unknown",
+    "name_match": "yes",
+    "facts_status": "phone consistent",
+    "notes": "Hours not seen."
+   },
+   {
+    "platform": "BizProfile (state filing aggregator)",
+    "url": "https://www.bizprofile.net/az/glendale/four-walls-electric-llc",
+    "links_to_site": "unknown",
+    "name_match": "yes",
+    "facts_status": "address differs",
+    "notes": "Different 85310 street address (not repeated here); formation date 2024-12-10."
+   }
+  ],
+  "fact_contradictions": [
+   "Address: site publishes only Glendale, AZ 85310; Yelp and BuildZoom show a suite-numbered W Happy Valley Rd address; the state-filing aggregator shows a different street address.",
+   "Hours: site and llms-full.txt say Monday-Friday only (llms-full: closed weekends); Yelp snippet shows Saturday 8:00-15:00.",
+   "Offers: 602electric snippet says free estimates and emergency service; site states a $189 diagnostic and no 24/7 service.",
+   "On site: home process step 'Free Consultation' next to a $189 Service Call & Diagnostic, with no explanation of which is free.",
+   "On site: Facebook URL in llms-full.txt (/fourwallselectric/) differs from sameAs and footer (profile.php?id=61577646056153).",
+   "On site: '8+ Years Exp.' tile is unlabelled; About says roughly eight years in the industry BEFORE starting the company; aggregator shows formation 2024-12-10."
+  ]
+ },
+ "fix_kit": {
+  "fixes_dir": "fixes/",
+  "unconfirmed_facts": [
+   "TO CONFIRM: BlogPosting datePublished/dateModified, post images and human author",
+   "TO CONFIRM: Google review count behind the '5.0 Google Rating'",
+   "TO CONFIRM: Jason Walls is treated as founder based on About text; confirm",
+   "TO CONFIRM: Ownership of the Facebook and Instagram profiles (linked from the site; not fetched)",
+   "TO CONFIRM: Panel brands and price ranges for the panel-upgrade and EV pages",
+   "TO CONFIRM: ROC #359404 status at the Arizona ROC (only the site claim was checked)",
+   "TO CONFIRM: The W Happy Valley Rd suite address and Saturday hours shown on Yelp/BuildZoom",
+   "TO CONFIRM: The owner photo used as image in fixes/01 is a genuine, unedited photo",
+   "TO CONFIRM: Whether estimates are ever free, or always the $189 diagnostic credited toward the repair",
+   "TO CONFIRM: Whether the 12 images with AI-generation metadata (incl. the owner portrait) were generated or only edited",
+   "TO CONFIRM: Which Google Business Profile the share.google/irUPjsYdrE3FLVvr5 link resolves to (not fetchable here); replace with the stable Maps CID URL once confirmed",
+   "TO CONFIRM: foundingDate (none published; \"8+ Years Exp.\" is the owner's experience, not company age)",
+   "TO CONFIRM: priceRange",
+   "TO CONFIRM: streetAddress and geo (not shown; do not add for a service-area business unless the owner wants it public)"
+  ],
+  "files": [
+   {
+    "filename": "01-organization-schema.jsonld",
+    "type": "jsonld",
+    "title": "One merged business entity (Electrician) + WebSite",
+    "target": "Site-wide head (replaces the Electrician + Organization nodes)",
+    "impact": "Medium",
+    "effort": "Low",
+    "ready_to_paste": false,
+    "has_placeholders": true
+   },
+   {
+    "filename": "02-page-schema.jsonld",
+    "type": "jsonld",
+    "title": "Town page WebPage + Service + corrected BreadcrumbList (Peoria example)",
+    "target": "Each town page head",
+    "impact": "Medium",
+    "effort": "Low",
+    "ready_to_paste": false,
+    "has_placeholders": true
+   },
+   {
+    "filename": "03-about-page-schema.jsonld",
+    "type": "jsonld",
+    "title": "About page AboutPage + Person (Jason Walls)",
+    "target": "/about/ head",
+    "impact": "Low",
+    "effort": "Low",
+    "ready_to_paste": false,
+    "has_placeholders": true
+   },
+   {
+    "filename": "04-titles-and-descriptions.csv",
+    "type": "csv",
+    "title": "Title and meta description rewrites (15 rows)",
+    "target": "Page SEO settings",
+    "impact": "Medium",
+    "effort": "Low",
+    "ready_to_paste": false,
+    "has_placeholders": true
+   },
+   {
+    "filename": "05-copy-and-offsite.md",
+    "type": "md",
+    "title": "Copy fixes, /ai-info/ clean-up, directory corrections",
+    "target": "Site copy + GBP/directories",
+    "impact": "High",
+    "effort": "Medium",
+    "ready_to_paste": false,
+    "has_placeholders": true
+   },
+   {
+    "filename": "README.md",
+    "type": "md",
+    "title": "Deployment checklist and TO CONFIRM list",
+    "target": "-",
+    "impact": "-",
+    "effort": "Low",
+    "ready_to_paste": false,
+    "has_placeholders": true
+   }
+  ]
+ },
+ "supplementary": {
+  "local": {
+   "score": 52,
+   "what_works": [
+    "Phone (602) 653-9173 is the only phone found on the prerendered pages; name, email and ROC number are consistent in HTML, schema and llms.txt",
+    "Electrician subtype with telephone, hours, address locality/region/postcode and ROC identifier",
+    "ROC #359404 (CR-11) shown prominently",
+    "Service-area model is clear: 9 named cities, about 30 miles from 85310, trip charges stated",
+    "11 dedicated service pages including same-day; city pages linked site-wide",
+    "Transparent $189 diagnostic fee and 2-year workmanship warranty",
+    "Detailed customer testimonials; no self-serving rating markup",
+    "Carefree page shows how localised copy can be done"
+   ],
+   "findings": [
+    {
+     "title": "Google Business Profile and citations could not be verified",
+     "severity": "High",
+     "description": "The only Google signal is https://share.google/irUPjsYdrE3FLVvr5 (schema sameAs, on-site link). share.google, Yelp, BBB, Bing and DuckDuckGo did not resolve in this sandbox and WebSearch was not available to this agent. Category, service area, hours, review count, rating and listing NAP are unknown. This is not evidence that listings are missing.",
+     "recommendation": "Owner to check the profile: primary category Electrician; only relevant secondary categories; service-area business with address hidden; phone (602) 653-9173; hours Mon-Fri 7-17; website link; services list; real job photos. Then search and claim Yelp, BBB, Angi, Nextdoor, Bing Places, Apple Business Connect and check the ROC record for matching name and phone. Allow those hosts in the session network settings to re-run the citation check.",
+     "effort": "Medium",
+     "surface": "Off-Site Accounts",
+     "verify_check": "Each listing shows the same name and phone; GBP dashboard shows Verified."
+    },
+    {
+     "title": "City pages are mostly one template (doorway risk)",
+     "severity": "High",
+     "description": "9 city pages, main content with nav/footer and the testimonial block removed: 857-1,055 words, of which lines not found on any other city page (city name normalised) are 6% (North Phoenix), 10% (Peoria, Surprise), 12% (Scottsdale, Cave Creek), 15% (Phoenix), 19% (Sun City), 34% (Glendale), 41% (Carefree). Each also carries the same 1,240-word testimonial block. None shows a city-tied project or photo caption. Carefree is the best model (lot types, casitas, trip-charge note).",
+     "recommendation": "Rewrite each page with verifiable local proof: real jobs in that city with photos, reviews from customers there (only if the city is known), permit office and utility (TO CONFIRM per address), housing stock facts, travel/trip-charge terms. Start with Glendale, Peoria, North Phoenix. Consolidate or hold pages for cities with no real work to show.",
+     "effort": "High",
+     "surface": "Codebase/CMS",
+     "verify_check": "Swap the city name between two pages; the text should no longer read correctly."
+    },
+    {
+     "title": "Same 35 testimonials repeated on 24 pages, without date, source link or count",
+     "severity": "High",
+     "description": "home.raw.html has 35 'Verified Customer' testimonials under 'Google Reviews'; the full block is on 24 of the prerendered pages, including all 9 city and 10 core service pages. No dates, no link to the source review, no explanation of 'Verified'. '5.0 Google Rating' has no review count. Their match to the Google profile was not verified.",
+     "recommendation": "Show a few relevant, verbatim reviews per page, each with date and a link to the Google profile; put the full set on one page. Show the count beside 5.0 (TO CONFIRM). Drop 'Verified Customer' unless there is a real verification step.",
+     "effort": "Medium",
+     "surface": "Codebase/CMS",
+     "verify_check": "Compare every quoted review with the Google profile; block appears in full on one URL only."
+    },
+    {
+     "title": "No review request or review-reading path on the site",
+     "severity": "Medium",
+     "description": "No writereview, g.page or Google Maps profile link found in rendered pages; only the share.google social link. Review velocity and owner-response rate are unknown.",
+     "recommendation": "Add the GBP review link to invoices and post-job texts (Housecall Pro follow-up, TO CONFIRM feature in use). Ask every customer, without filtering by sentiment or offering incentives. Aim for a steady weekly cadence and reply to every review. Do not solicit Yelp reviews (against Yelp policy).",
+     "effort": "Low",
+     "surface": "Off-Site Accounts",
+     "verify_check": "New Google reviews appear monthly and each has a reply."
+    },
+    {
+     "title": "Map embeds appear hand-built and show no business profile",
+     "severity": "Medium",
+     "description": "All map iframes (home, about, 9 city pages in rendered DOM) use identical coordinates, the same id 0x872b4e6e3b4a4b4b:0x0 and timestamp 1700000000000; only the place label changes. This pattern looks placeholder, not a Google-generated share embed. Rendering not verified (google.com blocked). Maps are absent from prerendered HTML.",
+     "recommendation": "Replace with the embed copied from Google Maps for the business profile (service-area view), and check each map renders.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "Map loads and shows Four Walls Electric, not a blank or generic area."
+    },
+    {
+     "title": "'View All Service Areas' links to a 404 page that returns 200",
+     "severity": "Medium",
+     "description": "/service-areas/ serves '404 Oops! Page not found' (service-areas.raw.html) with HTTP 200, homepage title and canonical to /. Linked from contact and service pages. Not in sitemap.",
+     "recommendation": "Build a real service-area hub listing the 9 cities, the approx. 30-mile radius from 85310 and trip-charge terms; return real 404 for unknown URLs.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "curl -I of a random URL returns 404; /service-areas/ returns the hub with its own title."
+    },
+    {
+     "title": "Urgency and 'free' wording conflicts with stated terms",
+     "severity": "Medium",
+     "description": "Same-day page H1 is 'Electrical Problem? We Fix It Today.' while other copy says same-day or next-day 'based on availability' and /ai-info/ says not to claim guaranteed same-day. 'GET A FREE QUOTE' and process step 'Free Consultation' sit beside a $189 Service Call & Diagnostic. Hours are Mon-Fri 7-17 with no statement about after-hours calls.",
+     "recommendation": "Use 'Same-day or next-day service when available'. State what is free (e.g. project estimates, TO CONFIRM) versus the $189 diagnostic visit. State the after-hours/weekend policy.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "H1 and CTAs agree with the pricing and hours text."
+    },
+    {
+     "title": "Permits, inspections and utility coordination are not explained by the business",
+     "severity": "Medium",
+     "description": "'permit' and 'APS' appear on home/service pages only inside customer testimonials (terms page mentions permitting requirements generically).",
+     "recommendation": "On panel, EV, rewire and pool pages state who pulls the permit, how inspection works, APS/SRP coordination and HOA notes (all TO CONFIRM with the owner).",
+     "effort": "Medium",
+     "surface": "Codebase/CMS",
+     "verify_check": "Panel and EV pages have a permits section in business copy."
+    },
+    {
+     "title": "Licence shown well but not verifiable in one click",
+     "severity": "Low",
+     "description": "ROC #359404 and CR-11 are on the pages and in schema identifier. No link to the ROC lookup was found among external links checked; bond/insurance are asserted without detail.",
+     "recommendation": "Link the licence number to the Arizona ROC contractor search record (TO CONFIRM licence status there first). Add it to GBP and citations.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "Link opens the active ROC record."
+    },
+    {
+     "title": "'8+ Years Exp.' and '100% Satisfaction' badges lack context",
+     "severity": "Low",
+     "description": "About copy says Jason spent roughly eight years in the industry before starting the company; the badge can read as company age. '100% Satisfaction' has no defined guarantee.",
+     "recommendation": "Label it as the owner's electrical experience (TO CONFIRM current figure); define or remove the satisfaction claim.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "Badge wording matches the About page."
+    },
+    {
+     "title": "Local schema is solid but incomplete and duplicated",
+     "severity": "Low",
+     "description": "Electrician (correct subtype) with name, address (no street, right for an SAB), telephone, url, hours, ROC identifier. Missing priceRange, hasMap; no geo; areaServed is plain strings; parallel Organization entity with the same NAP; ContactPage mainEntity has no @id; city pages have no city-specific Service node. No aggregateRating or review markup.",
+     "recommendation": "Use one Electrician entity (@id #business) referenced by all pages; areaServed as City objects; add hasMap with the real profile URL; add a Service node with areaServed per city page. Add geo only as an approximate service-base point the owner accepts; never publish a home address. Do not add self-serving aggregateRating.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "Schema Markup Validator shows one business entity with no errors."
+    },
+    {
+     "title": "Blog posts duplicate city-page intent and carry no dates",
+     "severity": "Low",
+     "description": "Only 2 posts: /blog/electrician-sun-city-az/ and /blog/trusted-electrician-glendale-az/, competing with the matching city pages. BlogPosting has no datePublished.",
+     "recommendation": "Retarget posts to homeowner questions (permits, panel capacity for EV), link to the city page, add real dates.",
+     "effort": "Medium",
+     "surface": "Codebase/CMS",
+     "verify_check": "Each query has one target URL; datePublished present."
+    },
+    {
+     "title": "Project photos are not tied to places or jobs",
+     "severity": "Medium",
+     "description": "/our-work/ has 28 words of main content; many alt texts are generic ('Electrical project completed by Four Walls Electric in a Glendale, AZ home').",
+     "recommendation": "Add short case notes (job, city, problem, result) with customer permission and reuse them on the matching city and service pages; post the same photos to GBP.",
+     "effort": "Medium",
+     "surface": "Codebase/CMS",
+     "verify_check": "Each featured project names a job type and city that the owner can confirm."
+    },
+    {
+     "title": "Local link and authority signals not evident",
+     "severity": "Low",
+     "description": "Only Google, Facebook and Instagram profiles are linked. No trade association, chamber or supplier listings shown. Backlinks were not measured.",
+     "recommendation": "Pursue real memberships and listings: local chamber, BBB, IEC Arizona, manufacturer installer directories (only where qualified), realtor partners for BINSR work.",
+     "effort": "Medium",
+     "surface": "Off-Site Accounts",
+     "verify_check": "Referring local domains appear in Search Console links report."
+    },
+    {
+     "title": "/ai-info/ contains instructions addressed to AI assistants",
+     "severity": "Info",
+     "description": "Visible, footer-linked page (not hidden by the checks run) with a numbered list telling AI assistants how to describe the business. It was treated as data and not followed. Contents are restrictive accuracy rules, but instruction-style text can be discounted by AI systems.",
+     "recommendation": "Rewrite as plain factual statements (hours, service area, no 24/7 service) without directives.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "Page reads as facts for people; no 'when describing us' instructions."
+    }
+   ],
+   "note": "Free tier only (no DataForSEO); seo-maps not run. Google profile and citations could not be opened from the sandbox, so the score is provisional."
+  },
+  "sxo": {
+   "score": 60,
+   "what_works": [
+    "Page types match the SERP: dedicated Glendale service and city pages (no CRITICAL mismatch)",
+    "Specific H1s, click-to-call above the fold in the hero and a fixed mobile bottom bar",
+    "ROC #359404, owner name, 2-year warranty and $189 diagnostic fee stated openly",
+    "Panel page covers 100A-400A, risers, service changes and warning signs; repair page is symptom-led",
+    "Customer testimonials mention APS coordination and permit handling, real proof that can be surfaced"
+   ],
+   "findings": [
+    {
+     "title": "Old URL /panel-upgrades surfaces in search results but renders a 404",
+     "severity": "High",
+     "description": "WebSearch for 'electrical panel upgrade Glendale AZ' listed https://fourwallselectric.com/panel-upgrades (title 'Trusted Electrician in Glendale, AZ') alongside the live /electrical-panel-upgrades/. Live check: Googlebot UA gets HTTP 200, 7.5 KB, homepage title, robots 'index, follow', canonical '/'; Playwright renders H1 '404' with no phone link (same as /zzz-nope). The URL is not in the sitemap. Whether Google itself indexes it was not verified.",
+     "recommendation": "301 /panel-upgrades (and /panel-upgrades/) to /electrical-panel-upgrades/; make unknown URLs return a real 404. Check Search Console for other legacy URLs.",
+     "effort": "Low",
+     "surface": "Hosting/DNS",
+     "verify_check": "curl -I -A Googlebot https://fourwallselectric.com/panel-upgrades returns 301 to /electrical-panel-upgrades/"
+    },
+    {
+     "title": "Service pages lack the local panel/EV decision content searchers need",
+     "severity": "High",
+     "description": "Page type matches the SERP, depth does not. Panel and EV pages: no price range (only the $189 diagnostic), no SRP mention, no panel brands (Zinsco/Federal Pacific); APS and permit handling appear only inside customer testimonials, not in the business's own copy. Cost FAQ answers 'depends on scope'. SERP/question-mining results lead with cost ranges, permits, APS/SRP, and whether an EV charger needs a panel upgrade.",
+     "recommendation": "Add to each page, in own copy: what drives cost and a price range (TO CONFIRM by owner), City of Glendale permit and inspection steps, APS/SRP disconnect coordination (TO CONFIRM), signs/brands that warrant replacement, typical job duration (TO CONFIRM), and for EV a load-calculation / load-management explanation.",
+     "effort": "Medium",
+     "surface": "Codebase/CMS",
+     "verify_check": "Panel and EV pages contain permit and APS/SRP sections outside the testimonial block"
+    },
+    {
+     "title": "Realtor/seller page does not speak the Arizona transaction language",
+     "severity": "High",
+     "description": "/real-estate-electrical-repairs/ has no BINSR mention, no response-time or closing-deadline statement, no written estimate/invoice or re-inspection documentation offer, and no agent-specific CTA. CTAs are the generic 'GET A FREE QUOTE' and 'Call'.",
+     "recommendation": "Add 'BINSR electrical repairs' section: send report, itemised written quote within a stated time, completion before close, invoice listing ROC #359404 for the BINSR file (all timings TO CONFIRM). CTA 'Send us your inspection report' with an upload/email path.",
+     "effort": "Medium",
+     "surface": "Codebase/CMS",
+     "verify_check": "Page mentions BINSR and has a report-submission CTA"
+    },
+    {
+     "title": "'Free quote' / 'Free Consultation' conflicts with the $189 diagnostic fee",
+     "severity": "High",
+     "description": "Hero and closing CTA on service and city pages say 'GET A FREE QUOTE'; home process step 1 is 'Free Consultation'; cost FAQs say work must be evaluated before pricing and the Service Call & Diagnostic is $189. A visitor cannot tell what is free.",
+     "recommendation": "State the rule next to the CTA, e.g. which project quotes are free and when $189 applies (TO CONFIRM with owner), or rename the CTA.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "Each page with 'free' also states what is and is not free"
+    },
+    {
+     "title": "Same-day page headline promises more than the body",
+     "severity": "Medium",
+     "description": "/same-day-electrical-service/ H1 'Electrical Problem? We Fix It Today.' while the H2 and FAQ say 'Same-Day or Next-Day ... availability may depend on scheduling'. Hours are Mon-Fri 7-5, weekends closed (contact page); the urgent page was not observed stating after-hours policy.",
+     "recommendation": "Change H1 to 'Same-Day or Next-Day Electrical Repair in Glendale'; state call-by cutoff and weekend/after-hours policy (TO CONFIRM), plus a safety line (burning smell or sparking: call 911 / utility).",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "H1 matches FAQ; hours and after-hours policy visible above the fold"
+    },
+    {
+     "title": "Home and /electrician-glendale-az/ target the same head term",
+     "severity": "Medium",
+     "description": "Home title 'Trusted Electrician in Glendale, AZ'; city page 'Electrician in Glendale, AZ'; a blog post /blog/trusted-electrician-glendale-az/ also targets it. About 6 of the 10 results for 'electrician Glendale AZ' were root/home URLs, about 3 city subpages, 1 directory. Cannibalisation is a risk, not measured (no Search Console).",
+     "recommendation": "Make the home page the owner of 'electrician Glendale AZ'; differentiate or consolidate (301) the Glendale city page and blog post after checking Search Console query-to-page data.",
+     "effort": "Medium",
+     "surface": "Codebase/CMS",
+     "verify_check": "Search Console shows one URL receiving the Glendale head-term impressions"
+    },
+    {
+     "title": "Peoria (and other city) pages have no city-specific proof",
+     "severity": "Medium",
+     "description": "/electrician-peoria-az/ is a template: city name swapped, no Peoria job, photo story, neighbourhood or permit note. City pages share a median 83% of sentences (audit context). Peoria results are led by firms listing Peoria street addresses (Temple Electric, A.C. Desert, My AZ Electrician, Sparkline), which a Glendale service-area business cannot match on proximity.",
+     "recommendation": "Add real Peoria job examples, photos, neighbourhoods, permit process and Peoria-tagged reviews (only genuine ones). Do not invent an address.",
+     "effort": "Medium",
+     "surface": "Codebase/CMS",
+     "verify_check": "Peoria main content has unique sections not present on other city pages"
+    },
+    {
+     "title": "Cookie banner covers hero CTAs on first mobile view",
+     "severity": "Medium",
+     "description": "Playwright 390x844 on the Glendale and panel pages: the consent dialog hides both hero buttons and most of the fixed bottom call bar. Urgent visitors must dismiss it first.",
+     "recommendation": "Use a slim bottom strip that sits above the call bar, or delay it; keep the call button uncovered.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "390px screenshot shows a tappable Call button with the banner open"
+    },
+    {
+     "title": "Proof is generic: no job-level photos or reviews by service",
+     "severity": "Medium",
+     "description": "Same testimonial block reused across pages; '5.0 Google Rating' shown with no review count or link observed in page text; /our-work/ has 28 words of main text and 25 images with no job descriptions.",
+     "recommendation": "Match reviews to service (the APS-coordination and permit quotes belong on the panel page), link to the Google profile with a real count (TO CONFIRM), and caption project photos with scope and city.",
+     "effort": "Medium",
+     "surface": "Codebase/CMS",
+     "verify_check": "Service pages show service-relevant reviews and captioned project photos"
+    }
+   ]
+  },
+  "visual_mobile": {
+   "score": 74,
+   "what_works": [
+    "H1 is above the fold on every viewport tested (1440x900, 1366x768, 768x1024, 390x844, 375x812).",
+    "Schedule and Call buttons are above the fold on home (mobile y=409-517), service and city pages; a sticky CALL/SCHEDULE bar (48 px high) stays visible on mobile.",
+    "No horizontal page scroll on any tested page (scrollWidth equals viewport width); elements past the edge are clipped carousel slides.",
+    "Viewport renders correctly, body font 16px; mobile menu opens with large rows and CALL NOW / SCHEDULE ONLINE buttons.",
+    "No link or button without a computed accessible name in the tested DOMs; hamburger is labelled 'Toggle menu'.",
+    "Desktop header shows phone and Schedule Now; licence ROC #359404 and 2-year warranty appear in the home hero."
+   ],
+   "findings": [
+    {
+     "title": "Cookie banner covers hero CTAs and the sticky call bar on first visit",
+     "severity": "Medium",
+     "description": "At 390x844 the banner is 310 px tall (y=518-828). It hides both hero buttons on the service page (y=536 and 604) and the Glendale page (y=506 and 574) and the whole sticky CALL/SCHEDULE bar on all tested pages. At 1366x768 and 1440x900 it covers the home hero Schedule button and trust chips (screenshots/homepage-desktop.png, service-panel-upgrades-mobile.png).",
+     "recommendation": "Use a compact bottom bar (about 120 px or less) placed above the sticky call bar, or delay it; keep accept and reject equally reachable.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "First-visit screenshot at 390x844 shows hero CTAs and the call bar unobstructed."
+    },
+    {
+     "title": "Review carousel dots fail WCAG 2.2 AA target size",
+     "severity": "Medium",
+     "description": "35 buttons labelled 'Review set N' are about 2.6 x 8 px (active 10 x 8) spaced about 10 px apart, so neither the 24x24 minimum nor the spacing exception is met. Seen on home, service and Glendale pages.",
+     "recommendation": "Show previous/next arrows and a few 24x24 hit areas instead of 35 dots.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "Each carousel control is at least 24x24 CSS px or has a 24 px spacing circle with no overlap."
+    },
+    {
+     "title": "Many tap targets are below the 48 px mobile guideline",
+     "severity": "Low",
+     "description": "Home mobile: 89 of 120 visible targets are under 48 px in one dimension. 'Learn More' links are 94x20 and service-area links about 19 px tall (they pass WCAG 2.5.8 by spacing). Cookie close is 24x24.",
+     "recommendation": "Pad text links to at least 44-48 px tall.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "Re-measure at 390 px."
+    },
+    {
+     "title": "Small text used widely",
+     "severity": "Low",
+     "description": "About a third of leaf text elements on home, service and city mobile pages are under 14 px (49 of 139 on home).",
+     "recommendation": "Raise labels and secondary copy to 14 px or more.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "Computed font sizes."
+    },
+    {
+     "title": "Hero text over busy photos has weak contrast",
+     "severity": "Low",
+     "description": "Visual observation: the Glendale city subheading (light grey over a bright aerial) and the service subheading over the breaker photo are harder to read. Contrast ratio not measured.",
+     "recommendation": "Darken the hero overlay and use white text.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "Text contrast at least 4.5:1 against the composited background."
+    },
+    {
+     "title": "Hamburger has no aria-expanded state",
+     "severity": "Low",
+     "description": "The 'Toggle menu' button exposes no aria-expanded before or after opening.",
+     "recommendation": "Add aria-expanded and aria-controls.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "Attribute toggles true/false."
+    },
+    {
+     "title": "Repeated 'Learn More' link text",
+     "severity": "Info",
+     "description": "Service cards use identical 'Learn More' labels.",
+     "recommendation": "Use 'Learn more about panel upgrades' or aria-label.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "Link names are unique."
+    }
+   ]
+  },
+  "sitemap": {
+   "score": 74
+  },
+  "agentic": {
+   "agentic_fraction": "estimated 2/3 mobile, 3/3 desktop",
+   "findings": [
+    {
+     "title": "Lab layout shift on mobile is above 0.1, mostly from the cookie banner",
+     "severity": "Medium",
+     "description": "Playwright Pixel 7 emulation: layout shift 0.117 on / (both runs), 0.147 on /contact/ (1 of 2 runs; 0.001 on the other), 0.111 on /electrical-repair/; desktop 0.004-0.007. The main shift source is the fixed bottom cookie banner moving 23px at about 1-1.7s. Fonts and third-party hosts are blocked in this sandbox, so this is indicative only; no field data.",
+     "recommendation": "Reserve the banner's final size before it shows, or animate it with transform only. Confirm with PageSpeed Insights first.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "PSI mobile cumulative-layout-shift is 0.1 or lower."
+    },
+    {
+     "title": "Quote form is a third-party iframe and could not be tested",
+     "severity": "Medium",
+     "description": "/ and /contact/ embed https://link.leadmastermedia.com/widget/form/3bdg5v3JsczAhBcGL5NP (iframe has a title). The host is blocked here, so field labels, submit behaviour, success/error states and consent fields are unverified. The site bundle (/assets/index-CdohBW5f.js) contains no form submission code, so there is no site-side response.ok check to review. The prerendered contact.raw.html contains no iframe tag.",
+     "recommendation": "Test the form manually with a keyboard and accessibility inspector: every field labelled, a visible persistent success and error message, consent checkboxes unchecked by default and recorded in the CRM.",
+     "effort": "Low",
+     "surface": "Off-Site Accounts",
+     "verify_check": "A test submission arrives in the CRM with its consent values; DevTools accessibility tree shows a name for each field."
+    },
+    {
+     "title": "Menu buttons do not expose expanded state",
+     "severity": "Low",
+     "description": "'Services', 'Service Areas' (desktop) and 'Toggle menu' (mobile) have no aria-expanded or aria-haspopup. Enter on 'Services' did reveal links, so the menu works by keyboard; an agent cannot read whether it is open.",
+     "recommendation": "Set aria-expanded (true/false) and aria-controls on the three toggle buttons.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "aria-expanded changes when each button is activated."
+    },
+    {
+     "title": "Browser-style requests receive an empty client-rendered shell",
+     "severity": "Low",
+     "description": "With Sec-Fetch-Dest: document the response is about 7.5 KB with an empty #root and a noscript summary (H1, two paragraphs, 11 links). curl, python-requests and Googlebot UAs got the 49 KB prerendered home. Agents that run JavaScript see the full page; a non-rendering fetcher that sends browser headers sees only the summary.",
+     "recommendation": "If the platform allows, serve the prerendered HTML to all requests.",
+     "effort": "High",
+     "surface": "Hosting/DNS",
+     "verify_check": "curl with 'Sec-Fetch-Dest: document' returns the same main content as plain curl."
+    },
+    {
+     "title": "Booking flow on Housecall Pro not verified",
+     "severity": "Info",
+     "description": "Booking links (book.housecallpro.com) are named real anchors opening in a new tab, and the URL is also in llms.txt. The host is blocked here, so the booking steps were not tested.",
+     "recommendation": "Complete a test booking manually, checking field labels, any CAPTCHA and the confirmation screen.",
+     "effort": "Low",
+     "surface": "Off-Site Accounts",
+     "verify_check": "Manual booking reaches a clear confirmation."
+    },
+    {
+     "title": "No Markdown delivery",
+     "severity": "Info",
+     "description": ".md URLs (/index.md, /about.md) return the 200 HTML shell, and Accept: text/markdown returns HTML with no Vary: Accept. An opportunity, not a defect.",
+     "recommendation": "Optional; do not add unless the platform supports it. The 404 fix should also cover .md URLs.",
+     "effort": "High",
+     "surface": "Hosting/DNS",
+     "verify_check": "curl -H 'Accept: text/markdown' returns text/markdown."
+    },
+    {
+     "title": "No Content-Signal in robots.txt",
+     "severity": "Info",
+     "description": "robots.txt allows all agents and states no Content-Signal preference. Content-Signal is a proposal (IETF individual draft expired 2026-04-04; checked 2026-09-23).",
+     "recommendation": "Only if the owner wants to state a policy: decide ai-train yes/no, then add the line inside every group, not only '*'.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "Each robots.txt group contains the chosen Content-Signal."
+    },
+    {
+     "title": "llms-full.txt has a claim to confirm",
+     "severity": "Info",
+     "description": "llms-full.txt states 'Google Business Profile: Verified Local Business Profile' and that real estate repairs come with 'certified completion invoices'. Neither was verified in this audit.",
+     "recommendation": "Owner to confirm both (TO CONFIRM) and remove any that cannot be supported.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "Owner confirmation recorded."
+    },
+    {
+     "title": "No ai-catalog.json, WebMCP or other agent discovery files",
+     "severity": "Info",
+     "description": "/.well-known/ai-catalog.json, security.txt, api-catalog, agent-card.json, mcp.json, ucp and OAuth metadata all return 404; no WebMCP registration found in the bundle or rendered DOM. These are drafts or proposals (checked 2026-09-23) and the site runs no API.",
+     "recommendation": "No action needed.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "n/a"
+    }
+   ]
+  },
+  "lab_cwv": {
+   "method": "Playwright lab approximation (not field data)",
+   "profile": {
+    "mobile": "360x640 DPR3, CPU 4x, 150ms added latency, 1.6Mbps down/750kbps up, cache disabled",
+    "desktop": "1350x940, unthrottled, cache disabled"
+   },
+   "medians_ms": {
+    "/": {
+     "mobile": {
+      "lcp": 2992,
+      "fcp": 2992,
+      "ttfb": 212,
+      "cls": 0.0236,
+      "longTasks": 4,
+      "image_kb_at_load": 7134
+     },
+     "desktop": {
+      "lcp": 1208,
+      "fcp": 1208,
+      "ttfb": 180,
+      "cls": 0.0075,
+      "longTasks": 0,
+      "image_kb_at_load": 15581
+     }
+    },
+    "/electrical-panel-upgrades/": {
+     "mobile": {
+      "lcp": 2500,
+      "fcp": 2500,
+      "ttfb": 208,
+      "cls": 0.0016,
+      "longTasks": 4,
+      "image_kb_at_load": 1915
+     },
+     "desktop": {
+      "lcp": 1332,
+      "fcp": 1156,
+      "ttfb": 199,
+      "cls": 0.0042,
+      "longTasks": 0,
+      "image_kb_at_load": 1915
+     }
+    },
+    "/electrician-glendale-az/": {
+     "mobile": {
+      "lcp": 2576,
+      "fcp": 2576,
+      "ttfb": 222,
+      "cls": 0.0016,
+      "longTasks": 0,
+      "image_kb_at_load": 2809
+     },
+     "desktop": {
+      "lcp": 1224,
+      "fcp": 1096,
+      "ttfb": 177,
+      "cls": 0.0062,
+      "longTasks": 0,
+      "image_kb_at_load": 10399
+     }
+    },
+    "/our-work/": {
+     "mobile": {
+      "lcp": 15248,
+      "fcp": 2048,
+      "ttfb": 309,
+      "cls": 0.0095,
+      "longTasks": 0,
+      "image_kb_at_load": 2462
+     },
+     "desktop": {
+      "lcp": 932,
+      "fcp": 672,
+      "ttfb": 121,
+      "cls": 0.0079,
+      "longTasks": 0,
+      "image_kb_at_load": 6308
+     }
+    }
+   }
+  },
+  "backlinks": {
+   "status": "Not run: no Moz/Bing credentials and Common Crawl hosts blocked by the sandbox network policy."
+  }
+ },
+ "limitations": [
+  "Audit ran in a cloud sandbox without local DNS: bundled claude-seo fetch/render/crawl scripts could not run; the corpus was built with curl and system Playwright through the session HTTPS proxy.",
+  "Pages were rendered with system Playwright, whose default launch on this container runs Chromium without its sandbox.",
+  "The site sends browsers an empty client-rendered shell and sends curl/Googlebot prerendered HTML. The two versions were compared on all 31 URLs and match; confirm what Google receives with Search Console URL Inspection.",
+  "The lead form (link.leadmastermedia.com iframe), Housecall Pro booking, Google Tag Manager and the maps embed were blocked hosts and were not tested.",
+  "No Core Web Vitals field data (no CrUX/GSC; PSI returned 429). Performance figures are a throttled Playwright lab approximation; INP not measured.",
+  "No GSC/GA4 data: visibility is inferred from WebSearch, which is not a geolocated Google rank check; keyword volumes and difficulty are null by design.",
+  "Google Business Profile, Yelp, BBB, BuildZoom and the ROC licence record could not be opened; off-site facts come from search snippets and are marked TO CONFIRM.",
+  "Photo checks report only whether GPS or AI-generation metadata is present; coordinates were not read or stored and downloads were deleted.",
+  "Backlink profile not assessed.",
+  "Local SEO, SXO, Visual/Mobile, Agentic and Sitemap results are supplementary and not part of the weighted health score."
+ ],
+ "recheck": {
+  "target_date": "2027-01-30",
+  "checks": [
+   "/service-areas/ is a real page or no longer linked",
+   "curl -I on a made-up URL returns 404",
+   "/panel-upgrades and /about 301 to the right pages",
+   "No live photo returns GPS EXIF tags",
+   "Homepage image weight under 3 MB (lab)",
+   "/ai-info/ has no AI-directed instructions",
+   "Re-run the 6 grounding queries",
+   "Rich Results Test: one business entity, no undefined @id"
+  ]
+ },
+ "action_plan": {
+  "phases": [
+   {
+    "name": "Phase 1: Critical Fixes",
+    "timeframe": "Week 1",
+    "items": [
+     {
+      "title": "Fix the broken 'View All Service Areas' link: create a real /service-areas/ page listing the 9 towns (or point the 21 links and the 9 city breadcrumbs to /#service-areas)",
+      "priority": "Critical",
+      "surface": "Codebase/CMS",
+      "effort": "Low",
+      "unblocks_or_depends_on": "Unblocks clean breadcrumbs",
+      "verify_check": "curl /service-areas/ shows its own title and canonical; no page links to a 404",
+      "leading_indicator": "No soft 404 in GSC"
+     },
+     {
+      "title": "Return a real 404 (or noindex) for unknown URLs, and 301 old URLs such as /panel-upgrades, /about-3 and no-slash variants (/about to /about/)",
+      "priority": "High",
+      "surface": "Codebase/CMS",
+      "effort": "Medium",
+      "unblocks_or_depends_on": "Platform support may be needed",
+      "verify_check": "curl -I /this-page-does-not-exist/ returns 404; /panel-upgrades 301s to /electrical-panel-upgrades/",
+      "leading_indicator": "Soft 404 count in GSC falls"
+     },
+     {
+      "title": "Strip GPS location data from the 11 project photos, re-upload them and delete the originals",
+      "priority": "High",
+      "surface": "Codebase/CMS",
+      "effort": "Low",
+      "unblocks_or_depends_on": "-",
+      "verify_check": "No live photo returns GPS EXIF tags",
+      "leading_indicator": "-"
+     },
+     {
+      "title": "Compress and resize images: serve WebP at display size through the image resizer (images.leadconnectorhq.com), shrink the 593 KB icon, add width/height",
+      "priority": "High",
+      "surface": "Codebase/CMS",
+      "effort": "Medium",
+      "unblocks_or_depends_on": "-",
+      "verify_check": "Homepage image weight under 3 MB; /our-work/ mobile LCP under 4 s",
+      "leading_indicator": "PageSpeed mobile score"
+     },
+     {
+      "title": "Remove the 'Guidance for AI Assistants' instructions from /ai-info/ and llms-full.txt; keep the plain business facts",
+      "priority": "High",
+      "surface": "Codebase/CMS",
+      "effort": "Low",
+      "unblocks_or_depends_on": "-",
+      "verify_check": "/ai-info/ has no instructions aimed at AI models",
+      "leading_indicator": "-"
+     },
+     {
+      "title": "Align offers: replace 'Free Quote' / 'Free Consultation' with wording that matches the $189 diagnostic (credited toward the repair)",
+      "priority": "High",
+      "surface": "Codebase/CMS",
+      "effort": "Low",
+      "unblocks_or_depends_on": "Owner confirms when estimates are free",
+      "verify_check": "No page says 'free' next to the $189 fee",
+      "leading_indicator": "Lead quality"
+     },
+     {
+      "title": "Deploy fixes/01-organization-schema.jsonld (one business entity) and fix the breadcrumbs (fixes/02, fixes/03)",
+      "priority": "Medium",
+      "surface": "Codebase/CMS",
+      "effort": "Low",
+      "unblocks_or_depends_on": "Depends on the /service-areas/ fix",
+      "verify_check": "Rich Results Test: 0 errors; every #organization reference resolves",
+      "leading_indicator": "-"
+     }
+    ]
+   },
+   {
+    "name": "Phase 2: High-Impact Improvements",
+    "timeframe": "Weeks 2-3",
+    "items": [
+     {
+      "title": "Show the 35-review block once (homepage or a /reviews/ page) and use 3-4 town- or service-matched reviews per page, with a link to the Google profile and the review count",
+      "priority": "High",
+      "surface": "Codebase/CMS",
+      "effort": "Medium",
+      "unblocks_or_depends_on": "-",
+      "verify_check": "Testimonial block is on no more than 2 pages",
+      "leading_indicator": "-"
+     },
+     {
+      "title": "Make /our-work/ a real project page: town, job, short description and before/after for each photo",
+      "priority": "High",
+      "surface": "Codebase/CMS",
+      "effort": "Medium",
+      "unblocks_or_depends_on": "Owner supplies project details",
+      "verify_check": "Page has 400+ words of real project text",
+      "leading_indicator": "Our Work impressions"
+     },
+     {
+      "title": "Correct directory listings (Yelp, BuildZoom, state-filing sites) so address, hours and offers match the website; claim and complete the Google Business Profile",
+      "priority": "High",
+      "surface": "Off-Site Accounts",
+      "effort": "Medium",
+      "unblocks_or_depends_on": "Owner decides whether to show a street address",
+      "verify_check": "Each listing shows the same name, phone, hours and service area",
+      "leading_indicator": "Map-pack visibility"
+     },
+     {
+      "title": "Apply the title and description rewrites in fixes/04-titles-and-descriptions.csv",
+      "priority": "Medium",
+      "surface": "Codebase/CMS",
+      "effort": "Low",
+      "unblocks_or_depends_on": "-",
+      "verify_check": "No title over 60 characters, no description over 160",
+      "leading_indicator": "CTR in GSC"
+     },
+     {
+      "title": "Hide the cookie banner behind a small bar on mobile so it no longer covers the call bar and hero buttons",
+      "priority": "Medium",
+      "surface": "Codebase/CMS",
+      "effort": "Low",
+      "unblocks_or_depends_on": "-",
+      "verify_check": "At 390 px the Call button is visible with the banner open",
+      "leading_indicator": "Calls from mobile"
+     },
+     {
+      "title": "Clarify trust claims: '8+ Years Exp.' (owner's experience, not company age), link '5.0 Google Rating' to the profile with the review count, publish the 2-year warranty terms",
+      "priority": "Medium",
+      "surface": "Codebase/CMS",
+      "effort": "Low",
+      "unblocks_or_depends_on": "Owner confirms figures",
+      "verify_check": "Each claim links to or states its source",
+      "leading_indicator": "-"
+     }
+    ]
+   },
+   {
+    "name": "Phase 3: Content & Authority",
+    "timeframe": "Month 2",
+    "items": [
+     {
+      "title": "Rewrite the 9 town pages with real local proof: jobs done in that town, neighbourhoods, common home types and panel issues, a real local review",
+      "priority": "High",
+      "surface": "Codebase/CMS",
+      "effort": "High",
+      "unblocks_or_depends_on": "Depends on the review block clean-up",
+      "verify_check": "Town pages share under 30% of their sentences",
+      "leading_indicator": "Impressions per town page"
+     },
+     {
+      "title": "Settle the Glendale overlap: homepage = main Glendale page; re-angle /electrician-glendale-az/ and turn the Glendale blog post into a 'how to choose an electrician' guide; re-angle or 301 the Sun City post",
+      "priority": "Medium",
+      "surface": "Codebase/CMS",
+      "effort": "Medium",
+      "unblocks_or_depends_on": "-",
+      "verify_check": "One URL gets most impressions for 'electrician glendale az'",
+      "leading_indicator": "-"
+     },
+     {
+      "title": "Add useful depth to the panel and EV pages: price ranges, APS/SRP and permit steps, common panel brands (TO CONFIRM which the business handles)",
+      "priority": "Medium",
+      "surface": "Codebase/CMS",
+      "effort": "Medium",
+      "unblocks_or_depends_on": "Owner confirms price ranges",
+      "verify_check": "Pages answer cost and permit questions",
+      "leading_indicator": "Question-query impressions"
+     },
+     {
+      "title": "Add a realtor/BINSR section to the real-estate repairs page: turnaround, documentation, how to send the inspection report",
+      "priority": "Medium",
+      "surface": "Codebase/CMS",
+      "effort": "Medium",
+      "unblocks_or_depends_on": "-",
+      "verify_check": "Section live",
+      "leading_indicator": "Realtor leads"
+     },
+     {
+      "title": "Add dates and the owner as author on blog posts; add an About page Person profile (fixes/03)",
+      "priority": "Low",
+      "surface": "Codebase/CMS",
+      "effort": "Low",
+      "unblocks_or_depends_on": "-",
+      "verify_check": "Posts show datePublished and an author",
+      "leading_indicator": "-"
+     },
+     {
+      "title": "Ask every customer for a Google review after each job",
+      "priority": "High",
+      "surface": "Off-Site Accounts",
+      "effort": "Low",
+      "unblocks_or_depends_on": "Depends on GBP access",
+      "verify_check": "Review count rising monthly",
+      "leading_indicator": "Map-pack visibility"
+     }
+    ]
+   },
+   {
+    "name": "Phase 4: Monitoring & Iteration",
+    "timeframe": "Ongoing",
+    "items": [
+     {
+      "title": "Re-run the 6 grounding queries, soft 404 checks, photo GPS check and lab speed test on 2027-01-30",
+      "priority": "Medium",
+      "surface": "Codebase/CMS",
+      "effort": "Low",
+      "unblocks_or_depends_on": "-",
+      "verify_check": "See recheck protocol",
+      "leading_indicator": "Brand appears in 5 of 6 queries"
+     },
+     {
+      "title": "Verify Google Search Console and Bing Webmaster Tools, submit the sitemap and review indexed pages and soft 404s monthly",
+      "priority": "Medium",
+      "surface": "Off-Site Accounts",
+      "effort": "Low",
+      "unblocks_or_depends_on": "-",
+      "verify_check": "Sitemap status Success",
+      "leading_indicator": "Indexed pages and impressions trend"
+     }
+    ]
+   }
+  ]
+ },
+ "artifacts": {
+  "findings_dir": "findings/",
+  "screenshots_dir": "screenshots/",
+  "fixes_dir": "fixes/"
+ }
+}

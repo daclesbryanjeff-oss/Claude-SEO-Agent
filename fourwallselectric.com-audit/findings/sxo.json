@@ -1,0 +1,195 @@
+{
+ "category": "SXO",
+ "score": 60,
+ "score_label": "SXO Gap Score",
+ "what_works": [
+  "Page types match the SERP: dedicated Glendale service and city pages (no CRITICAL mismatch)",
+  "Specific H1s, click-to-call above the fold in the hero and a fixed mobile bottom bar",
+  "ROC #359404, owner name, 2-year warranty and $189 diagnostic fee stated openly",
+  "Panel page covers 100A-400A, risers, service changes and warning signs; repair page is symptom-led",
+  "Customer testimonials mention APS coordination and permit handling, real proof that can be surfaced"
+ ],
+ "findings": [
+  {
+   "title": "Old URL /panel-upgrades surfaces in search results but renders a 404",
+   "severity": "High",
+   "description": "WebSearch for 'electrical panel upgrade Glendale AZ' listed https://fourwallselectric.com/panel-upgrades (title 'Trusted Electrician in Glendale, AZ') alongside the live /electrical-panel-upgrades/. Live check: Googlebot UA gets HTTP 200, 7.5 KB, homepage title, robots 'index, follow', canonical '/'; Playwright renders H1 '404' with no phone link (same as /zzz-nope). The URL is not in the sitemap. Whether Google itself indexes it was not verified.",
+   "recommendation": "301 /panel-upgrades (and /panel-upgrades/) to /electrical-panel-upgrades/; make unknown URLs return a real 404. Check Search Console for other legacy URLs.",
+   "effort": "Low",
+   "surface": "Hosting/DNS",
+   "verify_check": "curl -I -A Googlebot https://fourwallselectric.com/panel-upgrades returns 301 to /electrical-panel-upgrades/"
+  },
+  {
+   "title": "Service pages lack the local panel/EV decision content searchers need",
+   "severity": "High",
+   "description": "Page type matches the SERP, depth does not. Panel and EV pages: no price range (only the $189 diagnostic), no SRP mention, no panel brands (Zinsco/Federal Pacific); APS and permit handling appear only inside customer testimonials, not in the business's own copy. Cost FAQ answers 'depends on scope'. SERP/question-mining results lead with cost ranges, permits, APS/SRP, and whether an EV charger needs a panel upgrade.",
+   "recommendation": "Add to each page, in own copy: what drives cost and a price range (TO CONFIRM by owner), City of Glendale permit and inspection steps, APS/SRP disconnect coordination (TO CONFIRM), signs/brands that warrant replacement, typical job duration (TO CONFIRM), and for EV a load-calculation / load-management explanation.",
+   "effort": "Medium",
+   "surface": "Codebase/CMS",
+   "verify_check": "Panel and EV pages contain permit and APS/SRP sections outside the testimonial block"
+  },
+  {
+   "title": "Realtor/seller page does not speak the Arizona transaction language",
+   "severity": "High",
+   "description": "/real-estate-electrical-repairs/ has no BINSR mention, no response-time or closing-deadline statement, no written estimate/invoice or re-inspection documentation offer, and no agent-specific CTA. CTAs are the generic 'GET A FREE QUOTE' and 'Call'.",
+   "recommendation": "Add 'BINSR electrical repairs' section: send report, itemised written quote within a stated time, completion before close, invoice listing ROC #359404 for the BINSR file (all timings TO CONFIRM). CTA 'Send us your inspection report' with an upload/email path.",
+   "effort": "Medium",
+   "surface": "Codebase/CMS",
+   "verify_check": "Page mentions BINSR and has a report-submission CTA"
+  },
+  {
+   "title": "'Free quote' / 'Free Consultation' conflicts with the $189 diagnostic fee",
+   "severity": "High",
+   "description": "Hero and closing CTA on service and city pages say 'GET A FREE QUOTE'; home process step 1 is 'Free Consultation'; cost FAQs say work must be evaluated before pricing and the Service Call & Diagnostic is $189. A visitor cannot tell what is free.",
+   "recommendation": "State the rule next to the CTA, e.g. which project quotes are free and when $189 applies (TO CONFIRM with owner), or rename the CTA.",
+   "effort": "Low",
+   "surface": "Codebase/CMS",
+   "verify_check": "Each page with 'free' also states what is and is not free"
+  },
+  {
+   "title": "Same-day page headline promises more than the body",
+   "severity": "Medium",
+   "description": "/same-day-electrical-service/ H1 'Electrical Problem? We Fix It Today.' while the H2 and FAQ say 'Same-Day or Next-Day ... availability may depend on scheduling'. Hours are Mon-Fri 7-5, weekends closed (contact page); the urgent page was not observed stating after-hours policy.",
+   "recommendation": "Change H1 to 'Same-Day or Next-Day Electrical Repair in Glendale'; state call-by cutoff and weekend/after-hours policy (TO CONFIRM), plus a safety line (burning smell or sparking: call 911 / utility).",
+   "effort": "Low",
+   "surface": "Codebase/CMS",
+   "verify_check": "H1 matches FAQ; hours and after-hours policy visible above the fold"
+  },
+  {
+   "title": "Home and /electrician-glendale-az/ target the same head term",
+   "severity": "Medium",
+   "description": "Home title 'Trusted Electrician in Glendale, AZ'; city page 'Electrician in Glendale, AZ'; a blog post /blog/trusted-electrician-glendale-az/ also targets it. About 6 of the 10 results for 'electrician Glendale AZ' were root/home URLs, about 3 city subpages, 1 directory. Cannibalisation is a risk, not measured (no Search Console).",
+   "recommendation": "Make the home page the owner of 'electrician Glendale AZ'; differentiate or consolidate (301) the Glendale city page and blog post after checking Search Console query-to-page data.",
+   "effort": "Medium",
+   "surface": "Codebase/CMS",
+   "verify_check": "Search Console shows one URL receiving the Glendale head-term impressions"
+  },
+  {
+   "title": "Peoria (and other city) pages have no city-specific proof",
+   "severity": "Medium",
+   "description": "/electrician-peoria-az/ is a template: city name swapped, no Peoria job, photo story, neighbourhood or permit note. City pages share a median 83% of sentences (audit context). Peoria results are led by firms listing Peoria street addresses (Temple Electric, A.C. Desert, My AZ Electrician, Sparkline), which a Glendale service-area business cannot match on proximity.",
+   "recommendation": "Add real Peoria job examples, photos, neighbourhoods, permit process and Peoria-tagged reviews (only genuine ones). Do not invent an address.",
+   "effort": "Medium",
+   "surface": "Codebase/CMS",
+   "verify_check": "Peoria main content has unique sections not present on other city pages"
+  },
+  {
+   "title": "Cookie banner covers hero CTAs on first mobile view",
+   "severity": "Medium",
+   "description": "Playwright 390x844 on the Glendale and panel pages: the consent dialog hides both hero buttons and most of the fixed bottom call bar. Urgent visitors must dismiss it first.",
+   "recommendation": "Use a slim bottom strip that sits above the call bar, or delay it; keep the call button uncovered.",
+   "effort": "Low",
+   "surface": "Codebase/CMS",
+   "verify_check": "390px screenshot shows a tappable Call button with the banner open"
+  },
+  {
+   "title": "Proof is generic: no job-level photos or reviews by service",
+   "severity": "Medium",
+   "description": "Same testimonial block reused across pages; '5.0 Google Rating' shown with no review count or link observed in page text; /our-work/ has 28 words of main text and 25 images with no job descriptions.",
+   "recommendation": "Match reviews to service (the APS-coordination and permit quotes belong on the panel page), link to the Google profile with a real count (TO CONFIRM), and caption project photos with scope and city.",
+   "effort": "Medium",
+   "surface": "Codebase/CMS",
+   "verify_check": "Service pages show service-relevant reviews and captioned project photos"
+  }
+ ],
+ "notes": [
+  "SXO Gap Score is separate from the SEO Health Score. It is the mean of four target pages (analyst judgement, not a measured metric): /electrician-glendale-az/ 62, /electrical-panel-upgrades/ 62, /ev-charger-installation/ 60, /electrician-peoria-az/ 55.",
+  "SERP data comes from the US WebSearch tool, not geolocated Google: rank order, local pack, AI Overview, PAA and ads were not observable. Page types were inferred from titles and URLs; competitor pages could not be fetched (hosts blocked, e.g. www.mistersparky.com, phxazelectrician.com), so competitor depth, schema and media were not compared.",
+  "No Search Console, analytics or ranking data; 'why it fails to rank' cannot be attributed to these gaps alone. Off-page factors (Google Business Profile, reviews, citations, links) were not assessed.",
+  "Price, rebate and tax-credit figures in search summaries are unverified and must not be copied to the site.",
+  "Follow-ups: seo-local (GBP), seo-content (E-E-A-T), seo-schema."
+ ],
+ "supplementary": {
+  "sxo": {
+   "serp": [
+    {
+     "query": "electrician Glendale AZ",
+     "dominant": "contractor home/city pages (9/10), 1 directory",
+     "target": "/electrician-glendale-az/ and /",
+     "mismatch": "ALIGNED (duplicate targeting: MEDIUM)"
+    },
+    {
+     "query": "electrical panel upgrade Glendale AZ",
+     "dominant": "contractor service pages (10/10)",
+     "target": "/electrical-panel-upgrades/",
+     "mismatch": "ALIGNED"
+    },
+    {
+     "query": "EV charger installation Glendale AZ",
+     "dominant": "contractor service pages (10/10)",
+     "target": "/ev-charger-installation/",
+     "mismatch": "ALIGNED"
+    },
+    {
+     "query": "electrician Peoria AZ",
+     "dominant": "contractor home/city pages (9/9)",
+     "target": "/electrician-peoria-az/",
+     "mismatch": "ALIGNED (weak local proof)"
+    }
+   ],
+   "serp_features": {
+    "AI Overview": "Not observable",
+    "Featured snippet": "Not observable",
+    "People Also Ask": "Question-mining fallback (live Google PAA box hidden in WebSearch): panel cost? permit? APS/SRP? does EV need panel upgrade? rebates? who can do BINSR repairs? same-day fee?",
+    "Video/Image packs": "Not observable",
+    "Local Pack": "Not observable; local intent inferred from all-contractor results",
+    "Discussions/Forums": "None in the 4 core result lists; a BiggerPockets thread appeared in the BINSR mining search",
+    "Related searches": "Not observable"
+   },
+   "gap_scores": {
+    "/electrician-glendale-az/": 62,
+    "/electrical-panel-upgrades/": 62,
+    "/ev-charger-installation/": 60,
+    "/electrician-peoria-az/": 55
+   },
+   "personas": [
+    {
+     "name": "Urgent repair homeowner",
+     "total": 73,
+     "relevance": 22,
+     "clarity": 19,
+     "trust": 15,
+     "action": 17
+    },
+    {
+     "name": "Planned upgrade homeowner",
+     "total": 58,
+     "relevance": 17,
+     "clarity": 11,
+     "trust": 15,
+     "action": 15
+    },
+    {
+     "name": "Realtor / home seller",
+     "total": 54,
+     "relevance": 16,
+     "clarity": 13,
+     "trust": 13,
+     "action": 12
+    }
+   ],
+   "user_stories": [
+    {
+     "persona": "Urgent repair homeowner (decision)",
+     "signal": "emergency query results cite dispatch fees and 24/7 claims; Peoria results advertise 24/7 / same-day"
+    },
+    {
+     "persona": "Planned panel upgrade homeowner (consideration)",
+     "signal": "panel SERP and question-mining summaries lead with $ ranges, permits, FPE/Zinsco"
+    },
+    {
+     "persona": "New EV owner (consideration)",
+     "signal": "question-mining fallback: panel needed?, APS/SRP rebates, load management"
+    },
+    {
+     "persona": "Seller or agent under BINSR deadline (decision)",
+     "signal": "question-mining fallback: AAR article on licensed contractor for BINSR repairs"
+    },
+    {
+     "persona": "Homeowner vetting electricians (awareness to consideration)",
+     "signal": "SERP summaries urge ROC verification and review comparison; directory result (expertise.com)"
+    }
+   ]
+  }
+ }
+}
